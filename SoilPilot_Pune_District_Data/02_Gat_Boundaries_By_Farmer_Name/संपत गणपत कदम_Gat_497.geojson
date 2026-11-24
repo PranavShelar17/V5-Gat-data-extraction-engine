@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "name": "संपत गणपत कदम_Gat_497",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "संपत गणपत कदम_Gat_497",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5101642,
+              18.1178282
+            ],
+            [
+              74.5101362,
+              18.1175487
+            ],
+            [
+              74.5099222,
+              18.1175487
+            ],
+            [
+              74.5099355,
+              18.1176549
+            ],
+            [
+              74.5099575,
+              18.1178304
+            ],
+            [
+              74.5101642,
+              18.1178282
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "संपत गणपत कदम",
+        "gat_number": "497",
+        "khata_number": "7916",
+        "recorded_area_ha": 0.0225,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 691.12,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1177065,
+        "centroid_longitude": 74.5100466,
+        "all_co_holders_on_gat": [
+          "सोपानकाका बाबासो कदम, राजेंद्र बाबासो कदम",
+          "कौशल्या विट्ठल कदम, अरूण विट्ठल कदम",
+          "तुकाराम मारुती कदम",
+          "संपत गणपत कदम"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_587_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_587",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.489593,
+              18.1537849
+            ],
+            [
+              74.4896116,
+              18.153538
+            ],
+            [
+              74.4887768,
+              18.1536083
+            ],
+            [
+              74.4871673,
+              18.153768
+            ],
+            [
+              74.4871256,
+              18.1539988
+            ],
+            [
+              74.489593,
+              18.1537849
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "587",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6905.22,
+        "area_hectares": 0.6905,
+        "centroid_latitude": 18.1537471,
+        "centroid_longitude": 74.4886445,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "विना  सुरेश  सस्ते"
+        ],
+        "khata_numbers": [
+          "6844"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "587",
+            "holder_name": "विना  सुरेश  सस्ते",
+            "khata_no": "6844",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.09,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

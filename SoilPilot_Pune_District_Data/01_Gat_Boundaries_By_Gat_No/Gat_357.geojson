@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_357_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_357",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5082399,
+              18.0977381
+            ],
+            [
+              74.5081426,
+              18.0972692
+            ],
+            [
+              74.5069342,
+              18.097371
+            ],
+            [
+              74.5059622,
+              18.0974697
+            ],
+            [
+              74.5059934,
+              18.0975857
+            ],
+            [
+              74.5060039,
+              18.097616
+            ],
+            [
+              74.5062428,
+              18.0983096
+            ],
+            [
+              74.506364,
+              18.0986615
+            ],
+            [
+              74.5066333,
+              18.0986251
+            ],
+            [
+              74.5067896,
+              18.0990013
+            ],
+            [
+              74.5077921,
+              18.0989111
+            ],
+            [
+              74.5077225,
+              18.0984142
+            ],
+            [
+              74.5071912,
+              18.0984474
+            ],
+            [
+              74.5070778,
+              18.0979342
+            ],
+            [
+              74.5082399,
+              18.0977381
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "357",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26178.11,
+        "area_hectares": 2.6178,
+        "centroid_latitude": 18.0980728,
+        "centroid_longitude": 74.507022,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "काशिनाथ मकाजी बुरुंगले",
+          "प्रल्हाद आप्पासो बंडगर",
+          "बापुराव महादेव कोकरे, शिवजी महादेव कोकरे, रुक्मीणी महादेव कोकरे",
+          "राजेंद्र सुभाष गोफणे",
+          "संजय सुभाष गोफणे"
+        ],
+        "khata_numbers": [
+          "694",
+          "7796",
+          "7797",
+          "498",
+          "190"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "357",
+            "holder_name": "काशिनाथ मकाजी बुरुंगले",
+            "khata_no": "190",
+            "recorded_area": 0.7075,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "357",
+            "holder_name": "प्रल्हाद आप्पासो बंडगर",
+            "khata_no": "498",
+            "recorded_area": 0.7075,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "357",
+            "holder_name": "बापुराव महादेव कोकरे, शिवजी महादेव कोकरे, रुक्मीणी महादेव कोकरे",
+            "khata_no": "694",
+            "recorded_area": 0.7075,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "357",
+            "holder_name": "राजेंद्र सुभाष गोफणे",
+            "khata_no": "7796",
+            "recorded_area": 0.3537,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "357",
+            "holder_name": "संजय सुभाष गोफणे",
+            "khata_no": "7797",
+            "recorded_area": 0.3538,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

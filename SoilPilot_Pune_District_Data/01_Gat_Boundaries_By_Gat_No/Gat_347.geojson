@@ -1,0 +1,210 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_347_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_347",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5118849,
+              18.1012643
+            ],
+            [
+              74.5118311,
+              18.0994462
+            ],
+            [
+              74.5117857,
+              18.09941
+            ],
+            [
+              74.5113698,
+              18.0994288
+            ],
+            [
+              74.5113301,
+              18.0994307
+            ],
+            [
+              74.5100254,
+              18.0994923
+            ],
+            [
+              74.5100141,
+              18.0994928
+            ],
+            [
+              74.5086108,
+              18.0995384
+            ],
+            [
+              74.508752,
+              18.1002676
+            ],
+            [
+              74.5087542,
+              18.1002791
+            ],
+            [
+              74.5087561,
+              18.1002911
+            ],
+            [
+              74.5100109,
+              18.1003263
+            ],
+            [
+              74.5100161,
+              18.1002224
+            ],
+            [
+              74.5103461,
+              18.1002389
+            ],
+            [
+              74.5104616,
+              18.1012539
+            ],
+            [
+              74.5118619,
+              18.1012639
+            ],
+            [
+              74.5118849,
+              18.1012643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "347",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 46702.27,
+        "area_hectares": 4.6702,
+        "centroid_latitude": 18.1001712,
+        "centroid_longitude": 74.5104527,
+        "is_valid_geometry": true,
+        "total_farmers": 10,
+        "farmer_names": [
+          "उदयसिंग धनसिंग जाधव",
+          "रविंद्र मानसिंग जाधव",
+          "शैलेश मानसिंग जाधव",
+          "योगेश मानसिंग जाधव",
+          "प्रमोद मानसिंग जाधव",
+          "जयदिप उदयसिंग जाधव",
+          "अक्षय  दिलीपराव  जाधव",
+          "गौरव  दिलीपराव  जाधव",
+          "उज्वला सुनिल जाधव",
+          "विमल धनसिंग जाधव"
+        ],
+        "khata_numbers": [
+          "2477",
+          "7527",
+          "8153",
+          "2479",
+          "7528",
+          "2478",
+          "2480",
+          "136",
+          "883",
+          "531"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "347",
+            "holder_name": "उदयसिंग धनसिंग जाधव",
+            "khata_no": "136",
+            "recorded_area": 1.215,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "रविंद्र मानसिंग जाधव",
+            "khata_no": "2477",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "शैलेश मानसिंग जाधव",
+            "khata_no": "2478",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "योगेश मानसिंग जाधव",
+            "khata_no": "2479",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "प्रमोद मानसिंग जाधव",
+            "khata_no": "2480",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "जयदिप उदयसिंग जाधव",
+            "khata_no": "531",
+            "recorded_area": 0.4075,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "अक्षय  दिलीपराव  जाधव",
+            "khata_no": "7527",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "गौरव  दिलीपराव  जाधव",
+            "khata_no": "7528",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "उज्वला सुनिल जाधव",
+            "khata_no": "8153",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "347",
+            "holder_name": "विमल धनसिंग जाधव",
+            "khata_no": "883",
+            "recorded_area": 0.6075,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          }
+        ]
+      }
+    }
+  ]
+}

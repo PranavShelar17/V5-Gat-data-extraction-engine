@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoilPilot – Interactive Cadastral Gat Map Viewer (Pune District)</title>
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body, html { height: 100%; width: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    
+    #map { height: 100%; width: 100%; background: #111; }
+    
+    .floating-panel {
+      position: absolute;
+      top: 15px;
+      left: 60px;
+      z-index: 1000;
+      background: rgba(20, 24, 33, 0.92);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+      border: 1px solid rgba(255, 215, 0, 0.35);
+      max-width: 420px;
+      width: calc(100% - 80px);
+    }
+    
+    .panel-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFD700;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .panel-subtitle {
+      font-size: 11px;
+      color: #aaa;
+      margin-bottom: 14px;
+    }
+    
+    .controls-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    
+    select, input {
+      background: #2a2f3d;
+      color: #fff;
+      border: 1px solid #444c5f;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+      width: 100%;
+      transition: border 0.2s;
+    }
+    
+    select:focus, input:focus {
+      border-color: #FFD700;
+    }
+    
+    .stats-badge {
+      display: inline-block;
+      background: rgba(255, 215, 0, 0.15);
+      color: #FFD700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      margin-top: 6px;
+    }
+    
+    .info-box {
+      font-size: 12px;
+      line-height: 1.5;
+      color: #ddd;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    
+    .nudge-btn {
+      background: #2a2f3d;
+      color: #fff;
+      border: 1px solid #444c5f;
+      padding: 5px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .nudge-btn:hover {
+      background: #3a4254;
+      border-color: #FFD700;
+      color: #FFD700;
+    }
+
+    /* Custom Leaflet Tooltip & Popup */
+    .leaflet-popup-content-wrapper {
+      background: rgba(25, 28, 38, 0.95);
+      color: #fff;
+      border: 1px solid #FFD700;
+      border-radius: 8px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+    }
+    .leaflet-popup-tip {
+      background: rgba(25, 28, 38, 0.95);
+    }
+    .popup-title {
+      color: #FFD700;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 6px;
+      border-bottom: 1px solid rgba(255,215,0,0.3);
+      padding-bottom: 4px;
+    }
+    .popup-table {
+      font-size: 11px;
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .popup-table td {
+      padding: 3px 6px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .popup-table td:first-child {
+      color: #aaa;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="map"></div>
+
+  <div class="floating-panel">
+    <div class="panel-title">
+      <span>🌾</span> SoilPilot Cadastral Map Viewer
+    </div>
+    <div class="panel-subtitle">Official BhuNaksha Cadastral Boundaries (Pune District)</div>
+    
+    <div class="controls-row">
+      <select id="villageSelect" onchange="loadVillage(this.value)">
+        <option value="">-- Choose Village --</option>
+        <optgroup label="Baramati Taluka (117 Villages)">
+          <option value="Baramati/Anjangaon">Anjangaon (अंजनगांव)</option>
+          <option value="Baramati/Ambi_Khurd">Ambi_Khurd (आंबी खुर्द)</option>
+          <option value="Baramati/Ambi_Budruk" selected>Ambi_Budruk (आंबी बुद्रुक)</option>
+          <option value="Baramati/Undawadi_KP">Undawadi_KP (उंडवडी क.प.)</option>
+          <option value="Baramati/Undawadi_Supe">Undawadi_Supe (उंडवडी सुपे)</option>
+          <option value="Baramati/Umbarwadi">Umbarwadi (उंबरवाडी)</option>
+          <option value="Baramati/Katphal">Katphal (कटफळ)</option>
+          <option value="Baramati/Kanheri">Kanheri (कन्हेरी)</option>
+          <option value="Baramati/Karanje">Karanje (करंजे)</option>
+          <option value="Baramati/Karanjepul">Karanjepul (करंजेपुल)</option>
+          <option value="Baramati/Karhavagaj">Karhavagaj (कऱ्हावागज)</option>
+          <option value="Baramati/Kambaleshwar">Kambaleshwar (कांबळेश्वर)</option>
+          <option value="Baramati/Katewadi">Katewadi (काटेवाडी)</option>
+          <option value="Baramati/Kanadwadi">Kanadwadi (कानाडवाडी)</option>
+          <option value="Baramati/Karkhel">Karkhel (कारखेल)</option>
+          <option value="Baramati/Karhati">Karhati (काऱ्हाटी)</option>
+          <option value="Baramati/Kalkhairewadi">Kalkhairewadi (काळखैरेवाडी)</option>
+          <option value="Baramati/Kutwalwadi">Kutwalwadi (कुतवळवाडी)</option>
+          <option value="Baramati/Kurnewadi">Kurnewadi (कुरणेवाडी)</option>
+          <option value="Baramati/Korhale_Khurd">Korhale_Khurd (कोऱ्हाळे खुर्द)</option>
+          <option value="Baramati/Korhale_Budruk">Korhale_Budruk (कोऱ्हाळे बुद्रुक)</option>
+          <option value="Baramati/Kololi">Kololi (कोळोली)</option>
+          <option value="Baramati/Khandukhairewadi">Khandukhairewadi (खंडुखैरेवाडी)</option>
+          <option value="Baramati/Khandobachiwadi">Khandobachiwadi (खंडोबाचीवाडी)</option>
+          <option value="Baramati/Kharadewadi">Kharadewadi (खराडेवाडी)</option>
+          <option value="Baramati/Khandaj">Khandaj (खांडज)</option>
+          <option value="Baramati/Khamgalwadi">Khamgalwadi (खामगळवाडी)</option>
+          <option value="Baramati/Gadarwadi">Gadarwadi (गडदरवाडी)</option>
+          <option value="Baramati/Gadikhel">Gadikhel (गाडीखेल)</option>
+          <option value="Baramati/Gunawadi">Gunawadi (गुनवडी)</option>
+          <option value="Baramati/Gojubavi">Gojubavi (गोजुबावी)</option>
+          <option value="Baramati/Ghadagewadi">Ghadagewadi (घाडगेवाडी)</option>
+          <option value="Baramati/Chandgudewadi">Chandgudewadi (चांदगुडेवाडी)</option>
+          <option value="Baramati/Chopadaj">Chopadaj (चोपडज)</option>
+          <option value="Baramati/Chaudharwadi">Chaudharwadi (चौधरवाडी)</option>
+          <option value="Baramati/Jaradwadi">Jaradwadi (जराडवाडी)</option>
+          <option value="Baramati/Jalkewadi">Jalkewadi (जळकेवाडी)</option>
+          <option value="Baramati/Jalgaon_KP">Jalgaon_KP (जळगांव क.प.)</option>
+          <option value="Baramati/Jalgaon_Supe">Jalgaon_Supe (जळगांव सुपे)</option>
+          <option value="Baramati/Jalochi">Jalochi (जळोची)</option>
+          <option value="Baramati/Jainakwadi">Jainakwadi (जैनकवाडी)</option>
+          <option value="Baramati/Jogawadi">Jogawadi (जोगवडी)</option>
+          <option value="Baramati/Jhargadwadi">Jhargadwadi (झारगडवाडी)</option>
+          <option value="Baramati/Dorlewadi">Dorlewadi (डोर्लेवाडी)</option>
+          <option value="Baramati/Dhakale">Dhakale (ढाकाळे)</option>
+          <option value="Baramati/Dhekalwadi">Dhekalwadi (ढेकळवाडी)</option>
+          <option value="Baramati/Tardoli">Tardoli (तरडोली)</option>
+          <option value="Baramati/Tandulwadi">Tandulwadi (तांदुळवाडी)</option>
+          <option value="Baramati/Thopatewadi">Thopatewadi (थोपटेवाडी)</option>
+          <option value="Baramati/Dandwadi">Dandwadi (दंडवाडी)</option>
+          <option value="Baramati/Deulgaon_Rasal">Deulgaon_Rasal (देऊळगांव रसाळ)</option>
+          <option value="Baramati/Deulwadi">Deulwadi (देऊळवाडी)</option>
+          <option value="Baramati/Dhumalwadi">Dhumalwadi (धुमाळवाडी)</option>
+          <option value="Baramati/Naroli">Naroli (नारोळी)</option>
+          <option value="Baramati/Nimbut">Nimbut (निंबुत)</option>
+          <option value="Baramati/Nimbodi">Nimbodi (निंबोडी)</option>
+          <option value="Baramati/Niravagaj">Niravagaj (निरावागज)</option>
+          <option value="Baramati/Nepatwalan">Nepatwalan (नेपतवळन)</option>
+          <option value="Baramati/Pandare">Pandare (पणदरे)</option>
+          <option value="Baramati/Palshiwadi">Palshiwadi (पळशीवाडी)</option>
+          <option value="Baramati/Pawaimal">Pawaimal (पवईमाळ)</option>
+          <option value="Baramati/Pandharwadi">Pandharwadi (पांढरवाडी)</option>
+          <option value="Baramati/Pansarewadi">Pansarewadi (पानसरेवाडी)</option>
+          <option value="Baramati/Parwadi">Parwadi (पारवडी)</option>
+          <option value="Baramati/Pahunewadi">Pahunewadi (पाहुणेवाडी)</option>
+          <option value="Baramati/Pinglewasti">Pinglewasti (पिंगळेवस्ती)</option>
+          <option value="Baramati/Pimpali">Pimpali (पिंपळी)</option>
+          <option value="Baramati/Bajrangwadi">Bajrangwadi (बजरंगवाडी)</option>
+          <option value="Baramati/Barhanpur">Barhanpur (बऱ्हाणपुर)</option>
+          <option value="Baramati/Baburdi">Baburdi (बाबुर्डी)</option>
+          <option value="Baramati/Baramati_Rural">Baramati_Rural (बारामती)</option>
+          <option value="Baramati/Bhilarwadi">Bhilarwadi (भिलारवाडी)</option>
+          <option value="Baramati/Bhondvewadi">Bhondvewadi (भोंडवेवाडी)</option>
+          <option value="Baramati/Magarwadi">Magarwadi (मगरवाडी)</option>
+          <option value="Baramati/Malad">Malad (मळद)</option>
+          <option value="Baramati/Manappawadi">Manappawadi (मानाप्पावाडी)</option>
+          <option value="Baramati/Malwadi">Malwadi (माळवाडी)</option>
+          <option value="Baramati/Malwadi_Late">Malwadi_Late (माळवाडी  (लाटे))</option>
+          <option value="Baramati/Malshikarewadi">Malshikarewadi (माळशिकारेवाडी)</option>
+          <option value="Baramati/Malegaon_Khurd">Malegaon_Khurd (माळेगांव खुर्द)</option>
+          <option value="Baramati/Malegaon_Budruk">Malegaon_Budruk (माळेगांव बुद्रुक)</option>
+          <option value="Baramati/Masalwadi">Masalwadi (मासाळवाडी)</option>
+          <option value="Baramati/Mudhale">Mudhale (मुढाळे)</option>
+          <option value="Baramati/Murum">Murum (मुरुम)</option>
+          <option value="Baramati/Murti">Murti (मुर्टी)</option>
+          <option value="Baramati/Mekhali">Mekhali (मेखळी)</option>
+          <option value="Baramati/Medad">Medad (मेडद)</option>
+          <option value="Baramati/Modhave">Modhave (मोढवे)</option>
+          <option value="Baramati/Morgaon">Morgaon (मोरगांव)</option>
+          <option value="Baramati/Moralwadi">Moralwadi (मोराळवाडी)</option>
+          <option value="Baramati/Yelevasti">Yelevasti (येळेवस्ती)</option>
+          <option value="Baramati/Rui">Rui (रुई)</option>
+          <option value="Baramati/Late">Late (लाटे)</option>
+          <option value="Baramati/Lonibhapkar">Lonibhapkar (लोणीभापकर)</option>
+          <option value="Baramati/Vanjarwadi">Vanjarwadi (वंजारवाडी)</option>
+          <option value="Baramati/Vadgaon_Nimbalkar">Vadgaon_Nimbalkar (वडगांव निंबाळकर)</option>
+          <option value="Baramati/Vadhane">Vadhane (वढाणे)</option>
+          <option value="Baramati/Vaki">Vaki (वाकी)</option>
+          <option value="Baramati/Waghalwadi">Waghalwadi (वाघळवाडी)</option>
+          <option value="Baramati/Wanewadi">Wanewadi (वाणेवाडी)</option>
+          <option value="Baramati/Shiravali">Shiravali (शिरवली)</option>
+          <option value="Baramati/Shirshne">Shirshne (शिरष्णे)</option>
+          <option value="Baramati/Shirsuphal">Shirsuphal (शिर्सुफ़ळ)</option>
+          <option value="Baramati/Sherewadi">Sherewadi (शेरेवाडी)</option>
+          <option value="Baramati/Sadobachiwadi">Sadobachiwadi (सदोबाचीवाडी)</option>
+          <option value="Baramati/Sastewadi">Sastewadi (सस्तेवाडी)</option>
+          <option value="Baramati/Sangvi">Sangvi (सांगवी)</option>
+          <option value="Baramati/Sayambachiwadi">Sayambachiwadi (सांयबाचीवाडी)</option>
+          <option value="Baramati/Sablewadi">Sablewadi (साबळेवाडी)</option>
+          <option value="Baramati/Sawantwadi">Sawantwadi (सावंतवाडी)</option>
+          <option value="Baramati/Sawal">Sawal (सावळ)</option>
+          <option value="Baramati/Supa">Supa (सुपा)</option>
+          <option value="Baramati/Sonkaswadi">Sonkaswadi (सोनकसवाडी)</option>
+          <option value="Baramati/Songaon">Songaon (सोनगांव)</option>
+          <option value="Baramati/Sonwadi_Supe">Sonwadi_Supe (सोनवडी सुपे)</option>
+          <option value="Baramati/Sortewadi">Sortewadi (सोरटेवाडी)</option>
+          <option value="Baramati/Hol">Hol (होळ)</option>
+        </optgroup>
+      </select>
+    </div>
+
+    <div class="controls-row">
+      <input type="text" id="gatSearch" placeholder="Search Gat No. (e.g. 10)..." onkeyup="searchGat(this.value)">
+    </div>
+
+    <div id="statsBox">
+      <span class="stats-badge" id="plotCountBadge">Loading boundaries...</span>
+    </div>
+
+    
+    <!-- Satellite Ground Alignment & Calibration Tool -->
+    <div style="margin-top: 12px; border-top: 1px solid rgba(255,215,0,0.3); padding-top: 10px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+        <span style="font-size: 12px; font-weight: bold; color: #FFD700;">🎯 Satellite Ground Alignment</span>
+        <span id="calibReadout" style="font-size: 11px; color: #4af; font-family: monospace;">dx: 0m, dy: 0m, rot: 0°</span>
+      </div>
+      <div style="font-size: 11px; color: #aaa; margin-bottom: 6px;">Nudge boundaries until they snap to farm bunds & roads:</div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 4px;">
+        <button class="nudge-btn" onclick="nudge(0, 5)">▲ N (+5m)</button>
+        <button class="nudge-btn" onclick="nudge(0, -5)">▼ S (-5m)</button>
+        <button class="nudge-btn" onclick="nudge(-5, 0)">◄ W (-5m)</button>
+        <button class="nudge-btn" onclick="nudge(5, 0)">► E (+5m)</button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 6px;">
+        <button class="nudge-btn" onclick="nudge(0, 1)">▲ N (+1m)</button>
+        <button class="nudge-btn" onclick="nudge(0, -1)">▼ S (-1m)</button>
+        <button class="nudge-btn" onclick="nudge(-1, 0)">◄ W (-1m)</button>
+        <button class="nudge-btn" onclick="nudge(1, 0)">► E (+1m)</button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 8px;">
+        <button class="nudge-btn" onclick="rotate(-0.2)">↺ -0.2°</button>
+        <button class="nudge-btn" onclick="rotate(0.2)">↻ +0.2°</button>
+        <button class="nudge-btn" style="background:#552;" onclick="resetCalibration()">Reset</button>
+      </div>
+      <button class="nudge-btn" style="background:#1b4d2e; color:#fff; width:100%; font-weight:bold; padding:7px; border-color:#2a7e4b;" onclick="copyCliCommand()">📋 Copy Permanent Calibration Parameters</button>
+    </div>
+
+    <div class="info-box" id="infoText">
+      Hover or click any yellow Gat boundary to view plot details, area, and village records.
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    // Initialize map with high-res Satellite Imagery
+    const map = L.map('map', {
+      center: [18.15, 74.55],
+      zoom: 14,
+      zoomControl: false
+    });
+
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+    // Google Satellite Basemap
+    const googleSat = L.tileLayer('https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+      maxZoom: 20,
+      attribution: 'Google Satellite &bull; SoilPilot Maharashtra'
+    }).addTo(map);
+
+    // Esri World Imagery fallback
+    const esriSat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19,
+      attribution: 'Esri World Imagery'
+    });
+
+    L.control.layers({
+      "Google Hybrid Satellite": googleSat,
+      "Esri World Imagery": esriSat
+    }, null, { position: 'topright' }).addTo(map);
+
+    let geojsonLayer = null;
+    let allFeatures = [];
+
+    // Yellow Boundary Cadastral Style matching Photo 2
+    const yellowBoundaryStyle = {
+      color: '#FFD700',       // High-visibility golden yellow
+      weight: 2.2,            // Crisp boundary line
+      opacity: 1.0,           // Fully opaque line
+      fillColor: '#FFD700',
+      fillOpacity: 0.04       // 4% subtle hover tint, 96% transparent to show satellite
+    };
+
+    const highlightStyle = {
+      color: '#00FFFF',       // Cyan highlight on hover
+      weight: 3.5,
+      opacity: 1.0,
+      fillColor: '#00FFFF',
+      fillOpacity: 0.25
+    };
+
+    function loadVillage(villageRelPath) {
+      if (!villageRelPath) return;
+
+      const geojsonUrl = `../../Pune_District_Gat_Data/${villageRelPath}/Gat_Boundaries.geojson`;
+      document.getElementById('plotCountBadge').innerText = "Loading village data...";
+
+      fetch(geojsonUrl)
+        .then(res => {
+          if (!res.ok) throw new Error("File not found");
+          return res.json();
+        })
+        .then(data => {
+          if (geojsonLayer) {
+            map.removeLayer(geojsonLayer);
+          }
+
+          allFeatures = data.features || [];
+          origData = JSON.parse(JSON.stringify(data));
+          currDx = 0; currDy = 0; currRot = 0;
+          currentVillagePath = villageRelPath;
+          document.getElementById('plotCountBadge').innerText = `${allFeatures.length} Gat Boundaries Loaded`;
+
+          geojsonLayer = L.geoJSON(data, {
+            style: yellowBoundaryStyle,
+            onEachFeature: function(feature, layer) {
+              const p = feature.properties || {};
+              const gat = p.gat_no || "N/A";
+              const area = p.area ? `${p.area} m² (${(p.area/10000).toFixed(4)} Ha)` : "N/A";
+              const pk = p.pot_kharaba ? `${p.pot_kharaba} Ha` : "0.0 Ha";
+
+              layer.on({
+                mouseover: function(e) {
+                  layer.setStyle(highlightStyle);
+                  document.getElementById('infoText').innerHTML = `
+                    <b>Hovered:</b> Gat No. <b>${gat}</b> | Area: <b>${area}</b> | Village: <b>${p.village_name || ''}</b>
+                  `;
+                },
+                mouseout: function(e) {
+                  geojsonLayer.resetStyle(layer);
+                }
+              });
+
+              layer.bindPopup(`
+                <div class="popup-title">Gat / Survey Number: ${gat}</div>
+                <table class="popup-table">
+                  <tr><td>Village</td><td>${p.village_name} (${p.taluka_name})</td></tr>
+                  <tr><td>Gat No.</td><td><b>${gat}</b></td></tr>
+                  <tr><td>Survey No.</td><td>${p.survey_no || gat}</td></tr>
+                  <tr><td>Plot ID</td><td>${p.plot_id || 'N/A'}</td></tr>
+                  <tr><td>Area</td><td>${area}</td></tr>
+                  <tr><td>Pot Kharaba</td><td>${pk}</td></tr>
+                  <tr><td>Extraction Date</td><td>${p.extraction_date || 'N/A'}</td></tr>
+                </table>
+              `);
+            }
+          }).addTo(map);
+
+          map.fitBounds(geojsonLayer.getBounds(), { padding: [40, 40] });
+        })
+        .catch(err => {
+          console.error(err);
+          document.getElementById('plotCountBadge').innerText = "Failed to load GeoJSON";
+        });
+    }
+
+    
+    let origData = null;
+    let currDx = 0;
+    let currDy = 0;
+    let currRot = 0;
+    let currentVillagePath = 'Baramati/Ambi_Budruk';
+
+    function getMetersToDeg(lat) {
+      const rad = lat * Math.PI / 180;
+      const mLat = 111132.954 - 559.822 * Math.cos(2 * rad);
+      const mLon = 111412.84 * Math.cos(rad);
+      return { dLon: 1.0 / mLon, dLat: 1.0 / mLat };
+    }
+
+    function transformCoord(lon, lat, cLon, cLat, dx, dy, rot) {
+      const { dLon, dLat } = getMetersToDeg(cLat);
+      if (rot !== 0) {
+        const rad = rot * Math.PI / 180;
+        const cosA = Math.cos(rad);
+        const sinA = Math.sin(rad);
+        const relX = (lon - cLon) / dLon;
+        const relY = (lat - cLat) / dLat;
+        const rotX = relX * cosA - relY * sinA;
+        const rotY = relX * sinA + relY * cosA;
+        lon = cLon + rotX * dLon;
+        lat = cLat + rotY * dLat;
+      }
+      lon += dx * dLon;
+      lat += dy * dLat;
+      return [lon, lat];
+    }
+
+    function renderTransformed() {
+      if (!origData) return;
+      let allLons = [], allLats = [];
+      origData.features.forEach(f => {
+        if (f.geometry && f.geometry.coordinates) {
+          f.geometry.coordinates.forEach(ring => {
+            ring.forEach(pt => { allLons.push(pt[0]); allLats.push(pt[1]); });
+          });
+        }
+      });
+      if (allLons.length === 0) return;
+      const cLon = allLons.reduce((a,b)=>a+b,0) / allLons.length;
+      const cLat = allLats.reduce((a,b)=>a+b,0) / allLats.length;
+
+      const transformed = JSON.parse(JSON.stringify(origData));
+      transformed.features.forEach(f => {
+        if (f.geometry && f.geometry.coordinates) {
+          f.geometry.coordinates = f.geometry.coordinates.map(ring => {
+            return ring.map(pt => transformCoord(pt[0], pt[1], cLon, cLat, currDx, currDy, currRot));
+          });
+        }
+      });
+
+      if (geojsonLayer) map.removeLayer(geojsonLayer);
+      geojsonLayer = L.geoJSON(transformed, {
+        style: yellowBoundaryStyle,
+        onEachFeature: function(feature, layer) {
+          const p = feature.properties || {};
+          const gat = p.gat_no || "N/A";
+          const area = p.area ? `${p.area} m² (${(p.area/10000).toFixed(4)} Ha)` : "N/A";
+          layer.on({
+            mouseover: function() {
+              layer.setStyle(highlightStyle);
+              document.getElementById('infoText').innerHTML = `<b>Hovered:</b> Gat No. <b>${gat}</b> | Area: <b>${area}</b> | Village: <b>${p.village_name || ''}</b>`;
+            },
+            mouseout: function() {
+              geojsonLayer.resetStyle(layer);
+            }
+          });
+          layer.bindPopup(`<div class="popup-title">Gat / Survey: ${gat}</div><b>Area:</b> ${area}<br/><b>Village:</b> ${p.village_name} (${p.taluka_name})`);
+        }
+      }).addTo(map);
+
+      document.getElementById('calibReadout').innerText = `dx: ${currDx > 0 ? '+' : ''}${currDx}m, dy: ${currDy > 0 ? '+' : ''}${currDy}m, rot: ${currRot > 0 ? '+' : ''}${currRot.toFixed(1)}°`;
+    }
+
+    function nudge(dx, dy) {
+      currDx += dx;
+      currDy += dy;
+      renderTransformed();
+    }
+
+    function rotate(dr) {
+      currRot += dr;
+      renderTransformed();
+    }
+
+    function resetCalibration() {
+      currDx = 0;
+      currDy = 0;
+      currRot = 0;
+      renderTransformed();
+    }
+
+    function copyCliCommand() {
+      const vName = currentVillagePath.split('/')[1];
+      const cmd = `python SoilPilot_Pune_District_Data/calibrate_village_kml.py "kml of baramati/${vName}.kml" --dx ${currDx} --dy ${currDy} --rot ${currRot.toFixed(2)}`;
+      navigator.clipboard.writeText(cmd).then(() => {
+        alert("Copied calibration command to clipboard!\n\n" + cmd + "\n\nRun this command in terminal to permanently calibrate this KML file!");
+      });
+    }
+
+    function searchGat(query) {
+      if (!query || !geojsonLayer) return;
+      const targetGat = query.trim();
+
+      geojsonLayer.eachLayer(function(layer) {
+        const gat = String(layer.feature.properties.gat_no).trim();
+        if (gat === targetGat) {
+          map.flyToBounds(layer.getBounds(), { maxZoom: 17 });
+          layer.setStyle(highlightStyle);
+          layer.openPopup();
+        }
+      });
+    }
+
+    // Auto-load default village on startup
+    window.onload = function() {
+      loadVillage('Baramati/Ambi_Budruk');
+    };
+  </script>
+</body>
+</html>

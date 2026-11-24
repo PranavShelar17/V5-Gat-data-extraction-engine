@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "name": "राजेंद्र किसन जगताप_Gat_39",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "राजेंद्र किसन जगताप_Gat_39",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5177444,
+              18.1297051
+            ],
+            [
+              74.5177933,
+              18.1284536
+            ],
+            [
+              74.5173332,
+              18.1285101
+            ],
+            [
+              74.517319,
+              18.128512
+            ],
+            [
+              74.5173846,
+              18.1297118
+            ],
+            [
+              74.5177444,
+              18.1297051
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "राजेंद्र किसन जगताप",
+        "gat_number": "39",
+        "khata_number": "8586",
+        "recorded_area_ha": 0.3675,
+        "pot_kharaba_ha": 0.03,
+        "total_gat_area_sqm": 5986.27,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1290996,
+        "centroid_longitude": 74.5175532,
+        "all_co_holders_on_gat": [
+          "नंदकुमार  कृष्णा  जगताप",
+          "राजेंद्र किसन जगताप"
+        ]
+      }
+    }
+  ]
+}

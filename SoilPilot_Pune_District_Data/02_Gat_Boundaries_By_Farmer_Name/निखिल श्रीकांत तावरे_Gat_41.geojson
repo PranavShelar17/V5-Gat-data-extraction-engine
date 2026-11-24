@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "निखिल श्रीकांत तावरे_Gat_41",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "निखिल श्रीकांत तावरे_Gat_41",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4894875,
+              18.1552818
+            ],
+            [
+              74.4894977,
+              18.155132
+            ],
+            [
+              74.4868877,
+              18.1552999
+            ],
+            [
+              74.4868483,
+              18.1555108
+            ],
+            [
+              74.4894875,
+              18.1552818
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "निखिल  श्रीकांत  तावरे",
+        "gat_number": "41",
+        "khata_number": "7007",
+        "recorded_area_ha": 0.2,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 5482.55,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1553013,
+        "centroid_longitude": 74.4884417,
+        "all_co_holders_on_gat": [
+          "निखिल  श्रीकांत  तावरे",
+          "श्रीकांत  बबनराव  तावरे"
+        ]
+      }
+    }
+  ]
+}

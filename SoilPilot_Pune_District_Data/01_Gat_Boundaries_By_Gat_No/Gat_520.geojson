@@ -1,0 +1,162 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_520_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_520",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5103101,
+              18.1240893
+            ],
+            [
+              74.510287,
+              18.1236667
+            ],
+            [
+              74.5085538,
+              18.1238236
+            ],
+            [
+              74.5087017,
+              18.1242495
+            ],
+            [
+              74.5103101,
+              18.1240893
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "520",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 8454.44,
+        "area_hectares": 0.8454,
+        "centroid_latitude": 18.1239837,
+        "centroid_longitude": 74.5096326,
+        "is_valid_geometry": true,
+        "total_farmers": 10,
+        "farmer_names": [
+          "प्रशांत वसंतराव धुमाळ, श्रीकांत वसंतराव धुमाळ",
+          "केशव महादेव धुमाळ",
+          "राजेंद्र महादेव वाघमोडे",
+          "दिलीप सदाशिव वाघमोडे",
+          "दिलीप निवृत्ती तावरे",
+          "पार्वती यशवंत धुमाळ, संजय यशवंत धुमाळ, अशोक यशवंत धुमाळ",
+          "रविराज  भानुदास  धुमाळ",
+          "सुजित संजय धुमाळ, दत्तात्रय चंदरराव धुमाळ, पार्थ प्रकाश धुमाळ",
+          "सुर्यकांत  चंदरराव  धुमाळ",
+          "पार्थ प्रकाश धुमाळ, प्रणय सुर्यकांत धुमाळ"
+        ],
+        "khata_numbers": [
+          "1436",
+          "1388",
+          "8127",
+          "281",
+          "1429",
+          "7967",
+          "280",
+          "8635",
+          "546",
+          "7953"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "520",
+            "holder_name": "प्रशांत वसंतराव धुमाळ, श्रीकांत वसंतराव धुमाळ",
+            "khata_no": "1388",
+            "recorded_area": 0.0325,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "केशव महादेव धुमाळ",
+            "khata_no": "1429",
+            "recorded_area": 0.1334,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "राजेंद्र महादेव वाघमोडे",
+            "khata_no": "1436",
+            "recorded_area": 0.14,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "दिलीप सदाशिव वाघमोडे",
+            "khata_no": "280",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "दिलीप निवृत्ती तावरे",
+            "khata_no": "281",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "पार्वती यशवंत धुमाळ, संजय यशवंत धुमाळ, अशोक यशवंत धुमाळ",
+            "khata_no": "546",
+            "recorded_area": 0.0325,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "रविराज  भानुदास  धुमाळ",
+            "khata_no": "7953",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "सुजित संजय धुमाळ, दत्तात्रय चंदरराव धुमाळ, पार्थ प्रकाश धुमाळ",
+            "khata_no": "7967",
+            "recorded_area": 0.1066,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "सुर्यकांत  चंदरराव  धुमाळ",
+            "khata_no": "8127",
+            "recorded_area": 0.035,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "520",
+            "holder_name": "पार्थ प्रकाश धुमाळ, प्रणय सुर्यकांत धुमाळ",
+            "khata_no": "8635",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          }
+        ]
+      }
+    }
+  ]
+}

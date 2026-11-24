@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "name": "संदीप बाजीराव वदक_Gat_440",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "संदीप बाजीराव वदक_Gat_440",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5082432,
+              18.1097752
+            ],
+            [
+              74.5081687,
+              18.1095922
+            ],
+            [
+              74.5057704,
+              18.1101064
+            ],
+            [
+              74.5058601,
+              18.110423
+            ],
+            [
+              74.5082432,
+              18.1097752
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "संदीप बाजीराव वदक",
+        "gat_number": "440",
+        "khata_number": "6718",
+        "recorded_area_ha": 0.35,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 7550.26,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1099344,
+        "centroid_longitude": 74.5072571,
+        "all_co_holders_on_gat": [
+          "सुनिता हनुमंत खाडे",
+          "फिरोज नाना पठाण अ.पा.क. प्यारन",
+          "संदीप बाजीराव वदक",
+          "रमेश महादेव वदक, मालन महादेव वदक, संतोष महादेव वदक, उमेश महादेव वदक"
+        ]
+      }
+    }
+  ]
+}

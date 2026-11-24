@@ -1,0 +1,120 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_510_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_510",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5076706,
+              18.1206379
+            ],
+            [
+              74.5076921,
+              18.1206372
+            ],
+            [
+              74.5081929,
+              18.1206351
+            ],
+            [
+              74.5082313,
+              18.1204811
+            ],
+            [
+              74.5090663,
+              18.1204368
+            ],
+            [
+              74.5101575,
+              18.1203759
+            ],
+            [
+              74.5101546,
+              18.1202278
+            ],
+            [
+              74.5082323,
+              18.1202471
+            ],
+            [
+              74.5080529,
+              18.1203267
+            ],
+            [
+              74.5075353,
+              18.1203569
+            ],
+            [
+              74.5075523,
+              18.1206421
+            ],
+            [
+              74.5076706,
+              18.1206379
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "510",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6775.52,
+        "area_hectares": 0.6776,
+        "centroid_latitude": 18.1204702,
+        "centroid_longitude": 74.5083507,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "सतिश तुकाराम चोरमले",
+          "जाई तुकाराम चोरमले",
+          "हनुमंत बबन चोरमले"
+        ],
+        "khata_numbers": [
+          "1057",
+          "577",
+          "315"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "510",
+            "holder_name": "सतिश तुकाराम चोरमले",
+            "khata_no": "1057",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "510",
+            "holder_name": "जाई तुकाराम चोरमले",
+            "khata_no": "315",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "510",
+            "holder_name": "हनुमंत बबन चोरमले",
+            "khata_no": "577",
+            "recorded_area": 0.26,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

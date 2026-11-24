@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>SoilPilot - Malegaon Budruk Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries Extracted for SoilPilot Digital Soil Mapping</description>
+    <Style id="gatPolyStyle">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d00ff00</color>
+      </PolyStyle>
+    </Style>
+    
+    <Placemark>
+      <name>Gat No. 1 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 1<br/>
+        <b>Area:</b> 1552.04 m²<br/>
+        <b>Total Recorded Holders:</b> 10<br/>
+        <b>Landholders:</b><br/>
+        • श्री भवानी शंकर महादेव वहिवाटदार (Khata: 7601, Area: 0.03 Ha)<br/>• चेअरमन बाळासो पाटील तावरे, राजहंस सह. दुध व्यवसाय संस्था मर्या (Khata: 809, Area: 0.03 Ha)<br/>• शामाली  बशीर  बागवान, सईदा    बशीर  बागवान, शरीफ   बशीर  बागवान, तबस्सूम शब्बीर   बागवान, तहूर शब्बीर   बागवान, शकील  बशीर  बागवान, आयन शब्बीर   बागवान (Khata: 7278, Area: 0.000241 Ha)<br/>• शिवराजसिंह लक्ष्मणसिंह राजे जाधवराव (Khata: 7279, Area: 0.001839 Ha)<br/>• शरीफ बशीर  बागवान (Khata: 7280, Area: 0.000151 Ha)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5134911,18.133555,0 74.5131394,18.1336048,0 74.5132748,18.1339262,0 74.5136577,18.1339416,0 74.5134911,18.133555,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 10 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 10<br/>
+        <b>Area:</b> 3179.86 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • दशरथ दादु चव्हाण (Khata: 370, Area: 0.4 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5160197,18.1353123,0 74.5158463,18.1345191,0 74.5154627,18.1345103,0 74.5157798,18.1353988,0 74.5158765,18.135364,0 74.5160197,18.1353123,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 11 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 11<br/>
+        <b>Area:</b> 2866.0 m²<br/>
+        <b>Total Recorded Holders:</b> 2<br/>
+        <b>Landholders:</b><br/>
+        • सचिन छबन लोणकर, लक्ष्मी छबन लोणकर, मंगल मोहन बारवकर, सुनिल छबन लोणकर (Khata: 321, Area: 0.33 Ha)<br/>• सविता  श्रीकांत  जळक, श्रीरंग  बयाजी  लोणकर, विठ्ठल  बयाजी  लोणकर (Khata: 590, Area: 0.07 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5162416,18.1352322,0 74.5162708,18.1345266,0 74.5158463,18.1345191,0 74.5160197,18.1353123,0 74.5161239,18.1352747,0 74.5162416,18.1352322,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 100 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 100<br/>
+        <b>Area:</b> 53310.1 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • अनिल संपतराव तावरे, सुनिल संपतराव तावरे, कमलादेवी संपतराव तावरे (Khata: 665, Area: 4.84 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5380091,18.1284015,0 74.5379921,18.1284002,0 74.5358006,18.1282337,0 74.5338102,18.1280719,0 74.5337671,18.1280685,0 74.5324695,18.1279402,0 74.5302997,18.1277622,0 74.5291665,18.1276592,0 74.5290079,18.1281819,0 74.5290034,18.1281976,0 74.5308167,18.1283335,0 74.5327527,18.1284947,0 74.5357845,18.1287262,0 74.537815,18.1288901,0 74.5378381,18.1288919,0 74.5378421,18.1288806,0 74.5380091,18.1284015,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 101 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 101<br/>
+        <b>Area:</b> 3301.14 m²<br/>
+        <b>Total Recorded Holders:</b> 3<br/>
+        <b>Landholders:</b><br/>
+        • सुनिल संपतराव तावरे (Khata: 1213, Area: 0.7867 Ha)<br/>• गणेश हनुमंत तावरे, शितल हनुमंत तावरे, अरूणा हनुमंत तावरे (Khata: 6490, Area: 0.762 Ha)<br/>• वसंत बाबुराव तावरे (Khata: 886, Area: 0.8113 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4881946,18.1596942,0 74.4877237,18.1592586,0 74.4877183,18.1592679,0 74.4872717,18.1600385,0 74.4881946,18.1596942,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 102 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 102<br/>
+        <b>Area:</b> 26223.08 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • वृषाली वसंतराव तावरे (Khata: 928, Area: 2.62 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5338111,18.1275585,0 74.532586,18.1274377,0 74.5307486,18.1273227,0 74.5292995,18.1272263,0 74.5292817,18.1272251,0 74.529176,18.1276281,0 74.5291665,18.1276592,0 74.5302997,18.1277622,0 74.5324695,18.1279402,0 74.5337671,18.1280685,0 74.5338102,18.1280719,0 74.5338111,18.1275585,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 103 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 103<br/>
+        <b>Area:</b> 39426.37 m²<br/>
+        <b>Total Recorded Holders:</b> 8<br/>
+        <b>Landholders:</b><br/>
+        • भारत सर्जेराव खोमणे (Khata: 2358, Area: 0.4 Ha)<br/>• प्रकाश हनुमंतराव  जगताप (Khata: 474, Area: 0.09 Ha)<br/>• विठाबाई अनंत खटाटे (Khata: 7009, Area: 0.78 Ha)<br/>• किशोर  संजय  जगताप (Khata: 7086, Area: 1.38 Ha)<br/>• अभिजीत गणपत खटाटे (Khata: 7835, Area: 0.78 Ha)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5290034,18.1281976,0 74.5290079,18.1281819,0 74.5291665,18.1276592,0 74.529176,18.1276281,0 74.5292817,18.1272251,0 74.5285524,18.1271784,0 74.5266913,18.1270521,0 74.526702,18.1276317,0 74.5267022,18.1276457,0 74.5267471,18.1284354,0 74.5283871,18.1286118,0 74.5288741,18.1286502,0 74.5290034,18.1281976,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 104 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 104<br/>
+        <b>Area:</b> 8465.72 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • मंगेश  अशोक  शेटे (Khata: 9096, Area: 0.81 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.526702,18.1276317,0 74.5258113,18.1275484,0 74.5258165,18.1283386,0 74.5267471,18.1284354,0 74.5267022,18.1276457,0 74.526702,18.1276317,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 105 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 105<br/>
+        <b>Area:</b> 5907.38 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • मंगेश  अशोक  शेटे (Khata: 9096, Area: 0.54 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5266913,18.1270521,0 74.5258078,18.1269887,0 74.5258113,18.1275484,0 74.526702,18.1276317,0 74.5266913,18.1270521,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 106 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 106<br/>
+        <b>Area:</b> 48574.6 m²<br/>
+        <b>Total Recorded Holders:</b> 13<br/>
+        <b>Landholders:</b><br/>
+        • सचिन मुकुंदराव पैठणकर (Khata: 158, Area: 1.0 Ha)<br/>• चित्रादेवी मुकुंद पैठणकर (Khata: 299, Area: 0.1 Ha)<br/>• प्रदिप शिवाजीराव पैठणकर (Khata: 483, Area: 0.79 Ha)<br/>• निलम  सचिन  पैठणकर (Khata: 7172, Area: 0.4 Ha)<br/>• रुपाली  धैर्यशील  पैठणकर (Khata: 7173, Area: 0.4 Ha)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.532547,18.126708,0 74.5307755,18.1267478,0 74.5298663,18.1266656,0 74.5287515,18.1265466,0 74.5272619,18.1264935,0 74.5258276,18.1264405,0 74.5258078,18.1269887,0 74.5266913,18.1270521,0 74.5285524,18.1271784,0 74.5292817,18.1272251,0 74.5292995,18.1272263,0 74.5307486,18.1273227,0 74.532586,18.1274377,0 74.5325476,18.126715,0 74.532547,18.126708,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 107 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 107<br/>
+        <b>Area:</b> 29451.04 m²<br/>
+        <b>Total Recorded Holders:</b> 5<br/>
+        <b>Landholders:</b><br/>
+        • सदाशिव पाटील तावरे (Khata: 1026, Area: 0.3 Ha)<br/>• संग्राम सदाशिव तावरे (Khata: 1244, Area: 0.26 Ha)<br/>• संदिप सदाशिव तावरे (Khata: 1249, Area: 1.5 Ha)<br/>• बाळासो पाटील तावरे (Khata: 626, Area: 0.14 Ha)<br/>• बेबीनंदा दिलीप तावरे (Khata: 629, Area: 0.76 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5301278,18.1258775,0 74.5282306,18.1257286,0 74.5272809,18.1257864,0 74.5272619,18.1264935,0 74.5287515,18.1265466,0 74.5298663,18.1266656,0 74.5307755,18.1267478,0 74.5308174,18.1263536,0 74.5302999,18.1263488,0 74.5301278,18.1258775,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 108 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 108<br/>
+        <b>Area:</b> 18172.66 m²<br/>
+        <b>Total Recorded Holders:</b> 1<br/>
+        <b>Landholders:</b><br/>
+        • अनिल संपतराव तावरे (Khata: 22, Area: 1.82 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.532547,18.126708,0 74.5324997,18.1260447,0 74.5325014,18.1260361,0 74.5301278,18.1258775,0 74.5302999,18.1263488,0 74.5308174,18.1263536,0 74.5307755,18.1267478,0 74.532547,18.126708,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 109 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 109<br/>
+        <b>Area:</b> 67529.65 m²<br/>
+        <b>Total Recorded Holders:</b> 11<br/>
+        <b>Landholders:</b><br/>
+        • शांताराम आप्पासो पैठणकर (Khata: 1012, Area: 0.2 Ha)<br/>• प्रफुलता चंद्रशेखर जगताप, संजिवराजे संपतराव पैठणकर, शिवांजली संभाजीराव चव्हाण, रेखा आबासाहेब पैठणकर, वैशाली निखिल शिंदे, योगेश आबासाहेब पैठणकर (Khata: 489, Area: 1.24 Ha)<br/>• जितेंद्र शांताराम पैठणकर (Khata: 6545, Area: 0.84 Ha)<br/>• सुजाता जितेंद्र पैठणकर (Khata: 6546, Area: 0.6 Ha)<br/>• नागेंद्र शांताराम पैठणकर (Khata: 6547, Area: 0.84 Ha)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5382775,18.1276603,0 74.5382776,18.1276528,0 74.5382805,18.1274962,0 74.538421,18.127053,0 74.5385219,18.1267342,0 74.5385646,18.126585,0 74.5377984,18.1265002,0 74.5357857,18.1262871,0 74.5357801,18.1262864,0 74.5357746,18.1262859,0 74.535769,18.1262853,0 74.5357634,18.1262847,0 74.5357444,18.1262827,0 74.5355978,18.1262672,0 74.5355486,18.1262619,0 74.5324997,18.1260447,0 74.532547,18.126708,0 74.5325476,18.126715,0 74.532586,18.1274377,0 74.5338111,18.1275585,0 74.53397,18.1275743,0 74.5340077,18.1264341,0 74.5357606,18.1266078,0 74.5363246,18.1266636,0 74.5362419,18.1278207,0 74.5362523,18.1278217,0 74.5381566,18.1279776,0 74.5381568,18.1279776,0 74.5381594,18.1279706,0 74.5381691,18.1279465,0 74.5382771,18.1276793,0 74.5382775,18.1276603,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 110 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 110<br/>
+        <b>Area:</b> 14886.51 m²<br/>
+        <b>Total Recorded Holders:</b> 8<br/>
+        <b>Landholders:</b><br/>
+        • संजिवराजे संपतराव पैठणकर, योगेश आबासाहेब पैठणकर, रेखा आबासाहेब पैठणकर, वैशाली निखिल शिंदे, शिवांजली संभाजीराव चव्हाण, प्रफुलता चंद्रशेखर जगताप (Khata: 489, Area: 0.4 Ha)<br/>• मंगलाबाई यशवंतराव पैठणकर (Khata: 737, Area: 0.79 Ha)<br/>• विजयादेवी वसंतराव पैठणकर (Khata: 746, Area: 0.4 Ha)<br/>• संग्राम वसंतराव पैठणकर (Khata: 8168, Area: 0.2 Ha)<br/>• निलेश  वसंतराव  पैठणकर (Khata: 8169, Area: 0.4 Ha)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4904264,18.1538643,0 74.4904182,18.1538503,0 74.4900269,18.1531445,0 74.4898181,18.1527681,0 74.4895902,18.1523571,0 74.4893721,18.1519638,0 74.4893569,18.1521535,0 74.4893405,18.1523571,0 74.4893197,18.1526166,0 74.4893017,18.1528415,0 74.4892831,18.1530723,0 74.4892827,18.1530785,0 74.4892601,18.153344,0 74.489239,18.1535907,0 74.4892175,18.1538422,0 74.4891982,18.1540693,0 74.4904264,18.1538643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Gat No. 111 (माळेगांव बुद्रुक)</name>
+      <description><![CDATA[
+        <b>Village:</b> माळेगांव बुद्रुक (बारामती, Pune (पुणे))<br/>
+        <b>Gat / Survey No:</b> 111<br/>
+        <b>Area:</b> 71625.07 m²<br/>
+        <b>Total Recorded Holders:</b> 3<br/>
+        <b>Landholders:</b><br/>
+        • हर्षवर्धन गंगाधर तावरे (Khata: 1277, Area: 3.07 Ha)<br/>• जनकोजी हर्षवर्धन तावरे (Khata: 2364, Area: 2.4 Ha)<br/>• मनिषा हर्षवर्धन तावरे (Khata: 2369, Area: 2.0 Ha)
+      ]]></description>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.5394394,18.1255165,0 74.5394417,18.1254718,0 74.5372324,18.1255405,0 74.5370806,18.1255358,0 74.5348911,18.1251911,0 74.5343774,18.1251557,0 74.534068,18.1251336,0 74.5327416,18.1250393,0 74.5327385,18.1250504,0 74.5326208,18.1254209,0 74.5326166,18.1254341,0 74.5325014,18.1260361,0 74.5324997,18.1260447,0 74.5355486,18.1262619,0 74.5355978,18.1262672,0 74.5357444,18.1262827,0 74.5357634,18.1262847,0 74.535769,18.1262853,0 74.5357746,18.1262859,0 74.5357801,18.1262864,0 74.5357857,18.1262871,0 74.5377984,18.1265002,0 74.5385646,18.126585,0 74.5385699,18.1265665,0 74.5388116,18.1257204,0 74.5394389,18.1255166,0 74.5394394,18.1255165,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

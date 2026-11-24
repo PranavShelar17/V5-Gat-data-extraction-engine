@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_331_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_331",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5094136,
+              18.104604
+            ],
+            [
+              74.508654,
+              18.1045207
+            ],
+            [
+              74.5087174,
+              18.1047235
+            ],
+            [
+              74.5088221,
+              18.104732
+            ],
+            [
+              74.5088785,
+              18.1050009
+            ],
+            [
+              74.5092062,
+              18.1049842
+            ],
+            [
+              74.5091903,
+              18.1048106
+            ],
+            [
+              74.5094442,
+              18.1048123
+            ],
+            [
+              74.5094136,
+              18.104604
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "331",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2724.12,
+        "area_hectares": 0.2724,
+        "centroid_latitude": 18.1047547,
+        "centroid_longitude": 74.5090822,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "किशोर  बाबुराव  गायकवाड, बाळासाहेब  बाबुराव  गायकवाड, मंदाकिनी  रामचंद्र  जाधव, सुनिता  सदाशिव  दिवेकर, कल्याण  बाबुराव  गायकवाड"
+        ],
+        "khata_numbers": [
+          "604"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "331",
+            "holder_name": "किशोर  बाबुराव  गायकवाड, बाळासाहेब  बाबुराव  गायकवाड, मंदाकिनी  रामचंद्र  जाधव, सुनिता  सदाशिव  दिवेकर, कल्याण  बाबुराव  गायकवाड",
+            "khata_no": "604",
+            "recorded_area": 0.28,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>भवानीनगर Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> sQoPlO8cSqG83vWme-MYCQ<br/>
+        <b>Calculated Area:</b> 199039.17 Sq. Mtr. (19.9039 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.94 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री.छत्रपती सहकारी साखर कारखाना लि. भवानीनगर (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6865567,18.1227845,0 74.6865501,18.1227448,0 74.6868329,18.1217853,0 74.6877251,18.1207977,0 74.6886021,18.119732,0 74.6860394,18.1202242,0 74.6815686,18.1207107,0 74.6814263,18.1214449,0 74.6813695,18.1217418,0 74.6809604,18.1221105,0 74.6809136,18.1221527,0 74.680361,18.122629,0 74.6797655,18.1231417,0 74.6819184,18.1231697,0 74.6834241,18.1232847,0 74.6836004,18.1232845,0 74.6865567,18.1227845,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> Z9WeQuTnRyuvVF-NMCHyqQ<br/>
+        <b>Calculated Area:</b> 42679.35 Sq. Mtr. (4.2679 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.33 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडुरंग शिवाजीराव काटे, पार्वती शिवाजीराव काटे, कल्याण शिवाजीराव काटे (Khata: 310)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6867631,18.1240271,0 74.6865567,18.1227845,0 74.6836004,18.1232845,0 74.6834241,18.1232847,0 74.6834606,18.1243065,0 74.6867631,18.1240271,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> vIY09S8hSHymcSxkaRCLOg<br/>
+        <b>Calculated Area:</b> 53038.37 Sq. Mtr. (5.3038 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.32 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामा सावळा ठोंबरे (Khata: 143)<br/>• कोमल राहुल ठोंबरे (Khata: 389)<br/>• राहुल विठ्ठल ठोंबरे (Khata: 390)<br/>• संदीप रामचंद्र ठोंबरे (Khata: 391)<br/>• आप्पासो रामचंद्र ठोंबरे (Khata: 392)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6834241,18.1232847,0 74.6819184,18.1231697,0 74.6797655,18.1231417,0 74.6792747,18.1237089,0 74.6791695,18.1238303,0 74.6788474,18.1242015,0 74.6788208,18.1242286,0 74.6788185,18.124231,0 74.6834606,18.1243065,0 74.6834241,18.1232847,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> QrWT3t4hSF6a8na4-qwTAg<br/>
+        <b>Calculated Area:</b> 123004.34 Sq. Mtr. (12.3004 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेखा दत्तात्रय तरंगे, एकनाथ महादेव टकले, बाळासाहेब महादेव टकले, राजेंद्र महादेव टकले, निवृत्ती महादेव टकले, लक्ष्मीबाई महादेव टकले, जयश्री जनार्धन झिंबल, भानुदास महादेव टकले, कासाबाई आप्पा मोठे, हेमलता भरत गोवेकर, मुक्ता संजय शिंदे (Khata: 109)<br/>• मनोहर वेताळा खरात (Khata: 115)<br/>• रामचंद्र कोंडीबा टकले (Khata: 135)<br/>• लक्ष्मीबाई महादेव टकले (Khata: 154)<br/>• विष्णू कोंडीबा टकले (Khata: 169)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6835486,18.1253643,0 74.6858319,18.1254358,0 74.6869771,18.1254305,0 74.6869796,18.1251001,0 74.6868701,18.1246556,0 74.6867631,18.1240271,0 74.6834606,18.1243065,0 74.6788185,18.124231,0 74.6779483,18.1240896,0 74.6777256,18.1240602,0 74.6777108,18.1240584,0 74.6775281,18.125088,0 74.6799846,18.1253569,0 74.6815911,18.1253651,0 74.6835486,18.1253643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> QEKXE2lyS5upyzmIMH9GSw<br/>
+        <b>Calculated Area:</b> 77773.66 Sq. Mtr. (7.7774 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल अंकुश  पांढरे, अविनाश अंकुश पांढरे (Khata: 10)<br/>• भरत शंकर भस्मे (Khata: 101)<br/>• भिमराव जगन्नाथ अंकुशे (Khata: 102)<br/>• भागुजी भगवान बनसोडे (Khata: 103)<br/>• मनोहर रामा लोखंडे (Khata: 114)<br/>...and 79 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6838093,18.1275598,0 74.6838607,18.12755,0 74.6842168,18.1274933,0 74.6852236,18.1273319,0 74.6869882,18.1272416,0 74.6869771,18.1254305,0 74.6858319,18.1254358,0 74.6835486,18.1253643,0 74.6836103,18.1266043,0 74.6836108,18.1266525,0 74.6836064,18.1275999,0 74.6838093,18.1275598,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> zxvtsZbnRCOWV914-RRVlQ<br/>
+        <b>Calculated Area:</b> 76296.39 Sq. Mtr. (7.6296 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो रामचंद्र काळे (Khata: 96)<br/>• विजय रामचंद्र काळे, संजय रामचंद्र काळे, बाळासो रामचंद्र काळे (Khata: 133)<br/>• बाळासाहेब रामचंद्र काळे, विजय रामचंद्र काळे, संजय रामचंद्र काळे, बाळासो रामचंद्र काळे (Khata: 317)<br/>• मनिषा विजय काळे (Khata: 129)<br/>• रविंद्र माणिकचंद दोशी (Khata: 142)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6835486,18.1253643,0 74.6815911,18.1253651,0 74.6799846,18.1253569,0 74.6775281,18.125088,0 74.6773964,18.1258545,0 74.6773554,18.1260931,0 74.6818054,18.1264703,0 74.6836108,18.1266525,0 74.6836103,18.1266043,0 74.6835486,18.1253643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> o0JzL16TQZGwoAaF18u4FQ<br/>
+        <b>Calculated Area:</b> 91786.71 Sq. Mtr. (9.1787 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊसो पांडूरंग वणवे (Khata: 105)<br/>• मंगल  भाऊसो  वणवे (Khata: 116)<br/>• विजय रामचंद्र काळे, संजय रामचंद्र काळे, बाळासो रामचंद्र काळे (Khata: 133)<br/>• मंगल  रामचंद्र  सोनवणे, जीवन  रामचंद्र  सोनवणे, मयुरी  रामचंद्र  सोनवणे (Khata: 136)<br/>• संजय रामचंद्र काळे (Khata: 200)<br/>...and 25 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6815203,18.1276705,0 74.6819569,18.1276585,0 74.682298,18.1276479,0 74.6826672,18.1276356,0 74.6829733,18.1276242,0 74.6832997,18.1276119,0 74.6835404,18.1276027,0 74.6836064,18.1275999,0 74.6836108,18.1266525,0 74.6818054,18.1264703,0 74.6773554,18.1260931,0 74.6771599,18.1273138,0 74.6787301,18.1275797,0 74.679516,18.1276102,0 74.6807807,18.1276504,0 74.6811981,18.1276901,0 74.6814863,18.127671,0 74.6815203,18.1276705,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> errGSz_zRImj4-Gs_7vgjg<br/>
+        <b>Calculated Area:</b> 44444.41 Sq. Mtr. (4.4444 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.21 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजीत शिवाजीराव काळे (Khata: 12)<br/>• लक्ष्मीबाई शिवाजी मासाळ (Khata: 153)<br/>• शारदादेवी ज्ञानदेव काळे (Khata: 190)<br/>• आबासो सिदू महानवर, गुलाब आबासो महानवर, राजाराम आबासो महानवर, साहेबराव आबासो महारनवर (Khata: 233)<br/>• साहेबराव  आबाजी  महानवर (Khata: 335)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.679516,18.1276102,0 74.6787301,18.1275797,0 74.6771599,18.1273138,0 74.6771501,18.1276131,0 74.6771256,18.1279154,0 74.6763208,18.1280284,0 74.6760419,18.1280595,0 74.6762403,18.1286537,0 74.679514,18.1288845,0 74.679516,18.1276102,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> Z1FTYJxxQeaBewOHhZnNnw<br/>
+        <b>Calculated Area:</b> 15988.05 Sq. Mtr. (1.5988 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरिश्चंद्र रामचंद्र मासाळ (Khata: 309)<br/>• अंजना महादेव ठोंबरे (Khata: 316)<br/>• यशवंत दादासाहेब मासाळ (Khata: 322)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6763657,18.1290287,0 74.676396,18.1291193,0 74.6767853,18.1299592,0 74.6783196,18.1301994,0 74.6781385,18.1293767,0 74.6763657,18.1290287,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> rVFAJ4HiSmevkBHxJ1DyIA<br/>
+        <b>Calculated Area:</b> 14222.4 Sq. Mtr. (1.4222 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र विनायक निंबाळकर (Khata: 134)<br/>• हेमंत वसंतराव जगताप (Khata: 303)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6782791,18.1310943,0 74.6783203,18.1307415,0 74.6783525,18.1307488,0 74.6784413,18.1307686,0 74.6783196,18.1301994,0 74.6767853,18.1299592,0 74.6771422,18.1307371,0 74.6771854,18.1308317,0 74.6774672,18.130926,0 74.6782677,18.1311919,0 74.6782791,18.1310943,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> EVgbgiJrSNuQrWikesicSQ<br/>
+        <b>Calculated Area:</b> 39242.71 Sq. Mtr. (3.9243 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता सोपान काळे (Khata: 157)<br/>• शंकर शिवाजी मासाळ (Khata: 180)<br/>• सोपान गणपत काळे (Khata: 202)<br/>• नितीन भूषण ठोंबरे अ.पा.क.कल्याणी, अनुसया तुकाराम ठोंबरे, कल्याणी भूषण ठोंबरे, तेजस भूषण ठोंबरे अ.पा.क.कल्याणी (Khata: 312)<br/>• सोपानराव गणपतराव काळे (Khata: 396)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.679514,18.1288845,0 74.6762403,18.1286537,0 74.6763657,18.1290287,0 74.6781385,18.1293767,0 74.6783196,18.1301994,0 74.6784413,18.1307686,0 74.679168,18.1309264,0 74.6794308,18.1309833,0 74.679514,18.1288845,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> KkOASlFJTBGb3TYTS1YQ4Q<br/>
+        <b>Calculated Area:</b> 47767.4 Sq. Mtr. (4.7767 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव पांडुरंग ठोंबरे (Khata: 107)<br/>• हरिश्चंद्र रामचंद्र मासाळ (Khata: 309)<br/>• रोहित यशवंत मासाळ (Khata: 382)<br/>• महेश यशवंत मासाळ (Khata: 387)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6807807,18.1276504,0 74.679516,18.1276102,0 74.679514,18.1288845,0 74.6794308,18.1309833,0 74.6805299,18.1312292,0 74.6807807,18.1276504,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> xkb8qCsXSV2Fo5teocDyUQ<br/>
+        <b>Calculated Area:</b> 32715.96 Sq. Mtr. (3.2716 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजीत शिवाजीराव काळे (Khata: 12)<br/>• शशिकला शिवाजीराव काळे (Khata: 296)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6815203,18.1276705,0 74.6814863,18.127671,0 74.6811981,18.1276901,0 74.6807807,18.1276504,0 74.6805299,18.1312292,0 74.6813112,18.1314094,0 74.6815203,18.1276705,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> kgziXJiIQeK0WbKZxIQ04A<br/>
+        <b>Calculated Area:</b> 20656.34 Sq. Mtr. (2.0656 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र विनायक निंबाळकर (Khata: 134)<br/>• हेमंत वसंतराव जगताप (Khata: 303)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6819569,18.1276585,0 74.6815203,18.1276705,0 74.6813112,18.1314094,0 74.6816823,18.1314961,0 74.6817982,18.1315249,0 74.6819569,18.1276585,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> zBeRl0mYQBCmY_0HDzxRxA<br/>
+        <b>Calculated Area:</b> 19852.69 Sq. Mtr. (1.9853 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेखा  दिलीप  भाग्यवंत, राजेंद्र  बापुराव शेलार, विमल  बापुराव  शेलार, पदमिनी  किसन  सोनटक्के, भाग्यश्री  भरत  कदम, मंगल  दिपक  वाघमारे, उल्का    विष्णू कदम, सोमनाथ  बापुराव  शेलार (Khata: 155)<br/>• उल्का    विष्णू कदम, मंगल  दिपक  वाघमारे, सोमनाथ  बापुराव  शेलार, भाग्यश्री  भरत  कदम, राजेंद्र  बापुराव शेलार, विमल  बापुराव  शेलार (Khata: 86)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.682298,18.1276479,0 74.6819569,18.1276585,0 74.6817982,18.1315249,0 74.6823167,18.1316541,0 74.682298,18.1276479,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> QSm36_RASqKjRCpjDi9jLw<br/>
+        <b>Calculated Area:</b> 15731.59 Sq. Mtr. (1.5732 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कृष्णा सुरेश कदम, मधुकर शिवा शेलार, मनिषा सुरेश कदम, महादेव शिवा शेलार, साधु शिवा शेलार (Khata: 255)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6826672,18.1276356,0 74.682298,18.1276479,0 74.6823167,18.1316541,0 74.6826111,18.1317279,0 74.6826672,18.1276356,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> VrAz1ldAR5qak0EJPpeJQw<br/>
+        <b>Calculated Area:</b> 13675.66 Sq. Mtr. (1.3676 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास रघुनाथ शेलार (Khata: 145)<br/>• दत्तू शंकर शेलार (Khata: 47)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6828723,18.1317535,0 74.6829733,18.1276242,0 74.6826672,18.1276356,0 74.6826111,18.1317279,0 74.6827088,18.1317523,0 74.6828723,18.1317535,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> mBGwTzSOQZG6MRoi_zft4w<br/>
+        <b>Calculated Area:</b> 17379.65 Sq. Mtr. (1.7380 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हनुमंत यशवंत निंबाळकर (Khata: 230)<br/>• बाळासो यशवंत निंबाळकर (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6832639,18.1317563,0 74.6832997,18.1276119,0 74.6829733,18.1276242,0 74.6828723,18.1317535,0 74.6832639,18.1317563,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> Xuy7GSzCSCK5TRnGJYrybw<br/>
+        <b>Calculated Area:</b> 11289.93 Sq. Mtr. (1.1290 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरिश्चंद्र बबनराव निंबाळकर (Khata: 228)<br/>• दत्तात्रय बबनराव निंबाळकर (Khata: 49)<br/>• सुनिल बबनराव निंबाळकर, सोनाबाई बबनराव निंबाळकर, हरिचंद्र बबनराव  निंबाळकर, दत्तात्रय  बबनराव  निंबाळकर (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6834882,18.131758,0 74.6835404,18.1276027,0 74.6832997,18.1276119,0 74.6832639,18.1317563,0 74.6834882,18.131758,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> 6GFwa8i2SbqCfsgzGIn9NQ<br/>
+        <b>Calculated Area:</b> 14646.54 Sq. Mtr. (1.4647 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती जयवंत निंबाळकर (Khata: 120)<br/>• दिलीप मारुती निंबाळकर (Khata: 46)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.683819,18.1317595,0 74.6838093,18.1275598,0 74.6836064,18.1275999,0 74.6835404,18.1276027,0 74.6834882,18.131758,0 74.6836813,18.1317597,0 74.683819,18.1317595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> -Br5iIf0TOqkm6pOaxfe3A<br/>
+        <b>Calculated Area:</b> 19148.62 Sq. Mtr. (1.9149 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उमेश बाळासाहेब निंबाळकर (Khata: 311)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6841437,18.1317595,0 74.6841847,18.1317582,0 74.6842168,18.1274933,0 74.6838607,18.12755,0 74.6838093,18.1275598,0 74.683819,18.1317595,0 74.6841437,18.1317595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> KWZX9Np5SASI9kDbrcJU-A<br/>
+        <b>Calculated Area:</b> 140305.11 Sq. Mtr. (14.0305 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.49 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आकारीपड (Khata: 3)<br/>• मा.अध्यक्ष, इंदापूर तालुका विकास प्रतिष्ठान इंदापूर (Khata: 4)<br/>• सरकार (Khata: 196)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6854989,18.1317619,0 74.6855929,18.1313449,0 74.6856718,18.1309943,0 74.685738,18.1306972,0 74.6859671,18.130614,0 74.6870393,18.1302253,0 74.687199,18.1301676,0 74.6873283,18.1296073,0 74.6873662,18.1294416,0 74.6875022,18.128827,0 74.6875788,18.1284771,0 74.6874085,18.1272665,0 74.6869882,18.1272416,0 74.6852236,18.1273319,0 74.6842168,18.1274933,0 74.6841847,18.1317582,0 74.6846355,18.1317438,0 74.6854513,18.1319721,0 74.6854989,18.1317619,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> sks7x7otRgKhYheqmvvuGQ<br/>
+        <b>Calculated Area:</b> 20961.1 Sq. Mtr. (2.0961 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किशोर प्रभाकर खरात (Khata: 20)<br/>• कालिदास प्रभाकर खरात (Khata: 21)<br/>• हिराबाई प्रभाकर खरात (Khata: 225)<br/>• निखील  अशोक  खरात, उषा अशोक खरात, जितेंद्र भास्कर खरात, जयश्री भास्कर खरात (Khata: 240)<br/>• प्रभाकर दिनकर खरात (Khata: 84)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6917758,18.133002,0 74.6854989,18.1317619,0 74.6854513,18.1319721,0 74.6858092,18.1320727,0 74.6860709,18.13213,0 74.686705,18.1322422,0 74.6871686,18.1323226,0 74.6885574,18.1325615,0 74.6887537,18.1325981,0 74.6889139,18.1326281,0 74.6896452,18.1327635,0 74.6906409,18.1333478,0 74.6906537,18.1333554,0 74.6911108,18.1340065,0 74.6909456,18.133451,0 74.6909045,18.1334405,0 74.691653,18.1330822,0 74.6917758,18.133002,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> dG08_zufTdST9UZAhwPo9A<br/>
+        <b>Calculated Area:</b> 40312.69 Sq. Mtr. (4.0313 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री वसंत खरात (Khata: 313)<br/>• जयश्री वसंतराव खरात, निर्मला सुरेश मांजर्डेकर, मीना उल्हास भोईटे, वैशाली संजय मेहता, सीमा अनंत शेट्टी, सुमन वसंतराव भोसले, कविता वसंतराव खरात, अशोक बबनराव खरात, चंद्रशेखर वसंतराव खरात (Khata: 324)<br/>• अशोक बबनराव खरात (Khata: 6)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6920891,18.1324442,0 74.6855929,18.1313449,0 74.6854989,18.1317619,0 74.6917758,18.133002,0 74.6923026,18.1326579,0 74.6922457,18.1326011,0 74.6921155,18.1324707,0 74.6920891,18.1324442,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> IsLf8MFoRX2jMG_EGlKP8g<br/>
+        <b>Calculated Area:</b> 26103.31 Sq. Mtr. (2.6103 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णू शंकर चव्हाण (Khata: 170)<br/>• साधना किसनराव झगडे (Khata: 325)<br/>• पांडुरंग शंकर चव्हाण (Khata: 71)<br/>• अर्जुन शंकर चव्हाण (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.691523,18.1319884,0 74.6856718,18.1309943,0 74.6855929,18.1313449,0 74.6920891,18.1324442,0 74.6920679,18.132423,0 74.6915523,18.1320294,0 74.691523,18.1319884,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> xZBYE8N-S_O4x4nkiftfVg<br/>
+        <b>Calculated Area:</b> 23510.33 Sq. Mtr. (2.3510 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव रामा शेंडगे, बाळासो रामा शेंडगे, नामदेव रामा शेंडगे (Khata: 144)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6912895,18.1316724,0 74.6859671,18.130614,0 74.685738,18.1306972,0 74.6856718,18.1309943,0 74.691523,18.1319884,0 74.6915163,18.131979,0 74.6913616,18.131766,0 74.6912895,18.1316724,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> IUD4RVXWTPSKYXVUhckC0g<br/>
+        <b>Calculated Area:</b> 29156.48 Sq. Mtr. (2.9156 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो रामा शेंडगे, ज्ञानदेव रामा शेंडगे, नामदेव रामा शेंडगे (Khata: 144)<br/>• संगिता अंकुश घोडे, गुणाबाई मारुती शेंडगे, रतन लक्ष्मण कुचेकर, दत्तात्रय मारुती शेंडगे, जिजाबाई सदाशिव सोनवणे (Khata: 377)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6908008,18.1310379,0 74.6870393,18.1302253,0 74.6859671,18.130614,0 74.6912895,18.1316724,0 74.6912471,18.1316172,0 74.6908008,18.1310379,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> CuUnxrErSN2ZNOn4cdkt9w<br/>
+        <b>Calculated Area:</b> 1231.62 Sq. Mtr. (0.1232 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय मारुती शेंडगे, गुणाबाई मारुती शेंडगे (Khata: 379)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6897571,18.1310048,0 74.6893348,18.1309237,0 74.6892858,18.1311669,0 74.6897088,18.1312414,0 74.6897571,18.1310048,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> rdI4DPMKTnKsHGvJP8reyA<br/>
+        <b>Calculated Area:</b> 25309.35 Sq. Mtr. (2.5309 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आप्पा  पांडुरंग  सोनवणे, दुर्गा  दादू  दोडके, नानुबाई  पांडुरंग  सोनवणे, बाळू  पांडुरंग  सोनवणे, मंगल  अर्जुन  खिलारे, आनंद  पांडुरंग  सोनवणे (Khata: 70)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6904175,18.1302932,0 74.6873283,18.1296073,0 74.687199,18.1301676,0 74.6870393,18.1302253,0 74.6908008,18.1310379,0 74.6907623,18.1309881,0 74.6907227,18.1309333,0 74.6906743,18.1308673,0 74.690477,18.1304139,0 74.6904175,18.1302932,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> boSnxlIASKmZ_SnaDfdDDw<br/>
+        <b>Calculated Area:</b> 961.94 Sq. Mtr. (0.0962 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुनम माणिकराव निंबाळकर (Khata: 305)<br/>• दुर्गा  दादू  दोडके, नानुबाई  पांडुरंग  सोनवणे, आप्पा  पांडुरंग  सोनवणे, मंगल  अर्जुन  खिलारे, आनंद  पांडुरंग  सोनवणे, बाळू  पांडुरंग  सोनवणे (Khata: 70)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.687816,18.1298436,0 74.6874822,18.1297905,0 74.68744,18.1300448,0 74.6877532,18.1300827,0 74.687816,18.1298436,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> yEE_6H7TRGuF_pRXoNbP9g<br/>
+        <b>Calculated Area:</b> 30786.7 Sq. Mtr. (3.0787 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुनम माणिकराव निंबाळकर (Khata: 305)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6896413,18.1289973,0 74.6875022,18.128827,0 74.6873662,18.1294416,0 74.6873283,18.1296073,0 74.6904175,18.1302932,0 74.6903341,18.130124,0 74.6900657,18.1295886,0 74.6896413,18.1289973,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> FXIAtg-lRPG0RC-se57vQA<br/>
+        <b>Calculated Area:</b> 33385.02 Sq. Mtr. (3.3385 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मधुकर पांडुरंग रायते (Khata: 113)<br/>• मनिषा  भरत  काटकर, मिरा  अनिल  तरटे, सुमन  मारुती  रायते, कल्पना  अविनाश  खलाटे, राजेंद्र  मारुती  रायते (Khata: 122)<br/>• विजयसिंह अर्जुन रायते (Khata: 405)<br/>• धनंजय जितोबा रायते (Khata: 58)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6886959,18.127151,0 74.6874085,18.1272665,0 74.6875788,18.1284771,0 74.6875022,18.128827,0 74.6896413,18.1289973,0 74.6894971,18.1287962,0 74.6894403,18.1287186,0 74.6892646,18.1284609,0 74.6892444,18.1284029,0 74.6892386,18.1283605,0 74.6890622,18.1275697,0 74.6887404,18.1271979,0 74.6887326,18.1271896,0 74.6886959,18.127151,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> 9oqzHtgsS16vtgDwef2gtQ<br/>
+        <b>Calculated Area:</b> 46828.12 Sq. Mtr. (4.6828 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अध्यक्ष फुले एज्युकेशन सोसा. पुणे इंदापूर (Khata: 5)<br/>• कोमल  प्रकाश  मुंडे, अनिकेत  मारुती  वाघमारे, लियाकत  अलीहुसेन  सय्यद, सुनिल  बापू  आवटे, हिम्मत  दत्तात्रय गुप्ते, जाकीरा नसरुद्दिन  कबीर (Khata: 441)<br/>• मोहम्मद  इन्नुस सय्यद, हेमंत  संजय  राउत, अक्षय  विलास  देवकुळे, राधिका  गणेश  भालेकर, मुस्तफा  अय्युब  सय्यद, स्वप्नाली  निलेश  अंकुशे, हरून  इस्माईल आत्तार (Khata: 442)<br/>• पुजा गिरीष क्षिरसागर (Khata: 454)<br/>• किर्ती अंकुश  फुंदे, माधुरी  अजिनाथ  जाधव, मंजुषा  बापु कुंभार, सद्दाम  दादाभाई  मण्यार, शिराज  दस्तगीर  काझी, अविनाश  अंकुश  पांढरे, हरूण  इस्माईल  आत्तार, महेश  बाळू  जाधव, रेश्मा  हजरत  आतार (Khata: 455)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6886959,18.127151,0 74.6886064,18.1270572,0 74.6888561,18.1270277,0 74.6888997,18.1270225,0 74.6890848,18.1265823,0 74.689169,18.1263806,0 74.6892705,18.1261361,0 74.6892386,18.1258638,0 74.6890847,18.1249821,0 74.6871862,18.1250201,0 74.6872234,18.1254542,0 74.6874085,18.1272665,0 74.6886959,18.127151,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> shrfe26aRj6prWCxkx0ngw<br/>
+        <b>Calculated Area:</b> 32606.06 Sq. Mtr. (3.2606 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव विठोबा सोनवणे (Khata: 112)<br/>• अरुण साहेबू सोनवणे (Khata: 14)<br/>• वसंत काशिनाथ पांढरपट्टे (Khata: 165)<br/>• विठोबा हरी सोनवणे (Khata: 178)<br/>• शंकरराव गणपतराव सपकळ (Khata: 182)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6890847,18.1249821,0 74.6890826,18.1249708,0 74.689075,18.1249274,0 74.6892055,18.1249183,0 74.6892595,18.1249145,0 74.6894792,18.1243174,0 74.6896502,18.1238197,0 74.686942,18.1238306,0 74.6871862,18.1250201,0 74.6890847,18.1249821,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> LRoXilGJQeCw2Ls9nB2FJQ<br/>
+        <b>Calculated Area:</b> 41592.54 Sq. Mtr. (4.1593 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विद्या प्रमोद निंबाळकर (Khata: 156)<br/>• शुक्ला बाळकृष्ण निंबाळकर (Khata: 188)<br/>• गौरव बाळकृष्ण निंबाळकर (Khata: 32)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6896502,18.1238197,0 74.689662,18.1237854,0 74.6896724,18.1237565,0 74.6902053,18.1227058,0 74.6902071,18.1227023,0 74.68843,18.1226556,0 74.6868079,18.1226158,0 74.6867319,18.1228079,0 74.6868214,18.1232477,0 74.6871438,18.123264,0 74.6871493,18.1234939,0 74.6868736,18.1235007,0 74.686942,18.1238306,0 74.6896502,18.1238197,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> lzZbThqoSZS4idolfR2wIA<br/>
+        <b>Calculated Area:</b> 843.82 Sq. Mtr. (0.0844 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालोजी शिवाजी माने, युवराज शिवाजी माने, योगिता शिवाजी माने, लता शिवाजी माने, वसंत हनुमंतराव माने, माणिकराव हनुमंतराव माने (Khata: 300)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6868214,18.1232477,0 74.6868736,18.1235007,0 74.6871493,18.1234939,0 74.6871438,18.123264,0 74.6868214,18.1232477,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> hoQmsUCbT3a5wF-LGn6Ovw<br/>
+        <b>Calculated Area:</b> 9152.97 Sq. Mtr. (0.9153 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजनाबाई नामदेव झगडे, चंद्रभागा पांडुरंग सातव, रंजना हरिश्चंद्र शिंदे, लता अर्जुन गोडसे, भगवान नामदेव झगडे (Khata: 302)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6875254,18.1220344,0 74.687459,18.1222246,0 74.6869702,18.1222097,0 74.6868079,18.1226158,0 74.68843,18.1226556,0 74.688436,18.1221188,0 74.6875254,18.1220344,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> kfH5dbdES6qUIo35SGiIcQ<br/>
+        <b>Calculated Area:</b> 1171.75 Sq. Mtr. (0.1172 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजनाबाई नामदेव झगडे, चंद्रभागा पांडुरंग सातव, रंजना हरिश्चंद्र शिंदे, लता अर्जुन गोडसे, भगवान नामदेव झगडे (Khata: 302)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6875254,18.1220344,0 74.6870573,18.1219908,0 74.6869702,18.1222097,0 74.687459,18.1222246,0 74.6875254,18.1220344,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> oozJ08JGQTWOOTdqRiuwKA<br/>
+        <b>Calculated Area:</b> 1356.62 Sq. Mtr. (0.1357 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन हरिश्चंद्र नरुटे (Khata: 327)<br/>• सचिन हरिश्चंद्र नरुटे (Khata: 327)<br/>• सचिन हरिश्चंद्र नरुटे (Khata: 327)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6876129,18.1217828,0 74.6871507,18.1217575,0 74.6870573,18.1219908,0 74.6875254,18.1220344,0 74.6876129,18.1217828,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> vGHUL2qPTWyh_5tivMpNEw<br/>
+        <b>Calculated Area:</b> 23729.35 Sq. Mtr. (2.3729 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश विठ्ठल काटे (Khata: 175)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6905538,18.1220181,0 74.6886053,18.1219255,0 74.6885854,18.1217018,0 74.6883017,18.1217374,0 74.6882259,18.1215174,0 74.6885655,18.1214778,0 74.6885404,18.1211971,0 74.6881978,18.121185,0 74.6881273,18.1214083,0 74.6877463,18.1214013,0 74.6876129,18.1217828,0 74.6875254,18.1220344,0 74.688436,18.1221188,0 74.68843,18.1226556,0 74.6902071,18.1227023,0 74.6902277,18.1226623,0 74.6905386,18.1220482,0 74.6905538,18.1220181,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> dwg78qSiRiKEG-d28G9QNQ<br/>
+        <b>Calculated Area:</b> 18759.34 Sq. Mtr. (1.8759 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजनाबाई नामदेव झगडे, चंद्रभागा पांडुरंग सातव, रंजना हरिश्चंद्र शिंदे, लता अर्जुन गोडसे, भगवान नामदेव झगडे (Khata: 302)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6909278,18.1212807,0 74.6885404,18.1211971,0 74.6885655,18.1214778,0 74.6885854,18.1217018,0 74.6886053,18.1219255,0 74.6905538,18.1220181,0 74.6909097,18.1213164,0 74.6909278,18.1212807,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> w-JUsNG2RQWb26qu0rPAJA<br/>
+        <b>Calculated Area:</b> 830.92 Sq. Mtr. (0.0831 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोमनाथ बाबुराव काटे (Khata: 215)<br/>• अंजनाबाई नामदेव झगडे, चंद्रभागा पांडुरंग सातव, रंजना हरिश्चंद्र शिंदे, लता अर्जुन गोडसे, भगवान नामदेव झगडे (Khata: 302)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6885854,18.1217018,0 74.6885655,18.1214778,0 74.6882259,18.1215174,0 74.6883017,18.1217374,0 74.6885854,18.1217018,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> w1nbIuP1RRCpk9ebJZ9EiA<br/>
+        <b>Calculated Area:</b> 1566.89 Sq. Mtr. (0.1567 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रविण  चंद्रकांत  सपकळ (Khata: 341)<br/>• प्रविण  चंद्रकांत  सपकळ (Khata: 341)<br/>• जिंदा हसन शेख (Khata: 367)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6881978,18.121185,0 74.6876768,18.1211673,0 74.6874733,18.1213656,0 74.6877463,18.1214013,0 74.6881273,18.1214083,0 74.6881978,18.121185,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> zOpGtDNGRZyNS2UbvaLHIg<br/>
+        <b>Calculated Area:</b> 25900.87 Sq. Mtr. (2.5901 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित शिवाजीराव निंबाळकर (Khata: 11)<br/>• शिलादेवी राजेंद्रसिंह निंबाळकर (Khata: 187)<br/>• सुवर्णमाला  सदाशिव उर्फ भाऊसो उर्फ उदयसिंह  निंबाळकर (Khata: 407)<br/>• यशोराजवर्धीनी  उदयसिंह निंबाळकर (Khata: 408)<br/>• कुलजितसिंह  उदयसिंह  निंबाळकर (Khata: 409)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6912769,18.1206111,0 74.6888611,18.1204127,0 74.688386,18.1204323,0 74.6879132,18.1209276,0 74.6882391,18.1210532,0 74.6881978,18.121185,0 74.6885404,18.1211971,0 74.6909278,18.1212807,0 74.6910025,18.1211335,0 74.6912496,18.120663,0 74.6912769,18.1206111,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> uubmuKVTRBaQy_fxZH4_Ug<br/>
+        <b>Calculated Area:</b> 57208.64 Sq. Mtr. (5.7209 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनंदा राजाराम इंगुले (Khata: 211)<br/>• धनंजय पोपट गायकवाड, रत्नमाला पोपट गायकवाड, विजया भानुदास गायकवाड, विनोद पोपट गायकवाड, हनुमंत पोपट गायकवाड, शिवराज भानुदास गायकवाड (Khata: 247)<br/>• तेजस्विनी सुरेश आलासे (Khata: 328)<br/>• तेजस्वीनी सुरेश आलासे (Khata: 417)<br/>• विजय रामचंद्र काळे, संजय रामचंद्र काळे, बाळासो रामचंद्र काळे (Khata: 133)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6921086,18.1186347,0 74.691745,18.1187061,0 74.6907769,18.1188195,0 74.6902441,18.1188818,0 74.6889229,18.1190365,0 74.6889366,18.1190803,0 74.6888611,18.1204127,0 74.6912769,18.1206111,0 74.6912877,18.1205906,0 74.6919746,18.1194792,0 74.6921269,18.1191918,0 74.692205,18.1190187,0 74.6922009,18.1189607,0 74.6921842,18.1188655,0 74.6921642,18.118805,0 74.6921086,18.1186347,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47/X</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47/X<br/>
+        <b>Plot ID:</b> XExWBkbbRc2_9axxdo2LxQ<br/>
+        <b>Calculated Area:</b> 682.87 Sq. Mtr. (0.0683 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल बाळासो जराड (Khata: 117)<br/>• महावीर रुपचंद डूडू (Khata: 126)<br/>• राजेंद्र युवराज भोईटे (Khata: 141)<br/>• रजनी छत्रपती गार्डी (Khata: 147)<br/>• नितीन विलास भोईटे, जितेंद्र विलास भोईटे, इंदुमती विलास भोईटे, सत्यजित विलास भोईटे (Khata: 164)<br/>...and 46 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6914702,18.1183585,0 74.6911677,18.118313,0 74.690351,18.1182206,0 74.6903156,18.1182298,0 74.6907642,18.1183503,0 74.6913492,18.1183727,0 74.6914422,18.1183609,0 74.6914702,18.1183585,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> AQnwKX6jSiOqIRTxl-nY3w<br/>
+        <b>Calculated Area:</b> 172758.64 Sq. Mtr. (17.2759 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री.छत्रपती सहकारी साखर कारखाना लि. भवानीनगर (Khata: 1)<br/>• मा ,राष्ट्रपती भारत सरकार , रस्ते वाहतूक  व महामार्ग मंत्रालय (Khata: 444)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6866737,18.1161673,0 74.6864152,18.1152239,0 74.6863406,18.1151492,0 74.68612,18.1150357,0 74.6860577,18.1150034,0 74.6856094,18.1147557,0 74.6853973,18.1146376,0 74.6851278,18.114612,0 74.6829891,18.1143992,0 74.6827726,18.1146511,0 74.6826315,18.1149475,0 74.6820035,18.1151961,0 74.6818788,18.115245,0 74.6816359,18.1152305,0 74.6816359,18.1152305,0 74.6811358,18.1151889,0 74.6809343,18.1153684,0 74.6809151,18.1156959,0 74.6809305,18.116304,0 74.6812464,18.117431,0 74.681257,18.1174669,0 74.6866215,18.1173119,0 74.6872582,18.1170303,0 74.6870938,18.1168178,0 74.686719,18.1163316,0 74.6866737,18.1161673,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> 70vR3v0yTiadg60v75Cs7g<br/>
+        <b>Calculated Area:</b> 17559.54 Sq. Mtr. (1.7560 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री.छत्रपती सहकारी साखर कारखाना लि. भवानीनगर (Khata: 1)<br/>• श्री.शंभु महादेव शेरपुल (Khata: 179)<br/>• मा ,राष्ट्रपती भारत सरकार , रस्ते वाहतूक  व महामार्ग मंत्रालय (Khata: 444)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6812925,18.1175857,0 74.681536,18.118402,0 74.6836199,18.1179544,0 74.6840419,18.1178405,0 74.6846593,18.1176178,0 74.6812925,18.1175857,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> भवानीनगर (भवानीनगर)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> xXpBIaUbScuDaq4rPUrSxg<br/>
+        <b>Calculated Area:</b> 180673.06 Sq. Mtr. (18.0673 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.63 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री.छत्रपती सहकारी साखर कारखाना लि. भवानीनगर (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6886021,18.119732,0 74.6884334,18.1191499,0 74.6878474,18.1176625,0 74.6870598,18.1176292,0 74.686251,18.1178644,0 74.6843172,18.1178832,0 74.6833426,18.1181184,0 74.6815582,18.1189504,0 74.6815378,18.1193536,0 74.6814828,18.1197702,0 74.6815489,18.1199598,0 74.6815917,18.1202952,0 74.681607,18.1204125,0 74.6815686,18.1207107,0 74.6860394,18.1202242,0 74.6886021,18.119732,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

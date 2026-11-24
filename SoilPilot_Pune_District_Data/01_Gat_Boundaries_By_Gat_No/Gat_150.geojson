@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_150_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_150",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.541985,
+              18.1170808
+            ],
+            [
+              74.5404348,
+              18.1170154
+            ],
+            [
+              74.5387873,
+              18.1169458
+            ],
+            [
+              74.5380818,
+              18.1169159
+            ],
+            [
+              74.5376397,
+              18.1168676
+            ],
+            [
+              74.537221,
+              18.1168219
+            ],
+            [
+              74.5370678,
+              18.1168048
+            ],
+            [
+              74.5367417,
+              18.116771
+            ],
+            [
+              74.5365691,
+              18.1167531
+            ],
+            [
+              74.5355531,
+              18.1166994
+            ],
+            [
+              74.5354202,
+              18.1166905
+            ],
+            [
+              74.5332968,
+              18.1165482
+            ],
+            [
+              74.5317989,
+              18.1164478
+            ],
+            [
+              74.5304949,
+              18.1163612
+            ],
+            [
+              74.5286604,
+              18.1162395
+            ],
+            [
+              74.5286528,
+              18.1162391
+            ],
+            [
+              74.5286728,
+              18.1167216
+            ],
+            [
+              74.5308344,
+              18.1170113
+            ],
+            [
+              74.5331753,
+              18.1173429
+            ],
+            [
+              74.5352507,
+              18.1174386
+            ],
+            [
+              74.536434,
+              18.1174756
+            ],
+            [
+              74.53699,
+              18.1175042
+            ],
+            [
+              74.5394398,
+              18.1176619
+            ],
+            [
+              74.5395278,
+              18.1176869
+            ],
+            [
+              74.5418325,
+              18.1178662
+            ],
+            [
+              74.5419863,
+              18.1170809
+            ],
+            [
+              74.541985,
+              18.1170808
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "150",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 108774.35,
+        "area_hectares": 10.8774,
+        "centroid_latitude": 18.1169657,
+        "centroid_longitude": 74.5360938,
+        "is_valid_geometry": true,
+        "total_farmers": 11,
+        "farmer_names": [
+          "सुनिता राजकुमार सस्ते",
+          "सुरेश सोमनाथ सस्ते",
+          "सिमा बाळासो सस्ते",
+          "प्रल्हाद सोमनाथ सस्ते",
+          "बाळासाहेब सोमनाथ सस्ते",
+          "अंजलीबाई प्रल्हाद सस्ते",
+          "आदित्य वसंतराव तावरे",
+          "वृषाली  राहुल  तावरे",
+          "राजवीर  राहुल  तावरे अ.पा.क.आई वृषाली राहुल तावरे",
+          "राजकुमार सोमनाथ सस्ते",
+          "विमल सुरेश सस्ते"
+        ],
+        "khata_numbers": [
+          "473",
+          "806",
+          "631",
+          "1227",
+          "7085",
+          "6586",
+          "7084",
+          "1226",
+          "921",
+          "6592",
+          "1229"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "150",
+            "holder_name": "सुनिता राजकुमार सस्ते",
+            "khata_no": "1226",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "सुरेश सोमनाथ सस्ते",
+            "khata_no": "1227",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "सिमा बाळासो सस्ते",
+            "khata_no": "1229",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "प्रल्हाद सोमनाथ सस्ते",
+            "khata_no": "473",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "बाळासाहेब सोमनाथ सस्ते",
+            "khata_no": "631",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "अंजलीबाई प्रल्हाद सस्ते",
+            "khata_no": "6586",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "आदित्य वसंतराव तावरे",
+            "khata_no": "6592",
+            "recorded_area": 2.66,
+            "pot_kharaba": 0.39,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "वृषाली  राहुल  तावरे",
+            "khata_no": "7084",
+            "recorded_area": 1.9,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "राजवीर  राहुल  तावरे अ.पा.क.आई वृषाली राहुल तावरे",
+            "khata_no": "7085",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "राजकुमार सोमनाथ सस्ते",
+            "khata_no": "806",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "150",
+            "holder_name": "विमल सुरेश सस्ते",
+            "khata_no": "921",
+            "recorded_area": 0.75,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          }
+        ]
+      }
+    }
+  ]
+}

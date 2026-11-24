@@ -1,0 +1,303 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_82_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_82",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5288577,
+              18.1344698
+            ],
+            [
+              74.5295613,
+              18.1343427
+            ],
+            [
+              74.530224,
+              18.1341792
+            ],
+            [
+              74.5315523,
+              18.1339344
+            ],
+            [
+              74.5318876,
+              18.1339074
+            ],
+            [
+              74.5321091,
+              18.1338639
+            ],
+            [
+              74.5321525,
+              18.1338554
+            ],
+            [
+              74.5321992,
+              18.1338463
+            ],
+            [
+              74.5323006,
+              18.1338264
+            ],
+            [
+              74.5324751,
+              18.1335438
+            ],
+            [
+              74.5302428,
+              18.1339508
+            ],
+            [
+              74.5291621,
+              18.1341338
+            ],
+            [
+              74.5284481,
+              18.1342645
+            ],
+            [
+              74.5286341,
+              18.1345024
+            ],
+            [
+              74.5287567,
+              18.1344866
+            ],
+            [
+              74.5287836,
+              18.1344832
+            ],
+            [
+              74.5288577,
+              18.1344698
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "82",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 11168.9,
+        "area_hectares": 1.1169,
+        "centroid_latitude": 18.1341212,
+        "centroid_longitude": 74.530365,
+        "is_valid_geometry": true,
+        "total_farmers": 21,
+        "farmer_names": [
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+          "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+          "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा, स्थानिक विकास  प्राधिकरण अंतर्गत रस्ते",
+          "मा. मुख्याधिकारी माळेगांव बु नगरपंचायत यांचे तर्फे नगररचना सहाय्यक माळेगांव नगरपंचायत माळेगांव बु ता. बारामती, जिल्हा  पुणे तर्फे  श्री. सुरज  बिराजदार",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा",
+          "भारत अरहंतदास शहा"
+        ],
+        "khata_numbers": [
+          "9163",
+          "9207",
+          "640",
+          "9208"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "82/प्लॉट नं 1",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.069469,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 10",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.052392,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 11",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.086852,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 12",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050777,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 13",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050844,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 14",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.051035,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 15",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.061489,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 16/सुविधा जागा",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.109769,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 17/खुली जागा 1",
+            "holder_name": "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+            "khata_no": "9207",
+            "recorded_area": 0.03602,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 18/खुली जागा 2",
+            "holder_name": "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+            "khata_no": "9207",
+            "recorded_area": 0.035699,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 19/खुली जागा 3",
+            "holder_name": "भारत अरहंतदास शहा, स्थानिक विकास प्राधिकरण खुली जागा",
+            "khata_no": "9207",
+            "recorded_area": 0.03805,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 2",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.070277,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 20/अंतर्गत रस्ते",
+            "holder_name": "भारत अरहंतदास शहा, स्थानिक विकास  प्राधिकरण अंतर्गत रस्ते",
+            "khata_no": "9208",
+            "recorded_area": 0.032488,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 21/रस्ता रुंदीकरण",
+            "holder_name": "मा. मुख्याधिकारी माळेगांव बु नगरपंचायत यांचे तर्फे नगररचना सहाय्यक माळेगांव नगरपंचायत माळेगांव बु ता. बारामती, जिल्हा  पुणे तर्फे  श्री. सुरज  बिराजदार",
+            "khata_no": "9163",
+            "recorded_area": 0.333247,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 3",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.05009,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 4",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050112,
+            "pot_kharaba": 0.0,
+            "holder_order": 16
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 5",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050169,
+            "pot_kharaba": 0.0,
+            "holder_order": 17
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 6",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050264,
+            "pot_kharaba": 0.0,
+            "holder_order": 18
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 7",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050294,
+            "pot_kharaba": 0.0,
+            "holder_order": 19
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 8",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050316,
+            "pot_kharaba": 0.0,
+            "holder_order": 20
+          },
+          {
+            "sub_survey_no": "82/प्लॉट नं 9",
+            "holder_name": "भारत अरहंतदास शहा",
+            "khata_no": "640",
+            "recorded_area": 0.050407,
+            "pot_kharaba": 0.0,
+            "holder_order": 21
+          }
+        ]
+      }
+    }
+  ]
+}

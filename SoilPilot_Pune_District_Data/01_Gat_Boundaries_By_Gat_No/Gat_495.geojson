@@ -1,0 +1,104 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_495_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_495",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5099355,
+              18.1176549
+            ],
+            [
+              74.5099222,
+              18.1175487
+            ],
+            [
+              74.5081768,
+              18.1175748
+            ],
+            [
+              74.5060878,
+              18.1176027
+            ],
+            [
+              74.5061458,
+              18.1178215
+            ],
+            [
+              74.5080203,
+              18.117741
+            ],
+            [
+              74.5080425,
+              18.1177005
+            ],
+            [
+              74.5099355,
+              18.1176549
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "495",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6860.71,
+        "area_hectares": 0.6861,
+        "centroid_latitude": 18.1176624,
+        "centroid_longitude": 74.5082833,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "राजेंद्र बाबासो कदम",
+          "सोपानकाका बाबासो कदम",
+          "कौशल्या विठ्ठल कदम"
+        ],
+        "khata_numbers": [
+          "6502",
+          "1104",
+          "1168"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "495",
+            "holder_name": "राजेंद्र बाबासो कदम",
+            "khata_no": "1104",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "495",
+            "holder_name": "सोपानकाका बाबासो कदम",
+            "khata_no": "1168",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "495",
+            "holder_name": "कौशल्या विठ्ठल कदम",
+            "khata_no": "6502",
+            "recorded_area": 0.46,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

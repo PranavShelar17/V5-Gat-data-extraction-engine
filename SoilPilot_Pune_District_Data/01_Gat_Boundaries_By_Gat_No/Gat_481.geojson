@@ -1,0 +1,176 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_481_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_481",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5098917,
+              18.1155247
+            ],
+            [
+              74.5098367,
+              18.1152694
+            ],
+            [
+              74.5077043,
+              18.1152862
+            ],
+            [
+              74.5055381,
+              18.11532
+            ],
+            [
+              74.505557,
+              18.1153978
+            ],
+            [
+              74.505577,
+              18.1154806
+            ],
+            [
+              74.505579,
+              18.1154886
+            ],
+            [
+              74.5056127,
+              18.1156308
+            ],
+            [
+              74.5075231,
+              18.1155932
+            ],
+            [
+              74.5094374,
+              18.1155457
+            ],
+            [
+              74.5098917,
+              18.1155247
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "481",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 14832.71,
+        "area_hectares": 1.4833,
+        "centroid_latitude": 18.1154602,
+        "centroid_longitude": 74.5074681,
+        "is_valid_geometry": true,
+        "total_farmers": 9,
+        "farmer_names": [
+          "फेमिदा रसुल शेख, मुबारक इलाहिबक्ष शेख, मदिना इलाहिबक्ष शेख, मोसाद रसुल शेख, मोहम्मद्सईद रसूल शेख",
+          "भालचंद्र रघुनाथ शिंदे",
+          "सुलताना ताजुद्दीन  शेख, शाईन आकिब शेख, शाहरुख ताजुद्दीन  शेख, अफताब ताजुद्दीन  शेख",
+          "अब्दुल सतार शेख",
+          "महंमद  कासम  शेख",
+          "प्रविणकुमार  धन्यकुमार  गांधी",
+          "बाळासो शंकर  ठोकळ",
+          "कुसुम रावसाहेब घुले",
+          "महमंद बाबुलाल शेख"
+        ],
+        "khata_numbers": [
+          "7789",
+          "8298",
+          "1346",
+          "8790",
+          "120",
+          "951",
+          "66",
+          "532",
+          "7968"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "481",
+            "holder_name": "फेमिदा रसुल शेख, मुबारक इलाहिबक्ष शेख, मदिना इलाहिबक्ष शेख, मोसाद रसुल शेख, मोहम्मद्सईद रसूल शेख",
+            "khata_no": "120",
+            "recorded_area": 0.005,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "भालचंद्र रघुनाथ शिंदे",
+            "khata_no": "1346",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "सुलताना ताजुद्दीन  शेख, शाईन आकिब शेख, शाहरुख ताजुद्दीन  शेख, अफताब ताजुद्दीन  शेख",
+            "khata_no": "532",
+            "recorded_area": 0.31,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "अब्दुल सतार शेख",
+            "khata_no": "66",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "महंमद  कासम  शेख",
+            "khata_no": "7789",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "प्रविणकुमार  धन्यकुमार  गांधी",
+            "khata_no": "7968",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "बाळासो शंकर  ठोकळ",
+            "khata_no": "8298",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "कुसुम रावसाहेब घुले",
+            "khata_no": "8790",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "481",
+            "holder_name": "महमंद बाबुलाल शेख",
+            "khata_no": "951",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          }
+        ]
+      }
+    }
+  ]
+}

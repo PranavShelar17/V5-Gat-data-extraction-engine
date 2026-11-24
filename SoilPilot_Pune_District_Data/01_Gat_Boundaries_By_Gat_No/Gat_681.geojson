@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_681_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_681",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5078588,
+              18.1347832
+            ],
+            [
+              74.5078159,
+              18.1345462
+            ],
+            [
+              74.5076353,
+              18.1345625
+            ],
+            [
+              74.5076805,
+              18.134799
+            ],
+            [
+              74.5078588,
+              18.1347832
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "681",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 505.41,
+        "area_hectares": 0.0505,
+        "centroid_latitude": 18.1346948,
+        "centroid_longitude": 74.5077699,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "योगेश मंगलसेन बहल"
+        ],
+        "khata_numbers": [
+          "2170"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "681",
+            "holder_name": "योगेश मंगलसेन बहल",
+            "khata_no": "2170",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

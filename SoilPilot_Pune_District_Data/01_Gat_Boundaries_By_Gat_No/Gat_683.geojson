@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_683_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_683",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5082307,
+              18.1347503
+            ],
+            [
+              74.5081831,
+              18.1345041
+            ],
+            [
+              74.5079781,
+              18.1345316
+            ],
+            [
+              74.5080272,
+              18.1347683
+            ],
+            [
+              74.5082307,
+              18.1347503
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "683",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 590.13,
+        "area_hectares": 0.059,
+        "centroid_latitude": 18.1346609,
+        "centroid_longitude": 74.50813,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "उज्वला अभय हाके, निनाद भिमराव शेवंडे, प्रशांत भिमराव शेवंडे, कुसूम भिमराव शेवंडे"
+        ],
+        "khata_numbers": [
+          "1948"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "683",
+            "holder_name": "उज्वला अभय हाके, निनाद भिमराव शेवंडे, प्रशांत भिमराव शेवंडे, कुसूम भिमराव शेवंडे",
+            "khata_no": "1948",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

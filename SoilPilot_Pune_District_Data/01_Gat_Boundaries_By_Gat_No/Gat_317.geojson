@@ -1,0 +1,96 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_317_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_317",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5095306,
+              18.1082146
+            ],
+            [
+              74.5094139,
+              18.1078256
+            ],
+            [
+              74.5093203,
+              18.1075137
+            ],
+            [
+              74.5090603,
+              18.1075645
+            ],
+            [
+              74.5092869,
+              18.1082556
+            ],
+            [
+              74.5095306,
+              18.1082146
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "317",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2169.17,
+        "area_hectares": 0.2169,
+        "centroid_latitude": 18.1079315,
+        "centroid_longitude": 74.5093571,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "सोपानराव बाळकृष्ण वाघमोडे",
+          "अस्मिता अनिल कोकरे, दत्तात्रय विष्णू येळे, नामदेव विष्णु येळे, निवेदिता किरणकुमार कचरे, अमोल भगवान देवकाते, सविता राजेश सोनवलकर, दत्तात्रय विष्णु येळे, विमल भगवान देवकाते",
+          "बबन  महादेव  येळे"
+        ],
+        "khata_numbers": [
+          "7720",
+          "1185",
+          "7206"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "317",
+            "holder_name": "सोपानराव बाळकृष्ण वाघमोडे",
+            "khata_no": "1185",
+            "recorded_area": 0.22,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "317",
+            "holder_name": "अस्मिता अनिल कोकरे, दत्तात्रय विष्णू येळे, नामदेव विष्णु येळे, निवेदिता किरणकुमार कचरे, अमोल भगवान देवकाते, सविता राजेश सोनवलकर, दत्तात्रय विष्णु येळे, विमल भगवान देवकाते",
+            "khata_no": "7206",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "317",
+            "holder_name": "बबन  महादेव  येळे",
+            "khata_no": "7720",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

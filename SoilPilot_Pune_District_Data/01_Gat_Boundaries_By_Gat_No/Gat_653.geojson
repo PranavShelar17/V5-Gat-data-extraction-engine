@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_653_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_653",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5035028,
+              18.1415647
+            ],
+            [
+              74.5032685,
+              18.1414939
+            ],
+            [
+              74.5031752,
+              18.1414718
+            ],
+            [
+              74.5030214,
+              18.1423298
+            ],
+            [
+              74.5046074,
+              18.1425543
+            ],
+            [
+              74.5056039,
+              18.1426894
+            ],
+            [
+              74.5056769,
+              18.1421173
+            ],
+            [
+              74.5035028,
+              18.1415647
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "653",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 21881.08,
+        "area_hectares": 2.1881,
+        "centroid_latitude": 18.1419733,
+        "centroid_longitude": 74.5040449,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "बापुराव निवृत्ती बनसोडे",
+          "अमित   सुरेश   बनसोडे, कोमल सुरेश  बनसोडे, मनिषा सुरेश बनसोडे"
+        ],
+        "khata_numbers": [
+          "1758",
+          "1776"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "653",
+            "holder_name": "बापुराव निवृत्ती बनसोडे",
+            "khata_no": "1758",
+            "recorded_area": 1.055,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "653",
+            "holder_name": "अमित   सुरेश   बनसोडे, कोमल सुरेश  बनसोडे, मनिषा सुरेश बनसोडे",
+            "khata_no": "1776",
+            "recorded_area": 1.055,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

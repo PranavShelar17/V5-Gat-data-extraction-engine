@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_64_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_64",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4896823,
+              18.1525504
+            ],
+            [
+              74.4896967,
+              18.1523467
+            ],
+            [
+              74.4881792,
+              18.1523584
+            ],
+            [
+              74.4874191,
+              18.1523643
+            ],
+            [
+              74.4873799,
+              18.1525828
+            ],
+            [
+              74.4873524,
+              18.1527369
+            ],
+            [
+              74.4896823,
+              18.1525504
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "64",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7721.72,
+        "area_hectares": 0.7722,
+        "centroid_latitude": 18.1524986,
+        "centroid_longitude": 74.4884846,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "प्रविण  हरीभाऊ  तावरे",
+          "नितीन  हरीभाऊ  तावरे",
+          "सतीश  हरीभाऊ  तावरे"
+        ],
+        "khata_numbers": [
+          "7686",
+          "7684",
+          "7685"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "64",
+            "holder_name": "प्रविण  हरीभाऊ  तावरे",
+            "khata_no": "7684",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.04,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "64",
+            "holder_name": "नितीन  हरीभाऊ  तावरे",
+            "khata_no": "7685",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.03,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "64",
+            "holder_name": "सतीश  हरीभाऊ  तावरे",
+            "khata_no": "7686",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.03,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

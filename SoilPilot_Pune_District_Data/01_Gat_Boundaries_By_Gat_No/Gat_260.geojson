@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_260_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_260",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5242514,
+              18.1162853
+            ],
+            [
+              74.5248249,
+              18.1155808
+            ],
+            [
+              74.5231884,
+              18.1157268
+            ],
+            [
+              74.5231728,
+              18.1157273
+            ],
+            [
+              74.5233042,
+              18.116462
+            ],
+            [
+              74.5242514,
+              18.1162853
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "260",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 10520.74,
+        "area_hectares": 1.0521,
+        "centroid_latitude": 18.1160112,
+        "centroid_longitude": 74.5238322,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "दत्तात्रय सदाशिव दंडवते",
+          "सागर  दिलीप दंडवते, संध्याराणी  चंद्रशेखर श्रीगोंदेकर",
+          "जयकुमार सदाशिव दंडवते",
+          "मेघश्याम सदाशिव दंडवते"
+        ],
+        "khata_numbers": [
+          "707",
+          "1958",
+          "3274",
+          "3273"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "260",
+            "holder_name": "दत्तात्रय सदाशिव दंडवते",
+            "khata_no": "1958",
+            "recorded_area": 0.5,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "260",
+            "holder_name": "सागर  दिलीप दंडवते, संध्याराणी  चंद्रशेखर श्रीगोंदेकर",
+            "khata_no": "3273",
+            "recorded_area": 0.5,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "260",
+            "holder_name": "जयकुमार सदाशिव दंडवते",
+            "khata_no": "3274",
+            "recorded_area": 0.5,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "260",
+            "holder_name": "मेघश्याम सदाशिव दंडवते",
+            "khata_no": "707",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "शैलजा बबन रसाळ_Gat_199",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "शैलजा बबन रसाळ_Gat_199",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5225673,
+              18.1229189
+            ],
+            [
+              74.522487,
+              18.1226668
+            ],
+            [
+              74.5218824,
+              18.1228518
+            ],
+            [
+              74.5218262,
+              18.1228594
+            ],
+            [
+              74.5217755,
+              18.1230273
+            ],
+            [
+              74.5218255,
+              18.1231777
+            ],
+            [
+              74.5225673,
+              18.1229189
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "शैलजा बबन रसाळ",
+        "gat_number": "199",
+        "khata_number": "2481",
+        "recorded_area_ha": 0.6,
+        "pot_kharaba_ha": 0.01,
+        "total_gat_area_sqm": 2506.06,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1229173,
+        "centroid_longitude": 74.522133,
+        "all_co_holders_on_gat": [
+          "शैलजा बबन रसाळ"
+        ]
+      }
+    }
+  ]
+}

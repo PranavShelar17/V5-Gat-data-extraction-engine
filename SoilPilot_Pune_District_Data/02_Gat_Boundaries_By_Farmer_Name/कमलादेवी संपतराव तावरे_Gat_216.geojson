@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "कमलादेवी संपतराव तावरे_Gat_216",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "कमलादेवी संपतराव तावरे_Gat_216",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5258589,
+              18.1196036
+            ],
+            [
+              74.5257776,
+              18.1193625
+            ],
+            [
+              74.5255379,
+              18.1194347
+            ],
+            [
+              74.5256362,
+              18.119814
+            ],
+            [
+              74.5258678,
+              18.1197439
+            ],
+            [
+              74.5258404,
+              18.1196308
+            ],
+            [
+              74.5258589,
+              18.1196036
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "कमलादेवी संपतराव तावरे",
+        "gat_number": "216",
+        "khata_number": "665",
+        "recorded_area_ha": 0.99,
+        "pot_kharaba_ha": 0.02,
+        "total_gat_area_sqm": 1165.12,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.119599,
+        "centroid_longitude": 74.5257682,
+        "all_co_holders_on_gat": [
+          "अनिल संपतराव तावरे, सुनिल संपतराव तावरे, कमलादेवी संपतराव तावरे"
+        ]
+      }
+    }
+  ]
+}

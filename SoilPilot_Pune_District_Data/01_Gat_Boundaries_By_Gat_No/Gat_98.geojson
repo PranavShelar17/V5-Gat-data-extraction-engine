@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_98_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_98",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4917791,
+              18.1606155
+            ],
+            [
+              74.491772,
+              18.1605987
+            ],
+            [
+              74.4910758,
+              18.1589783
+            ],
+            [
+              74.4886088,
+              18.1598975
+            ],
+            [
+              74.4876893,
+              18.1602501
+            ],
+            [
+              74.4875143,
+              18.1616273
+            ],
+            [
+              74.487513,
+              18.161638
+            ],
+            [
+              74.4884333,
+              18.1614243
+            ],
+            [
+              74.4903561,
+              18.1609553
+            ],
+            [
+              74.4917791,
+              18.1606155
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "98",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 71499.45,
+        "area_hectares": 7.1499,
+        "centroid_latitude": 18.1606601,
+        "centroid_longitude": 74.4896521,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "सुभाष दौलतराव तावरे",
+          "दिलीप बाबुराव तावरे",
+          "वसंत बाबुराव तावरे",
+          "वृषाली वसंतराव तावरे"
+        ],
+        "khata_numbers": [
+          "378",
+          "928",
+          "1223",
+          "886"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "98",
+            "holder_name": "सुभाष दौलतराव तावरे",
+            "khata_no": "1223",
+            "recorded_area": 4.62,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "98",
+            "holder_name": "दिलीप बाबुराव तावरे",
+            "khata_no": "378",
+            "recorded_area": 0.625,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "98",
+            "holder_name": "वसंत बाबुराव तावरे",
+            "khata_no": "886",
+            "recorded_area": 0.225,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "98",
+            "holder_name": "वृषाली वसंतराव तावरे",
+            "khata_no": "928",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

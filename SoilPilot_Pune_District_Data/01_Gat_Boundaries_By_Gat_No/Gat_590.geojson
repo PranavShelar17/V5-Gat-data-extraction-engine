@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_590_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_590",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4896483,
+              18.1530351
+            ],
+            [
+              74.4896641,
+              18.1528101
+            ],
+            [
+              74.4873035,
+              18.1530101
+            ],
+            [
+              74.4872585,
+              18.1532613
+            ],
+            [
+              74.4896483,
+              18.1530351
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "590",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6542.83,
+        "area_hectares": 0.6543,
+        "centroid_latitude": 18.1530303,
+        "centroid_longitude": 74.4887045,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "उज्वला संतोष निंबाळकर, तानाजी साहेबराव जगताप, रविंद्र पांडुरंग जगताप, रामचंद्र साहेबराव जगताप, लक्ष्मण साहेबराव जगताप, वंदना पोपट साळुंखे, शिवाजी साहेबराव जगताप, ताराबाई पांडुरंग जगताप"
+        ],
+        "khata_numbers": [
+          "7261"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "590",
+            "holder_name": "उज्वला संतोष निंबाळकर, तानाजी साहेबराव जगताप, रविंद्र पांडुरंग जगताप, रामचंद्र साहेबराव जगताप, लक्ष्मण साहेबराव जगताप, वंदना पोपट साळुंखे, शिवाजी साहेबराव जगताप, ताराबाई पांडुरंग जगताप",
+            "khata_no": "7261",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.09,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

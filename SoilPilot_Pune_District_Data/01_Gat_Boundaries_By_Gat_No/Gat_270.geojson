@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_270_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_270",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5211476,
+              18.1153545
+            ],
+            [
+              74.5211656,
+              18.1153525
+            ],
+            [
+              74.5233249,
+              18.1150684
+            ],
+            [
+              74.5256246,
+              18.1147934
+            ],
+            [
+              74.5259294,
+              18.1144887
+            ],
+            [
+              74.5238222,
+              18.1147637
+            ],
+            [
+              74.5238063,
+              18.1147657
+            ],
+            [
+              74.5215156,
+              18.1150223
+            ],
+            [
+              74.5212752,
+              18.1150648
+            ],
+            [
+              74.5194411,
+              18.1152849
+            ],
+            [
+              74.5194614,
+              18.1155524
+            ],
+            [
+              74.5195009,
+              18.1155394
+            ],
+            [
+              74.5211476,
+              18.1153545
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "270",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 19450.03,
+        "area_hectares": 1.945,
+        "centroid_latitude": 18.1151081,
+        "centroid_longitude": 74.5220894,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "संध्या  प्रकाश  जोशी, स्नेहा  श्रीराम  समुद्र, प्रविण  कमलाकर  आगटे",
+          "संजय व्यंकटराव गाढवे",
+          "अमोल महादेव गाढवे",
+          "सुरज महादेव गाढवे"
+        ],
+        "khata_numbers": [
+          "8472",
+          "8471",
+          "8465",
+          "155"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "270",
+            "holder_name": "संध्या  प्रकाश  जोशी, स्नेहा  श्रीराम  समुद्र, प्रविण  कमलाकर  आगटे",
+            "khata_no": "155",
+            "recorded_area": 1.89,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "270",
+            "holder_name": "संजय व्यंकटराव गाढवे",
+            "khata_no": "8465",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "270",
+            "holder_name": "अमोल महादेव गाढवे",
+            "khata_no": "8471",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "270",
+            "holder_name": "सुरज महादेव गाढवे",
+            "khata_no": "8472",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

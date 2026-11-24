@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "सुशिला शिवाजी तावरे_Gat_155",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सुशिला शिवाजी तावरे_Gat_155",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5287143,
+              18.1199611
+            ],
+            [
+              74.5287349,
+              18.1199308
+            ],
+            [
+              74.5288283,
+              18.1194951
+            ],
+            [
+              74.5285544,
+              18.11879
+            ],
+            [
+              74.5264146,
+              18.1194458
+            ],
+            [
+              74.5267826,
+              18.1204322
+            ],
+            [
+              74.5287143,
+              18.1199611
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सुशिला शिवाजी तावरे",
+        "gat_number": "155",
+        "khata_number": "1212",
+        "recorded_area_ha": 1.2,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 28698.57,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1197166,
+        "centroid_longitude": 74.5281062,
+        "all_co_holders_on_gat": [
+          "सुशिला शिवाजी तावरे",
+          "संदिप शिवाजीराव तावरे"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_113_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_113",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.533012,
+              18.1241078
+            ],
+            [
+              74.5330073,
+              18.1240731
+            ],
+            [
+              74.5329563,
+              18.1240719
+            ],
+            [
+              74.531539,
+              18.1240372
+            ],
+            [
+              74.5294618,
+              18.1239912
+            ],
+            [
+              74.5287193,
+              18.123993
+            ],
+            [
+              74.528748,
+              18.1241036
+            ],
+            [
+              74.5287369,
+              18.1244612
+            ],
+            [
+              74.5287366,
+              18.1245063
+            ],
+            [
+              74.5306058,
+              18.1245456
+            ],
+            [
+              74.5328749,
+              18.1246124
+            ],
+            [
+              74.533012,
+              18.1241078
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "113",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26210.34,
+        "area_hectares": 2.621,
+        "centroid_latitude": 18.1242176,
+        "centroid_longitude": 74.5309508,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "बेबीनंदा दिलीप तावरे",
+          "राजवीर  राहुल  तावरे अ.पा.क.आई वृषाली राहुल तावरे"
+        ],
+        "khata_numbers": [
+          "7085",
+          "629"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "113",
+            "holder_name": "बेबीनंदा दिलीप तावरे",
+            "khata_no": "629",
+            "recorded_area": 1.32,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "113",
+            "holder_name": "राजवीर  राहुल  तावरे अ.पा.क.आई वृषाली राहुल तावरे",
+            "khata_no": "7085",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.01,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

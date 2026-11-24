@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_435_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_435",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5046268,
+              18.1119344
+            ],
+            [
+              74.5046575,
+              18.111901
+            ],
+            [
+              74.5050326,
+              18.1118774
+            ],
+            [
+              74.5044696,
+              18.1101115
+            ],
+            [
+              74.5035052,
+              18.1104273
+            ],
+            [
+              74.5040577,
+              18.111982
+            ],
+            [
+              74.5046129,
+              18.1119494
+            ],
+            [
+              74.5046268,
+              18.1119344
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "435",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 20271.88,
+        "area_hectares": 2.0272,
+        "centroid_latitude": 18.1115147,
+        "centroid_longitude": 74.5044487,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "मोरेश्वर मानसिंग निंबाळकर",
+          "उषादेवी प्रकाश निंबाळकर",
+          "प्रकाश धनसिंग निंबाळकर",
+          "सीमा मोरेश्वर  निंबाळकर"
+        ],
+        "khata_numbers": [
+          "130",
+          "7383",
+          "528",
+          "1151"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "435",
+            "holder_name": "मोरेश्वर मानसिंग निंबाळकर",
+            "khata_no": "1151",
+            "recorded_area": 0.56,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "435",
+            "holder_name": "उषादेवी प्रकाश निंबाळकर",
+            "khata_no": "130",
+            "recorded_area": 1.19,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "435",
+            "holder_name": "प्रकाश धनसिंग निंबाळकर",
+            "khata_no": "528",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "435",
+            "holder_name": "सीमा मोरेश्वर  निंबाळकर",
+            "khata_no": "7383",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

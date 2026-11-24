@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>BhuNaksha</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="../assets/bootstrap3/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/ol3/ol.css" rel="stylesheet">
+    <link href="../assets/sidebar/ol3-sidebar.min.css" rel="stylesheet">
+    <link href="../assets/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link href="bn4fullmap.css" rel="stylesheet">
+
+    <script type="text/javascript" src="../js/jquery/js/jquery-3.1.0.min.js"></script>
+    <script type="text/javascript" src="../js/jquery/js/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="../assets/bootstrap3/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="../assets/ol3/ol.js"></script>
+    <script type="text/javascript" src="../assets/sidebar/ol3-sidebar.min.js"></script>
+    <script type="text/javascript" src="config.js"></script>
+    <script type="text/javascript" src="../assets/misc/ratioscalebar.js"></script>
+    <script type="text/javascript" src="../assets/misc/jsts.min.js"></script>
+    <script type="text/javascript" src="georef.js"></script>
+
+    <style>
+        .loader {
+            border: 16px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 16px solid #3498db;
+            width: 120px;
+            height: 120px;
+            z-index: 99999;
+            position: fixed;
+            overflow: hidden;
+            display: none;
+            top: 50%;
+            left: 50%;
+            margin: -100px 0 0 -150px;
+            animation: spin 2s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .mask {
+            background: #000;
+            opacity: 0.5;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .visitor_position {
+            background-color: rgba(0, 0, 0, 0.08);
+            margin-top: 5px;
+            height: 20px;
+        }
+
+        .fullscreen-below-nav-bar {
+            top: 73px !important;
+        }
+
+        @media screen and (max-width: 600px) {
+            .fullscreen-below-nav-bar {
+                top: 150px !important;
+            }
+
+            .visitor_position {
+                height: 93px;
+            }
+
+            @media screen and (max-width: 768px) {
+                .fullscreen-below-nav-bar {
+                    top: 150px !important;
+                }
+
+                .visitor_position {
+                    height: 93px;
+                }
+            }
+    </style>
+</head>
+
+<body>
+    <div class="navbar-fixed-top">
+        <nav class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container" style="width:98%">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                        aria-expanded="false" aria-controls="navbar">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="#">BhuNaksha</a>
+
+                </div>
+                <div id="navbar" class="collapse navbar-collapse">
+                    <div class="col-sm-3 col-md-3 ">
+                        <form class="navbar-form" role="search">
+                            <div class="input-group input-group-sm" id="plotDiv">
+                                <input type="text" name="plotNo" id="plotNo" class="form-control"
+                                    placeholder="Plot No..">
+                                <input type="hidden" name="plotId" id="plotId" class="form-control">
+                                <span class="input-group-btn">
+                                    <button class="btn btn-default" type="button" id="plotNoButton"
+                                        onclick="selectPlot($('#plotNo').val());"><span
+                                            class="glyphicon glyphicon-search"></span></button>
+                                </span>
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="javascript: login();"><i class="fa fa-user-circle"></i>Login</a></li>
+                    </ul>
+                </div><!--/.nav-collapse -->
+            </div>
+        </nav>
+        <div style="margin-top: 50px;">
+            <div class="container" style="width:100%">
+                <center>
+                    <div class="row form-group visitor_position">
+                        <!--div class="col-md-2"><label style="color:brown;font-size:12px;">Online Users:<b id="lblonlineusers" class="badge" style="color:green;background-color:white"></b></label></div>
+                                <div class="col-md-2"><label style="color:brown;font-size:12px;">Todays Total Users:<b id="lbltodayvisitor" class="badge" style="color:green;background-color:white"></b></label></div-->
+                        <div class="col-md-2"><label style="color:brown;font-size:12px;">Online Visitors: <b
+                                    id="lblonlineVisitors" class="badge"
+                                    style="color:green;background-color:white"></b><label
+                                    style="color:brown;font-size:10px;"></label></label></div>
+                        <div class="col-md-2"><label style="color:brown;font-size:12px;">Total Hits: <b
+                                    id="lbltotalcountvisitor" class="badge"
+                                    style="color:green;background-color:white"></b><label
+                                    style="color:brown;font-size:10px;">(Since 1 April 2019)</label></label></div>
+                        <!--div class="col-md-2"><label style="color:brown;font-size:12px;">Parcels Uploaded<b id="lblParcelCount" class="badge" style="color:green;background-color:white"></b><label style="color:brown;font-size:10px;"></label></label></div-->
+
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fullscreen-below-nav-bar">
+        <div class="relative-fullscreen">
+
+            <div id="sidebar" class="sidebar ">
+                <!-- Nav tabs -->
+                <div class="sidebar-tabs">
+                    <ul role="tablist">
+                        <li><a href="#home-pane" role="tab"><i class="fa fa-bars"></i></a></li>
+                        <!--                                <li><a href="#layer-pane" role="tab"><i class="fa fa-tree"></i></a></li>
+                                <li><a href="#theme-pane" role="tab"><i class="fa fa-photo"></i></a></li>-->
+
+                    </ul>
+
+                    <ul role="tablist">
+                        <li><a href="#about" role="tab"><i class="fa fa-info"></i></a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Tab panes -->
+
+
+                <div class="sidebar-content">
+
+                    <div class="sidebar-pane" id="home-pane">
+                        <h1 class="sidebar-header">
+                            Home
+                            <span class="sidebar-close"><i class="fa fa-caret-left"></i></span>
+                        </h1>
+
+                        <div class="panel panel-info">
+                            <div class="panel-heading">Location</div>
+                            <div class="panel-body">
+                                <table id="location_table"></table>
+
+                            </div>
+                        </div>
+
+                        <div class="panel panel-info" id="surveyDiv">
+                            <div class="panel-heading">Search Plot No:</div>
+                            <div class="input-group input-group-sm">
+                                <input type="text" name="surveyNo" id="surveyNo" class="form-control"
+                                    placeholder="Enter Parcel No...">
+                                <span class="input-group-btn">
+                                    <button class="btn btn-default" type="button" id="surveyDivButton"
+                                        onclick="selectPlot1($('#surveyNo').val());"><span
+                                            class="glyphicon glyphicon-search"></span></button>
+                                </span>
+                            </div><br><br>
+
+                            <div class="panel-heading">Select Plot No:</div>
+                            <div class="input-group input-group-sm">
+                                <div id="PlotsComboBox"><select style="font-size:12" id="surveyNumber"
+                                        onchange="selectPlot1(this.options[this.selectedIndex].text);"></select></div>
+                            </div>
+
+                            <div id="surveyDetail"></div>
+
+
+                        </div>
+
+                        <div class="panel panel-success">
+                            <div class="panel-heading">Plot Info</div>
+                            <div class="panel-body">
+
+
+
+                                <div id="plotinfo"></div>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <div class="sidebar-pane" id="layer-pane">
+                        <h1 class="sidebar-header">Layers<span class="sidebar-close"><i
+                                    class="fa fa-caret-left"></i></span></h1>
+
+                        <div class="panel panel-info">
+                            <div id="layer-list" class="panel-body"></div>
+                        </div>
+                    </div>
+                    <div class="sidebar-pane" id="layer-pane">
+                        <h1 class="sidebar-header">Custom Layers<span class="sidebar-close"><i
+                                    class="fa fa-caret-left"></i></span></h1>
+
+                        <div class="panel panel-info">
+                            <div id="derived-layer-list" class="panel-body"></div>
+                            <div id="pniu_search" class="panel-body">
+                                <div class="input-group input-group-sm">
+                                    <input type="text" name="pniu" id="pniu" class="form-control" placeholder="PNIU..">
+                                    <span class="input-group-btn">
+                                        <button class="btn btn-default" id="getPlot" type="button"
+                                            onclick="getPlotForPNIU($('#pniu').val().trim());"><span
+                                                class="glyphicon glyphicon-search"></span></button>
+                                    </span>
+
+                                </div>
+                                <br />
+                                <div id="view-options">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar-pane" id="theme-pane">
+                        <h1 class="sidebar-header">Themes<span class="sidebar-close"><i
+                                    class="fa fa-caret-left"></i></span></h1>
+                        <div class="panel panel-info">
+                            <div id="theme-list" class="panel-body"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="sidebar-pane" id="about">
+                        <h1 class="sidebar-header">About BhuNaksha<span class="sidebar-close"><i
+                                    class="fa fa-caret-left"></i></span></h1>
+                    </div>
+                </div>
+            </div>
+
+            <div id="map" class="sidebar-map"></div>
+            <div id="load" class="loader"></div>
+            <div class="mask"></div>
+
+        </div>
+
+    </div>
+
+    <!-- PlotInfo popup  -->
+    <div id="plotInfoContPop">
+
+
+        <table width="100%">
+            <tr>
+                <th>Plot Info</th>
+                <th style="text-align: right">
+
+                    <button id="bt-info-close"><i style="color: #0074d9" class="fa fa-window-close"></button>
+                </th>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <div id="plotInfoPop">
+                        Info
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+
+
+    </div> <!-- PlotInfo popup  -->
+
+    <div id='attribution' class="villattribution"></div>
+
+    <div class="modal fade" id="myModal" role="dialog">
+        <div class="modal-dialog" id="m_dialog">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+                <div class="modal-header" id="m_header" style="background-color: #008B8B">
+                    <button type="button" class="close" data-dismiss="modal" style="color: #FF0000">&times;</button>
+                    <h4 class="modal-title">Property Card Information</h4>
+                </div>
+
+                <div class="modal-body" id="p_card" align='center'>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <button id="btn" type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#bufferModal"
+        style="display:none">Open Modal</button>
+
+    <!-- Modal -->
+    <div id="bufferModal" class="modal fade" role="dialog">
+        <div class="modal-dialog">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Modal Header</h4>
+                </div>
+                <div class="modal-body">
+                    <p>Fill Buffer Distance(in meter)</p>
+                    <input id="bufferDistance" type="number" />
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal"
+                        onclick="bufferPlot()">Ok</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+<script>
+    $('#plotDiv').hide();
+
+    var sno = document.getElementById("surveyNo");
+    sno.addEventListener("keyup", function (event) {
+        if (event.keyCode === 13) {
+            event.preventDefault();
+            document.getElementById("surveyDivButton").click();
+        }
+    });
+    getVisitorStats();
+
+    function getVisitorStats() {
+        var hosturl = "../rest/user/getVisitorStats/";
+        $.ajax({
+            url: hosturl,
+            type: "POST",
+            dataType: "json",
+            data: {
+                "state": "27"
+            },
+            success: function (result) {
+                //todayusers = result;
+                // $('#lblonlineusers').text(result.usersLoggedIn);
+                //  $('#lbltodayvisitor').text(result.todaysUsers);
+                $('#lblonlineVisitors').text(result.visitorsOnline);
+                $('#lbltotalcountvisitor').text(result.hitCount);
+                //     $('#lblMapCount').text(result.mapCount);
+                //     $('#lblParcelCount').text(result.parcelCount);
+
+            }
+        });
+    }
+
+    window.addEventListener('beforeunload', function (e) {
+        console.log(newPage);
+        if (newPage !== 'login') {
+            var hosturl = "../rest/user/removeSession/";
+            $.ajax({
+                url: hosturl,
+                type: "POST",
+                dataType: "json",
+                data: {
+                    "state": "27"
+                },
+                success: function (result) {
+                    return result;
+                }
+            });
+        }
+        // Cancel the event
+        //e.preventDefault();
+        // Chrome requires returnValue to be set
+        // e.returnValue = '';
+        newPage = '';
+    });
+</script>
+
+</html>

@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "अतुल विनायक गोसावी_Gat_77",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "अतुल विनायक गोसावी_Gat_77",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5259038,
+              18.1308653
+            ],
+            [
+              74.5250258,
+              18.130799
+            ],
+            [
+              74.5241378,
+              18.1307393
+            ],
+            [
+              74.5236366,
+              18.131689
+            ],
+            [
+              74.5237723,
+              18.1317316
+            ],
+            [
+              74.5258745,
+              18.1320848
+            ],
+            [
+              74.5259038,
+              18.1308653
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "अतुल विनायक गोसावी",
+        "gat_number": "77",
+        "khata_number": "21",
+        "recorded_area_ha": 2.52,
+        "pot_kharaba_ha": 0.02,
+        "total_gat_area_sqm": 26504.65,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1312535,
+        "centroid_longitude": 74.5248935,
+        "all_co_holders_on_gat": [
+          "अतुल विनायक गोसावी"
+        ]
+      }
+    }
+  ]
+}

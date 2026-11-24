@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_393_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_393",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5028289,
+              18.1034549
+            ],
+            [
+              74.5032322,
+              18.1033523
+            ],
+            [
+              74.5032266,
+              18.1033378
+            ],
+            [
+              74.5031737,
+              18.1032358
+            ],
+            [
+              74.5020551,
+              18.0999602
+            ],
+            [
+              74.5018492,
+              18.1000144
+            ],
+            [
+              74.5011381,
+              18.1002017
+            ],
+            [
+              74.5015341,
+              18.1013452
+            ],
+            [
+              74.5022972,
+              18.1033976
+            ],
+            [
+              74.5024022,
+              18.1035389
+            ],
+            [
+              74.5028289,
+              18.1034549
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "393",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 38519.13,
+        "area_hectares": 3.8519,
+        "centroid_latitude": 18.1022994,
+        "centroid_longitude": 74.5024151,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "उमेश चंद्रकांत भुंजे",
+          "शैलेश चंद्रकांत भुंजे"
+        ],
+        "khata_numbers": [
+          "965",
+          "133"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "393",
+            "holder_name": "उमेश चंद्रकांत भुंजे",
+            "khata_no": "133",
+            "recorded_area": 1.84,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "393",
+            "holder_name": "शैलेश चंद्रकांत भुंजे",
+            "khata_no": "965",
+            "recorded_area": 1.84,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

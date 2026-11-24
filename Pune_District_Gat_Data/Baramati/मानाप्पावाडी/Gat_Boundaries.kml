@@ -1,0 +1,3176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Manappawadi Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> UqoVjxubQDuwfKx0vds_ww<br/>
+        <b>Calculated Area:</b> 87837.62 Sq. Mtr. (8.7838 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र जगन्नाथ ठोंबरे, जयवंत भिवबा भोसले, आबासो आप्पासो कोकरे, दादासो सोमनाथ जाधव (Khata: 1172)<br/>• अमित  रावसाहेब  धुमाळ (Khata: 1179)<br/>• योगेश  रावसाहेब  धुमाळ (Khata: 1180)<br/>• शिवाजी कबीर जगताप (Khata: 1258)<br/>• वेदांत विठ्ठल भोसले (Khata: 1414)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4475824,18.1128332,0 74.447649,18.1126843,0 74.4477036,18.1117839,0 74.4477578,18.1108891,0 74.4478303,18.1095892,0 74.4478342,18.1095298,0 74.4478936,18.1086108,0 74.4476351,18.1086742,0 74.4469568,18.1088407,0 74.4457309,18.1091773,0 74.4457662,18.109689,0 74.4458166,18.1104169,0 74.4458307,18.1106204,0 74.4458616,18.1109823,0 74.445918,18.1116424,0 74.4460155,18.1127817,0 74.4460191,18.1128496,0 74.4475824,18.1128332,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> GbEb2czER5ysqz4NzTbn-w<br/>
+        <b>Calculated Area:</b> 28597.57 Sq. Mtr. (2.8598 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष जयसिंग जगताप (Khata: 1071)<br/>• शिवाजी दादासो जगताप (Khata: 1072)<br/>• नामदेव दादासो जगताप (Khata: 1073)<br/>• ज्ञानदेव दगडु जगताप (Khata: 1167)<br/>• विठ्ठल दादासो जगताप, शिवाजी दादासो जगताप, दत्तात्रय दादासो जगताप, नामदेव दादासो जगताप (Khata: 1174)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4475439,18.1134922,0 74.4475824,18.1128332,0 74.4460191,18.1128496,0 74.4460272,18.1130006,0 74.4460657,18.1137151,0 74.4460843,18.1140635,0 74.4460997,18.1144333,0 74.447481,18.114571,0 74.4475439,18.1134922,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> GBz02QYVSbyIsI7adATmNw<br/>
+        <b>Calculated Area:</b> 11817.16 Sq. Mtr. (1.1817 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी भिकू धायगुडे (Khata: 374)<br/>• विकास तात्यासो धायगुडे (Khata: 830)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.447481,18.114571,0 74.4460997,18.1144333,0 74.446053,18.1151793,0 74.4474336,18.115279,0 74.447481,18.114571,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> B2xSTW8oTzmmiTD7bu-mGw<br/>
+        <b>Calculated Area:</b> 15936.36 Sq. Mtr. (1.5936 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन  आप्पासाहेब  धायगुडे (Khata: 1209)<br/>• तुकाराम पाटलु धायगुडे (Khata: 176)<br/>• आप्पासो पाटलोजी धायगुडे (Khata: 42)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4473226,18.1159056,0 74.4473574,18.1158719,0 74.4474336,18.115279,0 74.446053,18.1151793,0 74.4460493,18.1152387,0 74.4459079,18.1161496,0 74.4472965,18.1162681,0 74.4472926,18.115935,0 74.4473226,18.1159056,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> MaCB91oQRtq5khb85dwsQw<br/>
+        <b>Calculated Area:</b> 32830.33 Sq. Mtr. (3.2830 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोनल प्रशांत पवार (Khata: 1033)<br/>• प्रभावती महादेव पवार (Khata: 1116)<br/>• बाळासो  सोपान   पवार (Khata: 1264)<br/>• प्रशांत कृष्णराव पवार (Khata: 1393)<br/>• किरण कृष्णराव पवार (Khata: 1394)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4472965,18.1162681,0 74.4459079,18.1161496,0 74.4458303,18.1166487,0 74.4456293,18.1177273,0 74.4456435,18.1181918,0 74.4467536,18.1185154,0 74.4467138,18.118169,0 74.4465698,18.1181275,0 74.4465748,18.1174849,0 74.4473123,18.1174627,0 74.4473706,18.1174609,0 74.4473757,18.1170949,0 74.4473768,18.117012,0 74.4473259,18.116721,0 74.4472999,18.1165728,0 74.4472965,18.1162681,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> -TguTlUgTdqyuzkEPXHEjA<br/>
+        <b>Calculated Area:</b> 4434.88 Sq. Mtr. (0.4435 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• एकता ग्रामीण बिगर शेती सहकारी पतसंस्था मर्या., करंजेपूल, ता. बारामती जि.पुणे (Khata: 1582)<br/>• आप्पासो पाटलोजी धायगुडे (Khata: 42)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4477464,18.1182696,0 74.4476583,18.1170986,0 74.4473757,18.1170949,0 74.4473706,18.1174609,0 74.4473123,18.1174627,0 74.447456,18.1182773,0 74.4477464,18.1182696,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> u_uJpgfgQl6KA8Q-vy-Lxw<br/>
+        <b>Calculated Area:</b> 10476.41 Sq. Mtr. (1.0476 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नितीन पोपटराव जगताप (Khata: 1085)<br/>• दादा दत्तात्रय कड (Khata: 1592)<br/>• आप्पासो पाटलोजी धायगुडे (Khata: 42)<br/>• बाळासो जयवंत धायगुडे (Khata: 712)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.447456,18.1182773,0 74.4473123,18.1174627,0 74.4465748,18.1174849,0 74.4465698,18.1181275,0 74.4467138,18.118169,0 74.4467536,18.1185154,0 74.447539,18.1187444,0 74.447456,18.1182773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> 9aSgmVH2Tj-chMntqxGZbQ<br/>
+        <b>Calculated Area:</b> 1632.99 Sq. Mtr. (0.1633 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी शंकर जगताप, शामला हनुमंत जगताप (Khata: 1001)<br/>• राकेश शिवाजी पवार (Khata: 394)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4477479,18.1182915,0 74.4477464,18.1182696,0 74.447456,18.1182773,0 74.447539,18.1187444,0 74.4478064,18.1188223,0 74.4477479,18.1182915,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> AjJspmBTQ--rLVWvo0jMqA<br/>
+        <b>Calculated Area:</b> 14644.15 Sq. Mtr. (1.4644 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण यशवंत पवार (Khata: 494)<br/>• शिवाजी नारायण पवार (Khata: 562)<br/>• देवीदास कृष्णा पवार (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483901,18.1186809,0 74.4481772,18.1171979,0 74.4480538,18.1172052,0 74.4480119,18.1167512,0 74.4473259,18.116721,0 74.4473768,18.117012,0 74.4473757,18.1170949,0 74.4476583,18.1170986,0 74.4477464,18.1182696,0 74.4477479,18.1182915,0 74.4478064,18.1188223,0 74.4484339,18.1190053,0 74.4483901,18.1186809,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> peZOaqliRyanKTGVUedIMw<br/>
+        <b>Calculated Area:</b> 6876.4 Sq. Mtr. (0.6876 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी धोंडीबा जगताप (Khata: 170)<br/>• आनंदराव धोंडिबा जगताप (Khata: 54)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4486205,18.1180496,0 74.4484334,18.1171828,0 74.4481772,18.1171979,0 74.4483901,18.1186809,0 74.4484339,18.1190053,0 74.4484888,18.1190213,0 74.4488147,18.1190177,0 74.4486205,18.1180496,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> Ldr_sxWPT-a6ADTiquW_UA<br/>
+        <b>Calculated Area:</b> 19628.41 Sq. Mtr. (1.9628 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय दादासो जगताप (Khata: 1124)<br/>• युवराज जयसिंग जगताप (Khata: 1234)<br/>• संदिप पोपट जगताप (Khata: 1596)<br/>• हणमंत तुकाराम जगताप, गजानन तुकाराम जगताप, संजय तुकाराम जगताप (Khata: 172)<br/>• विठ्ठल दादासो जगताप (Khata: 998)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4489075,18.1150925,0 74.4484481,18.1150848,0 74.4484175,18.1153047,0 74.4485281,18.1158123,0 74.4485449,18.1160404,0 74.4486845,18.1160671,0 74.4486828,18.1163512,0 74.4485243,18.1163975,0 74.4486172,18.117172,0 74.4484334,18.1171828,0 74.4486205,18.1180496,0 74.4488147,18.1190177,0 74.4490974,18.1190146,0 74.4493027,18.1189456,0 74.4490255,18.1181777,0 74.4489727,18.1166988,0 74.4489664,18.1162728,0 74.448897,18.115197,0 74.4489075,18.1150925,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> TVPUhitlSxWfrs23jc3NrA<br/>
+        <b>Calculated Area:</b> 5378.24 Sq. Mtr. (0.5378 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिता  संदिप भोसले, अमित  रमेश  जगताप, तुळसाबाई लक्ष्मण  जगताप, तेजश्री नंदराज निंबाळकर, दिगांबर रघुनाथ जगताप, नामदेव लक्ष्मण  जगताप, मंदाकिनी  रमेश  जगताप, युवराज  लक्ष्मण  जगताप, विजय सुदामराव जगताप, शिवाजी सुदामराव जगताप, रामचंद्र रघुनाथ जगताप (Khata: 479)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4481772,18.1171979,0 74.4484334,18.1171828,0 74.4486172,18.117172,0 74.4485243,18.1163975,0 74.448298,18.1163157,0 74.4479962,18.1163904,0 74.4480119,18.1167512,0 74.4480538,18.1172052,0 74.4481772,18.1171979,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> XHPzJgaTR1iJbxWl0j-EJA<br/>
+        <b>Calculated Area:</b> 9415.8 Sq. Mtr. (0.9416 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रविराज कल्याण जगताप (Khata: 1516)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.448298,18.1163157,0 74.4483079,18.1160256,0 74.4485449,18.1160404,0 74.4485281,18.1158123,0 74.4473226,18.1159056,0 74.4472926,18.115935,0 74.4472965,18.1162681,0 74.4472999,18.1165728,0 74.4473259,18.116721,0 74.4480119,18.1167512,0 74.4479962,18.1163904,0 74.448298,18.1163157,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> ic2myJmKTMG5tJPzwjro2A<br/>
+        <b>Calculated Area:</b> 1443.94 Sq. Mtr. (0.1444 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आदेश प्रभाकर पवार, कृष्णा पांडुरंग पवार, ज्ञानदेव गणपत पवार, ज्ञानदेव दगडु जगताप, नारायण पांडुरंग पवार, परशुराम प्रभाकर पवार, पोपट दगडु जगताप, प्रभाकर आबाजी पवार, यशवंत पांडुरंग पवार, रघुनाथ बाजीराव जगताप, सरूबाई बाबुराव पवार, एकुमँ  दादा खंडेराव जगताप (Khata: 1126)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4485449,18.1160404,0 74.4483079,18.1160256,0 74.448298,18.1163157,0 74.4485243,18.1163975,0 74.4486828,18.1163512,0 74.4486845,18.1160671,0 74.4485449,18.1160404,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> Qjz729_hRD6hG7uaxCWNWQ<br/>
+        <b>Calculated Area:</b> 7162.53 Sq. Mtr. (0.7163 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ ज्ञानदेव पवार (Khata: 1257)<br/>• रेखा महादेव पवार (Khata: 485)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4485281,18.1158123,0 74.4484175,18.1153047,0 74.4474336,18.115279,0 74.4473574,18.1158719,0 74.4473226,18.1159056,0 74.4485281,18.1158123,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> nR-5Sr3PSUe-sKnw5wn1jA<br/>
+        <b>Calculated Area:</b> 24707.33 Sq. Mtr. (2.4707 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रभाकर आबाजी पवार (Khata: 280)<br/>• जय परशुराम पवार  अपाक आई वैशाली, सुजल परशुराम पवार   अपाक आई वैशाली, वैशाली परशुराम पवार (Khata: 284)<br/>• आदेश प्रभाकर पवार (Khata: 35)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4489075,18.1150925,0 74.4489444,18.1147241,0 74.4491815,18.1132015,0 74.4491938,18.1131679,0 74.4483801,18.1131508,0 74.448351,18.1134908,0 74.4483428,18.1134975,0 74.4483017,18.1135317,0 74.4481251,18.1146173,0 74.447481,18.114571,0 74.4474336,18.115279,0 74.4484175,18.1153047,0 74.4484481,18.1150848,0 74.4489075,18.1150925,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> 0rZ27VKmQl2s9AtcQzMnnQ<br/>
+        <b>Calculated Area:</b> 9099.9 Sq. Mtr. (0.9100 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुवर्णा बाळासाहेब जगताप (Khata: 1386)<br/>• सुरेखा जगन्नाथ जगताप (Khata: 645)<br/>• विठ्ठल दादासो जगताप (Khata: 998)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483428,18.1134975,0 74.4475439,18.1134922,0 74.447481,18.114571,0 74.4481251,18.1146173,0 74.4483017,18.1135317,0 74.4483428,18.1134975,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> _crnnGNvQImGpR5ibDDvlQ<br/>
+        <b>Calculated Area:</b> 15743.01 Sq. Mtr. (1.5743 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ शंकर जगताप (Khata: 154)<br/>• मोहन शंकर जगताप (Khata: 782)<br/>• जगन्नाथ शंकर जगताप, मोहन शंकर जगताप, केशव शंकर जगताप (Khata: 783)<br/>• केशव शंकर जगताप (Khata: 91)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483428,18.1134975,0 74.448351,18.1134908,0 74.4483801,18.1131508,0 74.4484426,18.1123145,0 74.4484786,18.1119075,0 74.4484672,18.111806,0 74.4477036,18.1117839,0 74.447649,18.1126843,0 74.4475824,18.1128332,0 74.4475439,18.1134922,0 74.4483428,18.1134975,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> JlOqucQaR0OWlDSjyuWagg<br/>
+        <b>Calculated Area:</b> 8223.59 Sq. Mtr. (0.8224 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिता  संदिप भोसले, अमित  रमेश  जगताप, तुळसाबाई लक्ष्मण  जगताप, तेजश्री नंदराज निंबाळकर, दिगांबर रघुनाथ जगताप, नामदेव लक्ष्मण  जगताप, मंदाकिनी  रमेश  जगताप, युवराज  लक्ष्मण  जगताप, विजय सुदामराव जगताप, शिवाजी सुदामराव जगताप, रामचंद्र रघुनाथ जगताप (Khata: 479)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4491938,18.1131679,0 74.4492603,18.1129857,0 74.4493194,18.1123862,0 74.4484426,18.1123145,0 74.4483801,18.1131508,0 74.4491938,18.1131679,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> mGdCb0yERMqoaMr107eqow<br/>
+        <b>Calculated Area:</b> 5008.92 Sq. Mtr. (0.5009 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत यशवंत पवार (Khata: 138)<br/>• शिवाजी नारायण पवार, महादेव नारायण पवार (Khata: 395)<br/>• रामचंद्र यशवंत पवार (Khata: 477)<br/>• लक्ष्मण यशवंत पवार (Khata: 494)<br/>• देवीदास कृष्णा पवार (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4493744,18.1118272,0 74.4484786,18.1119075,0 74.4484426,18.1123145,0 74.4493194,18.1123862,0 74.4493744,18.1118272,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> SW-k2irxQVuXi4F-gsuYpA<br/>
+        <b>Calculated Area:</b> 4554.46 Sq. Mtr. (0.4554 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• एकुमँ  बाळासो सोपान पवार (Khata: 1127)<br/>• अशोक शंकर पवार (Khata: 23)<br/>• महादेव शंकर पवार (Khata: 401)<br/>• कल्पना कृष्णराव पवार (Khata: 68)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4499404,18.1124107,0 74.4499574,18.1119471,0 74.4499645,18.1117531,0 74.4493744,18.1118272,0 74.4493194,18.1123862,0 74.4496561,18.1124657,0 74.4496741,18.11247,0 74.4499404,18.1124107,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> 0lIs7qPNTPO9Cbde3OILzA<br/>
+        <b>Calculated Area:</b> 4774.33 Sq. Mtr. (0.4774 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलिप गंगाराम पवार (Khata: 210)<br/>• नामदेव गंगाराम पवार (Khata: 241)<br/>• दत्तात्रय गंगाराम पवार (Khata: 773)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4493744,18.1118272,0 74.4493768,18.1118035,0 74.4494061,18.1114185,0 74.4484876,18.1114224,0 74.4484672,18.111806,0 74.4484786,18.1119075,0 74.4493744,18.1118272,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> _StcsfeiSH29P56-Olv-Gg<br/>
+        <b>Calculated Area:</b> 4529.2 Sq. Mtr. (0.4529 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तेजश्री रविराज निंबाळकर, रविराज कल्याण जगताप, नलिनी कल्याण जगताप (Khata: 1244)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4494061,18.1114185,0 74.4494377,18.1110051,0 74.4485102,18.1109977,0 74.4484876,18.1114224,0 74.4494061,18.1114185,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> yWD9j0ifRbiFAMgnCDi14g<br/>
+        <b>Calculated Area:</b> 24677.37 Sq. Mtr. (2.4677 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हनुमंत बापुराव जगताप (Khata: 1050)<br/>• चंद्रकांत बापुराव जगताप (Khata: 133)<br/>• प्रमोद हनुमंत जगताप (Khata: 1453)<br/>• बापुराव भाऊसो जगताप (Khata: 323)<br/>• रमेश बापुराव जगताप (Khata: 448)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4484876,18.1114224,0 74.4485102,18.1109977,0 74.4494377,18.1110051,0 74.4494476,18.110876,0 74.4494503,18.1107111,0 74.4492857,18.1106263,0 74.4485934,18.1106219,0 74.448598,18.1095096,0 74.4478342,18.1095298,0 74.4478303,18.1095892,0 74.4477578,18.1108891,0 74.4477036,18.1117839,0 74.4484672,18.111806,0 74.4484876,18.1114224,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> 2XvYZVR6SE2Ap1J3tnHn7w<br/>
+        <b>Calculated Area:</b> 1122.46 Sq. Mtr. (0.1122 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी कबीर जगताप (Khata: 1258)<br/>• बाळासो कृष्णराव जगताप, कृष्णाबाई ज्योतीराम खलाटे, सुभद्रा महादेव कदम (Khata: 343)<br/>• भाऊ गणू जगताप (Khata: 367)<br/>• मोहन शंकर जगताप, केशव शंकर जगताप, जगन्नाथ शंकर जगताप, आनंदिबाई शंकर जगताप, अंबुताई शंकर जगताप (Khata: 536)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4494605,18.1101072,0 74.4492763,18.1101306,0 74.4492857,18.1106263,0 74.4494503,18.1107111,0 74.4494605,18.1101072,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> Dt25TZDQSMCI6Ax2F6SZiA<br/>
+        <b>Calculated Area:</b> 31362.55 Sq. Mtr. (3.1363 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जितेंद्र बाळासाहेब जगताप (Khata: 1384)<br/>• विराज जितेंद्र जगताप (Khata: 1385)<br/>• बाळासो कृष्णराव जगताप (Khata: 342)<br/>• शकुंतला बाळासाहेब जगताप (Khata: 548)<br/>• शिवाजी कबीर जगताप (Khata: 554)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4492857,18.1106263,0 74.4492763,18.1101306,0 74.4494605,18.1101072,0 74.4494682,18.1081569,0 74.448165,18.1085294,0 74.4478936,18.1086108,0 74.4478342,18.1095298,0 74.448598,18.1095096,0 74.4485934,18.1106219,0 74.4492857,18.1106263,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> 32u8abVwQ-G0f7cY732JSQ<br/>
+        <b>Calculated Area:</b> 90246.59 Sq. Mtr. (9.0247 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शलाका अजय ऊर्फ धैर्यशील जगताप (Khata: 1187)<br/>• अजय उर्फ धैर्यशिल शिवाजी जगताप (Khata: 228)<br/>• ललिता शिवाजीराव जगताप (Khata: 487)<br/>• शिवाजी नानासाहेब जगताप (Khata: 561)<br/>• शिल्पा प्रसाद शितोळे (Khata: 803)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4520504,18.1112585,0 74.4520329,18.1112136,0 74.4517141,18.1102765,0 74.4513429,18.1091855,0 74.4513113,18.1090922,0 74.4511795,18.1087072,0 74.4510368,18.1082902,0 74.4508005,18.1077646,0 74.4494896,18.1081508,0 74.4494682,18.1081569,0 74.4494605,18.1101072,0 74.4494503,18.1107111,0 74.4494476,18.110876,0 74.4494377,18.1110051,0 74.4494061,18.1114185,0 74.4493768,18.1118035,0 74.4493744,18.1118272,0 74.4499645,18.1117531,0 74.4499574,18.1119471,0 74.4520504,18.1112585,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> 4HuPkInMQT6f_s4DgJaxYQ<br/>
+        <b>Calculated Area:</b> 52495.96 Sq. Mtr. (5.2496 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उर्मिला सुरेश  आगरवाल, सुरेश  मोहनलाल आगरवाल (Khata: 1222)<br/>• पूजा महेश आगरवाल, आरोही महेश आगरवाल अपाक आई पूजा, उर्मिला सुरेश आगरवाल, समर्थ महेश आगरवाल अपाक आई पूजा (Khata: 1223)<br/>• निलेश प्रकाश आगरवाल (Khata: 1435)<br/>• विक्रमादित्य प्रकाश आगरवाल (Khata: 1436)<br/>• दिव्या निलेश आगरवाल (Khata: 1437)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4518888,18.1150172,0 74.4516179,18.1126048,0 74.4522791,18.1118463,0 74.4520504,18.1112585,0 74.4499574,18.1119471,0 74.4499404,18.1124107,0 74.4507582,18.1126799,0 74.4507864,18.1134613,0 74.4509084,18.1152306,0 74.4509321,18.1152298,0 74.4517567,18.1151896,0 74.4518888,18.1150172,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> K7zaBX_5QBeI3TxD03PsUw<br/>
+        <b>Calculated Area:</b> 8595.76 Sq. Mtr. (0.8596 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कृष्णाबाई रामभाऊ सुतार, चंदुबाई भारत दिक्षीत, हरिदास मारुती महामुनी, चंपाबाई मारुती महामुनी, पद्माबाई मारुती महामुनी, बाळासो मारुती महामुनी, विजया लक्ष्मण सुतार, शकुंतला शंकर केदारी (Khata: 141)<br/>• दिलिप हनुमंत महामुनी, सोमनाथ हनुमंत महामुनी (Khata: 416)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4507864,18.1134613,0 74.4507582,18.1126799,0 74.4499404,18.1124107,0 74.4499784,18.1134301,0 74.4499787,18.1134486,0 74.4507864,18.1134613,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> amsGw3VdTxe2xozCKKDwtQ<br/>
+        <b>Calculated Area:</b> 11714.78 Sq. Mtr. (1.1715 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो लिंबाजी जगताप (Khata: 355)<br/>• शिवाजी नारायण पवार (Khata: 562)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4499277,18.1155572,0 74.4499697,18.1155559,0 74.4499979,18.1152412,0 74.4499787,18.1134486,0 74.4499784,18.1134301,0 74.4499404,18.1124107,0 74.4496741,18.11247,0 74.4496561,18.1124657,0 74.4496564,18.1137536,0 74.4496616,18.1155651,0 74.4499277,18.1155572,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> s6iIFYjMTYC8Fdm2ZBm67w<br/>
+        <b>Calculated Area:</b> 46075.32 Sq. Mtr. (4.6075 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल सतिश शिंदे (Khata: 1387)<br/>• सुमन सतिश शिंदे (Khata: 1388)<br/>• वनिता सुरेश शिंदे (Khata: 1396)<br/>• हर्ष बापूराव शिंदे अपाक आई संध्या (Khata: 1402)<br/>• संध्या  बापूराव शिंदे (Khata: 1403)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4496561,18.1124657,0 74.4493194,18.1123862,0 74.4492603,18.1129857,0 74.4491938,18.1131679,0 74.4491815,18.1132015,0 74.4489444,18.1147241,0 74.4489075,18.1150925,0 74.448897,18.115197,0 74.4489664,18.1162728,0 74.4489727,18.1166988,0 74.4490255,18.1181777,0 74.4493027,18.1189456,0 74.4497053,18.1188104,0 74.4496303,18.1178847,0 74.4496376,18.1178564,0 74.4494402,18.1178335,0 74.4494843,18.1176067,0 74.4496804,18.1176038,0 74.449665,18.1174986,0 74.4496616,18.1155651,0 74.4496564,18.1137536,0 74.4496561,18.1124657,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> 3oYlNK1URv-Xaes7QKsq-A<br/>
+        <b>Calculated Area:</b> 582.5 Sq. Mtr. (0.0583 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छाया दिलीप मचाले, नंदकुमार भगवान शिंदे, बापूराव विलास शिंदे, महादेव भगवान शिंदे, रमेश भगवान शिंदे, सतिश भगवान शिंदे, सुरेश भगवान शिंदे, सुनिल विलास शिंदे (Khata: 513)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4496804,18.1176038,0 74.4494843,18.1176067,0 74.4494402,18.1178335,0 74.4496376,18.1178564,0 74.4496884,18.1176585,0 74.4496804,18.1176038,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> b2YbJEhMQemslPTpbep89w<br/>
+        <b>Calculated Area:</b> 14125.82 Sq. Mtr. (1.4126 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र यशवंत कुंभार (Khata: 1465)<br/>• नंदकुमार भगवान शिंदे (Khata: 238)<br/>• बाळासाहेब आबासाहेब कोकरे (Khata: 338)<br/>• महादेव भगवान शिंदे (Khata: 397)<br/>• रमेश भगवान शिंदे (Khata: 449)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.450049,18.1173115,0 74.4499277,18.1155572,0 74.4496616,18.1155651,0 74.449665,18.1174986,0 74.4496804,18.1176038,0 74.4496884,18.1176585,0 74.4496376,18.1178564,0 74.4496303,18.1178847,0 74.4497053,18.1188104,0 74.4501714,18.1186538,0 74.450049,18.1173115,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> wdnR36PxTE-LfasLe9MU-w<br/>
+        <b>Calculated Area:</b> 10383.33 Sq. Mtr. (1.0383 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश भगवान कोकरे (Khata: 1466)<br/>• विशाल नरेंद्र कोकरे, संग्राम नरेंद्र कोकरे (Khata: 1467)<br/>• तुळशीराम बुवाजी कोकरे (Khata: 180)<br/>• संदिप तुळशीराम कोकरे (Khata: 829)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4501397,18.1152548,0 74.4499979,18.1152412,0 74.4499697,18.1155559,0 74.4499277,18.1155572,0 74.450049,18.1173115,0 74.4501714,18.1186538,0 74.4505296,18.1185335,0 74.4504417,18.1176569,0 74.4502727,18.1174841,0 74.4501769,18.1155907,0 74.4501397,18.1152548,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> VdEFH4_LSEmKLQaOCjqeag<br/>
+        <b>Calculated Area:</b> 17991.81 Sq. Mtr. (1.7992 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप महादेव कोकरे (Khata: 1575)<br/>• नामदेव गेनबा कोकरे (Khata: 242)<br/>• वैजयंता नारायण कोकरे, अलका भगवान सोनवलकर, शैला बाळासो पांडूळे, सचिन नारायण कोकरे, संदीप नारायण कोकरे (Khata: 252)<br/>• बापुराव गेनबा कोकरे (Khata: 319)<br/>• कौशल्या बाबुराव कोकरे, गणपत बाबुराव कोकरे, सुरेखा विपुल धायगुडे, गणेश बाबुराव  कोकरे, सुनिता सुरेश काळे (Khata: 327)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4503608,18.1152478,0 74.4509084,18.1152306,0 74.4507864,18.1134613,0 74.4499787,18.1134486,0 74.4499979,18.1152412,0 74.4501397,18.1152548,0 74.4503608,18.1152478,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> J6L5tC0AQw-ocUyBnYiJgg<br/>
+        <b>Calculated Area:</b> 14311.81 Sq. Mtr. (1.4312 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणपत संभाजी कोकरे (Khata: 109)<br/>• अजित  गणपत  कोकरे (Khata: 1450)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4510514,18.1174886,0 74.4509473,18.1157926,0 74.4509084,18.1152306,0 74.4503608,18.1152478,0 74.4505202,18.1175014,0 74.4510514,18.1174886,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> oNBrODoxRziMW23GyEkzPA<br/>
+        <b>Calculated Area:</b> 14089.52 Sq. Mtr. (1.4090 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतिश बबनराव कोकरे (Khata: 1202)<br/>• योगेश सदाशिव कोकरे (Khata: 1240)<br/>• मोहन मारुती कोकरे (Khata: 434)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4511458,18.117538,0 74.4510514,18.1174886,0 74.4505202,18.1175014,0 74.4503608,18.1152478,0 74.4501397,18.1152548,0 74.4501769,18.1155907,0 74.4502727,18.1174841,0 74.4504417,18.1176569,0 74.4505296,18.1185335,0 74.4512923,18.1182773,0 74.4511458,18.117538,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> 0bho66zeQaSIDCsoOE__LQ<br/>
+        <b>Calculated Area:</b> 72766.01 Sq. Mtr. (7.2766 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणपत संभाजी कोकरे (Khata: 109)<br/>• अमित ज्ञानदेव कोकरे (Khata: 12)<br/>• राजेंद्र गुलाब कोकरे (Khata: 1203)<br/>• चैत्राली नितीन कोकरे (Khata: 1204)<br/>• निलेश  गणपत  कोकरे (Khata: 1231)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.453337,18.1174505,0 74.4529182,18.1148974,0 74.4518888,18.1150172,0 74.4517567,18.1151896,0 74.4509321,18.1152298,0 74.4509084,18.1152306,0 74.4509473,18.1157926,0 74.4510514,18.1174886,0 74.4511458,18.117538,0 74.4512923,18.1182773,0 74.4533835,18.1175747,0 74.453337,18.1174505,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> NJJBqd4IQqKcixYX9IzZOg<br/>
+        <b>Calculated Area:</b> 30141.18 Sq. Mtr. (3.0141 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• घनश्याम हिराचंद आगरवाल (Khata: 1173)<br/>• मालती दिलीप आगरवाल (Khata: 1377)<br/>• केतन दिपक आगरवाल (Khata: 143)<br/>• दिलिप हिराचंद आगरवाल (Khata: 214)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4529182,18.1148974,0 74.4523197,18.1118337,0 74.4522791,18.1118463,0 74.4516179,18.1126048,0 74.4518888,18.1150172,0 74.4529182,18.1148974,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> Cd9riGxxQ1aNBfM21FsUbw<br/>
+        <b>Calculated Area:</b> 36071.08 Sq. Mtr. (3.6071 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोज रामचंद्र खजिनदार, मानसी रामचंद्र खजिनदार (Khata: 1210)<br/>• गंगाधर गोविंद  खजिनदार (Khata: 1211)<br/>• मानसी रामचंद्र खजिनदार, मनोज रामचंद्र खजिनदार (Khata: 1212)<br/>• अंजली गंगाधर खजिनदार (Khata: 1213)<br/>• शिवाजी नानासाहेब जगताप (Khata: 561)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4529382,18.1121582,0 74.4528075,18.1115492,0 74.4523921,18.1118111,0 74.4523197,18.1118337,0 74.4529182,18.1148974,0 74.453337,18.1174505,0 74.4533835,18.1175747,0 74.4538238,18.1174269,0 74.4539071,18.117399,0 74.4538181,18.1170484,0 74.4535011,18.1153568,0 74.4534622,18.1151557,0 74.4534294,18.1149866,0 74.4531161,18.1131105,0 74.452957,18.1122462,0 74.4529382,18.1121582,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> K1nk4hAHSqCi4urlHSglog<br/>
+        <b>Calculated Area:</b> 12850.7 Sq. Mtr. (1.2851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.16 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• योगेश धनसिंग जगताप (Khata: 484)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4523197,18.1118337,0 74.4523921,18.1118111,0 74.4528075,18.1115492,0 74.4528264,18.1115362,0 74.453245,18.1112469,0 74.4536746,18.1109501,0 74.4540301,18.1107045,0 74.4542124,18.1105655,0 74.454197,18.1105125,0 74.4541478,18.1103443,0 74.4520329,18.1112136,0 74.4520504,18.1112585,0 74.4522791,18.1118463,0 74.4523197,18.1118337,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> -PnXkc1hQ5qIejYtivQ2Cw<br/>
+        <b>Calculated Area:</b> 22063.97 Sq. Mtr. (2.2064 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पौर्णिमा योगेश जगताप (Khata: 985)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4541478,18.1103443,0 74.4539729,18.1097188,0 74.4517141,18.1102765,0 74.4520329,18.1112136,0 74.4541478,18.1103443,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> _MRWKPDKR7GePqS-mIILRA<br/>
+        <b>Calculated Area:</b> 32036.84 Sq. Mtr. (3.2037 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.105 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अथर्व  योगेश जगताप (Khata: 1515)<br/>• प्रकाश  सदाशिवराव   जगताप, बाळासो  सदाशिवराव  जगताप, केशवराव धोंडीराम जगताप, हणमंतराव धोंडीराम जगताप, सुनंदा  आबासो  पवार, शकुंतला  संभाजीराव  शिंदे (Khata: 611)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4539729,18.1097188,0 74.4536569,18.1085892,0 74.4513429,18.1091855,0 74.4517141,18.1102765,0 74.4539729,18.1097188,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> rjkjTeovT16cD2aqIQL_dQ<br/>
+        <b>Calculated Area:</b> 14788.22 Sq. Mtr. (1.4788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अथर्व  योगेश जगताप (Khata: 1514)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4536569,18.1085892,0 74.4535096,18.1080624,0 74.4511795,18.1087072,0 74.4513113,18.1090922,0 74.4513429,18.1091855,0 74.4536569,18.1085892,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> g_aitgy0RY-nhC1e_LBAjQ<br/>
+        <b>Calculated Area:</b> 12939.79 Sq. Mtr. (1.2940 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती दाजी शिंदे (Khata: 420)<br/>• जनार्दन किसन शिंदे, कलावती किसन शिंदे (Khata: 72)<br/>• खंडेराव दाजी शिंदे (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4535096,18.1080624,0 74.4533831,18.1076102,0 74.4510368,18.1082902,0 74.4511795,18.1087072,0 74.4535096,18.1080624,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> eZ487j4BRoGLo95QRBNqjw<br/>
+        <b>Calculated Area:</b> 16656.57 Sq. Mtr. (1.6657 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणपत श्रीरंग निंबाळकर (Khata: 105)<br/>• कृष्णराव हरिश्चंद्र निंबाळकर, नितीन हरिश्चंद्र निंबाळकर (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4542151,18.1105634,0 74.4547037,18.1101912,0 74.4548151,18.1101063,0 74.4548114,18.1100904,0 74.4546111,18.1092359,0 74.4542371,18.1093817,0 74.4537425,18.1075053,0 74.4533831,18.1076102,0 74.4535096,18.1080624,0 74.4536569,18.1085892,0 74.4539729,18.1097188,0 74.4541478,18.1103443,0 74.454197,18.1105125,0 74.4542124,18.1105655,0 74.4542151,18.1105634,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> DUUZXzN7SvWZ74RiVtUgJw<br/>
+        <b>Calculated Area:</b> 9046.61 Sq. Mtr. (0.9047 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणपत श्रीरंग निंबाळकर (Khata: 105)<br/>• रमेश मानसिंग जगताप (Khata: 1511)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4546111,18.1092359,0 74.4543821,18.1082588,0 74.454078,18.1074155,0 74.4538942,18.1074373,0 74.4537425,18.1075053,0 74.4542371,18.1093817,0 74.4546111,18.1092359,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> PaAv6V0YTfC5ZTkKaALhOQ<br/>
+        <b>Calculated Area:</b> 20968.01 Sq. Mtr. (2.0968 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनंजय मानसिंग जगताप (Khata: 132)<br/>• गजानन मानसिंग जगताप (Khata: 722)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4552968,18.1097393,0 74.4554278,18.1096394,0 74.4547462,18.1071933,0 74.454078,18.1074155,0 74.4543821,18.1082588,0 74.4546111,18.1092359,0 74.4548114,18.1100904,0 74.4548151,18.1101063,0 74.4551117,18.1098804,0 74.4552968,18.1097393,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> YsvDSAujQc-buwmltDU_oA<br/>
+        <b>Calculated Area:</b> 38425.09 Sq. Mtr. (3.8425 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव  शंकरराव जगताप (Khata: 1206)<br/>• धनंजय मानसिंग जगताप (Khata: 132)<br/>• निलेश सुभाष जगताप, अनिल निवृत्ती शिंदे, योगेश सुभाष जगताप, राजश्री निलेश जगताप, अजिंक्य अनिल शिंदे अपाक वडील अनिल (Khata: 1441)<br/>• नितीन बाळासाहेब जगताप, सचिन परशुराम निंबाळकर, श्रीपती सिताराम जगताप, निलेश सुभाष जगताप, निर्मला हरिष खराडे (Khata: 1484)<br/>• सिताराम  गुलाब कांबळे (Khata: 1551)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4557669,18.109244,0 74.4562851,18.1086538,0 74.4562997,18.1086357,0 74.4564418,18.10846,0 74.4563767,18.1074981,0 74.4567618,18.1067367,0 74.456381,18.106641,0 74.4547462,18.1071933,0 74.4554278,18.1096394,0 74.4557669,18.109244,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> 5zoqXb3sS1ORP3ozCTeFNA<br/>
+        <b>Calculated Area:</b> 20924.61 Sq. Mtr. (2.0925 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलम अनिलकुमार जगताप (Khata: 259)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4570688,18.1075797,0 74.4571209,18.1075051,0 74.457133,18.1074833,0 74.4575419,18.1067472,0 74.4580338,18.1058621,0 74.4580545,18.1058248,0 74.4581642,18.1057416,0 74.4581105,18.1056148,0 74.4579808,18.1053461,0 74.4576228,18.1054621,0 74.4575823,18.1056922,0 74.457327,18.1058484,0 74.4572232,18.1059406,0 74.4569985,18.106712,0 74.4567618,18.1067367,0 74.4563767,18.1074981,0 74.4564418,18.10846,0 74.4565411,18.1083373,0 74.4568121,18.1079482,0 74.4570688,18.1075797,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> i9SLiSheTsenfO_si7L_Pg<br/>
+        <b>Calculated Area:</b> 23633.04 Sq. Mtr. (2.3633 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• इंदुबाई श्रीरंग खैरे, कृष्णराव यशवंतराव  जगताप, गोदाबाई भाऊसो सस्ते, छबाबाई किसन शिंदे, जिजाबा माधव जगताप, जोस्त्ना प्रविण निंबाळकर, दिनकर खाशाबा जगताप, द्रौपदाबाई बाबुराव भोसले, द्वारका अरुण मुळीक, नरसिंग आबाजी जगताप, नामदेव रामचंद्र जगताप, नारायण यादव जगताप, पांडुरंग खाशाबा जगताप, पुष्पा आनंदराव जाधव, प्रकाश सदाशिवराव जगताप, प्रल्हाद यशवंतराव  जगताप, बापुराव जयसिंग जगताप, बाळासो नानासो जगताप, बाळासो सदाशिवराव जगताप, भिकोबा यादव जगताप, मारुती माधव जगताप, रखमाबाई रघुनाथ कदम, रामचंद्र बाळकोबा देशमुख, लक्ष्मण वामन जगताप, शंकर माधव जगताप, श्रीपती सिताराम जगताप, संपत सिताराम जगताप, सरस्वती नानासो जगताप, सारीका दत्तात्रय  निंबाळकर, सुजाता  विकास  धुमाळ, सुदाम नानासो जगताप, सुमन प्रल्हाद पिसाळ, स्वाती बाळासो शिंदे, हरी खाशाबा जगताप, सोपान रामचंद्र जगताप (Khata: 1123)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4579808,18.1053461,0 74.4579619,18.105307,0 74.4577419,18.1046089,0 74.4577182,18.1045324,0 74.4573171,18.1046103,0 74.4572963,18.1049552,0 74.4568671,18.1050144,0 74.4567764,18.1047153,0 74.4563126,18.1048055,0 74.456291,18.1052213,0 74.4562661,18.105699,0 74.4563051,18.106108,0 74.456381,18.106641,0 74.4567618,18.1067367,0 74.4569985,18.106712,0 74.4572232,18.1059406,0 74.457327,18.1058484,0 74.4575823,18.1056922,0 74.4576228,18.1054621,0 74.4579808,18.1053461,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> qf8l8UE9SwWWXx2AVG1P1A<br/>
+        <b>Calculated Area:</b> 2754.88 Sq. Mtr. (0.2755 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.21 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खंडेराव गणपत भोईटे, जगु दाजी भोईटे, धोंडी मस्कु मुळीक, भुजंग सखाराम भोईटे एकुमँ, मारुति दाजी शिदे, रामचंद्र काशिबा मुळीक, रामभाऊ गणपत भोईटे, लक्ष्मण मार्तड मुळीक एकुमँ, वामन गेनबा मुळीक, शंकर पांडुरंग भोईटे, विठ्ठल मारुती भोईटे (Khata: 520)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4572163,18.1056634,0 74.4572475,18.1052419,0 74.4565596,18.1053398,0 74.4565699,18.1056247,0 74.4572163,18.1056634,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> 7PBUQA6ARZeRSVockfwjaA<br/>
+        <b>Calculated Area:</b> 1861.53 Sq. Mtr. (0.1862 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.18 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुणे जिल्हा स्कूल बोर्ड शाळा (Khata: 295)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4573171,18.1046103,0 74.4567764,18.1047153,0 74.4568671,18.1050144,0 74.4572963,18.1049552,0 74.4573171,18.1046103,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> Bu_xNk2fQui81e5KbbUJCw<br/>
+        <b>Calculated Area:</b> 55239.8 Sq. Mtr. (5.5240 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोज राजेंद्र जगताप (Khata: 1487)<br/>• रोहित राजेंद्र जगताप (Khata: 1488)<br/>• महेश  पोपटराव जगताप (Khata: 1591)<br/>• श्रीपती सिताराम जगताप (Khata: 2)<br/>• श्रीपत सिताराम जगताप (Khata: 583)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4538942,18.1074373,0 74.454078,18.1074155,0 74.4547462,18.1071933,0 74.456381,18.106641,0 74.4563051,18.106108,0 74.4562661,18.105699,0 74.4556239,18.1057291,0 74.4556306,18.1052511,0 74.4556331,18.105068,0 74.4549909,18.1050981,0 74.4549188,18.1047791,0 74.4545185,18.1048921,0 74.454802,18.1059847,0 74.4553522,18.1059705,0 74.4553549,18.1062251,0 74.4535458,18.1064739,0 74.4534106,18.1062231,0 74.452096,18.1066178,0 74.4521203,18.1068327,0 74.4513611,18.1070302,0 74.4511683,18.1070108,0 74.4513415,18.1077011,0 74.4516586,18.1076452,0 74.4515878,18.1072855,0 74.4536582,18.106805,0 74.4538942,18.1074373,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> KtVIQDdiT0mcqFIVg9VHKg<br/>
+        <b>Calculated Area:</b> 72683.88 Sq. Mtr. (7.2684 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो  सदाशिव  जगताप (Khata: 1536)<br/>• प्रकाश  सदाशिव  जगताप (Khata: 1537)<br/>• विलास दशरथ जगताप (Khata: 1290)<br/>• जयवंत केशवराव जगताप (Khata: 1373)<br/>• वसंत केशवराव जगताप (Khata: 1374)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4533831,18.1076102,0 74.4537425,18.1075053,0 74.4538942,18.1074373,0 74.4536582,18.106805,0 74.4515878,18.1072855,0 74.4516586,18.1076452,0 74.4513415,18.1077011,0 74.4511683,18.1070108,0 74.4513611,18.1070302,0 74.4521203,18.1068327,0 74.452096,18.1066178,0 74.4534106,18.1062231,0 74.4535458,18.1064739,0 74.4553549,18.1062251,0 74.4553522,18.1059705,0 74.454802,18.1059847,0 74.4545185,18.1048921,0 74.4537941,18.1049489,0 74.4539481,18.1059436,0 74.4534593,18.1059518,0 74.4529712,18.1059599,0 74.4523911,18.1059697,0 74.4510438,18.1059921,0 74.4503702,18.1060034,0 74.4508005,18.1077646,0 74.4510368,18.1082902,0 74.4533831,18.1076102,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> 9hErr1TBRZyIklFoh3B6cQ<br/>
+        <b>Calculated Area:</b> 15903.92 Sq. Mtr. (1.5904 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुल जनार्दन जगताप (Khata: 1495)<br/>• संतोष बाळासाहेब जगताप (Khata: 1499)<br/>• शहाजी नारायण जगताप (Khata: 545)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4556331,18.105068,0 74.4556181,18.104884,0 74.4563126,18.1048055,0 74.4562472,18.1042629,0 74.4555224,18.1043297,0 74.4547983,18.1043763,0 74.453733,18.1045998,0 74.4537941,18.1049489,0 74.4545185,18.1048921,0 74.4549188,18.1047791,0 74.4549909,18.1050981,0 74.4556331,18.105068,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> SZnmG_BGT7mY4-YzWLq1aA<br/>
+        <b>Calculated Area:</b> 7550.06 Sq. Mtr. (0.7550 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादासो जगदेव जगताप (Khata: 1184)<br/>• बबन पांडूरंग जगताप (Khata: 285)<br/>• संजय माणिकराव जगताप (Khata: 588)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4562472,18.1042629,0 74.456184,18.1038091,0 74.4554389,18.1039945,0 74.4552572,18.1038267,0 74.4546589,18.1039594,0 74.4547983,18.1043763,0 74.4555224,18.1043297,0 74.4562472,18.1042629,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> BaAmg_WzQE6itfTXlr2zJQ<br/>
+        <b>Calculated Area:</b> 33052.48 Sq. Mtr. (3.3052 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोमनाथ मारुती जगताप (Khata: 1037)<br/>• अंबादास मारुती जगताप (Khata: 24)<br/>• गोपाळराव बाळोबा झगडे, बारामती तालुका सह. दुध उ.संघ मर्या.बारामती तफे चेअरमन (Khata: 361)<br/>• सरपंच ग्रा. पं. मनापाचीवाडी तफे, बाळासो सदाशिव जगताप (Khata: 604)<br/>• सारिका अंबादास जगताप (Khata: 623)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4546589,18.1039594,0 74.4552572,18.1038267,0 74.4554389,18.1039945,0 74.456184,18.1038091,0 74.455924,18.1021339,0 74.4534793,18.1037027,0 74.4536403,18.1041855,0 74.4546589,18.1039594,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> RljoSYV4Rz6n8fq_FiGVKw<br/>
+        <b>Calculated Area:</b> 15282.36 Sq. Mtr. (1.5282 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादासो जगदेव जगताप (Khata: 1184)<br/>• अक्षय विष्णू जगताप (Khata: 1580)<br/>• दिलिप पांडुरंग जगताप (Khata: 212)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4537941,18.1049489,0 74.453733,18.1045998,0 74.4547983,18.1043763,0 74.4546589,18.1039594,0 74.4536403,18.1041855,0 74.4531836,18.1042867,0 74.4532483,18.104677,0 74.4534593,18.1059518,0 74.4539481,18.1059436,0 74.4537941,18.1049489,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> F4sAOWW8TH-_dJHCFI9E9g<br/>
+        <b>Calculated Area:</b> 7579.15 Sq. Mtr. (0.7579 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप पांडुरंग जगताप (Khata: 1501)<br/>• बबन पांडूरंग जगताप (Khata: 285)<br/>• संभाजीराव शिवाजीराव जगताप (Khata: 593)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4534593,18.1059518,0 74.4532483,18.104677,0 74.4527108,18.104744,0 74.4529712,18.1059599,0 74.4534593,18.1059518,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> zMYbroNNR4iwEQxVMXliqQ<br/>
+        <b>Calculated Area:</b> 11621.01 Sq. Mtr. (1.1621 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल दत्तात्रय जगताप, मनिषा  मंगेश  ढवाण, इंदुबाई दत्तात्रय  जगताप (Khata: 189)<br/>• प्रकाश आनंदराव जगताप, विजय आनंदराव जगताप (Khata: 53)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4529712,18.1059599,0 74.4527108,18.104744,0 74.4532483,18.104677,0 74.4531836,18.1042867,0 74.4528691,18.104349,0 74.45243,18.104436,0 74.4524788,18.1046717,0 74.4521398,18.1047776,0 74.4523911,18.1059697,0 74.4529712,18.1059599,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> uProeI7uRTe9HkOwxcHYVg<br/>
+        <b>Calculated Area:</b> 22393.86 Sq. Mtr. (2.2394 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काकासाहेब बापूराव जगताप (Khata: 1325)<br/>• वेदिका दादासो  जगताप अपाक वडील दादासो, वनिता दादासो जगताप अपाक वडील दादासो (Khata: 1326)<br/>• दादासाहेब बापूराव जगताप, अरुणा चंद्रकांत सस्ते, काकासाहेब बापूराव  जगताप, कलावती बापूराव जगताप, गौरी जगदीश भोईटे (Khata: 320)<br/>• सारिका अंबादास जगताप (Khata: 623)<br/>• कलावती बापुराव जगताप (Khata: 73)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4523911,18.1059697,0 74.4521398,18.1047776,0 74.4524788,18.1046717,0 74.45243,18.104436,0 74.4523097,18.1044599,0 74.4517952,18.1045686,0 74.4509412,18.1047492,0 74.4507654,18.1047864,0 74.4510438,18.1059921,0 74.4523911,18.1059697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> eeYLNqKQSRGQN_-RXYuBcw<br/>
+        <b>Calculated Area:</b> 23613.71 Sq. Mtr. (2.3614 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय हनुमंत जगताप (Khata: 1332)<br/>• श्रीकांत हनुमंतराव जगताप (Khata: 1333)<br/>• हणमंत जनार्दन जगताप (Khata: 155)<br/>• विजया दिलीप जगताप, सौरव दिलीप जगताप, प्राजक्ता दिलीप जगताप (Khata: 211)<br/>• मिनाक्षी  चंद्रकांत  निगडे, स्वाती  अभिनंदन  कदम, प्रतिक्षा  संकेत  रणवरे (Khata: 131)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4507654,18.1047864,0 74.4509412,18.1047492,0 74.450676,18.1039167,0 74.4506219,18.1039361,0 74.4502499,18.1040691,0 74.4497468,18.1020134,0 74.4494893,18.1020756,0 74.4494425,18.101574,0 74.4490586,18.1016034,0 74.4493575,18.1027247,0 74.4495594,18.1034364,0 74.4495643,18.1034535,0 74.4500767,18.1049329,0 74.4507654,18.1047864,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> I0XIYt9LRTu_VLB2ETQMOg<br/>
+        <b>Calculated Area:</b> 10017.75 Sq. Mtr. (1.0018 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र निवृत्ती जगताप (Khata: 466)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4506219,18.1039361,0 74.4501591,18.1019139,0 74.4497468,18.1020134,0 74.4502499,18.1040691,0 74.4506219,18.1039361,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> 3RwM0mO5TbWiybeqEiXiTQ<br/>
+        <b>Calculated Area:</b> 24147.77 Sq. Mtr. (2.4148 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशवराव सर्जेराव जगताप (Khata: 1113)<br/>• आदित्य अनिल जगताप, उषा सुनिल जगताप, कमल आनंदराव जगताप, कांताबाई धनसिंग शिळमकर, कुसुम ज्ञानदेव घोडपडे, कौशल्या नामदेव कदम, खंडेराव निवृत्ती जगताप, गोविंद दौलता जगताप, ग्रा.मानाप्पावाडी संरपच आठरासे चौ.फुट, जयश्री शशिकांत माने, देवीदास नारायण जगताप, पदमा प्रल्हाद चव्हाण, पद्मावती खंडेराव काकडे, प्रकाश जगदेव निगडे, प्रतिक्षा  संकेत  रणवरे, प्राजक्ता दिलीप जगताप, मंदाकिनी अनिल काळे, मनिषा अनिल जगताप, मारुती तुकाराम जगताप, मिनाक्षी  चंद्रकांत  निगडे, यशवंत तुकाराम जगताप, रतन जगदेव भोसले, राजेंद्र निवृत्ती जगताप, लिलावती जवाहर भोईटे, वंचळाबाई हनुमंत कदम, विजय निवृत्ती जगताप, विजया दिलीप जगताप, विलास निवृत्ती जगताप, शांताबाई आण्णा भोसले, सर्जेराव गेनबा जगताप, सुभाष जगदेव निगडे, सुशिलाबाई पांडुरंग जगदाळे, सौरव दिलीप जगताप, स्वाती  अभिनंदन  कदम, हणमंत जनार्दन जगताप, विनायक सिद्राम जगताप, हिराबाई जयवंत भोसले, हिराबाई निवृत्ती जगताप, हौसाबाई बबनराव खलाटे, अथर्व सुनिल जगताप, हर्षदा अनिल जगताप (Khata: 181)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4497468,18.1020134,0 74.4501591,18.1019139,0 74.4506467,18.1017962,0 74.4503891,18.1007851,0 74.4490343,18.1007951,0 74.4489448,18.1007624,0 74.4488993,18.1007458,0 74.4483667,18.1008566,0 74.4485242,18.1016323,0 74.4490586,18.1016034,0 74.4494425,18.101574,0 74.4494893,18.1020756,0 74.4497468,18.1020134,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> LOty0PCPTMKXIWZLIcgn7A<br/>
+        <b>Calculated Area:</b> 66223.8 Sq. Mtr. (6.6224 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.21 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वाती  अभिनंदन  कदम, मिनाक्षी  चंद्रकांत  निगडे, प्रतिक्षा  संकेत  रणवरे (Khata: 131)<br/>• मिनाक्षी चंद्रकात निगडे (Khata: 428)<br/>• स्वाती चंद्रकांत निगडे (Khata: 622)<br/>• कमल आनंदराव जगताप, पदमावती खंडेराव काकडे (Khata: 66)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4517952,18.1045686,0 74.4514798,18.1031467,0 74.4519511,18.1030448,0 74.4519465,18.1030266,0 74.4518303,18.1025095,0 74.4523316,18.1023885,0 74.4520754,18.1014568,0 74.4526914,18.1012714,0 74.4525625,18.1008789,0 74.4503891,18.1007851,0 74.4506467,18.1017962,0 74.4501591,18.1019139,0 74.4506219,18.1039361,0 74.450676,18.1039167,0 74.4509412,18.1047492,0 74.4517952,18.1045686,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> bEFz-gMVRq-dD2uC5ImlrQ<br/>
+        <b>Calculated Area:</b> 8599.07 Sq. Mtr. (0.8599 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमरसिंग सखाराम भोईटे (Khata: 1121)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4523097,18.1044599,0 74.4519511,18.1030448,0 74.4514798,18.1031467,0 74.4517952,18.1045686,0 74.4523097,18.1044599,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> azXt0LbFSZSUBJ-xntM2NA<br/>
+        <b>Calculated Area:</b> 9227.04 Sq. Mtr. (0.9227 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादासो जगदेव जगताप (Khata: 1184)<br/>• बबन पांडूरंग जगताप (Khata: 285)<br/>• संजय माणिकराव जगताप (Khata: 588)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.45243,18.104436,0 74.4528691,18.104349,0 74.4526175,18.1035078,0 74.4524469,18.1029375,0 74.4519511,18.1030448,0 74.4523097,18.1044599,0 74.45243,18.104436,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> JevrgSGPTMiaxeXvZbIIlw<br/>
+        <b>Calculated Area:</b> 8495.97 Sq. Mtr. (0.8496 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय माणिकराव जगताप (Khata: 1040)<br/>• बापुराव हरिबा जगताप (Khata: 326)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4531836,18.1042867,0 74.4536403,18.1041855,0 74.4534793,18.1037027,0 74.4533296,18.1032355,0 74.4526175,18.1035078,0 74.4528691,18.104349,0 74.4531836,18.1042867,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> O0noLPxBSrWiUoaPtuSQ6g<br/>
+        <b>Calculated Area:</b> 12719.08 Sq. Mtr. (1.2719 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय निवृत्ती जगताप (Khata: 1063)<br/>• अमोल विलास जगताप (Khata: 1064)<br/>• आप्पासो नामदेव होले (Khata: 1577)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4533296,18.1032355,0 74.4530395,18.1023303,0 74.4530193,18.102269,0 74.4523316,18.1023885,0 74.4518303,18.1025095,0 74.4519465,18.1030266,0 74.4519511,18.1030448,0 74.4524469,18.1029375,0 74.4526175,18.1035078,0 74.4533296,18.1032355,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> VnnZ4ZmYTGOzoZinCNJeoA<br/>
+        <b>Calculated Area:</b> 7882.58 Sq. Mtr. (0.7883 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिगंबर बाबुराव सुतार (Khata: 218)<br/>• शिवाजी बाबुराव सुतार (Khata: 820)<br/>• किसन बाबुराव सुतार (Khata: 821)<br/>• वाल्मिक बाबुराव सुतार (Khata: 822)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4530193,18.102269,0 74.4526914,18.1012714,0 74.4520754,18.1014568,0 74.4523316,18.1023885,0 74.4530193,18.102269,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> NcETIQnMQFyl75EXHu71XA<br/>
+        <b>Calculated Area:</b> 208019.47 Sq. Mtr. (20.8019 Ha)<br/>
+        <b>Pot Kharaba:</b> 19.95 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरकारी गायरान . (Khata: 605)<br/>• स्मशान भुमि . . (Khata: 577)<br/>• दफ़न भुमी . . (Khata: 186)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4567764,18.1047153,0 74.4573171,18.1046103,0 74.4577182,18.1045324,0 74.4574821,18.1037708,0 74.4572204,18.1031173,0 74.4568886,18.1023524,0 74.4567048,18.1018806,0 74.4565085,18.101385,0 74.4563945,18.1005236,0 74.4563508,18.1001934,0 74.4562115,18.0991905,0 74.4551191,18.099228,0 74.4547018,18.0992422,0 74.4534936,18.0995008,0 74.4525076,18.0999782,0 74.4524486,18.1000116,0 74.4524251,18.1000243,0 74.452416,18.100029,0 74.4523832,18.1000459,0 74.45235,18.1000621,0 74.4523165,18.1000778,0 74.4522828,18.1000928,0 74.4522488,18.1001073,0 74.4522145,18.1001212,0 74.45218,18.1001344,0 74.4521453,18.1001471,0 74.4521103,18.1001592,0 74.4520751,18.1001706,0 74.4520397,18.1001814,0 74.4520041,18.1001915,0 74.4519683,18.1002011,0 74.4519617,18.1002028,0 74.4519323,18.10021,0 74.4518962,18.1002183,0 74.45186,18.1002259,0 74.4518236,18.1002329,0 74.451787,18.1002393,0 74.4517504,18.1002451,0 74.4517414,18.1002464,0 74.4517136,18.1002501,0 74.4516768,18.1002546,0 74.4516398,18.1002584,0 74.4516028,18.1002615,0 74.4515658,18.100264,0 74.4515287,18.1002659,0 74.4514914,18.100267,0 74.4514543,18.1002676,0 74.4514171,18.1002676,0 74.4513798,18.1002668,0 74.450427,18.1001571,0 74.4499784,18.1001055,0 74.4489448,18.1007624,0 74.4490343,18.1007951,0 74.4503891,18.1007851,0 74.4525625,18.1008789,0 74.4526914,18.1012714,0 74.4530193,18.102269,0 74.4530395,18.1023303,0 74.4533296,18.1032355,0 74.4534793,18.1037027,0 74.455924,18.1021339,0 74.456184,18.1038091,0 74.4562472,18.1042629,0 74.4563126,18.1048055,0 74.4567764,18.1047153,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> dMnlm6JNS--2ngl10rwT4w<br/>
+        <b>Calculated Area:</b> 53773.19 Sq. Mtr. (5.3773 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संपत शंकर लकडे (Khata: 1023)<br/>• शिवाजी शंकर लकडे (Khata: 1024)<br/>• सखाराम मारुती लकडे (Khata: 1025)<br/>• पांडुरंग शंकर लकडे (Khata: 1026)<br/>• नवनाथ पांडुरंग लकडे (Khata: 1027)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4562115,18.0991905,0 74.4561644,18.098852,0 74.4561334,18.0985996,0 74.456143,18.0984887,0 74.4561165,18.098281,0 74.4559642,18.0970844,0 74.4557895,18.0956834,0 74.4557465,18.0950755,0 74.4556522,18.0937436,0 74.4557341,18.0931845,0 74.4557498,18.0930777,0 74.4558026,18.0927167,0 74.4561286,18.0917906,0 74.4541279,18.0915109,0 74.4539626,18.0913415,0 74.4539487,18.0913238,0 74.4538973,18.0912583,0 74.4538862,18.091244,0 74.4538424,18.0912399,0 74.4536581,18.0912229,0 74.4536683,18.091333,0 74.4537311,18.0920142,0 74.4552966,18.0923488,0 74.4552928,18.0931579,0 74.4552935,18.0942967,0 74.4553705,18.0951597,0 74.455473,18.096096,0 74.4552998,18.09619,0 74.4553515,18.0967517,0 74.4555336,18.0968218,0 74.4558464,18.0984157,0 74.4556591,18.0984677,0 74.4557245,18.0988204,0 74.4553296,18.0987916,0 74.455309,18.0988543,0 74.4550942,18.0989074,0 74.4551191,18.099228,0 74.4562115,18.0991905,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> JgwaMZouTN-zz3Y_26OoTg<br/>
+        <b>Calculated Area:</b> 47999.22 Sq. Mtr. (4.7999 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तात्याबा दिनकर लकडे, सोनाबाई दिनकर लकडे, बकुळाबाई दिनकर लकडे (Khata: 164)<br/>• निवृत्ती दिनकर लकडे (Khata: 263)<br/>• बापुराव दिनकर लकडे (Khata: 321)<br/>• भिमदेव दिनकर लकडे (Khata: 375)<br/>• सोपान दिनकर लकडे (Khata: 657)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4537311,18.0920142,0 74.4537747,18.0930869,0 74.4538135,18.093279,0 74.4546243,18.0933143,0 74.4547384,18.0940471,0 74.4549754,18.0951508,0 74.4549861,18.095203,0 74.454996,18.0952554,0 74.4550049,18.095308,0 74.4550129,18.0953606,0 74.45502,18.0954134,0 74.4550262,18.0954663,0 74.4550314,18.0955192,0 74.4550358,18.0955723,0 74.4550401,18.0956421,0 74.4550472,18.0957646,0 74.4550566,18.0958869,0 74.455068,18.096009,0 74.4550816,18.096131,0 74.4551001,18.0962734,0 74.4551257,18.0964679,0 74.455148,18.0966628,0 74.4551668,18.096858,0 74.4551823,18.0970534,0 74.4552016,18.0974065,0 74.4553296,18.0987916,0 74.4557245,18.0988204,0 74.4556591,18.0984677,0 74.4558464,18.0984157,0 74.4555336,18.0968218,0 74.4553515,18.0967517,0 74.4552998,18.09619,0 74.455473,18.096096,0 74.4553705,18.0951597,0 74.4552935,18.0942967,0 74.4552928,18.0931579,0 74.4552966,18.0923488,0 74.4537311,18.0920142,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> iZy8joS0Sy-0sqDb6iHXPA<br/>
+        <b>Calculated Area:</b> 55027.38 Sq. Mtr. (5.5027 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजश्री विठ्ठल लकडे, विश्वजित विठ्ठल लकडे अपाक आई राजश्री, सुजाता विठ्ठल लकडे अपाक आई राजश्री, विराज विठ्ठल लकडे अपाक आई राजश्री (Khata: 1122)<br/>• भुजंग नरसिंग लकडे (Khata: 1235)<br/>• राहुल बाळासो लकडे (Khata: 1322)<br/>• सुरेश ज्ञानदेव लकडे (Khata: 1330)<br/>• सचिन रामचंद्र लकडे (Khata: 1331)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4551191,18.099228,0 74.4550942,18.0989074,0 74.455309,18.0988543,0 74.4553296,18.0987916,0 74.4552016,18.0974065,0 74.4551823,18.0970534,0 74.4551668,18.096858,0 74.455148,18.0966628,0 74.4551257,18.0964679,0 74.4551001,18.0962734,0 74.4550816,18.096131,0 74.455068,18.096009,0 74.4550566,18.0958869,0 74.4550472,18.0957646,0 74.4550401,18.0956421,0 74.4550358,18.0955723,0 74.4550314,18.0955192,0 74.4550262,18.0954663,0 74.45502,18.0954134,0 74.4550129,18.0953606,0 74.4550049,18.095308,0 74.454996,18.0952554,0 74.4549861,18.095203,0 74.4549754,18.0951508,0 74.4547384,18.0940471,0 74.4546243,18.0933143,0 74.4538135,18.093279,0 74.4540218,18.0947354,0 74.4541539,18.0955936,0 74.4543562,18.0969826,0 74.4544943,18.097887,0 74.4547018,18.0992422,0 74.4551191,18.099228,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> uuqccLglSnWGGCzi7dvVwQ<br/>
+        <b>Calculated Area:</b> 140337.5 Sq. Mtr. (14.0337 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शांताबाई केशवराव जगताप (Khata: 1067)<br/>• निखिल  सदाशिव  भेलके (Khata: 1078)<br/>• सदाशिव  मल्हारी भेलके (Khata: 1079)<br/>• लता  सदाशिव  भेलके (Khata: 1080)<br/>• विकास  सदाशिव  भेलके (Khata: 1081)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4547018,18.0992422,0 74.4544943,18.097887,0 74.4543562,18.0969826,0 74.4541539,18.0955936,0 74.4540218,18.0947354,0 74.4538135,18.093279,0 74.4537747,18.0930869,0 74.4537311,18.0920142,0 74.4536683,18.091333,0 74.4536581,18.0912229,0 74.4523133,18.091099,0 74.4518681,18.091058,0 74.4518492,18.0910561,0 74.4518784,18.0912057,0 74.4525163,18.0944725,0 74.4534936,18.0995008,0 74.4547018,18.0992422,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> vm-BbQ8MRg6P2hRLXEnjYQ<br/>
+        <b>Calculated Area:</b> 95866.33 Sq. Mtr. (9.5866 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजया  अशोक  फडतरे (Khata: 1567)<br/>• हरिश अशोक  फडतरे (Khata: 1568)<br/>• सोनाली  हरिश  फडतरे (Khata: 1569)<br/>• बाळासाहेब  दशरथ  फडतरे (Khata: 1570)<br/>• रत्नमाला  बाळासाहेब  फडतरे (Khata: 1571)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4534936,18.0995008,0 74.4525163,18.0944725,0 74.4518784,18.0912057,0 74.4518492,18.0910561,0 74.4516214,18.091033,0 74.4508693,18.0909022,0 74.4509063,18.0911389,0 74.4514484,18.0946163,0 74.4518209,18.0946229,0 74.4525849,18.0979085,0 74.4518891,18.0980452,0 74.4519114,18.0981287,0 74.4524251,18.1000243,0 74.4524486,18.1000116,0 74.4525076,18.0999782,0 74.4534936,18.0995008,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> hP--AfM3QBSZU3JnMFmm9A<br/>
+        <b>Calculated Area:</b> 47910.83 Sq. Mtr. (4.7911 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुज नामदेव जगताप तर्फे अ.पा.क. वडील नामदेव ज्ञानदेव जगताप (Khata: 1598)<br/>• गंगुबाई ज्ञानदेव जगताप (Khata: 759)<br/>• नामदेव ज्ञानदेव जगताप (Khata: 760)<br/>• उर्मिला नामदेव जगताप (Khata: 761)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4508693,18.0909022,0 74.4507778,18.0908863,0 74.4504188,18.0908238,0 74.4504689,18.091109,0 74.4512035,18.0952895,0 74.4512085,18.0955044,0 74.4518891,18.0980452,0 74.4525849,18.0979085,0 74.4518209,18.0946229,0 74.4514484,18.0946163,0 74.4509063,18.0911389,0 74.4508693,18.0909022,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> IZpp_sUIRKigbC8vOjkjOQ<br/>
+        <b>Calculated Area:</b> 65134.28 Sq. Mtr. (6.5134 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजनाबाई गणपत जगताप, दादासाहेब  गणपत जगताप, शालन तानाजी खलाटे, कविता प्रकाश खलाटे (Khata: 107)<br/>• सविता दादासाहेब जगताप (Khata: 1312)<br/>• अवधूत दादासाहेब जगताप (Khata: 1313)<br/>• विकास सदाशिव जगताप (Khata: 1530)<br/>• अनिकेत अजित जगताप (Khata: 1531)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4524251,18.1000243,0 74.4519114,18.0981287,0 74.4518891,18.0980452,0 74.4512085,18.0955044,0 74.4512035,18.0952895,0 74.4504689,18.091109,0 74.4504188,18.0908238,0 74.450006,18.0907521,0 74.4499634,18.0907447,0 74.4498089,18.0907764,0 74.4497812,18.0907821,0 74.4497245,18.0907884,0 74.4501151,18.0927363,0 74.4503792,18.0941265,0 74.4507456,18.0960399,0 74.4507611,18.096121,0 74.4514315,18.0983035,0 74.4519617,18.1002028,0 74.4519683,18.1002011,0 74.4520041,18.1001915,0 74.4520397,18.1001814,0 74.4520751,18.1001706,0 74.4521103,18.1001592,0 74.4521453,18.1001471,0 74.45218,18.1001344,0 74.4522145,18.1001212,0 74.4522488,18.1001073,0 74.4522828,18.1000928,0 74.4523165,18.1000778,0 74.45235,18.1000621,0 74.4523832,18.1000459,0 74.452416,18.100029,0 74.4524251,18.1000243,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> Ht6DNLdWS1ufu3tOFoYRSg<br/>
+        <b>Calculated Area:</b> 14457.53 Sq. Mtr. (1.4458 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल अरविंद जगताप (Khata: 1382)<br/>• किरण अरविंद जगताप (Khata: 1383)<br/>• निखील प्रकाश जगताप (Khata: 1449)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4519617,18.1002028,0 74.4514315,18.0983035,0 74.4507611,18.096121,0 74.4507456,18.0960399,0 74.4503968,18.0961103,0 74.4506094,18.0966743,0 74.4517414,18.1002464,0 74.4517504,18.1002451,0 74.451787,18.1002393,0 74.4518236,18.1002329,0 74.45186,18.1002259,0 74.4518962,18.1002183,0 74.4519323,18.10021,0 74.4519617,18.1002028,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> ALD59oqFS2GTqCJywg1PwQ<br/>
+        <b>Calculated Area:</b> 22718.14 Sq. Mtr. (2.2718 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शशिकांत पोपटराव जगताप, महेंद्र पोपटराव जगताप (Khata: 301)<br/>• रंजनाबाई हनुमंत जगताप (Khata: 452)<br/>• शिवाजी फक्कड जगताप (Khata: 563)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4507456,18.0960399,0 74.4503792,18.0941265,0 74.4501151,18.0927363,0 74.4497245,18.0907884,0 74.4493765,18.090827,0 74.4496753,18.0923311,0 74.4500942,18.0946057,0 74.450358,18.0960072,0 74.4503968,18.0961103,0 74.4507456,18.0960399,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> yPi6cyI9Qj-rOYacQhWXyw<br/>
+        <b>Calculated Area:</b> 60472.51 Sq. Mtr. (6.0473 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोज गोविंद जगताप, मिनाक्षी शरद जगताप (Khata: 121)<br/>• अविनाश श्रीरंग जगताप, अक्षय चंद्रशेखर जगताप, कालिंदी चंद्रशेखर जगताप, अमित चंद्रशेखर जगताप, सुहास श्रीरंग जगताप (Khata: 3)<br/>• सुहास श्रीरंग जगताप, कालिंदी चंद्रशेखर जगताप, गोविंद बंडोबा जगताप, अक्षय चंद्रशेखर जगताप, अमित चंद्रशेखर जगताप, अविनाश श्रीरंग जगताप (Khata: 4)<br/>• कविता सोमनाथ जगताप (Khata: 777)<br/>• सतिश बुवासो जगताप (Khata: 778)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4517414,18.1002464,0 74.4506094,18.0966743,0 74.4503968,18.0961103,0 74.450358,18.0960072,0 74.4500942,18.0946057,0 74.4496753,18.0923311,0 74.4493765,18.090827,0 74.4483699,18.090939,0 74.4483643,18.0909396,0 74.4484505,18.0930538,0 74.4495168,18.0933725,0 74.449754,18.0946637,0 74.4500125,18.0958139,0 74.4502983,18.0966704,0 74.4511091,18.0993607,0 74.4513798,18.1002668,0 74.4514171,18.1002676,0 74.4514543,18.1002676,0 74.4514914,18.100267,0 74.4515287,18.1002659,0 74.4515658,18.100264,0 74.4516028,18.1002615,0 74.4516398,18.1002584,0 74.4516768,18.1002546,0 74.4517136,18.1002501,0 74.4517414,18.1002464,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> 3c0LpeOiTKi56NNsatRf6w<br/>
+        <b>Calculated Area:</b> 51077.46 Sq. Mtr. (5.1077 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत साहेबराव जगताप (Khata: 140)<br/>• शुभम  तानाजी  जगताप (Khata: 1566)<br/>• तानाजी साहेबराव जगताप (Khata: 171)<br/>• संदीप  अमरसिंह  जगताप, सुलोचना  अमरसिंह  जगताप, मनोज  अमरसिंह  जगताप, नीता  अभय  कदम, संजय  अमरसिंह  जगताप (Khata: 28)<br/>• फुलाबाई साहेबराव जगताप (Khata: 308)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4500125,18.0958139,0 74.4490101,18.0960171,0 74.4493471,18.0970372,0 74.4502029,18.0995437,0 74.450427,18.1001571,0 74.4513798,18.1002668,0 74.4511091,18.0993607,0 74.4502983,18.0966704,0 74.4500125,18.0958139,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> xNObKktjQSKSlFhOEp_EnA<br/>
+        <b>Calculated Area:</b> 86912.84 Sq. Mtr. (8.6913 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• मयंक  सचिन  जगताप  अपाक आई सुप्रिया (Khata: 1538)<br/>• शौर्यराज  सुधीर  जगताप  अपाक आई शितल (Khata: 1539)<br/>• योगिता  विक्रम  जगताप (Khata: 1540)<br/>• सुलोचना  अमरसिंह  जगताप, नीता  अभय  कदम, मनोज  अमरसिंह  जगताप, संजय  अमरसिंह  जगताप, संदीप  अमरसिंह  जगताप (Khata: 28)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.450427,18.1001571,0 74.4502029,18.0995437,0 74.4493471,18.0970372,0 74.4490101,18.0960171,0 74.4486474,18.0960866,0 74.4475982,18.0968816,0 74.4476872,18.0977577,0 74.4478158,18.0982556,0 74.448183,18.0992651,0 74.4482404,18.0993985,0 74.4484931,18.0999851,0 74.4486312,18.1003058,0 74.4488993,18.1007458,0 74.4489448,18.1007624,0 74.4499784,18.1001055,0 74.450427,18.1001571,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> tVXo-WETTVCXVuKDYVDNkg<br/>
+        <b>Calculated Area:</b> 127234.99 Sq. Mtr. (12.7235 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• गोपीचंद वामनराव जगताप (Khata: 1128)<br/>• नयना प्रशांत जगताप (Khata: 1304)<br/>• वल्लभ विपुल जगताप अपाक वडील विपुल (Khata: 1506)<br/>• श्रीकांत तात्यासो जगताप (Khata: 995)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4490101,18.0960171,0 74.4500125,18.0958139,0 74.449754,18.0946637,0 74.4495168,18.0933725,0 74.4484505,18.0930538,0 74.4470934,18.092621,0 74.4471429,18.0932279,0 74.4458013,18.0932849,0 74.4459477,18.0942308,0 74.4461203,18.0955509,0 74.447412,18.0955871,0 74.4475982,18.0968816,0 74.4486474,18.0960866,0 74.4490101,18.0960171,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> UgBmn3gtRYGxQckk0_byoQ<br/>
+        <b>Calculated Area:</b> 29076.36 Sq. Mtr. (2.9076 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• हणमंत खंडेराव जगताप (Khata: 1165)<br/>• निलेश सुभाष जगताप (Khata: 1400)<br/>• अश्विनी निलेश जगताप (Khata: 1401)<br/>• मंगेश  हनुमंत  जगताप (Khata: 1415)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483643,18.0909396,0 74.4474563,18.0910351,0 74.4474051,18.0910467,0 74.4472063,18.0910915,0 74.4471853,18.0910963,0 74.4469718,18.0911308,0 74.4470934,18.092621,0 74.4484505,18.0930538,0 74.4483643,18.0909396,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> oNKvJwkYRjG_UyhbRCm4bg<br/>
+        <b>Calculated Area:</b> 36183.06 Sq. Mtr. (3.6183 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• प्रमोद भालचंद्र जगताप (Khata: 1308)<br/>• उज्वला अनिल निंबाळकर (Khata: 1456)<br/>• प्रल्हाद यशवंतराव जगताप (Khata: 266)<br/>• भालचंद्र बाळासो जगताप (Khata: 369)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458013,18.0932849,0 74.4471429,18.0932279,0 74.4470934,18.092621,0 74.4469718,18.0911308,0 74.4467966,18.091159,0 74.4466643,18.0911804,0 74.446677,18.0913368,0 74.4467175,18.0918335,0 74.4450198,18.09184,0 74.4450418,18.0921262,0 74.4450442,18.0921628,0 74.4451016,18.0930555,0 74.4451611,18.093279,0 74.4458013,18.0932849,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> qyQ3sH_yQcqFi8gyKcRZYA<br/>
+        <b>Calculated Area:</b> 8653.92 Sq. Mtr. (0.8654 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन दशरथ भोईटे (Khata: 1305)<br/>• शशिकांत पोपटराव जगताप, महेंद्र पोपटराव जगताप (Khata: 301)<br/>• शिवाजी फक्कड जगताप (Khata: 563)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.446677,18.0913368,0 74.4459656,18.0913993,0 74.44499,18.0914515,0 74.4450198,18.09184,0 74.4467175,18.0918335,0 74.446677,18.0913368,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> IHkkE6nzTrGYoa-iJnD7iQ<br/>
+        <b>Calculated Area:</b> 3967.07 Sq. Mtr. (0.3967 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन  यशवंत साळुंके, शंकर  मुगुटराव  भोईटे, राणीबाई  उर्फ रुपिबाई मणिक उर्फ माणिकचंद  साळुंके (Khata: 1101)<br/>• धनंजय शंकर भोईटे (Khata: 1104)<br/>• हर्षदा तुषार जगताप, धिरज दिलीप भोईटे, राणी दिलीप भोईटे (Khata: 1105)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.446677,18.0913368,0 74.4466643,18.0911804,0 74.4466167,18.0911881,0 74.4459863,18.0912069,0 74.4457306,18.0912145,0 74.44497,18.0911905,0 74.44499,18.0914515,0 74.4459656,18.0913993,0 74.446677,18.0913368,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> __KM00YpTyCmf1nBht9HpA<br/>
+        <b>Calculated Area:</b> 15857.01 Sq. Mtr. (1.5857 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन हनुमंत माने (Khata: 1005)<br/>• संतोष बाळासाहेब जगताप (Khata: 1497)<br/>• प्रभाकर नारायण जगताप (Khata: 282)<br/>• बेबीताई  दिनकर जाधव, अनिल पांडुरंग कदम, संजय पांडुरंग  कदम, मंगल राजेंद्र चव्हाण (Khata: 286)<br/>• शहाजी नारायण जगताप (Khata: 545)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4450198,18.09184,0 74.44499,18.0914515,0 74.44497,18.0911905,0 74.4446989,18.091182,0 74.4444005,18.0911749,0 74.444354,18.0911739,0 74.4442236,18.0912166,0 74.444186,18.0912178,0 74.4435386,18.0912368,0 74.4433298,18.0912431,0 74.4434929,18.091956,0 74.4441071,18.091918,0 74.4441071,18.0921294,0 74.4450442,18.0921628,0 74.4450418,18.0921262,0 74.4450198,18.09184,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> vSkO8z8DTD26vCNfqyqrhw<br/>
+        <b>Calculated Area:</b> 9979.12 Sq. Mtr. (0.9979 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• प्रल्हाद यशवंतराव जगताप (Khata: 266)<br/>• सतिश लक्ष्मण जगताप (Khata: 598)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4450442,18.0921628,0 74.4441071,18.0921294,0 74.444091,18.0929894,0 74.4451016,18.0930555,0 74.4450442,18.0921628,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> zJTqbBwUQPe3ODke3kw7xw<br/>
+        <b>Calculated Area:</b> 54302.66 Sq. Mtr. (5.4303 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• संजय श्रीपती जगताप (Khata: 1130)<br/>• मनोज राजेंद्र जगताप (Khata: 1487)<br/>• रोहित राजेंद्र जगताप (Khata: 1488)<br/>• पियुष संजय जगताप (Khata: 1489)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4447841,18.0955804,0 74.4448641,18.0955588,0 74.4454381,18.0955552,0 74.4461203,18.0955509,0 74.4459477,18.0942308,0 74.4458013,18.0932849,0 74.4451611,18.093279,0 74.4451016,18.0930555,0 74.444091,18.0929894,0 74.4440736,18.0939264,0 74.4440243,18.0955742,0 74.4443292,18.095589,0 74.4446887,18.0956062,0 74.4447841,18.0955804,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> f3FzA5uyTB2dbnG0RSUvlg<br/>
+        <b>Calculated Area:</b> 19680.02 Sq. Mtr. (1.9680 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• सोपान रामचंद्र जगताप (Khata: 1131)<br/>• महेश सोपानराव जगताप (Khata: 1262)<br/>• लता सुरेशराव शिंदे (Khata: 1527)<br/>• राहुल सुरेशराव शिंदे (Khata: 991)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.444091,18.0929894,0 74.4435063,18.0929512,0 74.443457,18.0933591,0 74.4433303,18.0954911,0 74.4440243,18.0955742,0 74.4440736,18.0939264,0 74.444091,18.0929894,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> TTC2y30hRHiRr6BMByA8QQ<br/>
+        <b>Calculated Area:</b> 7036.72 Sq. Mtr. (0.7037 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विकास हनुमंत माने (Khata: 1006)<br/>• निलेश  दशरथ  माने (Khata: 1535)<br/>• कैलास हनुमंत माने (Khata: 764)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4441071,18.0921294,0 74.4441071,18.091918,0 74.4434929,18.091956,0 74.4435359,18.0921433,0 74.4435063,18.0929512,0 74.444091,18.0929894,0 74.4441071,18.0921294,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> k0H-nBaESjizy6Mh_mVSVQ<br/>
+        <b>Calculated Area:</b> 15660.43 Sq. Mtr. (1.5660 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• गंगुबाई लक्ष्मण मुळीक, जनाबाई निवृत्ती जाधव, नर्मदा शिवाजी कदम, परशराम नामदेव कदम, बाळुबाई हरिभाऊ कोंडाळकर, भागुबाई बबन भोसले, तात्यासो बापु कदम, मोहन बापु कदम, सुनिल शिवाजी कदम, अनिल शिवाजी कदम, मालन नामदेव कदम (Khata: 165)<br/>• महादेव बापुराव कदम (Khata: 774)<br/>• अनिल शिवाजी कदम, सुनिल शिवाजी कदम (Khata: 775)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.444314,18.096724,0 74.4443292,18.095589,0 74.4440243,18.0955742,0 74.4433303,18.0954911,0 74.4431217,18.0968106,0 74.444314,18.096724,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> RbSPWJYnQRePy5M3kC6hLw<br/>
+        <b>Calculated Area:</b> 6600.98 Sq. Mtr. (0.6601 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतीश गणपत मुळीक (Khata: 1132)<br/>• इंदुमती दत्तात्रय पवार, रमेश लक्ष्मण मुळीक, विमल दादासो शिंदे, अशोक लक्ष्मण मुळीक, सुदाम लक्ष्मण मुळीक, सुरेश लक्ष्मण मुळीक, दत्तात्रय लक्ष्मण मुळीक, शैला विनायक गाडे (Khata: 493)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.444836,18.0967499,0 74.4447841,18.0955804,0 74.4446887,18.0956062,0 74.4443292,18.095589,0 74.444314,18.096724,0 74.4443138,18.0967496,0 74.444836,18.0967499,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> wPWr5d9HQcWXR958zBWWvQ<br/>
+        <b>Calculated Area:</b> 9877.25 Sq. Mtr. (0.9877 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खंडेराव मानसिंग मुळीक (Khata: 101)<br/>• सतीश गणपत मुळीक (Khata: 1132)<br/>• अमोल दत्तात्रय कदम, दिपाली  सत्यवान मांडवे, स्वाती  प्रसाद  देशमुख, रंजना  दत्तात्रय कदम (Khata: 700)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4454381,18.0955552,0 74.4448641,18.0955588,0 74.4447841,18.0955804,0 74.444836,18.0967499,0 74.4455655,18.0968124,0 74.4454381,18.0955552,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> MQeYQkwRTYKwNl_rNb-QfQ<br/>
+        <b>Calculated Area:</b> 13941.78 Sq. Mtr. (1.3942 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खंडेराव मानसिंग मुळीक (Khata: 101)<br/>• प्रशांत मानसिंग मुळीक (Khata: 1066)<br/>• बायडा हनुमंत जाधव, मानसिंग वामन मुळीक, रतन विलास भराडे, नंदा प्रकाश चव्हाण, प्रकाश वामन मुळीक (Khata: 413)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456235,18.0973879,0 74.4455835,18.0969894,0 74.4455655,18.0968124,0 74.444836,18.0967499,0 74.4443138,18.0967496,0 74.444314,18.096724,0 74.4431217,18.0968106,0 74.4430653,18.097167,0 74.4447185,18.0971682,0 74.4447059,18.0973852,0 74.4456235,18.0973879,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> blaF2vr8TuePpP47J-x4Lg<br/>
+        <b>Calculated Area:</b> 4459.41 Sq. Mtr. (0.4459 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल प्रकाश मुळीक (Khata: 1390)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4447059,18.0973852,0 74.4447185,18.0971682,0 74.4430653,18.097167,0 74.4430273,18.0974077,0 74.4447059,18.0973852,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> 1hkojRieRzeMjsNaMAaMYw<br/>
+        <b>Calculated Area:</b> 9902.8 Sq. Mtr. (0.9903 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आरोही विक्रम जगताप अपाक आई योगिता (Khata: 1366)<br/>• आर्विका विक्रम जगताप अपाक आई योगिता (Khata: 1367)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456521,18.097672,0 74.4456235,18.0973879,0 74.4447059,18.0973852,0 74.4430273,18.0974077,0 74.4430178,18.0974677,0 74.442963,18.0977669,0 74.444037,18.0977197,0 74.4450266,18.0976866,0 74.4456521,18.097672,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> bPr18POQSXa_t8v56GWzuA<br/>
+        <b>Calculated Area:</b> 5759.95 Sq. Mtr. (0.5760 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र बबन मुळीक, विजय बबन मुळीक, सुमन लक्ष्मण वाडकर, सुलोचना बबन कोंढाळकर, हनुमंत सर्जेराव कराळे, विजया दत्तात्रय शेवाळे (Khata: 1150)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4450245,18.0979725,0 74.4450266,18.0976866,0 74.444037,18.0977197,0 74.442963,18.0977669,0 74.4429296,18.0979495,0 74.4450245,18.0979725,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> vMtlEn-hS-6DQ-CLo2XxIA<br/>
+        <b>Calculated Area:</b> 2315.58 Sq. Mtr. (0.2316 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्विनी अनिल  जाधव  ., उषा  अंकुश  शितोळे  ., चिंतामणी  दशरथ  कोंढाळकर  ., नंदा  संभाजी  जगताप  ., शालन  दशरथ  कोंढाळकर  ., संतोष  दशरथ  कोंढाळकर  ., सुरेखा  बाळासो  निगडे  ., राणी  बाळासो खलाटे  . (Khata: 195)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456521,18.097672,0 74.4450266,18.0976866,0 74.4450245,18.0979725,0 74.4456852,18.0980016,0 74.4456521,18.097672,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> NP6Osk-TQduT-LOh7SWwbA<br/>
+        <b>Calculated Area:</b> 17199.53 Sq. Mtr. (1.7200 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो जगदेवराव भोईटे (Khata: 1186)<br/>• राहुल अंकुश भोईटे (Khata: 1424)<br/>• जीवन अंकुश भोईटे (Khata: 1425)<br/>• अंकुश जगदेव भोईटे (Khata: 18)<br/>• फत्तेसिंग जगदेव भोईटे (Khata: 305)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456852,18.0980016,0 74.4450245,18.0979725,0 74.4429296,18.0979495,0 74.4428475,18.0983983,0 74.4435318,18.0984456,0 74.4457422,18.0985683,0 74.4456852,18.0980016,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> Ru-Z1mAyQhqL5iUcOpGmIg<br/>
+        <b>Calculated Area:</b> 7616.34 Sq. Mtr. (0.7616 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोपान रामचंद्र जगताप (Khata: 1131)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4427502,18.0989486,0 74.4428475,18.0983983,0 74.4429296,18.0979495,0 74.442963,18.0977669,0 74.4430178,18.0974677,0 74.4430273,18.0974077,0 74.4426217,18.0974423,0 74.4425367,18.0977281,0 74.4423217,18.098944,0 74.4427502,18.0989486,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> AaMITVSuRaeowDqdR4oZEw<br/>
+        <b>Calculated Area:</b> 18353.19 Sq. Mtr. (1.8353 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दशरथ रघुनाथ मुळीक (Khata: 1508)<br/>• नामदेव रघुनाथ मुळीक (Khata: 1509)<br/>• बाळासाहेब रघुनाथ मुळीक (Khata: 1510)<br/>• विमल दादासो शिंदे, शैला विनायक गाडे, सुदाम लक्ष्मण मुळीक, अशोक लक्ष्मण मुळीक, दत्तात्रय लक्ष्मण मुळीक, सुरेश लक्ष्मण मुळीक, इंदुमती दत्तात्रय पवार, रमेश लक्ष्मण मुळीक (Khata: 493)<br/>• सतिश गणपतराव मुळीक (Khata: 595)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4435318,18.0984456,0 74.4428475,18.0983983,0 74.4427502,18.0989486,0 74.4431404,18.0989835,0 74.4443651,18.0990693,0 74.4445037,18.0990148,0 74.4457791,18.0990133,0 74.4457471,18.0986164,0 74.4457422,18.0985683,0 74.4435318,18.0984456,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> iPPIA8TjTtuS3d_QrOuInQ<br/>
+        <b>Calculated Area:</b> 102908.52 Sq. Mtr. (10.2909 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• सुभाष जगदेवराव निगडे (Khata: 637)<br/>• गणेश  सुभाषराव   निगडे (Khata: 1259)<br/>• प्रकाश जगदेवराव निगडे (Khata: 268)<br/>• राहुल प्रकाश निगडे (Khata: 468)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4470847,18.1018199,0 74.4465649,18.1010875,0 74.4465838,18.1010111,0 74.4464148,18.0998294,0 74.4463201,18.0994993,0 74.446317,18.0994883,0 74.4463142,18.0994773,0 74.4463115,18.0994662,0 74.446309,18.0994552,0 74.4463067,18.0994441,0 74.4463046,18.0994328,0 74.4463027,18.0994217,0 74.4463011,18.0994105,0 74.4462996,18.0993992,0 74.4462983,18.099388,0 74.4462972,18.0993767,0 74.4462963,18.0993654,0 74.4462956,18.0993541,0 74.446295,18.0993427,0 74.4462947,18.0993314,0 74.4462946,18.0993201,0 74.4462947,18.0993088,0 74.446295,18.0992975,0 74.4462955,18.0992862,0 74.4462961,18.099275,0 74.446297,18.0992637,0 74.446298,18.0992525,0 74.4462993,18.0992412,0 74.4463007,18.09923,0 74.4463023,18.0992188,0 74.4463043,18.0992077,0 74.4463063,18.0991966,0 74.4463085,18.0991856,0 74.4463109,18.0991746,0 74.4463135,18.0991636,0 74.4463163,18.0991527,0 74.4463193,18.0991419,0 74.4463225,18.0991311,0 74.4463275,18.0991155,0 74.446342,18.0990708,0 74.4463556,18.0990257,0 74.4463686,18.0989803,0 74.4463806,18.0989347,0 74.446392,18.0988889,0 74.4464026,18.0988429,0 74.4464122,18.0987967,0 74.4464276,18.0987133,0 74.4464295,18.0987025,0 74.4464316,18.0986917,0 74.4464339,18.0986811,0 74.4464364,18.0986705,0 74.4464391,18.0986598,0 74.4464419,18.0986493,0 74.446445,18.0986388,0 74.4464482,18.0986284,0 74.4464516,18.098618,0 74.4464551,18.0986077,0 74.4464589,18.0985975,0 74.4464628,18.0985872,0 74.4464669,18.0985772,0 74.4464712,18.0985672,0 74.4464757,18.0985572,0 74.4464803,18.0985474,0 74.4464852,18.0985376,0 74.4464901,18.0985279,0 74.4464953,18.0985183,0 74.4465005,18.0985088,0 74.446506,18.0984994,0 74.4465117,18.0984901,0 74.4465175,18.0984809,0 74.4465235,18.0984718,0 74.4465296,18.0984628,0 74.446536,18.098454,0 74.4465452,18.0984415,0 74.446549,18.0984366,0 74.4465557,18.0984281,0 74.4465626,18.0984196,0 74.4465697,18.0984114,0 74.4465769,18.0984032,0 74.4465843,18.0983952,0 74.4465917,18.0983874,0 74.4466066,18.0983724,0 74.4468282,18.0981664,0 74.4470552,18.0979552,0 74.4471805,18.0978446,0 74.4472827,18.0977543,0 74.4475201,18.0977563,0 74.4476872,18.0977577,0 74.4475982,18.0968816,0 74.447412,18.0955871,0 74.4461203,18.0955509,0 74.4454381,18.0955552,0 74.4455655,18.0968124,0 74.4455835,18.0969894,0 74.4456235,18.0973879,0 74.4456521,18.097672,0 74.4456852,18.0980016,0 74.4457422,18.0985683,0 74.4457471,18.0986164,0 74.4457791,18.0990133,0 74.4458428,18.0997993,0 74.4462069,18.0998915,0 74.446215,18.1006752,0 74.4463401,18.1008615,0 74.4455873,18.1011033,0 74.4455068,18.1008819,0 74.4451693,18.1009403,0 74.4450737,18.1005937,0 74.4448391,18.1006471,0 74.443882,18.100865,0 74.4438993,18.1009088,0 74.4440032,18.1013854,0 74.4448788,18.1011329,0 74.4451206,18.1020897,0 74.4457767,18.1020141,0 74.4470847,18.1018199,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> A5sGbmYKRI-Qzm15R9Nirw<br/>
+        <b>Calculated Area:</b> 3640.83 Sq. Mtr. (0.3641 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• पिंकी दुर्योधन गायकवाड आपाक आई सुमन, वनिता दुर्योधन गायकवाड आपाक आई सुमन, तानाजी दुर्योधन गायकवाड आपाक आई सुमन, सुमन दुर्योधन गायकवाड, शिवाजी दुर्योधन गायकवाड आपाक आई सुमन, सुनिता दुर्योधन गायकवाड आपाक आई सुमन (Khata: 1153)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4465638,18.0997621,0 74.4465046,18.0994831,0 74.4467059,18.0993936,0 74.4465452,18.0984415,0 74.446536,18.098454,0 74.4465296,18.0984628,0 74.4465235,18.0984718,0 74.4465175,18.0984809,0 74.4465117,18.0984901,0 74.446506,18.0984994,0 74.4465005,18.0985088,0 74.4464953,18.0985183,0 74.4464901,18.0985279,0 74.4464852,18.0985376,0 74.4464803,18.0985474,0 74.4464757,18.0985572,0 74.4464712,18.0985672,0 74.4464669,18.0985772,0 74.4464628,18.0985872,0 74.4464589,18.0985975,0 74.4464551,18.0986077,0 74.4464516,18.098618,0 74.4464482,18.0986284,0 74.446445,18.0986388,0 74.4464419,18.0986493,0 74.4464391,18.0986598,0 74.4464364,18.0986705,0 74.4464339,18.0986811,0 74.4464316,18.0986917,0 74.4464295,18.0987025,0 74.4464276,18.0987133,0 74.4464122,18.0987967,0 74.4464026,18.0988429,0 74.446392,18.0988889,0 74.4463806,18.0989347,0 74.4463686,18.0989803,0 74.4463556,18.0990257,0 74.446342,18.0990708,0 74.4463275,18.0991155,0 74.4463225,18.0991311,0 74.4463193,18.0991419,0 74.4463163,18.0991527,0 74.4463135,18.0991636,0 74.4463109,18.0991746,0 74.4463085,18.0991856,0 74.4463063,18.0991966,0 74.4463043,18.0992077,0 74.4463023,18.0992188,0 74.4463007,18.09923,0 74.4462993,18.0992412,0 74.446298,18.0992525,0 74.446297,18.0992637,0 74.4462961,18.099275,0 74.4462955,18.0992862,0 74.446295,18.0992975,0 74.4462947,18.0993088,0 74.4462946,18.0993201,0 74.4462947,18.0993314,0 74.446295,18.0993427,0 74.4462956,18.0993541,0 74.4462963,18.0993654,0 74.4462972,18.0993767,0 74.4462983,18.099388,0 74.4462996,18.0993992,0 74.4463011,18.0994105,0 74.4463027,18.0994217,0 74.4463046,18.0994328,0 74.4463067,18.0994441,0 74.446309,18.0994552,0 74.4463115,18.0994662,0 74.4463142,18.0994773,0 74.446317,18.0994883,0 74.4463201,18.0994993,0 74.4464148,18.0998294,0 74.4465638,18.0997621,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> XkoXFGloTsivW3Y_A5ri2w<br/>
+        <b>Calculated Area:</b> 762.58 Sq. Mtr. (0.0763 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशवराव सर्जेराव जगताप (Khata: 1113)<br/>• बबन साहेबराव राऊत (Khata: 1154)<br/>• बाबुराव विठोबा पवार (Khata: 1155)<br/>• लक्ष्मण साहेबराव राऊत (Khata: 1156)<br/>• साधु श्रीपती गायकवाड (Khata: 1157)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4467917,18.0996777,0 74.4467059,18.0993936,0 74.4465046,18.0994831,0 74.4465638,18.0997621,0 74.4467328,18.0996857,0 74.4467917,18.0996777,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> oVEqdkDaSOys6Sw2NNoHXg<br/>
+        <b>Calculated Area:</b> 6387.62 Sq. Mtr. (0.6388 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• केशवराव सर्जेराव जगताप (Khata: 1113)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4471958,18.0996229,0 74.4470349,18.0990618,0 74.447048,18.0988567,0 74.4468282,18.0981664,0 74.4466066,18.0983724,0 74.4465917,18.0983874,0 74.4465843,18.0983952,0 74.4465769,18.0984032,0 74.4465697,18.0984114,0 74.4465626,18.0984196,0 74.4465557,18.0984281,0 74.446549,18.0984366,0 74.4465452,18.0984415,0 74.4467059,18.0993936,0 74.4467917,18.0996777,0 74.4471958,18.0996229,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> kAVOd6f4QiC4P-vFECTP0w<br/>
+        <b>Calculated Area:</b> 8469.36 Sq. Mtr. (0.8469 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• केशवराव सर्जेराव जगताप (Khata: 1113)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4471805,18.0978446,0 74.4470552,18.0979552,0 74.4468282,18.0981664,0 74.447048,18.0988567,0 74.4470349,18.0990618,0 74.4471958,18.0996229,0 74.4476673,18.0995108,0 74.4471805,18.0978446,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> SnvZPuKMTo-2n1fOniGzpg<br/>
+        <b>Calculated Area:</b> 20560.97 Sq. Mtr. (2.0561 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• नारायण साधु गायकवाड (Khata: 258)<br/>• श्रीरंग साधु गायकवाड (Khata: 5)<br/>• सुमन दुर्याधन गायकवाड (Khata: 640)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4484931,18.0999851,0 74.4482404,18.0993985,0 74.4480086,18.0994847,0 74.4475201,18.0977563,0 74.4472827,18.0977543,0 74.4471805,18.0978446,0 74.4476673,18.0995108,0 74.4471958,18.0996229,0 74.4467917,18.0996777,0 74.4467328,18.0996857,0 74.4465638,18.0997621,0 74.4466979,18.1003934,0 74.4484931,18.0999851,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> f70P9YNMR4CHILxRojy3-g<br/>
+        <b>Calculated Area:</b> 3762.59 Sq. Mtr. (0.3763 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशवराव सर्जेराव जगताप (Khata: 1113)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4482404,18.0993985,0 74.448183,18.0992651,0 74.4478158,18.0982556,0 74.4476872,18.0977577,0 74.4475201,18.0977563,0 74.4480086,18.0994847,0 74.4482404,18.0993985,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> kf2SDCYQQeifiCf49KfM-w<br/>
+        <b>Calculated Area:</b> 14289.24 Sq. Mtr. (1.4289 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• केशवराव सर्जेराव जगताप, गौरव बाळासो जगताप, पद्मावती हरिश्चंद्र काटकर, पुष्पा बाळासो जगताप, मालन भिमराव खलाटे, प्रल्हाद सर्जेराव जगताप, शारदा अशोकराव सावंत, सचिन बाळासो जगताप, सुलोचना नारायण खलाटे, हरिश्चंद्र सर्जेराव जगताप, अंजनाबाई शंकरराव जगताप, रविंद्र शंकरराव जगताप (Khata: 618)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4475917,18.1010179,0 74.4474721,18.1006633,0 74.4478381,18.1005442,0 74.4478815,18.1005312,0 74.4478216,18.1004066,0 74.4480227,18.1003137,0 74.4481038,18.1004643,0 74.4486312,18.1003058,0 74.4484931,18.0999851,0 74.4466979,18.1003934,0 74.4465638,18.0997621,0 74.4464148,18.0998294,0 74.4465838,18.1010111,0 74.4468537,18.1009892,0 74.4470133,18.1011474,0 74.4475917,18.1010179,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> uUgNUbtqRRiC2fnnSGeDUg<br/>
+        <b>Calculated Area:</b> 6493.06 Sq. Mtr. (0.6493 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशवराव सर्जेराव जगताप (Khata: 1113)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483667,18.1008566,0 74.4488993,18.1007458,0 74.4486312,18.1003058,0 74.4481038,18.1004643,0 74.4478815,18.1005312,0 74.4478381,18.1005442,0 74.4474721,18.1006633,0 74.4475917,18.1010179,0 74.4483667,18.1008566,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> EqFDQTJdSdmnZ9ZT_bHldg<br/>
+        <b>Calculated Area:</b> 14416.78 Sq. Mtr. (1.4417 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• संतोष गोविंदराव जगताप (Khata: 1555)<br/>• प्रभाकर मारुती जगताप, प्रभावती अंकुश जगताप, संपत मारुती जगताप, सतीश मारुती जगताप, कौशल्या चद्रकांत शिदे, शशिकला अरविंद भोसले, गणपत मारुती जगताप (Khata: 581)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4485242,18.1016323,0 74.4483667,18.1008566,0 74.4475917,18.1010179,0 74.4470133,18.1011474,0 74.4468537,18.1009892,0 74.4465838,18.1010111,0 74.4465649,18.1010875,0 74.4470847,18.1018199,0 74.4485242,18.1016323,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> lsU2XnkVRomuwc5w_-AiMw<br/>
+        <b>Calculated Area:</b> 17101.72 Sq. Mtr. (1.7102 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छाया गणपत भापकर, नंदा तानाजी गायकवाड, प्रणय गणपत भापकर, विमल कल्याण भापकर, सुरेश कल्याण भापकर, किशोर गणपत भापकर (Khata: 106)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458428,18.0997993,0 74.4450676,18.0999247,0 74.4447371,18.0999585,0 74.4448391,18.1006471,0 74.4450737,18.1005937,0 74.4451693,18.1009403,0 74.4455068,18.1008819,0 74.4455873,18.1011033,0 74.4463401,18.1008615,0 74.446215,18.1006752,0 74.4462069,18.0998915,0 74.4458428,18.0997993,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> XLGYut-VQSi8Nuh8xG85kA<br/>
+        <b>Calculated Area:</b> 21026.74 Sq. Mtr. (2.1027 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैभव शंकर जगताप (Khata: 1263)<br/>• महेश मानसिंग जगताप (Khata: 1306)<br/>• शंतनू संजय जगताप, विजया ज्ञानदेव जेधे (Khata: 1581)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4448391,18.1006471,0 74.4447371,18.0999585,0 74.4450676,18.0999247,0 74.4458428,18.0997993,0 74.4457791,18.0990133,0 74.4445037,18.0990148,0 74.4443651,18.0990693,0 74.4445687,18.0997939,0 74.4440987,18.0999165,0 74.4442555,18.1004305,0 74.4437895,18.1006302,0 74.443882,18.100865,0 74.4448391,18.1006471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> ahy9DRhfSBy1iyhe2tHtAw<br/>
+        <b>Calculated Area:</b> 20995.37 Sq. Mtr. (2.0995 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चारी करिता क्षेत्र (Khata: 1075)<br/>• अथर्व सुनिल जगताप अपाक आई उषा (Khata: 1416)<br/>• हर्षदा अनिल जगताप, मनिषा अनिल जगताप, आदित्य अनिल जगताप (Khata: 17)<br/>• उषा सुनिल जगताप, अथर्व सुनिल जगताप (Khata: 346)<br/>• यशवंत तुकाराम जगताप (Khata: 436)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4459986,18.1032146,0 74.4463336,18.1030303,0 74.4461349,18.1024953,0 74.4463873,18.1023762,0 74.4464573,18.102587,0 74.447321,18.1023915,0 74.4470847,18.1018199,0 74.4457767,18.1020141,0 74.4451206,18.1020897,0 74.4453267,18.1029405,0 74.445498,18.1033384,0 74.4455179,18.1033847,0 74.4459986,18.1032146,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> AShaUspeSxqD0RvCZePnDQ<br/>
+        <b>Calculated Area:</b> 38153.52 Sq. Mtr. (3.8154 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उदयसिंग शिवाजीराव जगताप (Khata: 1233)<br/>• वैभव शंकर जगताप (Khata: 1263)<br/>• सतिश मानसिंग जगताप (Khata: 1307)<br/>• भूषणा उदयसिंह जगताप (Khata: 1417)<br/>• राजश्री वैभव जगताप (Khata: 1454)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4477908,18.1032142,0 74.4482687,18.1030801,0 74.4493575,18.1027247,0 74.4490586,18.1016034,0 74.4485242,18.1016323,0 74.4470847,18.1018199,0 74.447321,18.1023915,0 74.4464573,18.102587,0 74.4463873,18.1023762,0 74.4461349,18.1024953,0 74.4463336,18.1030303,0 74.4465504,18.1029765,0 74.4466336,18.1032017,0 74.4468145,18.1031621,0 74.4468946,18.1034977,0 74.4470827,18.1034445,0 74.4469958,18.1031086,0 74.4474837,18.1029731,0 74.4474405,18.1027982,0 74.4476486,18.1027737,0 74.4477908,18.1032142,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> Qm0Ah8vyQgSR8mOrwwIhoA<br/>
+        <b>Calculated Area:</b> 8784.79 Sq. Mtr. (0.8785 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम दगडु कदम (Khata: 174)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4495594,18.1034364,0 74.4493575,18.1027247,0 74.4482687,18.1030801,0 74.448566,18.1036689,0 74.4495594,18.1034364,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> RkC9-hv4Ruy0wCnrMncxtA<br/>
+        <b>Calculated Area:</b> 4314.97 Sq. Mtr. (0.4315 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खंडेराव निवृत्ती जगताप (Khata: 99)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.448566,18.1036689,0 74.4482687,18.1030801,0 74.4477908,18.1032142,0 74.447724,18.1032409,0 74.4480732,18.1038517,0 74.448566,18.1036689,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> BS4Pe2FwRXyxvx3K2h3GhQ<br/>
+        <b>Calculated Area:</b> 480.8 Sq. Mtr. (0.0481 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्विनी गणेश भोसले, आनिल ज्ञानदेव जगताप, आंबीका सोमनाथ खलाटे, इंदुबाई श्रीरंग खैरे, कुसुम ज्ञानदेव घोडपडे, कृष्णराव यशवंतराव  जगताप, चतुराबाई दिनकराव निबाळकर, जयश्री कल्याण खराडे, जोस्त्ना प्रविण निंबाळकर, द्वारका अरुण मुळीक, नामदेव रामचंद्र जगताप, प्रकाश  सदाशिवराव   जगताप, प्रणाली योगेश धुमाळ, प्रल्हाद यशवंतराव  जगताप, बाळासो नानासो जगताप, बाळासो  सदाशिवराव  जगताप, मानसिंग विनायक जगताप, यशवंत तुकाराम जगताप, रखमाबाई रघुनाथ कदम, लक्ष्मण वामन जगताप, लता  सुरेश  शिंदे, वंचलाबाई हनुमंत कदम, विजया प्रदिप जाधव, वैभव शंकरराव जगताप, वैशाली मनोहर भोसले, वैशाली राजेंद्र जगताप, शकुंतला  संभाजीराव  शिंदे, शिवाजी विनायक जगताप, सरस्वती नानासो जगताप, सरस्वती विनायक जगताप, सारीका दत्तात्रय  निंबाळकर, सुजाता  विकास  धुमाळ, सुदाम नानासो जगताप, सुनंदा  आबासो  पवार, सुनिल बाळासाहेब जगताप, सुवर्णा राजेंद्र निंबाळकर, सुशिलाबाई पांडुरंग जगदाळे, सोपान रामचंद्र जगताप, स्वाती बाळासो शिंदे, हौसाबाई बबन खलाटे, शांताबाई  सदाशिवराव   जगताप (Khata: 612)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4472489,18.1035293,0 74.447245,18.1035291,0 74.4472398,18.1035293,0 74.4472242,18.1035315,0 74.4472086,18.103534,0 74.447193,18.1035366,0 74.4471775,18.1035396,0 74.4471621,18.1035428,0 74.4471467,18.1035463,0 74.4471314,18.1035501,0 74.4471038,18.1035576,0 74.4470998,18.1035588,0 74.4470959,18.1035601,0 74.447092,18.1035614,0 74.4470881,18.1035628,0 74.4470842,18.1035642,0 74.4470803,18.1035658,0 74.4470765,18.1035674,0 74.4470727,18.1035691,0 74.447069,18.1035708,0 74.4470653,18.1035727,0 74.4470615,18.1035745,0 74.4470579,18.1035764,0 74.4470543,18.1035784,0 74.4470507,18.1035804,0 74.4470472,18.1035826,0 74.4470436,18.1035848,0 74.4470402,18.1035871,0 74.4470368,18.1035893,0 74.4470334,18.1035917,0 74.4470301,18.1035942,0 74.4470267,18.1035966,0 74.4470235,18.1035992,0 74.4470203,18.1036018,0 74.4470172,18.1036044,0 74.447014,18.1036071,0 74.447011,18.1036099,0 74.447008,18.1036128,0 74.4470049,18.1036156,0 74.447002,18.1036185,0 74.4469992,18.1036215,0 74.4469964,18.1036246,0 74.4469936,18.1036276,0 74.446991,18.1036308,0 74.4469883,18.103634,0 74.4469857,18.1036372,0 74.4469832,18.1036404,0 74.4469808,18.1036437,0 74.4469783,18.1036471,0 74.446976,18.1036505,0 74.4469737,18.103654,0 74.4469714,18.1036574,0 74.4469693,18.1036609,0 74.4469672,18.1036645,0 74.4469651,18.1036681,0 74.4469632,18.1036718,0 74.4469612,18.1036754,0 74.4469594,18.1036791,0 74.4469576,18.1036828,0 74.4469559,18.1036866,0 74.4469542,18.1036904,0 74.4469527,18.1036943,0 74.4469511,18.1036981,0 74.4469497,18.1037019,0 74.4469483,18.1037059,0 74.446947,18.1037098,0 74.4469458,18.1037138,0 74.4469446,18.1037178,0 74.4469435,18.1037218,0 74.4469425,18.1037258,0 74.4469415,18.1037299,0 74.4469406,18.1037339,0 74.4469397,18.1037382,0 74.446937,18.1037502,0 74.446934,18.1037623,0 74.4469282,18.1037837,0 74.4469355,18.1037821,0 74.4469428,18.1037804,0 74.44695,18.1037784,0 74.4469574,18.1037764,0 74.4469645,18.1037743,0 74.4469717,18.103772,0 74.4469788,18.1037697,0 74.4469858,18.1037672,0 74.4469929,18.1037645,0 74.4469998,18.1037618,0 74.4470067,18.103759,0 74.4470137,18.1037559,0 74.4470204,18.1037528,0 74.4470272,18.1037495,0 74.4470339,18.1037462,0 74.4470405,18.1037428,0 74.4470471,18.1037391,0 74.4470536,18.1037355,0 74.44706,18.1037316,0 74.4470663,18.1037277,0 74.4470727,18.1037236,0 74.4470789,18.1037195,0 74.4470851,18.1037152,0 74.4470911,18.1037108,0 74.447097,18.1037064,0 74.447103,18.1037017,0 74.4471088,18.1036971,0 74.4471146,18.1036923,0 74.4471202,18.1036874,0 74.4471258,18.1036824,0 74.4471312,18.1036773,0 74.4471367,18.1036721,0 74.4471437,18.1036651,0 74.4471479,18.1036641,0 74.447152,18.1036632,0 74.4471561,18.1036621,0 74.4471602,18.103661,0 74.4471643,18.1036598,0 74.4471684,18.1036585,0 74.4471724,18.1036572,0 74.4471765,18.1036558,0 74.4471805,18.1036543,0 74.4471845,18.1036528,0 74.4471884,18.1036512,0 74.4471923,18.1036495,0 74.4471961,18.1036478,0 74.4472001,18.1036459,0 74.4472039,18.103644,0 74.4472076,18.1036421,0 74.4472113,18.10364,0 74.447215,18.1036379,0 74.4472188,18.1036358,0 74.4472224,18.1036336,0 74.4472259,18.1036313,0 74.4472294,18.103629,0 74.4472329,18.1036266,0 74.4472365,18.1036241,0 74.4472398,18.1036216,0 74.4472432,18.103619,0 74.4472465,18.1036163,0 74.4472498,18.1036136,0 74.447253,18.1036109,0 74.4472562,18.103608,0 74.4472594,18.1036051,0 74.4472624,18.1036022,0 74.4472654,18.1035992,0 74.4472683,18.1035962,0 74.4472728,18.1035913,0 74.4472752,18.1035884,0 74.4472774,18.1035852,0 74.4472791,18.1035817,0 74.4472805,18.1035781,0 74.4472815,18.1035744,0 74.4472821,18.1035706,0 74.4472822,18.1035667,0 74.4472821,18.1035628,0 74.4472814,18.103559,0 74.4472803,18.1035552,0 74.447279,18.1035516,0 74.4472772,18.1035481,0 74.4472751,18.1035448,0 74.4472727,18.1035417,0 74.4472699,18.103539,0 74.4472668,18.1035365,0 74.4472636,18.1035344,0 74.4472602,18.1035325,0 74.4472565,18.1035311,0 74.4472528,18.10353,0 74.4472489,18.1035293,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>124</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 124<br/>
+        <b>Plot ID:</b> nhIZc1c5SAyqT0CycfFVBQ<br/>
+        <b>Calculated Area:</b> 23850.99 Sq. Mtr. (2.3851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रदिप महादेव जगताप (Khata: 1275)<br/>• वैशाली  संजय  कदम (Khata: 1408)<br/>• राजेंद्र  प्रल्हाद  जगताप (Khata: 1564)<br/>• राहुल  प्रल्हाद  जगताप (Khata: 1565)<br/>• स्वाती  बाळासाहेब शिंदे, सारिका  दत्तात्रय निंबाळकर, सुजाता  विकास  धुमाळ, ज्योत्सना प्रविण निंबाळकर (Khata: 234)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4477868,18.103999,0 74.4480732,18.1038517,0 74.447724,18.1032409,0 74.4477908,18.1032142,0 74.4476486,18.1027737,0 74.4474405,18.1027982,0 74.4474837,18.1029731,0 74.4469958,18.1031086,0 74.4470827,18.1034445,0 74.4468946,18.1034977,0 74.4468145,18.1031621,0 74.4466336,18.1032017,0 74.4465504,18.1029765,0 74.4463336,18.1030303,0 74.4459986,18.1032146,0 74.4464744,18.1046684,0 74.4468586,18.1045349,0 74.4468649,18.1043209,0 74.4477868,18.103999,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>125</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 125<br/>
+        <b>Plot ID:</b> -zyAVM-uSLyk4CV8VPOy6A<br/>
+        <b>Calculated Area:</b> 25644.9 Sq. Mtr. (2.5645 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अक्षय संभाजीराव जगताप (Khata: 1295)<br/>• संभाजीराव शिवाजीराव जगताप (Khata: 593)<br/>• मंगल संभाजीराव जगताप (Khata: 799)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4478749,18.1047571,0 74.4483158,18.1045844,0 74.4477868,18.103999,0 74.4468649,18.1043209,0 74.4468586,18.1045349,0 74.4464744,18.1046684,0 74.4459986,18.1032146,0 74.4455179,18.1033847,0 74.4455981,18.1036671,0 74.4457352,18.1041498,0 74.4458665,18.1046329,0 74.4458794,18.1046806,0 74.4460049,18.1046423,0 74.446154,18.1052167,0 74.4461963,18.1053795,0 74.4469088,18.1051667,0 74.4469403,18.1050369,0 74.4478749,18.1047571,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>126</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 126<br/>
+        <b>Plot ID:</b> Lx8JC9ECR-uJQJ7hDdsypQ<br/>
+        <b>Calculated Area:</b> 65816.54 Sq. Mtr. (6.5817 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो माणिकराव खराडे (Khata: 1227)<br/>• प्रकाश माणिकराव खराडे (Khata: 1228)<br/>• अशोक माणिकराव खराडे (Khata: 1229)<br/>• चारुदत्त सोनबा जगताप (Khata: 1255)<br/>• चंद्रकांत यशवंत पवार (Khata: 138)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4478389,18.1062711,0 74.4477655,18.1060302,0 74.4479998,18.1059727,0 74.448088,18.1062031,0 74.450245,18.1054914,0 74.4503702,18.1060034,0 74.4510438,18.1059921,0 74.4507654,18.1047864,0 74.4500767,18.1049329,0 74.4495643,18.1034535,0 74.4495594,18.1034364,0 74.448566,18.1036689,0 74.4480732,18.1038517,0 74.4477868,18.103999,0 74.4483158,18.1045844,0 74.4478749,18.1047571,0 74.4481032,18.1054504,0 74.4471914,18.1056623,0 74.4475753,18.106347,0 74.4476142,18.1063323,0 74.4478389,18.1062711,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>127</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 127<br/>
+        <b>Plot ID:</b> XECNBl35SXuBMoll3lxkHg<br/>
+        <b>Calculated Area:</b> 726.23 Sq. Mtr. (0.0726 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुष्पावती रामचंद्र निंबाळकर (Khata: 1261)<br/>• विठ्ठल जयसिंग निंबाळकर, सुनंदा बाळकृष्ण फाळके, हनुमंत जयसिंग  निंबाळकर, महादेव मारुती निंबाळकर, शांताबाई मारुती निंबाळकर, दत्तात्रय जयसिंग निंबाळकर, नर्मदा मोहन फाळके (Khata: 147)<br/>• लालासो रावसाहेब जगताप, विकास रामचंद्र जगताप अपाक आई शारदा, विठ्ठल रघुनाथ जगताप, शांताबाई रमेशराव नावडकर, शारदा रामचंद्र जगताप, हिराबाई रावसाहेब जगताप, ए.कु.मॅ.सोनबा रावसाहेब जगताप, अभिजित रामचंद्र जगताप, आनंदीबाई रघुनाथ जगताप, गंगुबाई विश्वास पवार, परिघा नारायण शिंदे, प्रशांत रामचंद्र जगताप अपाक आई शारदा, बाळासो रघुनाथ जगताप, मनुबाई दादासो खलाटे, राणीबाई भानुदास पवार (Khata: 462)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.448088,18.1062031,0 74.4479998,18.1059727,0 74.4477655,18.1060302,0 74.4478389,18.1062711,0 74.448088,18.1062031,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>128</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 128<br/>
+        <b>Plot ID:</b> 9lLeZeX4RjyyC61tS2zofg<br/>
+        <b>Calculated Area:</b> 23486.04 Sq. Mtr. (2.3486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुष्पावती रामचंद्र निंबाळकर (Khata: 1261)<br/>• जितेंद्र तुळशीराम मुळीक (Khata: 1341)<br/>• ओंकार तुळशीराम मुळीक (Khata: 1342)<br/>• प्रशांत मच्छिंद्र मुळीक (Khata: 1343)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.447136,18.1065635,0 74.4471249,18.1065161,0 74.4475753,18.106347,0 74.4471914,18.1056623,0 74.4481032,18.1054504,0 74.4478749,18.1047571,0 74.4469403,18.1050369,0 74.4469088,18.1051667,0 74.4461963,18.1053795,0 74.4462646,18.1056891,0 74.4463863,18.1062411,0 74.4465015,18.1067628,0 74.447136,18.1065635,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>129</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 129<br/>
+        <b>Plot ID:</b> XAIN0vDuQDSGhBPCArWhJw<br/>
+        <b>Calculated Area:</b> 87874.99 Sq. Mtr. (8.7875 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नंदकुमार शिवाजी जाधव (Khata: 1004)<br/>• सायली शितल जगताप (Khata: 1189)<br/>• स्नेहल नंदकुमार जाधव (Khata: 1191)<br/>• शिवाजी नानासाहेब जगताप (Khata: 561)<br/>• हिरालाल शिवाजी जाधव (Khata: 681)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4478936,18.1086108,0 74.448165,18.1085294,0 74.4494682,18.1081569,0 74.4494896,18.1081508,0 74.4508005,18.1077646,0 74.4503702,18.1060034,0 74.450245,18.1054914,0 74.448088,18.1062031,0 74.4478389,18.1062711,0 74.4476142,18.1063323,0 74.4475753,18.106347,0 74.4471249,18.1065161,0 74.447136,18.1065635,0 74.4476351,18.1086742,0 74.4478936,18.1086108,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>130</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 130<br/>
+        <b>Plot ID:</b> F7UfCUaFR32iVyA6SUU4Xw<br/>
+        <b>Calculated Area:</b> 17113.59 Sq. Mtr. (1.7114 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रविण जनार्दन  जगताप (Khata: 1491)<br/>• संजय  दत्तात्रय  जगताप (Khata: 1541)<br/>• हनुमंत  दत्तात्रय  जगताप (Khata: 1542)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4476351,18.1086742,0 74.447136,18.1065635,0 74.4465015,18.1067628,0 74.4465105,18.1068038,0 74.446664,18.1075044,0 74.4467929,18.1080927,0 74.4469568,18.1088407,0 74.4476351,18.1086742,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>131</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 131<br/>
+        <b>Plot ID:</b> Nkcs5IHpQim-loGzxL_0sA<br/>
+        <b>Calculated Area:</b> 3083.13 Sq. Mtr. (0.3083 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनसिंग रामचंद्र शिळमकर ए कु मॅ (Khata: 223)<br/>• सुरेश रामचंद्र शिळमकर (Khata: 644)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.456291,18.1052213,0 74.4563126,18.1048055,0 74.4556181,18.104884,0 74.4556331,18.105068,0 74.4556306,18.1052511,0 74.456291,18.1052213,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>132</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मानाप्पावाडी (Manappawadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 132<br/>
+        <b>Plot ID:</b> zCjNc_O2TAq0N5vgegrtfQ<br/>
+        <b>Calculated Area:</b> 3637.59 Sq. Mtr. (0.3638 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट धोंडीराम जगताप (Khata: 1162)<br/>• बाळासो नानासो जगताप (Khata: 349)<br/>• सुदाम नानासो जगताप (Khata: 629)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4562661,18.105699,0 74.456291,18.1052213,0 74.4556306,18.1052511,0 74.4556239,18.1057291,0 74.4562661,18.105699,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

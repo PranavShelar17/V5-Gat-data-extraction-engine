@@ -1,0 +1,2480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Pandharwadi Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> YMexaJQaRtC80T1jPGd0qw<br/>
+        <b>Calculated Area:</b> 17573.38 Sq. Mtr. (1.7573 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.78 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरकारी गायरान (Khata: 241)<br/>• नवीन गावठान (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.440126,18.0809822,0 74.4401307,18.080901,0 74.4401774,18.0800908,0 74.4400174,18.0801456,0 74.4388394,18.080549,0 74.4388477,18.0809644,0 74.4388529,18.0812291,0 74.4390932,18.08178,0 74.4392455,18.0819034,0 74.4392897,18.0819393,0 74.4395198,18.0815808,0 74.4395237,18.0815695,0 74.439553,18.0814844,0 74.4397127,18.0813444,0 74.4399948,18.0810973,0 74.440126,18.0809822,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> uQEeRHRNRJiQcwvrY6t-Cw<br/>
+        <b>Calculated Area:</b> 5625.95 Sq. Mtr. (0.5626 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रेखा दत्तात्रय चांदगुडे, सिताबाई सदाशिव बोबडे, हनुमंत सदाशिव बोबडे (Khata: 425)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4412506,18.0800195,0 74.4407459,18.0800323,0 74.4401774,18.0800908,0 74.4401307,18.080901,0 74.440126,18.0809822,0 74.4407437,18.0804408,0 74.4410838,18.0801582,0 74.4412506,18.0800195,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> KC_sCSjaQFSyZ48wGAKV-Q<br/>
+        <b>Calculated Area:</b> 7214.26 Sq. Mtr. (0.7214 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत बबन धाडवे (Khata: 135)<br/>• पोपट विठ्ठल धाडवे, शंकर विठ्ठल धाडवे (Khata: 214)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4412506,18.0800195,0 74.4413124,18.0799683,0 74.4413734,18.0799048,0 74.441527,18.0797449,0 74.4418641,18.0794373,0 74.4418822,18.0794195,0 74.4404428,18.0795992,0 74.4404404,18.0796034,0 74.4401774,18.0800908,0 74.4407459,18.0800323,0 74.4412506,18.0800195,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> 6UDlJ05qTzOV0c_RhvtgMQ<br/>
+        <b>Calculated Area:</b> 15045.54 Sq. Mtr. (1.5046 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भगवान तुकाराम दळवी (Khata: 173)<br/>• स्नेहलता भगवान दळवी (Khata: 245)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4478331,18.079533,0 74.4477964,18.0792776,0 74.4477321,18.0788308,0 74.4477268,18.0787939,0 74.445882,18.0789761,0 74.4458693,18.0789773,0 74.4460798,18.0796366,0 74.4478331,18.079533,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> ke-rxIqqQkyKxR-rMhR0QQ<br/>
+        <b>Calculated Area:</b> 37779.47 Sq. Mtr. (3.7779 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रवण  युवराज  खलाटे (Khata: 534)<br/>• रोहीत युवराज खलाटे (Khata: 535)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458693,18.0789773,0 74.445882,18.0789761,0 74.4477268,18.0787939,0 74.4477204,18.0787485,0 74.4477161,18.0787194,0 74.4476106,18.0781235,0 74.4475956,18.0780388,0 74.4475984,18.0779492,0 74.4476026,18.0778148,0 74.4475766,18.0778192,0 74.4461243,18.0780638,0 74.4442587,18.0783961,0 74.4438436,18.0784736,0 74.4438485,18.0785088,0 74.4439058,18.0789141,0 74.4439081,18.0789307,0 74.4439607,18.0791639,0 74.4439624,18.0791764,0 74.4458693,18.0789773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> ut0TSsWOR7KhsZn_VB0YVQ<br/>
+        <b>Calculated Area:</b> 14550.56 Sq. Mtr. (1.4551 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळुबाई खंडेराव शिंदे (Khata: 222)<br/>• शिवाजी शंकर होळकर (Khata: 231)<br/>• सखाराम जगन्नाथ टिके (Khata: 240)<br/>• पोपट जगन्नाथ टिके (Khata: 291)<br/>• लीलाबाई  ज्ञानदेव पवार (Khata: 451)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4460798,18.0796366,0 74.4458693,18.0789773,0 74.4439624,18.0791764,0 74.4439653,18.0791977,0 74.4440041,18.0794873,0 74.4440316,18.079753,0 74.4460798,18.0796366,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> t9S0w5dORlawPOJT6W7Sdw<br/>
+        <b>Calculated Area:</b> 4945.0 Sq. Mtr. (0.4945 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• युवराज जयवंतराव खलाटे (Khata: 156)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4440041,18.0794873,0 74.4439653,18.0791977,0 74.442352,18.0794176,0 74.4425931,18.0796509,0 74.4440041,18.0794873,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> UANnnw0ZQT6o35SKxeoBoA<br/>
+        <b>Calculated Area:</b> 5367.65 Sq. Mtr. (0.5368 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शितल कृष्णनाथ पवार, रंजना लक्ष्मन टिके, विद्या शिवाजी माने, माधुरी बाळासाहेब पोटे, स्वप्नाली तुकाराम खरात, विनोद लक्ष्मन टिके (Khata: 201)<br/>• पोपट जगन्नाथ टिके (Khata: 291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4439653,18.0791977,0 74.4439624,18.0791764,0 74.4439607,18.0791639,0 74.4439081,18.0789307,0 74.4439058,18.0789141,0 74.4432063,18.079019,0 74.4423701,18.0791487,0 74.4423475,18.079167,0 74.4422354,18.0793046,0 74.442352,18.0794176,0 74.4439653,18.0791977,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> NwCpxAMZRoqjk0XHm4q_bQ<br/>
+        <b>Calculated Area:</b> 5521.54 Sq. Mtr. (0.5522 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट जगन्नाथ टिके (Khata: 291)<br/>• नानासो जगन्नाथ टिके (Khata: 99)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4439058,18.0789141,0 74.4438485,18.0785088,0 74.4429272,18.0786977,0 74.4423701,18.0791487,0 74.4432063,18.079019,0 74.4439058,18.0789141,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> gsJoRP0JQBK8j11w5cQyow<br/>
+        <b>Calculated Area:</b> 4403.21 Sq. Mtr. (0.4403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री अंकुश जाधव, नारायण गणपत धाडवे, रतन महादेव धाडवे, राजेंद्र महादेव धाडवे, संतोष महादेव धाडवे, सविता चंद्रकांत काळंगे, साधना वसंत तुपे, ज्ञानेश्वर निवृत्ती धाडवे (Khata: 277)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4418822,18.0794195,0 74.4420576,18.0792468,0 74.4419749,18.0791819,0 74.4403997,18.079349,0 74.4404428,18.0795992,0 74.4418822,18.0794195,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> nCQPjJj6RwiKiLknrLaujw<br/>
+        <b>Calculated Area:</b> 4954.01 Sq. Mtr. (0.4954 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• योगेश पांडुरंग धाडवे, संगिता पांडुरंग धाडवे, कृष्णांत भानुदास धाडवे (Khata: 177)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4419749,18.0791819,0 74.4419267,18.0791442,0 74.4417731,18.0788822,0 74.4410866,18.0789861,0 74.4403586,18.0791238,0 74.4403997,18.079349,0 74.4419749,18.0791819,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> g_qZ_WwKSpqvbnxQJJurAA<br/>
+        <b>Calculated Area:</b> 6705.66 Sq. Mtr. (0.6706 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशिनाथ आण्णा काळंगे (Khata: 23)<br/>• गजानन  काशिनाथ  काळंगे (Khata: 438)<br/>• संजय  काशिनाथ  काळंगे (Khata: 439)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4417731,18.0788822,0 74.4417417,18.0788288,0 74.4414676,18.078453,0 74.440329,18.0787082,0 74.4403586,18.0791238,0 74.4410866,18.0789861,0 74.4417731,18.0788822,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> AXtfNxMtSFShglMjHCH6Pg<br/>
+        <b>Calculated Area:</b> 8516.21 Sq. Mtr. (0.8516 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो तुकाराम काळंगे (Khata: 148)<br/>• संदीप नानासो काळंगे (Khata: 397)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4427754,18.078617,0 74.4436093,18.0778932,0 74.443624,18.0778831,0 74.4436081,18.0778871,0 74.4425819,18.078146,0 74.4417891,18.0783527,0 74.4415938,18.0784126,0 74.4419012,18.0787967,0 74.4427754,18.078617,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> GIVvYLurQyuVQBRaRmgG_A<br/>
+        <b>Calculated Area:</b> 31140.25 Sq. Mtr. (3.1140 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंदाबाई   लक्ष्मण  दानवले, विकास  लक्ष्मण  दानवले, महेंद्र  लक्ष्मण  दानवले, सुनिल लक्ष्मण  दानवले (Khata: 202)<br/>• बाळुबाई उत्तम दानवले, महेंद्र  लक्ष्मण  दानवले, विकास   लक्ष्मण  दानवले, आनंदाबाई  लक्ष्मण  दानवले, वैजयंताबाई एकनाथ पवार, सार्थक  आनंदराव   दानवले, सुनिल  लक्ष्मण  दानवले, दादासो बापूराव दानवले (Khata: 350)<br/>• मंगल  महेंद्र  दानवले (Khata: 408)<br/>• बाळुबाई उत्तम दानवले (Khata: 572)<br/>• सार्थक  आनंदराव   दानवले (Khata: 618)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4476026,18.0778148,0 74.4475048,18.0773488,0 74.4474554,18.0771131,0 74.4474219,18.077118,0 74.4457251,18.0773666,0 74.4456994,18.077373,0 74.4439902,18.0778047,0 74.4438144,18.0779617,0 74.4438436,18.0784736,0 74.4442587,18.0783961,0 74.4461243,18.0780638,0 74.4475766,18.0778192,0 74.4476026,18.0778148,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> 08EJDLjWT_K0PApryJ2L7g<br/>
+        <b>Calculated Area:</b> 6686.0 Sq. Mtr. (0.6686 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री भैरवनाथ देवस्थान (Khata: 178)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456994,18.077373,0 74.4455938,18.0768079,0 74.4455851,18.0768123,0 74.4450809,18.0770563,0 74.4446136,18.0773607,0 74.4439902,18.0778047,0 74.4456994,18.077373,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> dzr7C0nXRteweaU_cdGrQg<br/>
+        <b>Calculated Area:</b> 16629.2 Sq. Mtr. (1.6629 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजित  महादेव  खलाटे, अमोल  महादेव  खलाटे, कल्पना  महादेव  खलाटे (Khata: 190)<br/>• लक्ष्मण रामचंद्र कानडे (Khata: 198)<br/>• कल्पना सोमनाथ लोणकर, कविता समीर वाघ, किशोरी सोमनाथ  लोणकर, औदुंबर सोमनाथ  लोणकर (Khata: 260)<br/>• दिलीप खंडेराव निंबाळकर (Khata: 287)<br/>• पोपट जगन्नाथ टिके (Khata: 291)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4474554,18.0771131,0 74.4474485,18.0770801,0 74.4473063,18.0766691,0 74.4472759,18.0766077,0 74.4471596,18.0763721,0 74.4470259,18.0761015,0 74.4470167,18.076084,0 74.4455938,18.0768079,0 74.4456994,18.077373,0 74.4457251,18.0773666,0 74.4474219,18.077118,0 74.4474554,18.0771131,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> e4E7bzc6Rr2WhvrekI8-Xg<br/>
+        <b>Calculated Area:</b> 5466.77 Sq. Mtr. (0.5467 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सविता संजय वाघमारे (Khata: 306)<br/>• मारुती बबन जिंकलवाड (Khata: 538)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4457333,18.0753068,0 74.444803,18.0754538,0 74.444891,18.0756076,0 74.4449517,18.0759162,0 74.4449546,18.0759596,0 74.4458551,18.0757932,0 74.4458053,18.0755479,0 74.4457333,18.0753068,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> FSEFDZ_kTPySaAOv0XADtA<br/>
+        <b>Calculated Area:</b> 7574.32 Sq. Mtr. (0.7574 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• औदुंबर सोमनाथ  लोणकर, कविता समीर वाघ, किशोरी सोमनाथ  लोणकर, कल्पना सोमनाथ लोणकर (Khata: 260)<br/>• मारुतराव येदु लोणकर (Khata: 469)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4449546,18.0759596,0 74.4449517,18.0759162,0 74.444891,18.0756076,0 74.444803,18.0754538,0 74.4447878,18.0754561,0 74.4441939,18.0756125,0 74.444333,18.0765318,0 74.4449831,18.0763945,0 74.4449546,18.0759596,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> oJYjPwzYS2elmgZ11d5zyQ<br/>
+        <b>Calculated Area:</b> 10931.29 Sq. Mtr. (1.0931 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय बबन पडार (Khata: 136)<br/>• राहुल बबन पडार (Khata: 297)<br/>• अंकुश बबन पडार (Khata: 298)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4443698,18.0767095,0 74.444333,18.0765318,0 74.4441939,18.0756125,0 74.4441752,18.0756174,0 74.4434217,18.0757548,0 74.4435189,18.0769072,0 74.4435195,18.0769137,0 74.4443698,18.0767095,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> ypso3nBVQGOrQpdy9PEDhg<br/>
+        <b>Calculated Area:</b> 8275.49 Sq. Mtr. (0.8275 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशा विठ्ठल जाधव, यशोदा चंदर चव्हाण, राधा बाळकृष्ण मसुगडे, सुशिला अरुण माकर, सोमनाथ चंदर चव्हाण, किसन चंदर चव्हाण (Khata: 54)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.443624,18.0778831,0 74.4444606,18.0773069,0 74.4443698,18.0767095,0 74.4435195,18.0769137,0 74.4436081,18.0778871,0 74.443624,18.0778831,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> alhBgWhOR46PRBXddICbQA<br/>
+        <b>Calculated Area:</b> 83427.11 Sq. Mtr. (8.3427 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैभव बापुराव शिंदे (Khata: 221)<br/>• शारदादेवी  बापूराव  शिंदे (Khata: 458)<br/>• प्रवीण  बापूराव  शिंदे (Khata: 459)<br/>• मधुकर  दौलतराव  शिंदे (Khata: 460)<br/>• संग्राम  मधुकर  शिंदे (Khata: 461)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414676,18.078453,0 74.4415938,18.0784126,0 74.4417891,18.0783527,0 74.4425819,18.078146,0 74.4436081,18.0778871,0 74.4435195,18.0769137,0 74.4435189,18.0769072,0 74.4434217,18.0757548,0 74.4434083,18.0757572,0 74.4421556,18.0760989,0 74.4416026,18.0762338,0 74.4414897,18.0762632,0 74.4407043,18.0764678,0 74.4401209,18.0765778,0 74.4402792,18.0781594,0 74.4403246,18.0786595,0 74.440329,18.0787082,0 74.4414676,18.078453,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> T8nXWNgVRiStpIx9WVVYJg<br/>
+        <b>Calculated Area:</b> 64157.97 Sq. Mtr. (6.4158 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरज दत्तात्रय वाघमारे अपाक आई सुवर्णा, संकेत दत्तात्रय वाघमारे, सुवर्णा दत्तात्रय वाघमारे, संजय सोपान वाघमारे (Khata: 15)<br/>• रामचंद्र शामराव खलाटे (Khata: 193)<br/>• विष्णु हरिभाऊ मोरे (Khata: 218)<br/>• संगिता रामचंद्र खलाटे (Khata: 267)<br/>• कृष्णाबाई उत्तम काळभोर (Khata: 27)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4434217,18.0757548,0 74.4441752,18.0756174,0 74.4441939,18.0756125,0 74.4447878,18.0754561,0 74.444803,18.0754538,0 74.4457333,18.0753068,0 74.4466275,18.0751683,0 74.4463465,18.0742314,0 74.4450384,18.0744791,0 74.4436052,18.0747274,0 74.4421093,18.0750149,0 74.4414803,18.0751358,0 74.4414805,18.0751487,0 74.4414697,18.0757745,0 74.4406302,18.0758938,0 74.4406482,18.0761279,0 74.4406611,18.0762889,0 74.4407043,18.0764678,0 74.4414897,18.0762632,0 74.4416026,18.0762338,0 74.4421556,18.0760989,0 74.4434083,18.0757572,0 74.4434217,18.0757548,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> BwKCsc0VQ5mBxx2LuHdYJA<br/>
+        <b>Calculated Area:</b> 15744.46 Sq. Mtr. (1.5744 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेश रामचंद्र शिळीमकर (Khata: 246)<br/>• सोपान रामचंद्र शिळीमकर (Khata: 259)<br/>• नामदेव रामचंद्र शिळीमकर (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4406302,18.0758938,0 74.4414697,18.0757745,0 74.4414805,18.0751487,0 74.4414803,18.0751358,0 74.4414751,18.0746779,0 74.4401137,18.0749576,0 74.4402181,18.0755258,0 74.4402198,18.0755351,0 74.4402796,18.0759361,0 74.4406302,18.0758938,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> DQpLTUF3TE-eM1TkOC1eBA<br/>
+        <b>Calculated Area:</b> 27308.32 Sq. Mtr. (2.7308 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुवर्णा चंद्रशेखर धुमाळ, पुष्पा दशरथ भगत, रामचंद्र शामराव खलाटे, ताई बाळासो चव्हाण, संतोष शामराव खलाटे (Khata: 217)<br/>• संतोष शामराव खलाटे (Khata: 263)<br/>• सौरभ  बबनराव गायकवाड (Khata: 485)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4463465,18.0742314,0 74.4463415,18.0742147,0 74.4461863,18.0737754,0 74.4439023,18.0741885,0 74.4429484,18.0743657,0 74.4429449,18.0743664,0 74.442376,18.0744774,0 74.4420783,18.0745356,0 74.4414751,18.0746779,0 74.4414803,18.0751358,0 74.4421093,18.0750149,0 74.4436052,18.0747274,0 74.4450384,18.0744791,0 74.4463465,18.0742314,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> mq07AqciT66pXbuy9ypq0g<br/>
+        <b>Calculated Area:</b> 5642.19 Sq. Mtr. (0.5642 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिताराम आबा वाघमारे (Khata: 166)<br/>• रामचंद्र शंकर वाघमारे (Khata: 296)<br/>• गणेश रामचंद्र वाघमारे (Khata: 509)<br/>• चेतन  नंदकुमार वाघमारे (Khata: 554)<br/>• नंदकुमार किसन वाघमारे (Khata: 589)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4439023,18.0741885,0 74.4437883,18.0736843,0 74.443035,18.0738334,0 74.4428948,18.0738555,0 74.4429449,18.0743664,0 74.4429484,18.0743657,0 74.4439023,18.0741885,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> ncYeHjFWQu--s8F58Y4OuQ<br/>
+        <b>Calculated Area:</b> 13631.05 Sq. Mtr. (1.3631 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण रामचंद्र कानडे (Khata: 198)<br/>• दत्तात्रय  बबन  जाधव (Khata: 466)<br/>• अर्जुन रामचंद्र कानडे (Khata: 5)<br/>• दत्तु मानसिंग खलाटे (Khata: 68)<br/>• अंकुश विठ्ठल खलाटे (Khata: 9)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4461863,18.0737754,0 74.4461843,18.0737698,0 74.4460488,18.0732971,0 74.4452862,18.0734259,0 74.4445234,18.0735631,0 74.4445181,18.073564,0 74.4437883,18.0736843,0 74.4439023,18.0741885,0 74.4461863,18.0737754,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> F108vm8sSmmGC4QUORCKcw<br/>
+        <b>Calculated Area:</b> 5854.0 Sq. Mtr. (0.5854 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुधामती उर्फ सुनिता धनंजय खलाटे (Khata: 248)<br/>• अंकुश विठ्ठल खलाटे (Khata: 9)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4460488,18.0732971,0 74.4459464,18.0729763,0 74.4452299,18.0731038,0 74.4444883,18.073237,0 74.4444753,18.0732387,0 74.4445234,18.0735631,0 74.4452862,18.0734259,0 74.4460488,18.0732971,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> ZLQ-a0vgSX66MpnhCaMTxA<br/>
+        <b>Calculated Area:</b> 9194.16 Sq. Mtr. (0.9194 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र शंकर घाडगे (Khata: 539)<br/>• प्रितम राजेंद्र  घाडगे (Khata: 540)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414622,18.0740911,0 74.4422115,18.0739637,0 74.4427374,18.0738805,0 74.4428948,18.0738555,0 74.443035,18.0738334,0 74.4430243,18.0735486,0 74.4429373,18.0735645,0 74.4420618,18.0737238,0 74.4408647,18.0739165,0 74.4401024,18.0740452,0 74.4401498,18.074287,0 74.4401702,18.0742975,0 74.4414436,18.0740942,0 74.4414622,18.0740911,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> 9asR5LOKTcisUisgxNCMXA<br/>
+        <b>Calculated Area:</b> 29271.83 Sq. Mtr. (2.9272 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विट्ठल रामराव खलाटे (Khata: 215)<br/>• ग्रामपंचायत शिरष्णे (Khata: 45)<br/>• अंकुश विठ्ठल खलाटे (Khata: 542)<br/>• ललिंद्र  विठ्ठल  खलाटे (Khata: 543)<br/>• बाळासो  संपतराव  खलाटे (Khata: 596)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4373883,18.0742532,0 74.4382431,18.0741307,0 74.4391295,18.0740168,0 74.4396275,18.0739474,0 74.4405767,18.0737695,0 74.4413072,18.0736636,0 74.4416411,18.0736214,0 74.4420642,18.0735559,0 74.443025,18.0734258,0 74.4436358,18.0733431,0 74.4444753,18.0732387,0 74.4444883,18.073237,0 74.4452299,18.0731038,0 74.4459464,18.0729763,0 74.4459413,18.0729603,0 74.4458676,18.0727195,0 74.4458659,18.0727141,0 74.4443243,18.0729599,0 74.4432281,18.0731299,0 74.4429934,18.0731662,0 74.4424136,18.0732547,0 74.4414778,18.0733976,0 74.4398066,18.0736294,0 74.4384353,18.0738416,0 74.4370313,18.0740617,0 74.4364713,18.0741675,0 74.4365153,18.074356,0 74.4365204,18.0743781,0 74.4373669,18.0742563,0 74.4373883,18.0742532,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> P7S9O1RrTAW5RIDsIjXOeQ<br/>
+        <b>Calculated Area:</b> 24296.94 Sq. Mtr. (2.4297 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.055 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बुवासो भिकोबा खलाटे (Khata: 154)<br/>• संजय बाबुराव खलाटे (Khata: 361)<br/>• विलास बुवासो खलाटे (Khata: 516)<br/>• ओम विलास  खलाटे (Khata: 517)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458659,18.0727141,0 74.4458137,18.0725442,0 74.4451084,18.0726543,0 74.4442838,18.0727856,0 74.4436533,18.0728754,0 74.4433735,18.0729224,0 74.4429922,18.0729864,0 74.4424779,18.0730509,0 74.442224,18.0730828,0 74.4414173,18.0731853,0 74.4406899,18.0732754,0 74.4406655,18.0732784,0 74.4404079,18.0733059,0 74.4398095,18.073367,0 74.4389638,18.0734996,0 74.4384451,18.0735635,0 74.4380777,18.0736237,0 74.4372192,18.0737911,0 74.4364335,18.0739504,0 74.4364713,18.0741675,0 74.4370313,18.0740617,0 74.4384353,18.0738416,0 74.4398066,18.0736294,0 74.4414778,18.0733976,0 74.4424136,18.0732547,0 74.4429934,18.0731662,0 74.4432281,18.0731299,0 74.4443243,18.0729599,0 74.4458659,18.0727141,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> 7BptFisBSt6XC4IXLhv0EA<br/>
+        <b>Calculated Area:</b> 6852.05 Sq. Mtr. (0.6852 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जालिंदर  दिलीप  खलाटे (Khata: 390)<br/>• नितीन  दिलीप  खलाटे (Khata: 391)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458137,18.0725442,0 74.4457666,18.07241,0 74.4444973,18.0725943,0 74.4434991,18.072743,0 74.4431288,18.0727982,0 74.4425818,18.0728421,0 74.4421966,18.0728732,0 74.442224,18.0730828,0 74.4424779,18.0730509,0 74.4429922,18.0729864,0 74.4433735,18.0729224,0 74.4436533,18.0728754,0 74.4442838,18.0727856,0 74.4451084,18.0726543,0 74.4458137,18.0725442,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> AUIK-ePgSWa5e2L5BJ1oEQ<br/>
+        <b>Calculated Area:</b> 4101.13 Sq. Mtr. (0.4101 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुशिला  अशोक  खलाटे (Khata: 434)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.442224,18.0730828,0 74.4421966,18.0728732,0 74.4413179,18.0729746,0 74.4408971,18.0729978,0 74.4408787,18.0729999,0 74.4406845,18.0730223,0 74.4406636,18.0730245,0 74.4406899,18.0732754,0 74.4414173,18.0731853,0 74.442224,18.0730828,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> OiVM_s9OSYWlNIxVpU8F6g<br/>
+        <b>Calculated Area:</b> 5910.39 Sq. Mtr. (0.5910 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुर्यकांत सिद्राम खलाटे (Khata: 258)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4406636,18.0730245,0 74.4406845,18.0730223,0 74.4408787,18.0729999,0 74.4408311,18.072631,0 74.4395177,18.0727465,0 74.4395752,18.0731207,0 74.4397514,18.0731222,0 74.4406636,18.0730245,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> Y-gu0UK-SKyyZYBms27qMA<br/>
+        <b>Calculated Area:</b> 9934.65 Sq. Mtr. (0.9935 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विश्वास रामचंद्र काशीद, सुनील रामचंद्र काशीद (Khata: 376)<br/>• कुसुम सुरेश राऊत (Khata: 555)<br/>• नामदेव बबनराव खलाटे (Khata: 93)<br/>• नारायण हणमंत काशीद, रेखा हनुमंत काशिद, अलका शांताराम गायकवाड, सुलाबाई हणमंत काशीद, यशोदा बाजीराव काशीद, ज्ञानेश्वर हनुमंत काशिद, कल्पना हनुमंत काशिद, अरुणा शिवाजी जाधव (Khata: 94)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4421966,18.0728732,0 74.4425818,18.0728421,0 74.4431288,18.0727982,0 74.443099,18.0724204,0 74.4430401,18.0724259,0 74.4426775,18.0724598,0 74.4423347,18.0724918,0 74.4415997,18.0725645,0 74.4415828,18.0725661,0 74.4408311,18.072631,0 74.4408787,18.0729999,0 74.4408971,18.0729978,0 74.4413179,18.0729746,0 74.4421966,18.0728732,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> Xo3l7v3qR7Gc4mrR0b-BRw<br/>
+        <b>Calculated Area:</b> 6301.53 Sq. Mtr. (0.6302 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रघुनाथ भिकु काशिद (Khata: 184)<br/>• त्रिंबक  भिकू  काशिद (Khata: 507)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4444973,18.0725943,0 74.4444925,18.0723912,0 74.4444923,18.072384,0 74.4444699,18.0721978,0 74.4437987,18.0723068,0 74.443099,18.0724204,0 74.4431288,18.0727982,0 74.4434991,18.072743,0 74.4444973,18.0725943,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> YbO0yVPyTvCwq5gHnJThVw<br/>
+        <b>Calculated Area:</b> 3349.61 Sq. Mtr. (0.3350 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किशोर चंद्रकांत कदम (Khata: 30)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4457666,18.07241,0 74.4457568,18.072382,0 74.4456817,18.0721626,0 74.4444925,18.0723912,0 74.4444973,18.0725943,0 74.4457666,18.07241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> hHZgImzSRpqZLTpGKPfwEw<br/>
+        <b>Calculated Area:</b> 2786.18 Sq. Mtr. (0.2786 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरी मुकींदा कोळी (Khata: 271)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4456817,18.0721626,0 74.4456769,18.0721487,0 74.4456714,18.0721325,0 74.4456234,18.0719653,0 74.4444699,18.0721978,0 74.4444923,18.072384,0 74.4444925,18.0723912,0 74.4456817,18.0721626,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> AiQGUBUDSwapNpldvfxdrg<br/>
+        <b>Calculated Area:</b> 13620.68 Sq. Mtr. (1.3621 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणेश दत्तात्रय कदम (Khata: 328)<br/>• चंद्रकांत गणपत कदम (Khata: 51)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.443099,18.0724204,0 74.4437987,18.0723068,0 74.4444699,18.0721978,0 74.4456234,18.0719653,0 74.4456175,18.0719446,0 74.44551,18.0715698,0 74.4450186,18.0716448,0 74.4440407,18.0718028,0 74.4439669,18.0718148,0 74.4436216,18.0718624,0 74.4435924,18.0718664,0 74.4429982,18.0719686,0 74.4430401,18.0724259,0 74.443099,18.0724204,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> l5w4NaudSW2_3YZWmcPKBw<br/>
+        <b>Calculated Area:</b> 15596.01 Sq. Mtr. (1.5596 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल बाबासो खलाटे (Khata: 317)<br/>• ज्ञानदेव बाबासो खलाटे (Khata: 318)<br/>• हनुमंत बाबासो खलाटे (Khata: 323)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.44551,18.0715698,0 74.4454413,18.0713832,0 74.4452551,18.0708772,0 74.4446062,18.0709778,0 74.4444237,18.0710056,0 74.4435487,18.0711386,0 74.443517,18.0711402,0 74.4436216,18.0718624,0 74.4439669,18.0718148,0 74.4440407,18.0718028,0 74.4450186,18.0716448,0 74.44551,18.0715698,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> ywu9HaPoQZCHwwSVkufbMA<br/>
+        <b>Calculated Area:</b> 14620.5 Sq. Mtr. (1.4621 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल शंकर खलाटे (Khata: 308)<br/>• वैभव शंकर खलाटे (Khata: 309)<br/>• बेबीताई दशरथ खलाटे (Khata: 326)<br/>• तुषार दशरथ खलाटे (Khata: 327)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4429982,18.0719686,0 74.4435924,18.0718664,0 74.4436216,18.0718624,0 74.443517,18.0711402,0 74.4430806,18.0711621,0 74.4430556,18.0711633,0 74.4423321,18.0712239,0 74.4419147,18.0712501,0 74.4419475,18.0715709,0 74.4420369,18.0720102,0 74.4420466,18.0720093,0 74.4421627,18.0720141,0 74.4424601,18.0719981,0 74.4427998,18.0719795,0 74.4429982,18.0719686,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> R9itmkZ1TeO-yIbu0pCgQg<br/>
+        <b>Calculated Area:</b> 8512.35 Sq. Mtr. (0.8512 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी धोंडीबा खलाटे (Khata: 230)<br/>• निर्मला  प्रकाश  खलाटे (Khata: 605)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4430401,18.0724259,0 74.4429982,18.0719686,0 74.4427998,18.0719795,0 74.4424601,18.0719981,0 74.4421627,18.0720141,0 74.4420466,18.0720093,0 74.4420369,18.0720102,0 74.4417483,18.0720361,0 74.4414931,18.0720673,0 74.4415277,18.0723031,0 74.4415997,18.0725645,0 74.4423347,18.0724918,0 74.4426775,18.0724598,0 74.4430401,18.0724259,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> Zp0SlSItQI2jmNdyB3G-tg<br/>
+        <b>Calculated Area:</b> 4636.9 Sq. Mtr. (0.4637 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो दत्तु खलाटे (Khata: 150)<br/>• हिम्मत शिवाजी खलाटे (Khata: 273)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4420369,18.0720102,0 74.4419475,18.0715709,0 74.4419147,18.0712501,0 74.4416339,18.0713119,0 74.4414074,18.0713617,0 74.4414097,18.0716237,0 74.4414114,18.0716328,0 74.4414931,18.0720673,0 74.4417483,18.0720361,0 74.4420369,18.0720102,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> VJ4U_sbxQz6a_kqp-2jINg<br/>
+        <b>Calculated Area:</b> 6422.75 Sq. Mtr. (0.6423 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पंढरीनाथ तुकाराम खलाटे (Khata: 120)<br/>• पंढरीनाथ तुकाराम खलाटे, छबुताई विठ्ठल जाधव (Khata: 174)<br/>• लक्ष्मण गेनबा खलाटे (Khata: 199)<br/>• लक्ष्मण गेनबा खलाटे, शंकर गेनबा खलाटे, शोभा विठ्ठल पवार, सुरेखा सुभाष शेंडगे, कमल संदिपराव गरूड, दशरथ गेनबा खलाटे, कांताबाई बाळासो इंगळे, गोकुळाबाई गेनबा खलाटे, नर्मदा शंकर पवार (Khata: 234)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414114,18.0716328,0 74.4414097,18.0716237,0 74.4414074,18.0713617,0 74.4411702,18.0713883,0 74.4405779,18.0714736,0 74.4397289,18.0715982,0 74.4395016,18.0716324,0 74.4395184,18.0719262,0 74.4397228,18.0718957,0 74.4414114,18.0716328,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> fc7FjdegScuQdh95WjD9og<br/>
+        <b>Calculated Area:</b> 15107.92 Sq. Mtr. (1.5108 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• फातिमा नुरमुहमंद मुलानी, रफिक उमर शेख, शफिक उमर शेख, शरिफा उमर शेख, आसमा इरफानभाई शेख (Khata: 17)<br/>• शाबिरा गुलाब शेख (Khata: 333)<br/>• दस्तगीर गणीभाई शेख (Khata: 511)<br/>• बाळाभाई गणीभाई शेख (Khata: 651)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414074,18.0713617,0 74.4416339,18.0713119,0 74.441558,18.0708558,0 74.4415153,18.0707577,0 74.4410917,18.0708008,0 74.4403962,18.0708619,0 74.4398746,18.0709122,0 74.4397348,18.0709068,0 74.4397342,18.0710489,0 74.4394543,18.0711485,0 74.4395016,18.0716324,0 74.4397289,18.0715982,0 74.4405779,18.0714736,0 74.4411702,18.0713883,0 74.4414074,18.0713617,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> wVxQU7skQcGUeIntbn9xug<br/>
+        <b>Calculated Area:</b> 39242.14 Sq. Mtr. (3.9242 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पिलाबाई कोंडिबा आगवणे (Khata: 129)<br/>• अभिमन्यू  कोंडीबा  आगवणे, महादेव  कोंडीबा  आगवणे, रणजीत  विजय  आगवणे, राजेंद्र  कोंडीबा  आगवणे, रोहिणी  संदीप  वाघोले, शोभा  विजय  आगवणे, अभिजीत  विजय  आगवणे, पिलाबाई  कोंडीबा  आगवणे (Khata: 33)<br/>• सुनिता दादाराम कड (Khata: 381)<br/>• सविता काळूराम कड (Khata: 385)<br/>• राणी  अंकुश  खटके, प्राजक्ता  सागर  खारतोडे, रामदास आप्पाजी बिबे, लक्ष्मण आप्पाजी बिबे, लाडाबाई दत्तात्रय कोकणे, वर्षा  शशिकांत  राऊत, महादेव आप्पाजी बिबे, सोनाली  विनोद  कोकणे, छाया  किसन  बिबे, गणेश  किसन  बिबे, मारुती आप्पाजी बिबे, दुर्गा  योगेश  खारतोडे, पद्मा बापुराव मेरगळ (Khata: 7)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4419147,18.0712501,0 74.4423321,18.0712239,0 74.4430556,18.0711633,0 74.4430806,18.0711621,0 74.443517,18.0711402,0 74.4435487,18.0711386,0 74.4444237,18.0710056,0 74.4446062,18.0709778,0 74.4452551,18.0708772,0 74.4452456,18.0708514,0 74.4451196,18.0704694,0 74.4449797,18.070045,0 74.4449472,18.0699461,0 74.4449425,18.0699471,0 74.4446645,18.0700031,0 74.4441912,18.0700853,0 74.4438268,18.0701543,0 74.443578,18.0702017,0 74.4433598,18.0702176,0 74.4429397,18.0702481,0 74.4424002,18.0702957,0 74.4414237,18.0703717,0 74.4415153,18.0707577,0 74.441558,18.0708558,0 74.4416339,18.0713119,0 74.4419147,18.0712501,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> PvvA0w0UQtipFwGLT_lWYg<br/>
+        <b>Calculated Area:</b> 7919.3 Sq. Mtr. (0.7919 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रमिला  रघुनाथ  पायगुडे (Khata: 450)<br/>• नामदेव बबनराव खलाटे (Khata: 93)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4415153,18.0707577,0 74.4414237,18.0703717,0 74.4414053,18.070373,0 74.4403475,18.0704771,0 74.4401325,18.0704997,0 74.439741,18.0705431,0 74.4397348,18.0709068,0 74.4398746,18.0709122,0 74.4403962,18.0708619,0 74.4410917,18.0708008,0 74.4415153,18.0707577,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> QCOZqAD4St2tqqdBPaNQhw<br/>
+        <b>Calculated Area:</b> 19794.49 Sq. Mtr. (1.9794 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता  कृष्णांत पायगुडे (Khata: 448)<br/>• विशाल अर्जुन पायगुडे (Khata: 528)<br/>• अर्जुन मार्तंड पायगुडे (Khata: 579)<br/>• कृष्णात मार्तंड पायगुडे (Khata: 580)<br/>• उत्तम  नामदेव  कांबळे (Khata: 584)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414237,18.0703717,0 74.4424002,18.0702957,0 74.4429397,18.0702481,0 74.4433598,18.0702176,0 74.443578,18.0702017,0 74.4438268,18.0701543,0 74.4441912,18.0700853,0 74.4446645,18.0700031,0 74.4449425,18.0699471,0 74.4449472,18.0699461,0 74.4449455,18.0699411,0 74.4448604,18.0697437,0 74.4448565,18.0697325,0 74.4442098,18.0697554,0 74.4433133,18.0697874,0 74.4433052,18.0697876,0 74.4429484,18.0697789,0 74.4429427,18.0697787,0 74.442767,18.0698131,0 74.4421474,18.0699285,0 74.4415077,18.0700208,0 74.4401039,18.07026,0 74.4401325,18.0704997,0 74.4403475,18.0704771,0 74.4414053,18.070373,0 74.4414237,18.0703717,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> p_1x7viQRXauTw8uONdnrA<br/>
+        <b>Calculated Area:</b> 9553.33 Sq. Mtr. (0.9553 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रविण बुवासो खलाटे (Khata: 305)<br/>• गजानन बबन रणसिंग (Khata: 529)<br/>• आबासाहेब बबनराव रणसिंग (Khata: 530)<br/>• शरद बबन रणसिंग (Khata: 531)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4429484,18.0697789,0 74.4429084,18.069514,0 74.4429061,18.0695143,0 74.4422787,18.0696174,0 74.4411411,18.0697963,0 74.440045,18.0699773,0 74.4401039,18.07026,0 74.4415077,18.0700208,0 74.4421474,18.0699285,0 74.442767,18.0698131,0 74.4429427,18.0697787,0 74.4429484,18.0697789,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> N0HlPyzUTjSJug5vOM04GA<br/>
+        <b>Calculated Area:</b> 11326.79 Sq. Mtr. (1.1327 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश राजाराम पवार (Khata: 10)<br/>• सुदाम मानसिंग गायकवाड (Khata: 370)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4429084,18.069514,0 74.4433321,18.0694686,0 74.4433557,18.0694658,0 74.4438307,18.0694084,0 74.4437881,18.069177,0 74.4437898,18.0691646,0 74.4433904,18.0692159,0 74.4424979,18.0693316,0 74.4417361,18.0694486,0 74.4400497,18.0696962,0 74.439998,18.0698068,0 74.4400429,18.0699671,0 74.440045,18.0699773,0 74.4411411,18.0697963,0 74.4422787,18.0696174,0 74.4429061,18.0695143,0 74.4429084,18.069514,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> 2AEDFMeiS5-I8GcewPQwyQ<br/>
+        <b>Calculated Area:</b> 7896.51 Sq. Mtr. (0.7897 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संपत निवृत्ती पवार, वसंत निवृत्ती पवार, कविता दिलीप बोबडे (Khata: 107)<br/>• चंद्रभागा महादेव पवार, दत्तात्रय महादेव पवार, शालीनी महादेव पवार, भास्कर महादेव पवार, शोभा बळीराम भगत (Khata: 161)<br/>• मंगल  नंदकिशोर  डोईफोडे, वर्षा  राजेश  बागडे, आशा  किरण  भोसले, लक्ष्मीबाई  गणपत  पवार, सुशिला  चंद्रकांत  मराठे, सुनंदा  गजानन  कांबळे (Khata: 38)<br/>• पार्वती बबन पवार, रंजना गोपाल माने, सुमन रोहीदास डोईफोडे, भानुदास बबन पवार, हनुमंत बबन पवार, कृष्णनाथ बबन पवार (Khata: 646)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4448565,18.0697325,0 74.4447023,18.0692824,0 74.4441917,18.0693648,0 74.4438307,18.0694084,0 74.4433557,18.0694658,0 74.4433321,18.0694686,0 74.4429084,18.069514,0 74.4429484,18.0697789,0 74.4433052,18.0697876,0 74.4433133,18.0697874,0 74.4442098,18.0697554,0 74.4448565,18.0697325,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> ZlH6DdR2RxGRE6Khd8monQ<br/>
+        <b>Calculated Area:</b> 7296.25 Sq. Mtr. (0.7296 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भिकुलाल बापु जाधव (Khata: 179)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4447023,18.0692824,0 74.4445828,18.0688733,0 74.4445583,18.0687993,0 74.444463,18.0685128,0 74.4438181,18.0686212,0 74.443811,18.0690129,0 74.4437898,18.0691646,0 74.4437881,18.069177,0 74.4438307,18.0694084,0 74.4441917,18.0693648,0 74.4447023,18.0692824,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> r5kbyhBjTuuhI9Nj6e7wIg<br/>
+        <b>Calculated Area:</b> 11547.28 Sq. Mtr. (1.1547 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वर्षाराणी  सुदाम  गायकवाड (Khata: 407)<br/>• पोपट   बाबुराव  पिंगळे (Khata: 603)<br/>• दिलिप श्रीरंग पिंगळे, मालन शिवाजी धायगुडे, कल्पना भरत धायगुडे, सोनाबाई श्रीरंग पिंगळे, नारायण श्रीरंग पिंगळे, शकुंतला तानाजी देवकाते, कांतीलाल श्रीरंग पिंगळे (Khata: 96)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.443811,18.0690129,0 74.4438181,18.0686212,0 74.4437924,18.0686255,0 74.443263,18.0686892,0 74.4425542,18.0687744,0 74.4410426,18.0689488,0 74.4406758,18.0690132,0 74.4404232,18.0690511,0 74.4401534,18.0691103,0 74.4398497,18.069176,0 74.4399069,18.0693751,0 74.4411856,18.0691787,0 74.4419991,18.0690686,0 74.4428294,18.0689501,0 74.4432642,18.0688775,0 74.4433073,18.0690814,0 74.443811,18.0690129,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> HAvuiKwLS5Ox2IlCXmKJaw<br/>
+        <b>Calculated Area:</b> 64065.77 Sq. Mtr. (6.4066 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र नामदेव जाधव (Khata: 186)<br/>• संतोष शिवाजी जाधव (Khata: 286)<br/>• सुदाम मानसिंग गायकवाड (Khata: 370)<br/>• रमेश नामदेव जाधव, महादेव नामदेव जाधव, राजेंद्र नामदेव जाधव (Khata: 382)<br/>• मल्हारी  बाबुराव  पिंगळे (Khata: 604)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4400497,18.0696962,0 74.4417361,18.0694486,0 74.4424979,18.0693316,0 74.4433904,18.0692159,0 74.4437898,18.0691646,0 74.443811,18.0690129,0 74.4433073,18.0690814,0 74.4432642,18.0688775,0 74.4428294,18.0689501,0 74.4419991,18.0690686,0 74.4411856,18.0691787,0 74.4399069,18.0693751,0 74.4398497,18.069176,0 74.4396906,18.0691588,0 74.4396851,18.0691583,0 74.4393397,18.0692217,0 74.4392863,18.0692595,0 74.4392835,18.0692614,0 74.4390242,18.0693033,0 74.43824,18.0694063,0 74.4382102,18.0694103,0 74.4376778,18.0695573,0 74.4375296,18.0685779,0 74.4380537,18.0684187,0 74.4379211,18.0676347,0 74.4379123,18.0676367,0 74.4370445,18.0678413,0 74.4370449,18.0678453,0 74.4371068,18.0681774,0 74.4372455,18.0690156,0 74.4372229,18.0692018,0 74.4370989,18.0696393,0 74.4369812,18.0696145,0 74.4361081,18.0703048,0 74.4354428,18.0705809,0 74.4351822,18.070689,0 74.4342234,18.0710868,0 74.4346859,18.0714598,0 74.4348104,18.07156,0 74.434896,18.0714863,0 74.4353673,18.0712791,0 74.435791,18.0710878,0 74.4361017,18.0709444,0 74.4361198,18.0709035,0 74.4366329,18.0707645,0 74.4369627,18.0706707,0 74.4368827,18.0703195,0 74.4373454,18.0701141,0 74.4377737,18.0699498,0 74.4386083,18.0697974,0 74.4395547,18.0696362,0 74.4399093,18.0695885,0 74.4400536,18.0696879,0 74.4400497,18.0696962,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> vZyf2MvbRw2YHCxQ9DuTOA<br/>
+        <b>Calculated Area:</b> 6544.79 Sq. Mtr. (0.6545 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय शिवाजी खलाटे (Khata: 268)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.43824,18.0694063,0 74.4380537,18.0684187,0 74.4375296,18.0685779,0 74.4376778,18.0695573,0 74.4382102,18.0694103,0 74.43824,18.0694063,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> xXjOMCZ8RhaOqKSh0v6gag<br/>
+        <b>Calculated Area:</b> 22822.53 Sq. Mtr. (2.2823 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वामन चांगदेव थोपटे (Khata: 551)<br/>• दिलीप चांगदेव थोपटे (Khata: 552)<br/>• शामराव चांगदेव थोपटे (Khata: 553)<br/>• मोहन ज्ञानदेव थोपटे (Khata: 560)<br/>• किरण ज्ञानदेव थोपटे (Khata: 561)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4392863,18.0692595,0 74.4389372,18.0673928,0 74.4389218,18.0674025,0 74.4379211,18.0676347,0 74.4380537,18.0684187,0 74.43824,18.0694063,0 74.4390242,18.0693033,0 74.4392835,18.0692614,0 74.4392863,18.0692595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> J8Ua-KMZTfqPTaHpg-ymGA<br/>
+        <b>Calculated Area:</b> 8594.27 Sq. Mtr. (0.8594 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लालासो एकनाथ थोपटे (Khata: 352)<br/>• कांचन पोपट थोपटे (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4396906,18.0691588,0 74.4392453,18.0672012,0 74.4389372,18.0673928,0 74.4392863,18.0692595,0 74.4393397,18.0692217,0 74.4396851,18.0691583,0 74.4396906,18.0691588,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> 9dbnrz4PSKaVKyDIyrdHlA<br/>
+        <b>Calculated Area:</b> 11904.45 Sq. Mtr. (1.1904 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वसंत निवृत्ती थोपटे (Khata: 575)<br/>• सतिश निवृत्ती थोपटे (Khata: 576)<br/>• प्रदिप निवृत्ती थोपटे (Khata: 612)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4401534,18.0691103,0 74.4396925,18.0669414,0 74.439677,18.0669502,0 74.4392636,18.0671899,0 74.4392453,18.0672012,0 74.4396906,18.0691588,0 74.4398497,18.069176,0 74.4401534,18.0691103,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> FRHgXqZ8QXqEDmHtGdELTQ<br/>
+        <b>Calculated Area:</b> 7269.98 Sq. Mtr. (0.7270 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पंढरीनाथ  भिवा  वाडेकर ए.कु.मँ. (Khata: 383)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4404232,18.0690511,0 74.4399425,18.0668019,0 74.4399384,18.066804,0 74.4396925,18.0669414,0 74.4401534,18.0691103,0 74.4404232,18.0690511,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> 1Q5ykgSiQHqzAIRWPCj84g<br/>
+        <b>Calculated Area:</b> 7284.19 Sq. Mtr. (0.7284 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय बबन जाधव, शांताबाई बबन जाधव (Khata: 132)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4406758,18.0690132,0 74.4401949,18.0666659,0 74.4399425,18.0668019,0 74.4404232,18.0690511,0 74.4406758,18.0690132,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> J4X8cW73T9aQmjErNVwBow<br/>
+        <b>Calculated Area:</b> 10006.71 Sq. Mtr. (1.0007 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट   बाबुराव  पिंगळे (Khata: 603)<br/>• मल्हारी  बाबुराव  पिंगळे (Khata: 604)<br/>• दिलिप श्रीरंग पिंगळे, मालन शिवाजी धायगुडे, नारायण श्रीरंग पिंगळे, सोनाबाई श्रीरंग पिंगळे, कल्पना भरत धायगुडे, शकुंतला तानाजी देवकाते, कांतीलाल श्रीरंग पिंगळे (Khata: 96)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4410426,18.0689488,0 74.4410065,18.0687499,0 74.4409646,18.0686114,0 74.4409605,18.0685929,0 74.4409092,18.0683647,0 74.4407721,18.0677542,0 74.4404924,18.0664978,0 74.4401949,18.0666659,0 74.4406758,18.0690132,0 74.4410426,18.0689488,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> Hc5cl3OyRdKckpcdvIgqhw<br/>
+        <b>Calculated Area:</b> 9972.92 Sq. Mtr. (0.9973 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुदाम मानसिंग गायकवाड (Khata: 370)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4438181,18.0686212,0 74.444463,18.0685128,0 74.4444462,18.0684757,0 74.4443396,18.0682391,0 74.4443333,18.0682157,0 74.4440235,18.0682809,0 74.4436,18.0683621,0 74.4432878,18.0684311,0 74.4432314,18.0684428,0 74.4426316,18.0685664,0 74.4425841,18.0684613,0 74.4422154,18.0685946,0 74.4418445,18.0687296,0 74.4417906,18.0685713,0 74.4410065,18.0687499,0 74.4410426,18.0689488,0 74.4425542,18.0687744,0 74.443263,18.0686892,0 74.4437924,18.0686255,0 74.4438181,18.0686212,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> jxsvO7GtRoW5RWvCm6GUFQ<br/>
+        <b>Calculated Area:</b> 10970.62 Sq. Mtr. (1.0971 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरविंद ऊर्फ अरुण खाशाबा गायकवाड (Khata: 497)<br/>• वैभव विठ्ठल गायकवाड (Khata: 510)<br/>• रत्नमाला अरुण गायकवाड (Khata: 564)<br/>• संदिप अरुण गायकवाड (Khata: 565)<br/>• शितल अरुण गायकवाड (Khata: 566)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4443333,18.0682157,0 74.4442909,18.0680592,0 74.4441941,18.0679157,0 74.443707,18.0680136,0 74.4432423,18.0681244,0 74.4425384,18.0682772,0 74.4425152,18.0681254,0 74.4417387,18.0683843,0 74.4417547,18.0684629,0 74.4409605,18.0685929,0 74.4409646,18.0686114,0 74.4410065,18.0687499,0 74.4417906,18.0685713,0 74.4418445,18.0687296,0 74.4422154,18.0685946,0 74.4425841,18.0684613,0 74.4426316,18.0685664,0 74.4432314,18.0684428,0 74.4432878,18.0684311,0 74.4436,18.0683621,0 74.4440235,18.0682809,0 74.4443333,18.0682157,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> hPVlpsyxQEqmg6lcXXwAiw<br/>
+        <b>Calculated Area:</b> 11173.92 Sq. Mtr. (1.1174 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शेखर मारुती गायकवाड (Khata: 536)<br/>• चंदर गेनबा गायकवाड (Khata: 56)<br/>• विनोद  दादा  गायकवाड (Khata: 598)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4441941,18.0679157,0 74.4441915,18.0679071,0 74.4441088,18.0676384,0 74.4433763,18.0677759,0 74.4427873,18.0678865,0 74.4424391,18.0679373,0 74.442423,18.0678438,0 74.4416833,18.0681052,0 74.4416958,18.0682146,0 74.4409092,18.0683647,0 74.4409605,18.0685929,0 74.4417547,18.0684629,0 74.4417387,18.0683843,0 74.4425152,18.0681254,0 74.4425384,18.0682772,0 74.4432423,18.0681244,0 74.443707,18.0680136,0 74.4441941,18.0679157,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> zeQ82QCKTCGjs8Cpg5VI3g<br/>
+        <b>Calculated Area:</b> 32579.04 Sq. Mtr. (3.2579 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन  लालासो  गायकवाड, कल्पना  दत्तात्रय  भोईटे, शारदा  सुदाम  तावरे, कैलास  लालासो  गायकवाड (Khata: 203)<br/>• कैलास  लालासो  गायकवाड (Khata: 446)<br/>• आकाश  कैलास  गायकवाड (Khata: 447)<br/>• तानाजी नरसिंग गायकवाड, संभाजी शहाजी गायकवाड, किरण  शहाजी  गायकवाड, उज्वला शहाजी गायकवाड (Khata: 84)<br/>• नाना शंकर गायकवाड (Khata: 87)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4441088,18.0676384,0 74.4441051,18.0676263,0 74.4441164,18.0674431,0 74.4441038,18.0672887,0 74.4440595,18.0667438,0 74.4440409,18.0665157,0 74.4434398,18.0667498,0 74.4427801,18.0670066,0 74.44232,18.0671741,0 74.4422513,18.067164,0 74.4417859,18.0673458,0 74.4407721,18.0677542,0 74.4409092,18.0683647,0 74.4416958,18.0682146,0 74.4416833,18.0681052,0 74.442423,18.0678438,0 74.4424391,18.0679373,0 74.4427873,18.0678865,0 74.4433763,18.0677759,0 74.4441088,18.0676384,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> gWABP7RRS9uqxNoXK_Oq6g<br/>
+        <b>Calculated Area:</b> 40855.45 Sq. Mtr. (4.0855 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव विष्णु गायकवाड (Khata: 160)<br/>• मोहन विष्णु गायकवाड (Khata: 170)<br/>• सिताराम पांडुरंग जाधव (Khata: 39)<br/>• सचिन नामदेव  जाधव (Khata: 525)<br/>• नंदा नामदेव जाधव (Khata: 526)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4440409,18.0665157,0 74.4439769,18.0662035,0 74.4439498,18.0660715,0 74.443814,18.0652579,0 74.4438101,18.0652362,0 74.4437545,18.0649271,0 74.4437045,18.0646495,0 74.4436984,18.064625,0 74.4431209,18.0649125,0 74.4428547,18.0650334,0 74.4418239,18.065753,0 74.4422513,18.067164,0 74.44232,18.0671741,0 74.4427801,18.0670066,0 74.4434398,18.0667498,0 74.4440409,18.0665157,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> TgSO-lOKSKOEBMwf7ZuKBw<br/>
+        <b>Calculated Area:</b> 24672.08 Sq. Mtr. (2.4672 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंदर कृष्णाजी लोखंडे (Khata: 55)<br/>• विजय  कांतीलाल  लोखंडे (Khata: 610)<br/>• संगिता विलास कुंभार (Khata: 72)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4422513,18.067164,0 74.4418239,18.065753,0 74.4418205,18.0657554,0 74.4404924,18.0664978,0 74.4407721,18.0677542,0 74.4417859,18.0673458,0 74.4422513,18.067164,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> GPVvYqnkQL2klZI5ZxNmhA<br/>
+        <b>Calculated Area:</b> 192281.75 Sq. Mtr. (19.2282 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.99 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र शासन वन विभाग राखीव वन (Khata: 659)<br/>• महाराष्ट्र शासन राखीव वन वाटप लाभार्थी, मोहन मुरलीधर मोरे, पांडुरंग मुरलीधर मोरे (Khata: 676)<br/>• दानिश शहाबुद्दीन आत्तार, महाराष्ट्र शासन राखीव वन  वाटप लाभार्थी, सुरैय्या शहाबुद्दीन आत्तार, रमजाम पटुभाई आत्तार (Khata: 678)<br/>• नामदेव  मारुती निंबाळकर, महाराष्ट्र शासन राखीव वन वाटप लाभार्थी (Khata: 661)<br/>• महाराष्ट्र शासन राखीव वन वाटप लाभार्थी, निता कुमार लोखंडे, लखन कुमार लोखंडे, सोनाली कुमार लोखंडे, तुषार कुमार लोखंडे (Khata: 662)<br/>...and 14 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4379211,18.0676347,0 74.4389218,18.0674025,0 74.4389372,18.0673928,0 74.4392453,18.0672012,0 74.4392636,18.0671899,0 74.439677,18.0669502,0 74.4396925,18.0669414,0 74.4399384,18.066804,0 74.4399425,18.0668019,0 74.4401949,18.0666659,0 74.4404924,18.0664978,0 74.4418205,18.0657554,0 74.4418239,18.065753,0 74.4428547,18.0650334,0 74.4431209,18.0649125,0 74.4431107,18.0649058,0 74.4431006,18.0648991,0 74.4430907,18.0648921,0 74.443081,18.0648849,0 74.4430712,18.0648776,0 74.4430617,18.0648701,0 74.4430523,18.0648624,0 74.4430431,18.0648546,0 74.4430339,18.0648467,0 74.4430249,18.0648386,0 74.4430161,18.0648303,0 74.4430074,18.0648219,0 74.4429989,18.0648133,0 74.4429904,18.0648047,0 74.4429784,18.0647916,0 74.4429758,18.0647887,0 74.4429733,18.0647858,0 74.4429709,18.0647829,0 74.4429685,18.0647799,0 74.4429661,18.0647768,0 74.4429638,18.0647738,0 74.4429616,18.0647707,0 74.4429594,18.0647675,0 74.4429573,18.0647644,0 74.4429553,18.0647611,0 74.4429533,18.0647578,0 74.4429513,18.0647546,0 74.4429495,18.0647513,0 74.4429476,18.0647479,0 74.4429458,18.0647446,0 74.4429441,18.0647411,0 74.4429425,18.0647376,0 74.4429408,18.0647342,0 74.4429394,18.0647307,0 74.4429379,18.0647272,0 74.4429364,18.0647236,0 74.442935,18.0647198,0 74.4429334,18.064716,0 74.4429318,18.0647123,0 74.4429301,18.0647087,0 74.4429283,18.064705,0 74.4429266,18.0647014,0 74.4429247,18.0646978,0 74.4429227,18.0646942,0 74.4429207,18.0646907,0 74.4429186,18.0646872,0 74.4429165,18.0646838,0 74.4429144,18.0646804,0 74.4429121,18.0646769,0 74.4429097,18.0646736,0 74.4429074,18.0646703,0 74.442905,18.0646671,0 74.4429025,18.0646639,0 74.4429,18.0646606,0 74.4428974,18.0646575,0 74.4428947,18.0646544,0 74.4428921,18.0646514,0 74.4428893,18.0646483,0 74.4428864,18.0646454,0 74.4428836,18.0646425,0 74.4428807,18.0646397,0 74.4428777,18.0646368,0 74.4428747,18.064634,0 74.4428716,18.0646314,0 74.4428686,18.0646287,0 74.4428654,18.0646261,0 74.4428622,18.0646235,0 74.442859,18.0646211,0 74.4428557,18.0646186,0 74.4428524,18.0646162,0 74.4428475,18.064613,0 74.4428393,18.0646073,0 74.442831,18.0646014,0 74.4428229,18.0645955,0 74.4428149,18.0645894,0 74.442807,18.0645832,0 74.4427992,18.0645768,0 74.4427914,18.0645704,0 74.4427839,18.0645638,0 74.4427765,18.064557,0 74.4427691,18.0645502,0 74.4427619,18.0645432,0 74.4427548,18.064536,0 74.4427479,18.0645289,0 74.442741,18.0645215,0 74.4427343,18.064514,0 74.4427278,18.0645065,0 74.4427212,18.0644987,0 74.442715,18.064491,0 74.4427088,18.0644831,0 74.4427028,18.0644751,0 74.4426969,18.064467,0 74.4426911,18.0644587,0 74.4426855,18.0644505,0 74.4426801,18.0644421,0 74.4426748,18.0644336,0 74.4426697,18.0644251,0 74.442664,18.0644151,0 74.4426548,18.0643986,0 74.442646,18.064382,0 74.4426375,18.0643653,0 74.4426293,18.0643483,0 74.4426214,18.0643312,0 74.4426138,18.064314,0 74.4426064,18.0642968,0 74.4425995,18.0642793,0 74.4425928,18.0642618,0 74.4425865,18.0642441,0 74.4425783,18.0642202,0 74.4425754,18.0642114,0 74.4425723,18.0642026,0 74.4425689,18.0641938,0 74.4425655,18.0641852,0 74.4425619,18.0641766,0 74.4425582,18.0641679,0 74.4425544,18.0641594,0 74.4425503,18.064151,0 74.4425462,18.0641426,0 74.4425418,18.0641343,0 74.4425373,18.0641261,0 74.4425327,18.064118,0 74.442528,18.0641099,0 74.4425231,18.0641019,0 74.442518,18.064094,0 74.4425128,18.0640861,0 74.4425075,18.0640785,0 74.4425021,18.0640708,0 74.4424964,18.0640633,0 74.4424907,18.0640558,0 74.4424849,18.0640485,0 74.4424763,18.0640381,0 74.4424374,18.0639916,0 74.4423995,18.0639446,0 74.4423439,18.0638727,0 74.442336,18.0638624,0 74.442328,18.0638522,0 74.4423197,18.0638422,0 74.4423113,18.0638323,0 74.4423027,18.0638225,0 74.4422939,18.0638129,0 74.442285,18.0638035,0 74.4422759,18.0637941,0 74.4422666,18.063785,0 74.4422572,18.063776,0 74.4422475,18.0637671,0 74.4422378,18.0637584,0 74.4422279,18.0637499,0 74.4422085,18.0637341,0 74.4421511,18.0636879,0 74.4420947,18.0636408,0 74.4420094,18.0635667,0 74.4419813,18.063541,0 74.4419535,18.063515,0 74.4419263,18.0634884,0 74.4418995,18.0634614,0 74.4418732,18.0634339,0 74.4418262,18.0633823,0 74.4418113,18.0633652,0 74.4417967,18.0633478,0 74.4417825,18.0633302,0 74.4417686,18.0633124,0 74.441755,18.0632943,0 74.4417417,18.063276,0 74.4417183,18.063242,0 74.4417145,18.0632366,0 74.4417107,18.0632312,0 74.4417068,18.0632258,0 74.4417028,18.0632205,0 74.4416988,18.0632152,0 74.4416945,18.0632101,0 74.4416903,18.0632051,0 74.4416859,18.0632,0 74.4416814,18.0631951,0 74.4416769,18.0631902,0 74.4416722,18.0631854,0 74.4416675,18.0631808,0 74.4416627,18.0631761,0 74.4416579,18.0631716,0 74.4416529,18.0631671,0 74.4416479,18.0631628,0 74.4416427,18.0631585,0 74.4416375,18.0631543,0 74.4416323,18.0631501,0 74.441627,18.0631462,0 74.4416178,18.0631395,0 74.4415575,18.0630968,0 74.441498,18.063053,0 74.4414132,18.0629878,0 74.4413938,18.0629785,0 74.4413743,18.0629696,0 74.4413545,18.062961,0 74.4413347,18.0629528,0 74.4413148,18.0629449,0 74.4412947,18.0629373,0 74.4412744,18.0629301,0 74.4412541,18.0629232,0 74.4412337,18.0629167,0 74.4412131,18.0629106,0 74.4411925,18.0629048,0 74.4411716,18.0628993,0 74.4411508,18.0628942,0 74.4411299,18.0628895,0 74.4411089,18.0628851,0 74.4410878,18.062881,0 74.4410667,18.0628774,0 74.4410455,18.0628741,0 74.4410054,18.0628689,0 74.4403635,18.0632861,0 74.4395634,18.0637488,0 74.4387167,18.0642815,0 74.4379688,18.064811,0 74.4371638,18.065364,0 74.4367842,18.0656329,0 74.4368525,18.0663322,0 74.4369743,18.0673156,0 74.4370445,18.0678413,0 74.4379123,18.0676367,0 74.4379211,18.0676347,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> S-qofjleRoiJh-jBWoSOyg<br/>
+        <b>Calculated Area:</b> 64863.71 Sq. Mtr. (6.4864 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.025 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नितीन सदाशिव भोईटे (Khata: 102)<br/>• बाळासो दादासो खलाटे (Khata: 145)<br/>• सिताबाई शंकर खलाटे (Khata: 261)<br/>• हिम्मत सदाशिव भोईटे (Khata: 274)<br/>• बेबीताई दशरथ खलाटे (Khata: 326)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4369812,18.0696145,0 74.4370565,18.0690978,0 74.4368778,18.0678746,0 74.4366416,18.0656827,0 74.4366302,18.0656867,0 74.4359868,18.065854,0 74.4359773,18.0658565,0 74.4360844,18.0684087,0 74.4355303,18.0684922,0 74.4349517,18.0686249,0 74.4349336,18.0687803,0 74.4349597,18.0689084,0 74.435031,18.0693163,0 74.4350866,18.0698993,0 74.4351822,18.070689,0 74.4354428,18.0705809,0 74.4361081,18.0703048,0 74.4369812,18.0696145,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> Wnu4rVhERYOfFpU_vXEmbg<br/>
+        <b>Calculated Area:</b> 17152.62 Sq. Mtr. (1.7153 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिताबाई शंकर खलाटे (Khata: 261)<br/>• विशाल शंकर खलाटे (Khata: 308)<br/>• वैभव शंकर खलाटे (Khata: 309)<br/>• रोहित लक्ष्मण खलाटे (Khata: 335)<br/>• अक्षय दशरथ खलाटे (Khata: 541)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4359773,18.0658565,0 74.4353786,18.0660159,0 74.4355303,18.0684922,0 74.4360844,18.0684087,0 74.4359773,18.0658565,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> z8tnqbb5TNGuaDqGNxHZFA<br/>
+        <b>Calculated Area:</b> 17489.33 Sq. Mtr. (1.7489 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनोद काशिनाथ डोईफोडे (Khata: 12)<br/>• पल्लवी नागेश देवकर (Khata: 505)<br/>• पुजा अमर नगरे (Khata: 636)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4355303,18.0684922,0 74.4353786,18.0660159,0 74.4353728,18.0660174,0 74.4347265,18.0661494,0 74.4347802,18.0665178,0 74.4348447,18.0671113,0 74.4348951,18.0675864,0 74.4349517,18.0686249,0 74.4355303,18.0684922,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> qm3Dee7uRASttcjhNFQ3VQ<br/>
+        <b>Calculated Area:</b> 22322.47 Sq. Mtr. (2.2322 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोरमा प्रभाकर जगताप (Khata: 123)<br/>• सुरेश सदाशिव जगताप (Khata: 247)<br/>• देवेंद्र गजानन जगताप (Khata: 41)<br/>• उदयसिंह मधुकर जगताप (Khata: 524)<br/>• राहुल प्रभाकर जगताप (Khata: 570)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4348951,18.0675864,0 74.4348447,18.0671113,0 74.4347802,18.0665178,0 74.4347265,18.0661494,0 74.4340803,18.0661783,0 74.4332536,18.0671541,0 74.4334608,18.0677597,0 74.4348951,18.0675864,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> cW-EwyeAQtmKbf43ny04Rw<br/>
+        <b>Calculated Area:</b> 47866.09 Sq. Mtr. (4.7866 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कुसुम भुजंग रणवरे, कौशल्या गोकुळ भोईटे, बारकुबाई कल्याण कदम, संगिता शिवाजी धुमाळ, सोनाबाई सदाशिव रणवरे, परशराम तात्याबा निंबाळकर (Khata: 111)<br/>• परशराम तात्याबा निंबाळकर (Khata: 112)<br/>• नारायण परशराम निंबाळकर (Khata: 546)<br/>• दत्तात्रय  परशराम निंबाळकर (Khata: 547)<br/>• सुलोचना  परशुराम  निंबाळकर (Khata: 628)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4351822,18.070689,0 74.4350866,18.0698993,0 74.435031,18.0693163,0 74.4349597,18.0689084,0 74.4323489,18.0692554,0 74.4323156,18.0693845,0 74.432626,18.069949,0 74.432678,18.0700316,0 74.4342234,18.0710868,0 74.4351822,18.070689,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> XHmXDl8OT8aH-6j5FoJRdg<br/>
+        <b>Calculated Area:</b> 87604.98 Sq. Mtr. (8.7605 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंदाकीनी संतोष जाधव (Khata: 172)<br/>• भैरवनाथ पाणी पुरवठा संस्था मर्यादित शिरष्णे चेअरमन वसंतराव बुवासो जगताप (Khata: 180)<br/>• संतोष बाळासो जाधव (Khata: 264)<br/>• सुनिल किसन मुळिक (Khata: 314)<br/>• नानासो किसन मुळिक (Khata: 315)<br/>...and 14 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.432054,18.069386,0 74.4324491,18.0679842,0 74.432574,18.0676211,0 74.4330511,18.0670794,0 74.4333915,18.0667125,0 74.4335639,18.0662147,0 74.432765,18.0663341,0 74.4311772,18.0665968,0 74.4298163,18.0668253,0 74.4301875,18.0683995,0 74.4303595,18.0691569,0 74.4304864,18.0697223,0 74.4316754,18.069478,0 74.432054,18.069386,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> G9dz_wmXRhCK3qA6wltgzA<br/>
+        <b>Calculated Area:</b> 37595.67 Sq. Mtr. (3.7596 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रतनबाई दत्तात्रय गायकवाड (Khata: 183)<br/>• शुभांगी  विजयराव  धुमाळ, बाळासो  संपतराव  जाधव, पोपटराव  संपतराव  जाधव, सीमा  रणजीत  नलवडे, मनिषा गणेश  निंबाळकर, विश्वास  संपतराव  जाधव, लता  तानाजीराव  देशमुख (Khata: 210)<br/>• कुसुम मल्हारी भागवत (Khata: 24)<br/>• अधिक  नामदेव  जाधव (Khata: 464)<br/>• अशोक बाळाराम नगरे (Khata: 607)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.430479,18.0697856,0 74.4304752,18.0697681,0 74.4304864,18.0697223,0 74.4303595,18.0691569,0 74.4301875,18.0683995,0 74.4298163,18.0668253,0 74.4298106,18.0668371,0 74.4298029,18.0668492,0 74.4297949,18.0668611,0 74.4297868,18.0668728,0 74.4297784,18.0668845,0 74.4297698,18.066896,0 74.4297609,18.0669073,0 74.4297519,18.0669184,0 74.4297427,18.0669294,0 74.4297333,18.0669402,0 74.4297237,18.066951,0 74.429714,18.0669615,0 74.429704,18.0669718,0 74.4296938,18.066982,0 74.4296835,18.0669919,0 74.429673,18.0670017,0 74.4296623,18.0670114,0 74.4296514,18.0670208,0 74.4296404,18.06703,0 74.4296292,18.0670391,0 74.4296178,18.0670479,0 74.4296064,18.0670566,0 74.4295947,18.0670651,0 74.4295734,18.0670796,0 74.4295713,18.0670811,0 74.4295692,18.0670826,0 74.4295671,18.0670841,0 74.4295651,18.0670856,0 74.4295631,18.0670872,0 74.429561,18.0670889,0 74.429559,18.0670906,0 74.4295571,18.0670923,0 74.4295552,18.0670941,0 74.4295533,18.0670957,0 74.4295515,18.0670976,0 74.4295496,18.0670994,0 74.4295478,18.0671013,0 74.4295461,18.0671032,0 74.4295444,18.0671051,0 74.4295427,18.067107,0 74.429541,18.067109,0 74.4295394,18.067111,0 74.4295378,18.0671131,0 74.4295363,18.0671152,0 74.4295348,18.0671173,0 74.4295333,18.0671194,0 74.4295319,18.0671215,0 74.4295305,18.0671237,0 74.4295292,18.0671259,0 74.4295279,18.0671281,0 74.4295266,18.0671303,0 74.4295254,18.0671326,0 74.4295242,18.0671349,0 74.4295231,18.0671372,0 74.4295219,18.0671396,0 74.4295209,18.0671418,0 74.4295199,18.0671442,0 74.4295189,18.0671466,0 74.4295179,18.067149,0 74.429517,18.0671514,0 74.4295162,18.0671538,0 74.4295154,18.0671563,0 74.4295147,18.0671587,0 74.4295139,18.0671612,0 74.4295132,18.0671637,0 74.4295126,18.0671662,0 74.4295121,18.0671687,0 74.4295115,18.0671712,0 74.429511,18.0671738,0 74.4295106,18.0671763,0 74.4295102,18.0671787,0 74.4295097,18.0671813,0 74.4295095,18.0671838,0 74.4295092,18.0671864,0 74.429509,18.067189,0 74.4295088,18.0671915,0 74.4295086,18.0671941,0 74.4295086,18.0671967,0 74.4295086,18.0671993,0 74.4295085,18.0672018,0 74.4295086,18.0672044,0 74.4295087,18.067207,0 74.4295089,18.0672096,0 74.429509,18.0672121,0 74.4295092,18.0672147,0 74.4295095,18.0672173,0 74.4295099,18.0672198,0 74.4295102,18.0672225,0 74.4295106,18.067225,0 74.4295111,18.0672276,0 74.4295115,18.0672301,0 74.4295121,18.0672326,0 74.4295127,18.0672351,0 74.4295134,18.0672376,0 74.4295141,18.0672401,0 74.4295148,18.0672426,0 74.4295156,18.0672451,0 74.4295164,18.0672475,0 74.4295173,18.06725,0 74.4295181,18.0672524,0 74.4295191,18.0672548,0 74.4295201,18.0672572,0 74.4295211,18.0672597,0 74.4295221,18.067262,0 74.4295233,18.0672644,0 74.4295244,18.0672667,0 74.4295257,18.067269,0 74.4295269,18.0672714,0 74.4295431,18.0672844,0 74.4295595,18.067297,0 74.4295761,18.0673094,0 74.4295929,18.0673215,0 74.4296099,18.0673333,0 74.4296271,18.0673448,0 74.4296445,18.0673561,0 74.4296621,18.0673669,0 74.4296799,18.0673776,0 74.4296979,18.0673879,0 74.4297161,18.0673979,0 74.4297344,18.0674076,0 74.4297529,18.0674169,0 74.4297715,18.067426,0 74.4297903,18.0674348,0 74.4298093,18.0674433,0 74.4298284,18.0674513,0 74.4298476,18.0674591,0 74.429867,18.0674666,0 74.4298865,18.0674737,0 74.4299146,18.0674832,0 74.4299175,18.0674842,0 74.4299204,18.0674854,0 74.4299232,18.0674866,0 74.429926,18.0674879,0 74.4299288,18.0674893,0 74.4299315,18.0674908,0 74.4299342,18.0674924,0 74.4299368,18.0674941,0 74.4299392,18.0674958,0 74.4299417,18.0674977,0 74.4299441,18.0674996,0 74.4299465,18.0675016,0 74.4299488,18.0675037,0 74.429951,18.0675058,0 74.429953,18.0675082,0 74.4299551,18.0675104,0 74.429957,18.0675128,0 74.4299589,18.0675152,0 74.4299606,18.0675177,0 74.4299624,18.0675202,0 74.429964,18.0675229,0 74.4299655,18.0675256,0 74.4299669,18.0675283,0 74.4299682,18.067531,0 74.4299694,18.0675338,0 74.4299705,18.0675367,0 74.4299715,18.0675395,0 74.4299724,18.0675422,0 74.4299982,18.0676319,0 74.4300223,18.0677219,0 74.4300603,18.0678779,0 74.4300614,18.0678831,0 74.4300626,18.0678885,0 74.4300635,18.0678938,0 74.4300644,18.0678991,0 74.4300651,18.0679045,0 74.4300658,18.0679098,0 74.4300664,18.0679151,0 74.4300669,18.0679205,0 74.4300673,18.0679259,0 74.4300676,18.0679312,0 74.4300678,18.0679366,0 74.4300679,18.067942,0 74.4300679,18.0679474,0 74.4300679,18.0679528,0 74.4300676,18.0679581,0 74.4300673,18.0679635,0 74.430067,18.0679689,0 74.4300665,18.0679742,0 74.430066,18.0679796,0 74.4300653,18.0679849,0 74.4300646,18.0679902,0 74.4300637,18.0679955,0 74.4300628,18.0680008,0 74.4300617,18.0680061,0 74.4300606,18.0680113,0 74.4300594,18.0680165,0 74.4300581,18.0680217,0 74.4300566,18.0680269,0 74.4300552,18.0680321,0 74.4300536,18.0680372,0 74.4300519,18.0680424,0 74.4300501,18.0680474,0 74.4300483,18.0680524,0 74.4300463,18.0680574,0 74.4300443,18.0680624,0 74.4300421,18.0680673,0 74.4300399,18.0680723,0 74.4300376,18.068077,0 74.4300352,18.0680819,0 74.4300327,18.0680866,0 74.4300302,18.0680914,0 74.4300275,18.0680961,0 74.4300248,18.0681006,0 74.430022,18.0681052,0 74.4300191,18.0681098,0 74.430016,18.0681145,0 74.4300074,18.0681274,0 74.4299991,18.0681404,0 74.429991,18.0681536,0 74.429983,18.068167,0 74.4299754,18.0681804,0 74.4299681,18.068194,0 74.4299609,18.0682078,0 74.429954,18.0682216,0 74.4299474,18.0682355,0 74.4299409,18.0682496,0 74.4299348,18.0682638,0 74.4299289,18.0682781,0 74.429921,18.0682983,0 74.4299194,18.0683026,0 74.4299176,18.0683068,0 74.4299156,18.0683109,0 74.4299135,18.0683149,0 74.4299112,18.0683189,0 74.4299088,18.0683228,0 74.4299063,18.0683266,0 74.4299036,18.0683302,0 74.4299008,18.0683339,0 74.4298979,18.0683374,0 74.4298948,18.0683409,0 74.4298917,18.0683441,0 74.4298884,18.0683473,0 74.4298849,18.0683504,0 74.4298814,18.0683533,0 74.4298779,18.0683562,0 74.4298741,18.0683589,0 74.4298703,18.0683614,0 74.4298664,18.0683639,0 74.4298624,18.0683662,0 74.4298583,18.0683683,0 74.4298541,18.0683704,0 74.4298499,18.0683723,0 74.4298457,18.068374,0 74.4298413,18.0683756,0 74.4298369,18.068377,0 74.4298324,18.0683783,0 74.4298279,18.0683794,0 74.4298234,18.0683803,0 74.4298188,18.0683812,0 74.4298142,18.0683818,0 74.4298096,18.0683823,0 74.4298045,18.0683827,0 74.4298011,18.0683829,0 74.4297978,18.0683832,0 74.4297944,18.0683835,0 74.429791,18.0683838,0 74.4297877,18.0683843,0 74.4297843,18.0683848,0 74.429781,18.0683853,0 74.4297776,18.0683859,0 74.4297743,18.0683866,0 74.429771,18.0683874,0 74.4297676,18.0683881,0 74.4297644,18.068389,0 74.4297611,18.0683899,0 74.4297579,18.0683908,0 74.4297547,18.0683918,0 74.4297515,18.0683929,0 74.4297483,18.0683939,0 74.4297451,18.0683951,0 74.429742,18.0683964,0 74.4297389,18.0683977,0 74.4297357,18.068399,0 74.4297327,18.0684004,0 74.4297296,18.0684018,0 74.4297266,18.0684033,0 74.4297237,18.0684048,0 74.4297207,18.0684064,0 74.4297178,18.0684081,0 74.4297148,18.0684097,0 74.4297119,18.0684115,0 74.4297091,18.0684133,0 74.4297063,18.0684152,0 74.4297036,18.068417,0 74.4297008,18.068419,0 74.4296981,18.068421,0 74.4296954,18.068423,0 74.4296928,18.0684251,0 74.4296903,18.0684272,0 74.4296876,18.0684294,0 74.4296851,18.0684316,0 74.4296827,18.0684339,0 74.4296803,18.0684361,0 74.4296778,18.0684385,0 74.4296755,18.0684409,0 74.4296732,18.0684433,0 74.429671,18.0684458,0 74.4296688,18.0684482,0 74.4296665,18.0684508,0 74.4296634,18.0684547,0 74.4296618,18.0684566,0 74.4296603,18.0684585,0 74.4296586,18.0684602,0 74.429657,18.0684621,0 74.4296553,18.0684638,0 74.4296537,18.0684656,0 74.4296519,18.0684674,0 74.4296501,18.0684691,0 74.4296483,18.0684707,0 74.4296465,18.0684723,0 74.4296447,18.0684739,0 74.4296428,18.0684755,0 74.4296409,18.068477,0 74.429639,18.0684786,0 74.429637,18.06848,0 74.429635,18.0684814,0 74.429633,18.0684828,0 74.429631,18.0684842,0 74.4296289,18.0684855,0 74.4296269,18.0684869,0 74.4296247,18.068488,0 74.4296225,18.0684893,0 74.4296204,18.0684905,0 74.4296182,18.0684916,0 74.429616,18.0684928,0 74.4296138,18.0684938,0 74.4296116,18.0684948,0 74.4296094,18.0684958,0 74.4296071,18.0684968,0 74.4296048,18.0684977,0 74.4296025,18.0684985,0 74.4296001,18.0684994,0 74.4295978,18.0685002,0 74.4295955,18.068501,0 74.4295931,18.0685017,0 74.4295907,18.0685023,0 74.4295883,18.0685029,0 74.429586,18.0685036,0 74.4295836,18.0685041,0 74.4295811,18.0685046,0 74.4295787,18.068505,0 74.4295763,18.0685055,0 74.4295738,18.0685059,0 74.4295714,18.0685063,0 74.4295689,18.0685065,0 74.4295665,18.0685068,0 74.429564,18.068507,0 74.4295615,18.0685072,0 74.4295591,18.0685072,0 74.4295566,18.0685074,0 74.4295541,18.0685074,0 74.4295516,18.0685075,0 74.4295491,18.0685074,0 74.4295467,18.0685073,0 74.4295418,18.068507,0 74.4295388,18.0685069,0 74.4295359,18.0685066,0 74.4295329,18.0685066,0 74.42953,18.0685065,0 74.429527,18.0685066,0 74.429524,18.0685066,0 74.4295211,18.0685067,0 74.4295181,18.0685069,0 74.4295152,18.0685071,0 74.4295123,18.0685073,0 74.4295093,18.0685076,0 74.4295064,18.068508,0 74.4295035,18.0685083,0 74.4295005,18.0685088,0 74.4294976,18.0685094,0 74.4294947,18.0685099,0 74.4294918,18.0685105,0 74.4294889,18.0685112,0 74.4294861,18.0685119,0 74.4294832,18.0685127,0 74.4294804,18.0685134,0 74.4294776,18.0685143,0 74.4294748,18.0685152,0 74.429472,18.0685162,0 74.4294693,18.0685171,0 74.4294665,18.0685182,0 74.4294637,18.0685193,0 74.429461,18.0685205,0 74.4294583,18.0685216,0 74.4294557,18.0685228,0 74.4294531,18.0685241,0 74.4294504,18.0685255,0 74.4294479,18.0685268,0 74.4294453,18.0685282,0 74.4294427,18.0685297,0 74.4294402,18.0685312,0 74.4294377,18.0685328,0 74.4294353,18.0685343,0 74.4294329,18.0685359,0 74.4294305,18.0685376,0 74.429428,18.0685393,0 74.4294257,18.068541,0 74.4294234,18.0685428,0 74.4294212,18.0685447,0 74.4294189,18.0685466,0 74.4294167,18.0685485,0 74.4294145,18.0685504,0 74.4294124,18.0685524,0 74.4294103,18.0685544,0 74.4294083,18.0685565,0 74.4294049,18.0685599,0 74.4294028,18.0685622,0 74.4294005,18.0685645,0 74.4293983,18.0685668,0 74.429396,18.068569,0 74.4293935,18.0685712,0 74.4293911,18.0685732,0 74.4293887,18.0685753,0 74.4293863,18.0685774,0 74.4293837,18.0685794,0 74.4293811,18.0685813,0 74.4293786,18.0685832,0 74.429376,18.0685851,0 74.4293733,18.068587,0 74.4293706,18.0685888,0 74.4293678,18.0685904,0 74.4293651,18.0685921,0 74.4293624,18.0685938,0 74.4293596,18.0685954,0 74.4293567,18.0685968,0 74.4293539,18.0685984,0 74.4293509,18.0685998,0 74.429348,18.0686012,0 74.4293451,18.0686025,0 74.4293421,18.0686038,0 74.4293392,18.0686051,0 74.4293362,18.0686062,0 74.4293331,18.0686073,0 74.4293301,18.0686084,0 74.4293269,18.0686095,0 74.4293238,18.0686104,0 74.4293207,18.0686113,0 74.4293176,18.0686122,0 74.4293145,18.068613,0 74.4293114,18.0686138,0 74.4293082,18.0686145,0 74.429305,18.0686152,0 74.4293018,18.0686157,0 74.4292986,18.0686163,0 74.4292954,18.0686168,0 74.4292922,18.0686171,0 74.429289,18.0686175,0 74.4292857,18.0686179,0 74.4292825,18.0686182,0 74.4292793,18.0686183,0 74.429276,18.0686185,0 74.4292728,18.0686186,0 74.4292695,18.0686186,0 74.4292662,18.0686186,0 74.429263,18.0686185,0 74.4292597,18.0686184,0 74.4292565,18.0686182,0 74.4292532,18.068618,0 74.429248,18.0686174,0 74.429245,18.0686171,0 74.4292421,18.0686169,0 74.4292391,18.0686167,0 74.4292362,18.0686165,0 74.4292332,18.0686164,0 74.4292303,18.0686164,0 74.4292273,18.0686164,0 74.4292244,18.0686164,0 74.4292215,18.0686166,0 74.4292185,18.0686167,0 74.4292156,18.068617,0 74.4292127,18.0686171,0 74.4292097,18.0686175,0 74.4292068,18.0686179,0 74.4292039,18.0686183,0 74.429201,18.0686187,0 74.429198,18.0686192,0 74.4291951,18.0686198,0 74.4291923,18.0686203,0 74.4291894,18.068621,0 74.4291866,18.0686217,0 74.4291838,18.0686225,0 74.4291809,18.0686232,0 74.4291781,18.0686241,0 74.4291754,18.068625,0 74.4291726,18.068626,0 74.4291699,18.0686269,0 74.4291671,18.068628,0 74.4291643,18.0686291,0 74.4291616,18.0686303,0 74.429159,18.0686314,0 74.4291563,18.0686326,0 74.4291537,18.0686339,0 74.4291511,18.0686352,0 74.4291486,18.0686366,0 74.429146,18.068638,0 74.4291434,18.0686394,0 74.4291409,18.0686409,0 74.4291384,18.0686425,0 74.429136,18.068644,0 74.4291336,18.0686456,0 74.4291312,18.0686473,0 74.4291289,18.0686491,0 74.4291249,18.068652,0 74.4291202,18.0686556,0 74.4291155,18.0686592,0 74.4291106,18.0686626,0 74.4291058,18.068666,0 74.4291008,18.0686692,0 74.4290958,18.0686724,0 74.4290907,18.0686755,0 74.4290857,18.0686786,0 74.4290804,18.0686814,0 74.4290752,18.0686843,0 74.42907,18.068687,0 74.4290646,18.0686897,0 74.4290593,18.0686923,0 74.4290539,18.0686947,0 74.4290484,18.0686971,0 74.429043,18.0686994,0 74.4290373,18.0687016,0 74.4290318,18.0687036,0 74.4290262,18.0687057,0 74.4290205,18.0687075,0 74.4290149,18.0687094,0 74.4290091,18.068711,0 74.4290033,18.0687126,0 74.4289976,18.0687141,0 74.4289918,18.0687155,0 74.428986,18.0687169,0 74.4289801,18.068718,0 74.4289743,18.0687192,0 74.4289683,18.0687201,0 74.4289624,18.0687211,0 74.4289564,18.0687218,0 74.4289505,18.0687226,0 74.4289445,18.0687231,0 74.4289386,18.0687236,0 74.4289326,18.068724,0 74.4289266,18.0687243,0 74.4289165,18.0687246,0 74.4289127,18.0687246,0 74.428909,18.0687247,0 74.4289053,18.068725,0 74.4289016,18.0687252,0 74.4288979,18.0687255,0 74.4288942,18.0687259,0 74.4288905,18.0687263,0 74.4288869,18.0687269,0 74.4288832,18.0687275,0 74.4288795,18.068728,0 74.4288759,18.0687288,0 74.4288722,18.0687296,0 74.4288686,18.0687303,0 74.428865,18.0687313,0 74.4288614,18.0687322,0 74.4288579,18.0687332,0 74.4288543,18.0687343,0 74.4288508,18.0687354,0 74.4288473,18.0687366,0 74.4288439,18.0687379,0 74.4288403,18.0687392,0 74.4288369,18.0687405,0 74.4288335,18.068742,0 74.4288301,18.0687435,0 74.4288268,18.0687451,0 74.4288235,18.0687466,0 74.4288202,18.0687483,0 74.4288169,18.0687501,0 74.4288137,18.0687518,0 74.4288105,18.0687536,0 74.4288073,18.0687555,0 74.4288042,18.0687575,0 74.4288011,18.0687594,0 74.428798,18.0687615,0 74.428795,18.0687636,0 74.4287921,18.0687657,0 74.4287869,18.0687697,0 74.4287839,18.068772,0 74.4287809,18.0687742,0 74.4287778,18.0687764,0 74.4287747,18.0687786,0 74.4287715,18.0687807,0 74.4287683,18.0687827,0 74.4287651,18.0687847,0 74.4287618,18.0687867,0 74.4287586,18.0687885,0 74.4287551,18.0687903,0 74.4287518,18.0687921,0 74.4287484,18.0687938,0 74.428745,18.0687954,0 74.4287416,18.068797,0 74.4287381,18.0687986,0 74.4287345,18.0688,0 74.428731,18.0688014,0 74.4287274,18.0688028,0 74.4287238,18.068804,0 74.4287202,18.0688052,0 74.4287166,18.0688064,0 74.428713,18.0688074,0 74.4287093,18.0688085,0 74.4287056,18.0688095,0 74.4287018,18.0688103,0 74.4286981,18.0688112,0 74.4286943,18.068812,0 74.4286906,18.0688127,0 74.4286868,18.0688133,0 74.4286831,18.0688139,0 74.4286793,18.0688144,0 74.4286755,18.0688149,0 74.4286717,18.0688153,0 74.4286679,18.0688155,0 74.428664,18.0688158,0 74.4286602,18.0688161,0 74.4286564,18.0688161,0 74.4286526,18.0688162,0 74.4286487,18.0688162,0 74.4286449,18.0688161,0 74.4286411,18.068816,0 74.4286372,18.0688158,0 74.4286299,18.0688152,0 74.428624,18.0688146,0 74.4286182,18.0688143,0 74.4286124,18.0688139,0 74.4286065,18.0688137,0 74.4286007,18.0688136,0 74.4285948,18.0688136,0 74.428589,18.0688137,0 74.4285831,18.0688139,0 74.4285773,18.0688142,0 74.4285715,18.0688146,0 74.4285657,18.0688151,0 74.4285599,18.0688157,0 74.4285541,18.0688163,0 74.4285483,18.0688172,0 74.4285426,18.068818,0 74.4285367,18.068819,0 74.428531,18.0688201,0 74.4285253,18.0688212,0 74.4285197,18.0688226,0 74.428514,18.0688239,0 74.4285084,18.0688254,0 74.4285028,18.068827,0 74.4284973,18.0688287,0 74.4284917,18.0688304,0 74.4284862,18.0688323,0 74.4284807,18.0688342,0 74.4284753,18.0688363,0 74.42847,18.0688384,0 74.4284645,18.0688407,0 74.4284592,18.0688429,0 74.428454,18.0688454,0 74.4284488,18.068848,0 74.4284435,18.0688505,0 74.4284374,18.0688538,0 74.4284322,18.0688566,0 74.4284268,18.0688593,0 74.4284215,18.0688618,0 74.4284161,18.0688644,0 74.4284107,18.0688667,0 74.4284053,18.0688691,0 74.4283997,18.0688712,0 74.4283942,18.0688734,0 74.4283886,18.0688754,0 74.428383,18.0688773,0 74.4283772,18.0688791,0 74.4283716,18.0688809,0 74.4283659,18.0688825,0 74.4283601,18.0688841,0 74.4283544,18.0688854,0 74.4283486,18.0688868,0 74.4283427,18.068888,0 74.4283368,18.0688891,0 74.4283309,18.0688902,0 74.4283251,18.0688911,0 74.4283192,18.068892,0 74.4283132,18.0688926,0 74.4283073,18.0688933,0 74.4283014,18.0688938,0 74.4282954,18.0688943,0 74.4282894,18.0688945,0 74.4282835,18.0688948,0 74.4282731,18.0688949,0 74.4282576,18.068895,0 74.4282421,18.0688954,0 74.4282266,18.0688961,0 74.4282111,18.0688969,0 74.4281956,18.0688981,0 74.4281801,18.0688995,0 74.4281647,18.0689012,0 74.4281494,18.0689032,0 74.4281341,18.0689054,0 74.4281188,18.0689079,0 74.4281035,18.0689106,0 74.4280884,18.0689136,0 74.4280733,18.068917,0 74.4280582,18.0689204,0 74.4280375,18.0689258,0 74.4283047,18.070142,0 74.4294556,18.0699511,0 74.430479,18.0697856,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> 0yobk843S2uElZlT4kW3sg<br/>
+        <b>Calculated Area:</b> 742.68 Sq. Mtr. (0.0743 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0496 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कळंब राज लिफ्ट (Khata: 22)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4290847,18.0673068,0 74.4290685,18.0671335,0 74.4286864,18.0671323,0 74.4287234,18.0673008,0 74.4290847,18.0673068,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> g3y5EJIzSimrhn2pWSLYuA<br/>
+        <b>Calculated Area:</b> 28062.81 Sq. Mtr. (2.8063 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत अशोकराव जाधव (Khata: 125)<br/>• अमन महेंद्र  जाधव, ओमीनी महेंद्र  जाधव, स्वाती महेंद्र जाधव (Khata: 163)<br/>• राजेंद्र अशोकराव जाधव (Khata: 187)<br/>• अशोक मारुतराव जाधव (Khata: 4)<br/>• संजय  बाबुराव  तावरे (Khata: 478)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4283047,18.070142,0 74.4280375,18.0689258,0 74.4280324,18.068927,0 74.4280252,18.0689287,0 74.4280181,18.0689304,0 74.4280109,18.0689318,0 74.4280037,18.0689331,0 74.4279964,18.0689344,0 74.4279892,18.0689354,0 74.4279819,18.0689365,0 74.4279746,18.0689373,0 74.4279672,18.0689379,0 74.4279598,18.0689386,0 74.4279525,18.068939,0 74.4279389,18.0689395,0 74.4279337,18.0689397,0 74.4279285,18.0689399,0 74.4279233,18.0689402,0 74.4279181,18.0689407,0 74.427913,18.0689412,0 74.4279078,18.0689418,0 74.4279027,18.0689425,0 74.4278975,18.0689433,0 74.4278924,18.0689441,0 74.4278873,18.0689451,0 74.4278823,18.0689462,0 74.4278772,18.0689473,0 74.4278721,18.0689485,0 74.4278671,18.0689498,0 74.4278621,18.0689512,0 74.4278571,18.0689526,0 74.4278522,18.0689543,0 74.4278473,18.0689558,0 74.4278425,18.0689576,0 74.427834,18.0689608,0 74.4278093,18.0689704,0 74.4277845,18.0689797,0 74.4277595,18.0689883,0 74.4277344,18.0689967,0 74.4277091,18.0690046,0 74.4276836,18.0690121,0 74.427658,18.069019,0 74.4276183,18.069029,0 74.4275971,18.0690342,0 74.4275759,18.0690398,0 74.4275549,18.0690457,0 74.427534,18.069052,0 74.4275131,18.0690587,0 74.4274925,18.0690657,0 74.4274719,18.0690731,0 74.4274515,18.0690808,0 74.4274312,18.0690889,0 74.4273925,18.0691055,0 74.4273674,18.0691165,0 74.4273421,18.0691271,0 74.4273166,18.0691373,0 74.4272909,18.0691469,0 74.427265,18.0691562,0 74.4272389,18.0691651,0 74.4272127,18.0691733,0 74.4271863,18.0691813,0 74.4271598,18.0691888,0 74.4271277,18.0691972,0 74.4270967,18.0692052,0 74.427066,18.0692137,0 74.4270354,18.0692227,0 74.4270049,18.0692324,0 74.4269747,18.0692424,0 74.4269446,18.069253,0 74.426912,18.0692653,0 74.4269033,18.0692686,0 74.4268949,18.0692722,0 74.4268865,18.0692759,0 74.426878,18.0692797,0 74.4268698,18.0692836,0 74.4268616,18.0692878,0 74.4268534,18.069292,0 74.4268454,18.0692964,0 74.4268373,18.0693009,0 74.4268295,18.0693056,0 74.4268216,18.0693104,0 74.4268139,18.0693153,0 74.4268062,18.0693204,0 74.4267988,18.0693256,0 74.4267882,18.0693332,0 74.4267689,18.0693472,0 74.4267493,18.069361,0 74.4267296,18.0693743,0 74.4267096,18.0693872,0 74.4266893,18.0693999,0 74.4266513,18.0694223,0 74.4266377,18.0694299,0 74.4266241,18.0694372,0 74.4266102,18.0694443,0 74.4265962,18.0694512,0 74.4265821,18.0694578,0 74.4265679,18.0694641,0 74.4265535,18.0694703,0 74.4265391,18.0694762,0 74.4265245,18.0694817,0 74.4265,18.0694906,0 74.4264807,18.0694974,0 74.4264614,18.0695047,0 74.4264423,18.0695122,0 74.4264233,18.06952,0 74.4264045,18.0695282,0 74.4263858,18.0695367,0 74.4263673,18.0695455,0 74.4263489,18.0695547,0 74.4263307,18.0695641,0 74.4263127,18.0695738,0 74.4262949,18.069584,0 74.4262772,18.0695943,0 74.4262598,18.069605,0 74.4262425,18.069616,0 74.4262255,18.0696272,0 74.4262087,18.0696388,0 74.4261792,18.0696601,0 74.426151,18.0696816,0 74.4261233,18.0697034,0 74.426096,18.0697258,0 74.4260691,18.0697486,0 74.4260425,18.0697719,0 74.4260164,18.0697957,0 74.4259908,18.0698199,0 74.4259804,18.0698301,0 74.4260022,18.0699331,0 74.4261362,18.0705457,0 74.4273328,18.0703346,0 74.4279584,18.0702236,0 74.4283047,18.070142,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> eCUg8Jp8T86wZCvtwQMQNw<br/>
+        <b>Calculated Area:</b> 90371.79 Sq. Mtr. (9.0372 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट संपतराव जाधव (Khata: 115)<br/>• बाळासो संपतराव जाधव (Khata: 146)<br/>• विश्वास संपतराव जाधव (Khata: 212)<br/>• दिलिप लक्ष्मण घुले (Khata: 307)<br/>• अलीभाई रहिमान शेख (Khata: 330)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4252262,18.0707636,0 74.4252274,18.0707595,0 74.4252299,18.07075,0 74.4252325,18.0707398,0 74.4252346,18.0707326,0 74.4252368,18.0707253,0 74.4252392,18.0707181,0 74.4252417,18.070711,0 74.4252442,18.0707039,0 74.4252469,18.0706968,0 74.4252498,18.0706898,0 74.4252527,18.0706828,0 74.4252559,18.070676,0 74.4252591,18.0706691,0 74.4252624,18.0706623,0 74.4252659,18.0706555,0 74.4252695,18.0706489,0 74.4252731,18.0706423,0 74.425277,18.0706357,0 74.425281,18.0706293,0 74.425285,18.0706228,0 74.4252892,18.0706166,0 74.4252935,18.0706103,0 74.4252978,18.0706041,0 74.4253023,18.070598,0 74.4253069,18.0705919,0 74.4253111,18.0705864,0 74.4253141,18.0705823,0 74.4253172,18.070578,0 74.42532,18.0705737,0 74.4253229,18.0705694,0 74.4253256,18.070565,0 74.4253283,18.0705605,0 74.4253309,18.070556,0 74.4253334,18.0705514,0 74.4253359,18.0705469,0 74.4253382,18.0705423,0 74.4253405,18.0705376,0 74.4253426,18.0705328,0 74.4253448,18.0705281,0 74.4253467,18.0705234,0 74.4253487,18.0705185,0 74.4253505,18.0705137,0 74.4253523,18.0705088,0 74.4253539,18.0705039,0 74.4253555,18.0704989,0 74.425357,18.070494,0 74.4253584,18.070489,0 74.4253597,18.070484,0 74.4253609,18.0704789,0 74.425363,18.0704692,0 74.425365,18.0704597,0 74.4253667,18.0704501,0 74.4253683,18.0704407,0 74.4253698,18.0704311,0 74.425371,18.0704215,0 74.4253721,18.0704119,0 74.425373,18.0704022,0 74.4253738,18.0703926,0 74.4253743,18.0703829,0 74.4253747,18.0703732,0 74.425375,18.0703635,0 74.425375,18.0703538,0 74.4253749,18.0703442,0 74.4253746,18.0703345,0 74.4253741,18.0703248,0 74.4253739,18.0703194,0 74.4253739,18.0703166,0 74.4253739,18.0703138,0 74.4253739,18.070311,0 74.425374,18.0703082,0 74.4253742,18.0703053,0 74.4253744,18.0703025,0 74.4253747,18.0702997,0 74.4253749,18.0702969,0 74.4253754,18.0702941,0 74.4253757,18.0702914,0 74.4253762,18.0702886,0 74.4253768,18.0702858,0 74.4253773,18.070283,0 74.4253779,18.0702803,0 74.4253785,18.0702776,0 74.4253793,18.0702748,0 74.42538,18.0702722,0 74.4253808,18.0702695,0 74.4253816,18.0702668,0 74.4253826,18.0702642,0 74.4253835,18.0702615,0 74.4253844,18.0702589,0 74.4253855,18.0702562,0 74.4253866,18.0702536,0 74.4253877,18.070251,0 74.4253889,18.0702485,0 74.4253901,18.0702459,0 74.4253914,18.0702435,0 74.4253927,18.070241,0 74.425394,18.0702385,0 74.4253954,18.0702361,0 74.4253969,18.0702337,0 74.4253984,18.0702312,0 74.4253999,18.0702289,0 74.4254014,18.0702265,0 74.4254035,18.0702234,0 74.4254047,18.0702209,0 74.4254058,18.0702183,0 74.4254066,18.0702157,0 74.4254074,18.070213,0 74.4254079,18.0702102,0 74.4254082,18.0702075,0 74.4254083,18.0702047,0 74.4254082,18.0702019,0 74.4254079,18.0701991,0 74.4254074,18.0701964,0 74.4254068,18.0701937,0 74.4254059,18.070191,0 74.4254048,18.0701884,0 74.4254036,18.0701859,0 74.4254023,18.0701835,0 74.4254007,18.0701811,0 74.4253989,18.0701789,0 74.4253974,18.070177,0 74.425396,18.070175,0 74.4253947,18.070173,0 74.4253936,18.0701708,0 74.4253924,18.0701687,0 74.4253915,18.0701665,0 74.4253907,18.0701642,0 74.42539,18.0701619,0 74.4253893,18.0701596,0 74.4253889,18.0701572,0 74.4253884,18.0701548,0 74.4253883,18.0701525,0 74.4253882,18.0701501,0 74.4253882,18.0701477,0 74.4253883,18.0701453,0 74.4253887,18.0701429,0 74.4253891,18.0701406,0 74.4253896,18.0701382,0 74.4253902,18.0701359,0 74.4253911,18.0701337,0 74.425392,18.0701316,0 74.425393,18.0701294,0 74.4253941,18.0701273,0 74.4253954,18.0701253,0 74.4253967,18.0701232,0 74.4253982,18.0701214,0 74.4253997,18.0701195,0 74.4254078,18.0701103,0 74.4254123,18.0701048,0 74.4254169,18.0700993,0 74.4254213,18.0700936,0 74.4254255,18.0700879,0 74.4254298,18.0700821,0 74.4254338,18.0700762,0 74.4254378,18.0700703,0 74.4254416,18.0700642,0 74.4254454,18.0700581,0 74.4254491,18.070052,0 74.4254507,18.0700492,0 74.4254523,18.0700467,0 74.4254539,18.0700442,0 74.4254556,18.0700417,0 74.4254573,18.0700393,0 74.425459,18.070037,0 74.4254607,18.0700346,0 74.4254626,18.0700322,0 74.4254645,18.0700299,0 74.4254663,18.0700276,0 74.4254683,18.0700254,0 74.4254702,18.0700232,0 74.4254723,18.0700211,0 74.4254744,18.0700189,0 74.4254765,18.0700168,0 74.4254786,18.0700147,0 74.4254808,18.0700128,0 74.425483,18.0700108,0 74.4254853,18.0700088,0 74.4254875,18.0700069,0 74.4254898,18.070005,0 74.4254922,18.0700032,0 74.4254946,18.0700014,0 74.425497,18.0699996,0 74.4254994,18.0699979,0 74.4255019,18.0699962,0 74.4255044,18.0699947,0 74.4255069,18.0699931,0 74.4255096,18.0699915,0 74.4255121,18.06999,0 74.4255147,18.0699887,0 74.4255174,18.0699872,0 74.42552,18.0699859,0 74.4255227,18.0699845,0 74.4255254,18.0699834,0 74.4255282,18.0699821,0 74.425531,18.0699809,0 74.4255337,18.0699798,0 74.4255365,18.0699788,0 74.4255409,18.069977,0 74.4255444,18.0699755,0 74.4255478,18.0699739,0 74.4255513,18.069972,0 74.4255546,18.0699701,0 74.4255578,18.0699681,0 74.425561,18.069966,0 74.425564,18.0699638,0 74.4255671,18.0699614,0 74.42557,18.069959,0 74.4255728,18.0699565,0 74.4255755,18.0699538,0 74.4255782,18.0699511,0 74.4255807,18.0699482,0 74.4255831,18.0699454,0 74.4255854,18.0699424,0 74.4255877,18.0699393,0 74.4255898,18.0699361,0 74.4255918,18.0699329,0 74.4255937,18.0699297,0 74.4256058,18.0699083,0 74.4256165,18.0698901,0 74.4256275,18.069872,0 74.4256389,18.0698542,0 74.4256482,18.0698405,0 74.4256543,18.0698315,0 74.4256607,18.0698228,0 74.4256673,18.0698141,0 74.4256741,18.0698055,0 74.425681,18.069797,0 74.425688,18.0697887,0 74.4256951,18.0697806,0 74.4257024,18.0697724,0 74.4257099,18.0697645,0 74.4257176,18.0697567,0 74.4257253,18.069749,0 74.4257331,18.0697415,0 74.4257412,18.0697341,0 74.4257494,18.0697269,0 74.4257577,18.0697197,0 74.425766,18.0697127,0 74.4257746,18.0697059,0 74.4257833,18.0696993,0 74.4258055,18.0696828,0 74.4258201,18.0696725,0 74.4258349,18.0696625,0 74.4258499,18.0696528,0 74.425865,18.0696433,0 74.4258803,18.069634,0 74.4258958,18.0696251,0 74.4259114,18.0696164,0 74.4259272,18.069608,0 74.4259328,18.0696051,0 74.4256855,18.0684354,0 74.4254104,18.0672079,0 74.4232593,18.0673625,0 74.4233913,18.0683789,0 74.4234635,18.0690912,0 74.4234902,18.0693249,0 74.4235516,18.0698598,0 74.4236328,18.0705849,0 74.4236845,18.0710378,0 74.4252262,18.0707636,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> zVPMl6H8Q1CAURAL0EVu0w<br/>
+        <b>Calculated Area:</b> 35265.25 Sq. Mtr. (3.5265 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट दत्तात्रय जाधव (Khata: 116)<br/>• ऋषीश्वर चंद्रकांत जाधव (Khata: 18)<br/>• किशोरी पोपट जाधव (Khata: 31)<br/>• कुमार भगवान नगरकर, संजय भगवान नगरकर (Khata: 316)<br/>• शशिकला रविंन्द्र पोळ, रविंन्द्र बबन पोळ (Khata: 349)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4252262,18.0707636,0 74.4236845,18.0710378,0 74.4237401,18.071526,0 74.42398,18.0723991,0 74.4242586,18.0734368,0 74.4242667,18.0734669,0 74.4244387,18.0733672,0 74.4245631,18.0734043,0 74.4246398,18.0734266,0 74.4247166,18.0734481,0 74.4247211,18.0734493,0 74.4247236,18.0734497,0 74.424726,18.0734501,0 74.4247286,18.0734503,0 74.4247311,18.0734505,0 74.4247336,18.0734507,0 74.4247361,18.0734508,0 74.4247387,18.0734506,0 74.4247412,18.0734505,0 74.4247437,18.0734504,0 74.4247462,18.0734501,0 74.4247488,18.0734496,0 74.4247512,18.0734492,0 74.4247537,18.0734486,0 74.4247561,18.073448,0 74.4247585,18.0734472,0 74.4247609,18.0734464,0 74.4247632,18.0734455,0 74.4247655,18.0734446,0 74.4247678,18.0734435,0 74.42477,18.0734424,0 74.4247722,18.0734411,0 74.4247743,18.0734399,0 74.4247765,18.0734386,0 74.4247786,18.0734372,0 74.4247805,18.0734356,0 74.4247825,18.0734341,0 74.4247843,18.0734324,0 74.4247861,18.0734307,0 74.424788,18.073429,0 74.4247897,18.0734272,0 74.4247913,18.0734253,0 74.4247928,18.0734234,0 74.4247943,18.0734213,0 74.4247958,18.0734193,0 74.4247971,18.0734172,0 74.4247984,18.0734152,0 74.4248014,18.0734099,0 74.424804,18.0734058,0 74.4248065,18.0734019,0 74.4248091,18.0733979,0 74.4248118,18.0733941,0 74.4248145,18.0733903,0 74.4248174,18.0733865,0 74.4248202,18.0733828,0 74.4248232,18.0733792,0 74.4248262,18.0733755,0 74.4248292,18.073372,0 74.4248324,18.0733685,0 74.4248356,18.0733651,0 74.4248388,18.0733616,0 74.4248422,18.0733583,0 74.4248456,18.0733551,0 74.424849,18.0733518,0 74.4248525,18.0733486,0 74.4248561,18.0733456,0 74.4248596,18.0733425,0 74.4248653,18.0733378,0 74.4248703,18.0733334,0 74.4248752,18.0733289,0 74.4248801,18.0733244,0 74.4248848,18.0733197,0 74.4248896,18.073315,0 74.4248941,18.0733102,0 74.4248987,18.0733053,0 74.4249031,18.0733003,0 74.4249075,18.0732952,0 74.4249117,18.0732902,0 74.4249159,18.073285,0 74.4249199,18.0732797,0 74.4249239,18.0732744,0 74.4249277,18.073269,0 74.4249316,18.0732635,0 74.4249352,18.073258,0 74.4249388,18.0732524,0 74.4249423,18.0732467,0 74.4249457,18.073241,0 74.424949,18.0732352,0 74.4249521,18.0732293,0 74.4249552,18.0732235,0 74.4249581,18.0732176,0 74.424961,18.0732115,0 74.424977,18.0731779,0 74.4249929,18.0731462,0 74.4250093,18.0731147,0 74.4250117,18.0731099,0 74.4250135,18.0731059,0 74.4250151,18.0731019,0 74.4250166,18.0730979,0 74.425018,18.0730938,0 74.4250192,18.0730896,0 74.4250203,18.0730854,0 74.4250212,18.0730812,0 74.4250219,18.073077,0 74.4250226,18.0730728,0 74.425023,18.0730685,0 74.4250233,18.0730642,0 74.4250234,18.0730598,0 74.4250234,18.0730555,0 74.4250233,18.0730512,0 74.4250229,18.0730469,0 74.4250225,18.0730426,0 74.4250219,18.0730383,0 74.4250212,18.0730339,0 74.4250202,18.0730297,0 74.4250191,18.0730255,0 74.4250179,18.0730213,0 74.4250165,18.0730172,0 74.4250151,18.0730132,0 74.4250134,18.0730091,0 74.4250116,18.0730052,0 74.4250092,18.0729997,0 74.4250077,18.0729965,0 74.4250064,18.0729932,0 74.4250051,18.0729899,0 74.4250039,18.0729865,0 74.4250028,18.0729832,0 74.4250016,18.0729798,0 74.4250006,18.0729764,0 74.4249996,18.0729729,0 74.4249987,18.0729695,0 74.4249978,18.0729661,0 74.424997,18.0729626,0 74.4249963,18.0729591,0 74.4249955,18.0729557,0 74.424995,18.0729522,0 74.4249944,18.0729487,0 74.4249939,18.0729452,0 74.4249935,18.0729417,0 74.4249931,18.0729381,0 74.4249928,18.0729346,0 74.4249926,18.0729311,0 74.4249924,18.0729275,0 74.4249922,18.072924,0 74.4249922,18.0729205,0 74.4249922,18.0729169,0 74.4249922,18.0729134,0 74.4249924,18.0729099,0 74.4249926,18.0729063,0 74.4249929,18.0729028,0 74.4249932,18.0728993,0 74.4249935,18.0728958,0 74.424994,18.0728923,0 74.4249945,18.0728887,0 74.4249951,18.0728853,0 74.4249958,18.0728818,0 74.4249964,18.0728783,0 74.4249971,18.0728749,0 74.424998,18.0728714,0 74.4249989,18.072868,0 74.4249998,18.0728646,0 74.4250259,18.0727785,0 74.4250418,18.0727303,0 74.4250588,18.0726777,0 74.4250678,18.072647,0 74.4250763,18.0726162,0 74.4250843,18.0725854,0 74.4250917,18.0725543,0 74.4250985,18.0725231,0 74.4251012,18.0725093,0 74.4251026,18.0725009,0 74.425104,18.0724924,0 74.4251051,18.0724838,0 74.4251061,18.0724752,0 74.425107,18.0724666,0 74.4251076,18.072458,0 74.4251082,18.0724494,0 74.4251086,18.0724408,0 74.4251088,18.0724322,0 74.4251089,18.0724236,0 74.4251088,18.0724149,0 74.4251085,18.0724063,0 74.4251082,18.0723977,0 74.4251076,18.0723891,0 74.425107,18.0723805,0 74.4251061,18.0723719,0 74.4251044,18.0723526,0 74.4251038,18.0723425,0 74.4251033,18.0723323,0 74.425103,18.072322,0 74.4251029,18.0723119,0 74.425103,18.0723017,0 74.4251032,18.0722915,0 74.4251048,18.0722586,0 74.4251063,18.0722358,0 74.4251084,18.072213,0 74.4251107,18.0721902,0 74.4251135,18.0721675,0 74.4251166,18.0721449,0 74.4251202,18.0721223,0 74.4251243,18.0720998,0 74.4251286,18.0720774,0 74.425131,18.0720666,0 74.4251326,18.0720603,0 74.4251342,18.072054,0 74.425136,18.0720478,0 74.4251378,18.0720416,0 74.4251399,18.0720355,0 74.425142,18.0720293,0 74.4251442,18.0720232,0 74.4251465,18.0720172,0 74.4251489,18.0720111,0 74.4251515,18.0720053,0 74.4251541,18.0719993,0 74.4251568,18.0719934,0 74.4251597,18.0719876,0 74.4251825,18.0719432,0 74.4252035,18.0719043,0 74.425205,18.0719014,0 74.4252063,18.071899,0 74.4252075,18.0718965,0 74.4252087,18.071894,0 74.4252098,18.0718915,0 74.4252109,18.0718889,0 74.4252119,18.0718863,0 74.4252129,18.0718838,0 74.4252138,18.0718812,0 74.4252147,18.0718785,0 74.4252156,18.0718759,0 74.4252163,18.0718734,0 74.4252171,18.0718707,0 74.4252178,18.071868,0 74.4252185,18.0718654,0 74.4252191,18.0718627,0 74.4252196,18.07186,0 74.4252202,18.0718572,0 74.4252206,18.0718545,0 74.425221,18.0718518,0 74.4252213,18.0718491,0 74.4252217,18.0718463,0 74.425222,18.0718436,0 74.4252222,18.0718408,0 74.4252224,18.0718381,0 74.4252225,18.0718353,0 74.4252226,18.0718325,0 74.4252226,18.0718298,0 74.4252227,18.0718246,0 74.425223,18.0718211,0 74.4252234,18.0718176,0 74.4252238,18.0718142,0 74.4252244,18.0718107,0 74.4252252,18.0718073,0 74.4252261,18.0718039,0 74.425227,18.0718005,0 74.4252282,18.0717973,0 74.4252294,18.071794,0 74.4252323,18.071786,0 74.4252337,18.0717819,0 74.425235,18.0717778,0 74.4252363,18.0717736,0 74.4252374,18.0717695,0 74.4252386,18.0717653,0 74.4252396,18.0717612,0 74.4252406,18.0717569,0 74.4252414,18.0717527,0 74.4252422,18.0717484,0 74.425243,18.0717442,0 74.4252436,18.0717399,0 74.4252442,18.0717356,0 74.4252447,18.0717313,0 74.425245,18.071727,0 74.4252454,18.0717226,0 74.4252457,18.0717183,0 74.4252459,18.071714,0 74.425246,18.0717097,0 74.4252461,18.0717053,0 74.425246,18.071701,0 74.4252458,18.0716967,0 74.4252456,18.0716855,0 74.4252455,18.0716771,0 74.4252457,18.0716687,0 74.425246,18.0716603,0 74.4252464,18.0716519,0 74.425247,18.0716435,0 74.4252477,18.0716352,0 74.4252485,18.0716268,0 74.4252495,18.0716185,0 74.4252507,18.0716102,0 74.425252,18.071602,0 74.4252535,18.0715938,0 74.425255,18.0715855,0 74.4252568,18.0715773,0 74.4252578,18.0715727,0 74.4252583,18.0715699,0 74.4252587,18.0715671,0 74.4252592,18.0715642,0 74.4252596,18.0715614,0 74.4252598,18.0715585,0 74.4252601,18.0715557,0 74.4252604,18.0715528,0 74.4252605,18.0715499,0 74.4252606,18.0715471,0 74.4252607,18.0715442,0 74.4252607,18.0715413,0 74.4252606,18.0715384,0 74.4252605,18.0715356,0 74.4252604,18.0715327,0 74.4252602,18.0715298,0 74.4252599,18.071527,0 74.4252596,18.0715241,0 74.4252593,18.0715213,0 74.4252589,18.0715184,0 74.4252584,18.0715156,0 74.425258,18.0715128,0 74.4252574,18.0715099,0 74.4252568,18.0715071,0 74.4252561,18.0715043,0 74.4252555,18.0715015,0 74.4252547,18.0714988,0 74.4252539,18.071496,0 74.4252531,18.0714932,0 74.4252518,18.0714891,0 74.4252511,18.0714863,0 74.4252504,18.0714837,0 74.4252498,18.071481,0 74.4252492,18.0714784,0 74.4252486,18.0714757,0 74.4252482,18.071473,0 74.4252477,18.0714703,0 74.4252473,18.0714676,0 74.4252469,18.0714649,0 74.4252467,18.0714622,0 74.4252464,18.0714595,0 74.4252462,18.0714568,0 74.425246,18.071454,0 74.425246,18.0714513,0 74.4252459,18.0714486,0 74.4252458,18.0714459,0 74.4252458,18.0714431,0 74.425246,18.0714404,0 74.4252461,18.0714377,0 74.4252463,18.071435,0 74.4252466,18.0714323,0 74.4252468,18.0714296,0 74.4252471,18.0714269,0 74.4252475,18.0714242,0 74.425248,18.0714215,0 74.4252484,18.0714188,0 74.4252489,18.0714161,0 74.4252494,18.0714134,0 74.4252501,18.0714108,0 74.4252508,18.0714081,0 74.4252515,18.0714055,0 74.4252522,18.071403,0 74.4252531,18.0714004,0 74.4252539,18.0713978,0 74.4252547,18.0713952,0 74.4252557,18.0713927,0 74.4252567,18.0713901,0 74.4252577,18.0713876,0 74.4252588,18.0713851,0 74.4252599,18.0713826,0 74.4252614,18.0713792,0 74.4252625,18.0713766,0 74.4252635,18.0713742,0 74.4252646,18.0713716,0 74.4252655,18.071369,0 74.4252663,18.0713663,0 74.4252672,18.0713637,0 74.425268,18.071361,0 74.4252688,18.0713584,0 74.4252694,18.0713557,0 74.4252701,18.071353,0 74.4252707,18.0713503,0 74.4252713,18.0713475,0 74.4252718,18.0713448,0 74.4252722,18.0713421,0 74.4252727,18.0713393,0 74.425273,18.0713366,0 74.4252733,18.0713338,0 74.4252737,18.0713311,0 74.4252738,18.0713283,0 74.425274,18.0713255,0 74.4252741,18.0713228,0 74.4252742,18.07132,0 74.4252742,18.0713172,0 74.4252742,18.0713145,0 74.4252741,18.0713117,0 74.425274,18.0713089,0 74.4252738,18.0713061,0 74.4252717,18.0712725,0 74.4252708,18.0712477,0 74.4252702,18.0712228,0 74.4252702,18.071198,0 74.4252702,18.0711948,0 74.4252701,18.0711917,0 74.42527,18.0711886,0 74.4252698,18.0711855,0 74.4252695,18.0711824,0 74.4252692,18.0711793,0 74.4252689,18.0711762,0 74.4252685,18.0711731,0 74.425268,18.07117,0 74.4252676,18.0711669,0 74.425267,18.0711638,0 74.4252663,18.0711608,0 74.4252657,18.0711577,0 74.425265,18.0711547,0 74.4252642,18.0711517,0 74.4252633,18.0711486,0 74.4252625,18.0711456,0 74.4252615,18.0711426,0 74.4252605,18.0711396,0 74.4252595,18.0711367,0 74.4252584,18.0711338,0 74.4252572,18.0711308,0 74.4252561,18.071128,0 74.4252548,18.0711251,0 74.4252535,18.0711222,0 74.4252521,18.0711193,0 74.4252508,18.0711165,0 74.4252493,18.0711137,0 74.4252478,18.071111,0 74.4252462,18.0711083,0 74.4252447,18.0711056,0 74.425243,18.0711029,0 74.4252413,18.0711001,0 74.4252396,18.0710975,0 74.4252378,18.0710949,0 74.4252323,18.0710869,0 74.4252284,18.0710809,0 74.4252247,18.071075,0 74.425221,18.071069,0 74.4252175,18.0710628,0 74.4252141,18.0710567,0 74.4252108,18.0710506,0 74.4252076,18.0710442,0 74.4252045,18.071038,0 74.4252015,18.0710316,0 74.4251987,18.0710252,0 74.4251959,18.0710187,0 74.4251933,18.0710122,0 74.4251908,18.0710057,0 74.4251883,18.0709992,0 74.4251861,18.0709925,0 74.4251838,18.0709858,0 74.4251818,18.0709792,0 74.4251805,18.0709745,0 74.4251798,18.0709716,0 74.425179,18.0709686,0 74.4251783,18.0709656,0 74.4251778,18.0709626,0 74.4251772,18.0709596,0 74.4251767,18.0709566,0 74.4251763,18.0709534,0 74.4251759,18.0709504,0 74.4251755,18.0709474,0 74.4251753,18.0709443,0 74.425175,18.0709413,0 74.4251748,18.0709382,0 74.4251747,18.0709352,0 74.4251747,18.0709321,0 74.4251746,18.0709291,0 74.4251746,18.070926,0 74.4251748,18.070923,0 74.4251749,18.0709199,0 74.4251751,18.0709169,0 74.4251754,18.0709138,0 74.4251757,18.0709108,0 74.425176,18.0709077,0 74.4251764,18.0709047,0 74.425177,18.0709018,0 74.4251775,18.0708988,0 74.425178,18.0708958,0 74.4251787,18.0708928,0 74.4251794,18.0708898,0 74.4251801,18.0708869,0 74.425181,18.0708839,0 74.4251818,18.070881,0 74.4251826,18.0708781,0 74.4251836,18.0708751,0 74.4251846,18.0708723,0 74.4251856,18.0708694,0 74.4251867,18.0708665,0 74.4251879,18.0708637,0 74.4251891,18.070861,0 74.4251903,18.0708582,0 74.4251916,18.0708554,0 74.4251978,18.0708422,0 74.4252018,18.0708334,0 74.4252055,18.0708243,0 74.4252091,18.0708152,0 74.4252126,18.0708061,0 74.4252159,18.0707969,0 74.425219,18.0707876,0 74.425222,18.0707783,0 74.4252248,18.0707689,0 74.4252262,18.0707636,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> c48rfyUcSPipfvlXe-qhlw<br/>
+        <b>Calculated Area:</b> 73809.57 Sq. Mtr. (7.3810 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अलका रामदास साळुंखे (Khata: 1)<br/>• ऋषीश्वर चंद्रकांत जाधव (Khata: 18)<br/>• कुमार भगवान नगरकर, संजय भगवान नगरकर (Khata: 316)<br/>• शशिकला रविंन्द्र पोळ, रविंन्द्र बबन पोळ (Khata: 349)<br/>• प्रविण चंद्रकांत  जाधव (Khata: 487)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4288762,18.0730077,0 74.4288566,18.0729225,0 74.4288068,18.072706,0 74.4283047,18.070142,0 74.4279584,18.0702236,0 74.4273328,18.0703346,0 74.4261362,18.0705457,0 74.4263201,18.0713239,0 74.4268126,18.0734049,0 74.426848,18.0734141,0 74.4275488,18.0732781,0 74.4283664,18.0731195,0 74.4287452,18.0730459,0 74.4288762,18.0730077,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> Rg_EvOpLSUmbgjMTO5BWAQ<br/>
+        <b>Calculated Area:</b> 74243.69 Sq. Mtr. (7.4244 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सुदामराव जाधव (Khata: 188)<br/>• दत्तात्रय पंढरीनाथ पवार (Khata: 216)<br/>• संजय सुदामराव जाधव (Khata: 265)<br/>• हिम्मत शिवाजी खलाटे (Khata: 273)<br/>• धनंजय  विजयसिंह  जाधव, नंदिका  विजयसिंह  जाधव (Khata: 359)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4310762,18.0724868,0 74.4310559,18.0723976,0 74.4308972,18.071702,0 74.430479,18.0697856,0 74.4294556,18.0699511,0 74.4283047,18.070142,0 74.4288068,18.072706,0 74.4288566,18.0729225,0 74.4288762,18.0730077,0 74.4288862,18.0730048,0 74.4289178,18.0729956,0 74.4293239,18.0728968,0 74.4295533,18.072841,0 74.4300412,18.0727223,0 74.4302153,18.0726826,0 74.4310762,18.0724868,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> -h3hLGMpR6qlBcAq5qCkYg<br/>
+        <b>Calculated Area:</b> 73599.26 Sq. Mtr. (7.3599 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.075 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सुदामराव जाधव (Khata: 188)<br/>• अमरसिंह ज्ञानेश्वर जाधव (Khata: 2)<br/>• विक्रम सुदामराव जाधव (Khata: 220)<br/>• संजय सुदामराव जाधव (Khata: 265)<br/>• सुनिता गजानन ताकवले (Khata: 431)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.434064,18.0718177,0 74.4340992,18.0717401,0 74.4339966,18.0716429,0 74.4338277,18.0714828,0 74.4331676,18.0708854,0 74.4327081,18.0704468,0 74.432303,18.0700936,0 74.432054,18.069386,0 74.4316754,18.069478,0 74.4304864,18.0697223,0 74.4304752,18.0697681,0 74.430479,18.0697856,0 74.4308972,18.071702,0 74.4310559,18.0723976,0 74.4310762,18.0724868,0 74.4311013,18.072481,0 74.4320572,18.0722578,0 74.432303,18.0722004,0 74.4327336,18.0721074,0 74.4334211,18.0719591,0 74.434064,18.0718177,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> NL-WxfuRRQGwbp83wkzAbA<br/>
+        <b>Calculated Area:</b> 95973.39 Sq. Mtr. (9.5973 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नितीन सदाशिव भोईटे (Khata: 102)<br/>• निता जयवंत खलाटे (Khata: 103)<br/>• पोपट खंडेराव भंडलकर (Khata: 118)<br/>• रुपाली हणमंत खलाटे (Khata: 195)<br/>• हिम्मत सदाशिव भोईटे (Khata: 274)<br/>...and 15 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4383398,18.0718557,0 74.4393006,18.0716627,0 74.4395016,18.0716324,0 74.4394543,18.0711485,0 74.4397342,18.0710489,0 74.4397348,18.0709068,0 74.439741,18.0705431,0 74.4401325,18.0704997,0 74.4401039,18.07026,0 74.440045,18.0699773,0 74.4400429,18.0699671,0 74.439998,18.0698068,0 74.4400497,18.0696962,0 74.4400536,18.0696879,0 74.4399093,18.0695885,0 74.4395547,18.0696362,0 74.4386083,18.0697974,0 74.4377737,18.0699498,0 74.4373454,18.0701141,0 74.4368827,18.0703195,0 74.4369627,18.0706707,0 74.4366329,18.0707645,0 74.4361198,18.0709035,0 74.4361017,18.0709444,0 74.435791,18.0710878,0 74.4353673,18.0712791,0 74.434896,18.0714863,0 74.4348104,18.07156,0 74.4348179,18.0715661,0 74.4349539,18.0717684,0 74.435202,18.072474,0 74.4365298,18.0722057,0 74.4370863,18.072099,0 74.4376372,18.0719839,0 74.4383398,18.0718557,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> LKKCYpTOQIyNJ-gOWx_EXQ<br/>
+        <b>Calculated Area:</b> 9089.62 Sq. Mtr. (0.9090 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयवंत बाबासो खलाटे (Khata: 324)<br/>• जयवंत बाबासो खलाटे, ज्ञानेश्वर बाबासो खलाटे, हनुमंत बाबासो खलाटे, विठ्ठल बाबासो खलाटे (Khata: 64)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.438396,18.0720991,0 74.4383398,18.0718557,0 74.4376372,18.0719839,0 74.4370863,18.072099,0 74.4365298,18.0722057,0 74.435202,18.072474,0 74.4352948,18.0727376,0 74.4360817,18.0725541,0 74.4369382,18.0723752,0 74.4380942,18.0721143,0 74.438396,18.0720991,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> OfdiperdTomoMFEqIuBsUQ<br/>
+        <b>Calculated Area:</b> 3719.56 Sq. Mtr. (0.3720 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण गेनबा खलाटे (Khata: 199)<br/>• कांताबाई बाळासो इंगळे, गोकुळाबाई गेनबा खलाटे, नर्मदा शंकर पवार, लक्ष्मण गेनबा खलाटे, शंकर गेनबा खलाटे, शोभा विठ्ठल पवार, सुरेखा सुभाष शेंडगे, दशरथ गेनबा खलाटे, कमल संदिपराव गरूड (Khata: 234)<br/>• वनिता लक्ष्मण खलाटे (Khata: 334)<br/>• विकास  लक्ष्मण  खलाटे (Khata: 463)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4395184,18.0719262,0 74.4395016,18.0716324,0 74.4393006,18.0716627,0 74.4383398,18.0718557,0 74.438396,18.0720991,0 74.439124,18.0719849,0 74.4395184,18.0719262,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> ZuIUu7q0SRGmKYTXAwoF6A<br/>
+        <b>Calculated Area:</b> 23799.59 Sq. Mtr. (2.3800 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उध्दव मानसिंग खलाटे (Khata: 13)<br/>• बाळासो मानसिंग खलाटे (Khata: 147)<br/>• कुमार मानसिंग खलाटे (Khata: 26)<br/>• धनंजय कृष्णात खलाटे (Khata: 655)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414931,18.0720673,0 74.4414114,18.0716328,0 74.4397228,18.0718957,0 74.4395184,18.0719262,0 74.439124,18.0719849,0 74.438396,18.0720991,0 74.4380942,18.0721143,0 74.4369382,18.0723752,0 74.4360817,18.0725541,0 74.4352948,18.0727376,0 74.4353059,18.0727691,0 74.4355286,18.0729695,0 74.4359355,18.072875,0 74.4368254,18.0726897,0 74.4377646,18.0724966,0 74.4382265,18.0724213,0 74.4389998,18.0723342,0 74.4401319,18.0722128,0 74.4412229,18.0721014,0 74.4414931,18.0720673,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> Qu2HMlyURv-9BreDgVxZlg<br/>
+        <b>Calculated Area:</b> 13968.76 Sq. Mtr. (1.3969 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट पांडुरंग काशिद, लक्ष्मण पांडुरंग काशिद, ज्ञानेश्वर पांडुरंग काशिद (Khata: 200)<br/>• ज्ञानेश्वर पांडुरंग काशिद (Khata: 500)<br/>• पोपट पांडूरंग काशिद (Khata: 501)<br/>• द्रौपदा लक्ष्मण काशिद (Khata: 644)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4389833,18.0725285,0 74.4395997,18.0724675,0 74.4415277,18.0723031,0 74.4414931,18.0720673,0 74.4412229,18.0721014,0 74.4401319,18.0722128,0 74.4389998,18.0723342,0 74.4382265,18.0724213,0 74.4377646,18.0724966,0 74.4368254,18.0726897,0 74.4359355,18.072875,0 74.4355286,18.0729695,0 74.4356651,18.0730923,0 74.4365911,18.072929,0 74.4380845,18.0726637,0 74.4389786,18.072495,0 74.4389833,18.0725285,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> qW4L3oc4ToeGYQdGOO6RdA<br/>
+        <b>Calculated Area:</b> 10562.63 Sq. Mtr. (1.0563 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरकार (Khata: 242)<br/>• नामदेव बबनराव खलाटे (Khata: 93)<br/>• भानुदास सुदाम खलाटे (Khata: 176)<br/>• प्रकाश  सुदाम  खलाटे (Khata: 606)<br/>• शिवाजी धोंडीबा खलाटे (Khata: 230)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4381895,18.0729484,0 74.4382092,18.0729459,0 74.4389999,18.0727942,0 74.4390201,18.0727923,0 74.4389833,18.0725285,0 74.4389786,18.072495,0 74.4380845,18.0726637,0 74.4365911,18.072929,0 74.4356651,18.0730923,0 74.435904,18.0733075,0 74.437688,18.0730138,0 74.4381895,18.0729484,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> bVSlqRtrROO9CB4oTxQ80Q<br/>
+        <b>Calculated Area:</b> 8081.29 Sq. Mtr. (0.8081 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल बबन काशिद, कमल दत्तात्रय काशिद, दिपक बबन काशिद, बाळासो किसन माने, लक्ष्मण दत्तात्रय काशिद, संगीता बाळासाहेब पांडे, हरि किसन काशिद, हरिश्चंद्र किसन काशिद, विठ्ठल किसन काशिद (Khata: 162)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4395177,18.0727465,0 74.4408311,18.072631,0 74.4415828,18.0725661,0 74.4415997,18.0725645,0 74.4415277,18.0723031,0 74.4395997,18.0724675,0 74.4389833,18.0725285,0 74.4390201,18.0727923,0 74.4395074,18.0727474,0 74.4395177,18.0727465,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> UPbTKz4JQ1S5rMIWjtAqbw<br/>
+        <b>Calculated Area:</b> 6554.05 Sq. Mtr. (0.6554 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रघुनाथ मार्तंड पायगुडे (Khata: 303)<br/>• रत्नमाला दादासो खलाटे, चंद्रकांत दादासो खलाटे (Khata: 430)<br/>• यश  सोमनाथ  खलाटे (Khata: 656)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4395752,18.0731207,0 74.4395177,18.0727465,0 74.4395074,18.0727474,0 74.4390201,18.0727923,0 74.4389999,18.0727942,0 74.4382092,18.0729459,0 74.4381895,18.0729484,0 74.4382723,18.073361,0 74.4384734,18.073334,0 74.4395752,18.0731207,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> 2pETw7S0SgeoxHtvB7ITVw<br/>
+        <b>Calculated Area:</b> 11981.06 Sq. Mtr. (1.1981 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हिम्मत सदाशिव भोईटे (Khata: 274)<br/>• सोमनाथ नामदेव खलाटे (Khata: 299)<br/>• नितीन सदाशिव भोईटे (Khata: 421)<br/>• वर्षा  नितीन  भोईटे (Khata: 477)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4382723,18.073361,0 74.4381895,18.0729484,0 74.437688,18.0730138,0 74.435904,18.0733075,0 74.435909,18.0733118,0 74.4363798,18.0737631,0 74.4369813,18.0736308,0 74.4382559,18.0733633,0 74.4382723,18.073361,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> CBWcgkxXRHmoSyD2paf8OA<br/>
+        <b>Calculated Area:</b> 11820.71 Sq. Mtr. (1.1821 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरविंद  अशोक  खलाटे (Khata: 435)<br/>• सोमनाथ नामदेव खलाटे (Khata: 521)<br/>• दिलीप नारायण खलाटे (Khata: 581)<br/>• अशोक  बबन  खलाटे, नामदेव  बबन  खलाटे (Khata: 426)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4406899,18.0732754,0 74.4406636,18.0730245,0 74.4397514,18.0731222,0 74.4395752,18.0731207,0 74.4384734,18.073334,0 74.4382723,18.073361,0 74.4382559,18.0733633,0 74.4369813,18.0736308,0 74.4363798,18.0737631,0 74.4364315,18.073939,0 74.4364335,18.0739504,0 74.4372192,18.0737911,0 74.4380777,18.0736237,0 74.4384451,18.0735635,0 74.4389638,18.0734996,0 74.4398095,18.073367,0 74.4404079,18.0733059,0 74.4406655,18.0732784,0 74.4406899,18.0732754,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> S6zlEtB0TUe9BQ4zyYC6og<br/>
+        <b>Calculated Area:</b> 3372.05 Sq. Mtr. (0.3372 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वंचळाबाई सिद्राम खलाटे, संताजी सिद्राम खलाटे, रत्नसिंह सिद्राम खलाटे, ज्ञानेश्वर सिद्राम खलाटे, सुर्यकांत सिद्राम खलाटे, बापुजी सिद्राम खलाटे (Khata: 140)<br/>• राजेंद्र शंकर घाडगे (Khata: 360)<br/>• बाबुराव गणपत खलाटे, गजानन गणपत खलाटे, राजेंद्र गणपत खलाटे, प्रकाश गणपत खलाटे (Khata: 37)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4373668,18.0746113,0 74.4374103,18.0744047,0 74.4373883,18.0742532,0 74.4373669,18.0742563,0 74.4365204,18.0743781,0 74.4365874,18.0746692,0 74.4365933,18.074702,0 74.4373668,18.0746113,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> 85aukMItSGqgY5rMJD7VVQ<br/>
+        <b>Calculated Area:</b> 17505.34 Sq. Mtr. (1.7505 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.015 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश गणपत खलाटे (Khata: 126)<br/>• राजेंद्र गणपत खलाटे (Khata: 189)<br/>• गजानन गणपत खलाटे, प्रकाश गणपत खलाटे, राजेंद्र गणपत खलाटे, बाबुराव गणपत खलाटे (Khata: 37)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4401024,18.0740452,0 74.4408647,18.0739165,0 74.4420618,18.0737238,0 74.4429373,18.0735645,0 74.4430243,18.0735486,0 74.443035,18.0738334,0 74.4437883,18.0736843,0 74.4445181,18.073564,0 74.4445234,18.0735631,0 74.4444753,18.0732387,0 74.4436358,18.0733431,0 74.443025,18.0734258,0 74.4420642,18.0735559,0 74.4416411,18.0736214,0 74.4413072,18.0736636,0 74.4405767,18.0737695,0 74.4396275,18.0739474,0 74.4391295,18.0740168,0 74.4382431,18.0741307,0 74.4373883,18.0742532,0 74.4374103,18.0744047,0 74.4377433,18.0743515,0 74.4381793,18.0743024,0 74.4389262,18.0742254,0 74.439315,18.0741673,0 74.4401024,18.0740452,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> p3LdLzgGTLaPF2IKAY5d8w<br/>
+        <b>Calculated Area:</b> 7404.69 Sq. Mtr. (0.7405 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वर सिद्राम खलाटे, रत्नसिंह सिद्राम खलाटे, वंचळाबाई सिद्राम खलाटे, संताजी सिद्राम खलाटे, सुर्यकांत सिद्राम खलाटे, बापुजी सिद्राम खलाटे (Khata: 140)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4401498,18.074287,0 74.4401024,18.0740452,0 74.439315,18.0741673,0 74.4389262,18.0742254,0 74.4381793,18.0743024,0 74.4377433,18.0743515,0 74.4374103,18.0744047,0 74.4373668,18.0746113,0 74.4373607,18.0746403,0 74.4389082,18.0744474,0 74.4401359,18.0742797,0 74.4401498,18.074287,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> Vj5efF-OTuiVCOhxyzGXAQ<br/>
+        <b>Calculated Area:</b> 15087.75 Sq. Mtr. (1.5088 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• इंदुबाई चंद्रकांत रणवरे (Khata: 11)<br/>• राजेंद्र तानाजी धुमाळ (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4414622,18.0740911,0 74.4414436,18.0740942,0 74.4401702,18.0742975,0 74.4401498,18.074287,0 74.4401359,18.0742797,0 74.4389082,18.0744474,0 74.4373607,18.0746403,0 74.4373668,18.0746113,0 74.4365933,18.074702,0 74.4366403,18.0749585,0 74.4380363,18.0747956,0 74.4389573,18.0747142,0 74.4400681,18.0745701,0 74.4401761,18.0745854,0 74.4414769,18.0743532,0 74.4414622,18.0740911,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> eJltMHuGQCi3OrmIxjEvyw<br/>
+        <b>Calculated Area:</b> 28747.78 Sq. Mtr. (2.8748 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश निवृत्ती खलाटे (Khata: 106)<br/>• प्रल्हाद सर्जेराव जगताप (Khata: 515)<br/>• अनिल दत्तात्रय  खलाटे (Khata: 544)<br/>• यश  अनिल  खलाटे (Khata: 545)<br/>• सोनाली मनोज कुंभार (Khata: 568)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4401137,18.0749576,0 74.4414751,18.0746779,0 74.4420783,18.0745356,0 74.442376,18.0744774,0 74.4429449,18.0743664,0 74.4428948,18.0738555,0 74.4427374,18.0738805,0 74.4422115,18.0739637,0 74.4414622,18.0740911,0 74.4414769,18.0743532,0 74.4401761,18.0745854,0 74.4400681,18.0745701,0 74.4389573,18.0747142,0 74.4380363,18.0747956,0 74.4366403,18.0749585,0 74.4366439,18.0749783,0 74.4366793,18.0752336,0 74.4394318,18.0750396,0 74.4401137,18.0749576,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> OBm_psZJSNqjlj6_cg83hA<br/>
+        <b>Calculated Area:</b> 22580.16 Sq. Mtr. (2.2580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शामराव नाना खलाटे (Khata: 228)<br/>• ग्रामपंचायत शिरष्णे (Khata: 45)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4402181,18.0755258,0 74.4401137,18.0749576,0 74.4394318,18.0750396,0 74.4366793,18.0752336,0 74.4366271,18.0757663,0 74.4366262,18.0757738,0 74.4393171,18.0756001,0 74.4402181,18.0755258,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> CCMH2SLBT3Okf7mXB4TUag<br/>
+        <b>Calculated Area:</b> 17768.96 Sq. Mtr. (1.7769 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धावजी बुवा पाणी पुरवठा मर्या. चेअरमन बुवाजी भिकोबा खलाटे (Khata: 153)<br/>• कलावती मनोहर खोमणे (Khata: 20)<br/>• मनोहर  जगु  खोमणे (Khata: 404)<br/>• जगदेव  मनोहर  खोमणे (Khata: 429)<br/>• ग्रामपंचायत शिरष्णे (Khata: 45)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4392367,18.0761195,0 74.4402332,18.0759832,0 74.4402796,18.0759361,0 74.4402198,18.0755351,0 74.4402181,18.0755258,0 74.4393171,18.0756001,0 74.4366262,18.0757738,0 74.4366039,18.0759738,0 74.4367398,18.0761364,0 74.4375388,18.076055,0 74.4382238,18.0759929,0 74.4384904,18.0759701,0 74.4385048,18.0760394,0 74.4385374,18.0761438,0 74.4386142,18.0762046,0 74.4392367,18.0761195,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> UNuZ-ORQT3SFA1TUuSM6Ow<br/>
+        <b>Calculated Area:</b> 4182.12 Sq. Mtr. (0.4182 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मोहन बबन होळकर (Khata: 138)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4406482,18.0761279,0 74.4406302,18.0758938,0 74.4402796,18.0759361,0 74.4402332,18.0759832,0 74.4392367,18.0761195,0 74.4392923,18.0763837,0 74.4399377,18.0762812,0 74.440343,18.0762222,0 74.4403725,18.0761666,0 74.4406482,18.0761279,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> DgVQyhoZRqOtyxkCvPVFEA<br/>
+        <b>Calculated Area:</b> 14009.19 Sq. Mtr. (1.4009 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नामदेव बबन होळकर, मनिषा केशव शिंदे, मोहन बबन होळकर, विमल दशरथ कदम, मालन बबन होळकर (Khata: 134)<br/>• मोहन बबन होळकर (Khata: 138)<br/>• संभाजी लालासो खलाटे, हर्षवर्धन शहाजी खलाटे, पल्लवी शहाजी खलाटे, शिवाजी लालासो खलाटे, विजया देवेंद्र दाते, मालती लालासो खलाटे (Khata: 205)<br/>• नामदेव  बबन होळकर (Khata: 498)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4401209,18.0765778,0 74.4407043,18.0764678,0 74.4406611,18.0762889,0 74.4406482,18.0761279,0 74.4403725,18.0761666,0 74.440343,18.0762222,0 74.4399377,18.0762812,0 74.4392923,18.0763837,0 74.4392367,18.0761195,0 74.4386142,18.0762046,0 74.4385374,18.0761438,0 74.4385048,18.0760394,0 74.4384904,18.0759701,0 74.4382238,18.0759929,0 74.4382717,18.0769128,0 74.4401177,18.0765784,0 74.4401209,18.0765778,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> ZQkmqJ7iQHGyfraJmzz93g<br/>
+        <b>Calculated Area:</b> 13331.68 Sq. Mtr. (1.3332 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबन गोविंद रणसिंग (Khata: 133)<br/>• बाजीराव आनंदराव इंगळे (Khata: 142)<br/>• कृष्णाबाई उत्तम काळभोर (Khata: 27)<br/>• ग्रामपंचायत शिरष्णे (Khata: 45)<br/>• सिंधू जयवंत काळभोर (Khata: 653)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4382717,18.0769128,0 74.4382238,18.0759929,0 74.4375388,18.076055,0 74.4367398,18.0761364,0 74.4367498,18.0761484,0 74.4374806,18.0771002,0 74.4382433,18.0769179,0 74.4382717,18.0769128,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> पांढरवाडी (Pandharwadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> eFUDahZxQtKg_snGpXpT8g<br/>
+        <b>Calculated Area:</b> 55956.46 Sq. Mtr. (5.5956 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंदराव भाऊसो गाडेकर (Khata: 283)<br/>• केशव भाऊसो गाडेकर (Khata: 284)<br/>• पोपट भाऊसो गाडेकर (Khata: 285)<br/>• वैजयंता भाऊसो गाडेकर, संगिता सदाशिव रणवरे, केशव भाऊसो गाडेकर, चंद्रकला दत्तात्रय मोरे, पोपट भाऊसो गाडेकर, आनंदराव भाऊसो गाडेकर (Khata: 356)<br/>• लिलाबाई तुकाराम गाडेकर, सुरेखा दत्तात्रय खलाटे, दत्तात्रय तुकाराम गाडेकर, शालन भानुदास खलाटे, मंगल किसन जाधव (Khata: 65)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.440329,18.0787082,0 74.4403246,18.0786595,0 74.4402792,18.0781594,0 74.4401209,18.0765778,0 74.4401177,18.0765784,0 74.4382717,18.0769128,0 74.4382433,18.0769179,0 74.4374806,18.0771002,0 74.4374966,18.077121,0 74.4377631,18.0773488,0 74.4376718,18.0776999,0 74.4387573,18.0790398,0 74.4396067,18.0788524,0 74.4403053,18.078713,0 74.440329,18.0787082,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

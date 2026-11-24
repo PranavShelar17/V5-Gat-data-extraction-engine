@@ -1,0 +1,98 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_402_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_402",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5044346,
+              18.1064314
+            ],
+            [
+              74.5044205,
+              18.1063961
+            ],
+            [
+              74.5042645,
+              18.106014
+            ],
+            [
+              74.5040402,
+              18.1054647
+            ],
+            [
+              74.5040359,
+              18.1054534
+            ],
+            [
+              74.5035721,
+              18.1055345
+            ],
+            [
+              74.5038754,
+              18.1063312
+            ],
+            [
+              74.5038794,
+              18.1064266
+            ],
+            [
+              74.5044346,
+              18.1064314
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "402",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 5583.6,
+        "area_hectares": 0.5584,
+        "centroid_latitude": 18.1060537,
+        "centroid_longitude": 74.5041064,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "राजीव संपतराव शिंदे",
+          "शंभुराज राजीव शिंदे"
+        ],
+        "khata_numbers": [
+          "8193",
+          "6615"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "402",
+            "holder_name": "राजीव संपतराव शिंदे",
+            "khata_no": "6615",
+            "recorded_area": 0.37,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "402",
+            "holder_name": "शंभुराज राजीव शिंदे",
+            "khata_no": "8193",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

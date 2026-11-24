@@ -1,0 +1,298 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_85_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_85",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4943207,
+              18.1615954
+            ],
+            [
+              74.4933237,
+              18.1614198
+            ],
+            [
+              74.4932817,
+              18.1621136
+            ],
+            [
+              74.4932191,
+              18.1636547
+            ],
+            [
+              74.4936397,
+              18.163755
+            ],
+            [
+              74.4936501,
+              18.1637571
+            ],
+            [
+              74.4943207,
+              18.1615954
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "85",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 19124.89,
+        "area_hectares": 1.9125,
+        "centroid_latitude": 18.1625559,
+        "centroid_longitude": 74.4936794,
+        "is_valid_geometry": true,
+        "total_farmers": 23,
+        "farmer_names": [
+          "अतुल विनायक गोसावी",
+          "प्रतिभा शरदचंद्र पवार",
+          "सुप्रिया सदानंद सुळे",
+          "शरदचंद्रजी गोविंदराव पवार",
+          "शोभा रोहिदास हिरवे",
+          "मिना महेशकुमार सोनवने",
+          "महादेव जगन्नाथ गायकवाड",
+          "बाजीराव सोनबा खेसे, महादेव सोनबा खेसे",
+          "राजाराम पांडुरंग ढोक",
+          "रविंद्र दादासो खोमणे",
+          "नितिन नानासो गोलांडे",
+          "प्रविण  भगवान  चांदगुडे",
+          "अजित बाळासाहेब गाडेकर",
+          "अश्विनी विजयकुमार चौंडकर",
+          "अश्विनी विजयकुमार चौंडकर",
+          "अप्पासो काळुराम चौंडकर",
+          "प्रदिप सदाशिव तावरे, अशोक पाटील तावरे, जयश्री प्रमोद भगत, सुनिल वसंतराव पवार, विलास सदाशिव तावरे",
+          "जयश्री प्रमोद भगत, प्रदिप सदाशिव तावरे, विलास सदाशिव तावरे, सुनिल वसंतराव पवार, अशोक पाटील तावरे",
+          "सविता संपतराव गायकवाड",
+          "महाराष्ट्र शासन",
+          "सुनिल वसंतराव पवार, अशोक पाटील तावरे, जयश्री प्रमोद भगत, प्रदिप सदाशिव तावरे, विलास सदाशिव तावरे",
+          "विजयकुमार आप्पासाहेब चौंडकर, जयकुमार आप्पासाहेब चौंडकर",
+          "प्रफ़ुल्लता प्रफ़ुल्लकुमार शहा, शितल प्रफ़ुल्लकुमार शहा"
+        ],
+        "khata_numbers": [
+          "939",
+          "8662",
+          "6935",
+          "6504",
+          "6936",
+          "8443",
+          "2077",
+          "2407",
+          "2340",
+          "2082",
+          "2081",
+          "2068",
+          "7094",
+          "2341",
+          "8444",
+          "21",
+          "7340",
+          "2097",
+          "2179",
+          "2096",
+          "2101"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "85/1",
+            "holder_name": "अतुल विनायक गोसावी",
+            "khata_no": "21",
+            "recorded_area": 0.86,
+            "pot_kharaba": 0.07,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "85/2",
+            "holder_name": "प्रतिभा शरदचंद्र पवार",
+            "khata_no": "6935",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "85/2",
+            "holder_name": "सुप्रिया सदानंद सुळे",
+            "khata_no": "6936",
+            "recorded_area": 0.59,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "85/2",
+            "holder_name": "शरदचंद्रजी गोविंदराव पवार",
+            "khata_no": "939",
+            "recorded_area": 0.59,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट29",
+            "holder_name": "शोभा रोहिदास हिरवे",
+            "khata_no": "2096",
+            "recorded_area": 0.0102,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट29",
+            "holder_name": "मिना महेशकुमार सोनवने",
+            "khata_no": "2097",
+            "recorded_area": 0.0102,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.10",
+            "holder_name": "महादेव जगन्नाथ गायकवाड",
+            "khata_no": "2081",
+            "recorded_area": 0.0252,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.11",
+            "holder_name": "बाजीराव सोनबा खेसे, महादेव सोनबा खेसे",
+            "khata_no": "2077",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.15",
+            "holder_name": "राजाराम पांडुरंग ढोक",
+            "khata_no": "2340",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.16",
+            "holder_name": "रविंद्र दादासो खोमणे",
+            "khata_no": "2341",
+            "recorded_area": 0.0126,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.16",
+            "holder_name": "नितिन नानासो गोलांडे",
+            "khata_no": "6504",
+            "recorded_area": 0.0126,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.17",
+            "holder_name": "प्रविण  भगवान  चांदगुडे",
+            "khata_no": "7094",
+            "recorded_area": 0.0252,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.18",
+            "holder_name": "अजित बाळासाहेब गाडेकर",
+            "khata_no": "8662",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.22",
+            "holder_name": "अश्विनी विजयकुमार चौंडकर",
+            "khata_no": "8443",
+            "recorded_area": 0.0204,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.23",
+            "holder_name": "अश्विनी विजयकुमार चौंडकर",
+            "khata_no": "8444",
+            "recorded_area": 0.0204,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.30",
+            "holder_name": "अप्पासो काळुराम चौंडकर",
+            "khata_no": "7340",
+            "recorded_area": 0.024,
+            "pot_kharaba": 0.0,
+            "holder_order": 16
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.31",
+            "holder_name": "प्रदिप सदाशिव तावरे, अशोक पाटील तावरे, जयश्री प्रमोद भगत, सुनिल वसंतराव पवार, विलास सदाशिव तावरे",
+            "khata_no": "2082",
+            "recorded_area": 0.024696,
+            "pot_kharaba": 0.0,
+            "holder_order": 17
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.32",
+            "holder_name": "जयश्री प्रमोद भगत, प्रदिप सदाशिव तावरे, विलास सदाशिव तावरे, सुनिल वसंतराव पवार, अशोक पाटील तावरे",
+            "khata_no": "2082",
+            "recorded_area": 0.02058,
+            "pot_kharaba": 0.0,
+            "holder_order": 18
+          },
+          {
+            "sub_survey_no": "85/2/प्लॉट नं.9",
+            "holder_name": "सविता संपतराव गायकवाड",
+            "khata_no": "2068",
+            "recorded_area": 0.0198,
+            "pot_kharaba": 0.0,
+            "holder_order": 19
+          },
+          {
+            "sub_survey_no": "85/86/2/प्लॉटनं.46",
+            "holder_name": "महाराष्ट्र शासन",
+            "khata_no": "2179",
+            "recorded_area": 0.486418,
+            "pot_kharaba": 0.0,
+            "holder_order": 20
+          },
+          {
+            "sub_survey_no": "85/86/2/प्लॉट नं.47",
+            "holder_name": "सुनिल वसंतराव पवार, अशोक पाटील तावरे, जयश्री प्रमोद भगत, प्रदिप सदाशिव तावरे, विलास सदाशिव तावरे",
+            "khata_no": "2082",
+            "recorded_area": 0.278029,
+            "pot_kharaba": 0.0,
+            "holder_order": 21
+          },
+          {
+            "sub_survey_no": "85/86/2/प्लॉट नं.47",
+            "holder_name": "विजयकुमार आप्पासाहेब चौंडकर, जयकुमार आप्पासाहेब चौंडकर",
+            "khata_no": "2101",
+            "recorded_area": 0.010232,
+            "pot_kharaba": 0.0,
+            "holder_order": 22
+          },
+          {
+            "sub_survey_no": "85/86/2/प्लॉट नं.47",
+            "holder_name": "प्रफ़ुल्लता प्रफ़ुल्लकुमार शहा, शितल प्रफ़ुल्लकुमार शहा",
+            "khata_no": "2407",
+            "recorded_area": 0.013239,
+            "pot_kharaba": 0.0,
+            "holder_order": 23
+          }
+        ]
+      }
+    }
+  ]
+}

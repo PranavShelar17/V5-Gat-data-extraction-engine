@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_509_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_509",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5101546,
+              18.1202278
+            ],
+            [
+              74.5101518,
+              18.1200891
+            ],
+            [
+              74.5084279,
+              18.1200759
+            ],
+            [
+              74.5075186,
+              18.120078
+            ],
+            [
+              74.5075353,
+              18.1203569
+            ],
+            [
+              74.5080529,
+              18.1203267
+            ],
+            [
+              74.5082323,
+              18.1202471
+            ],
+            [
+              74.5101546,
+              18.1202278
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "509",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 5569.64,
+        "area_hectares": 0.557,
+        "centroid_latitude": 18.1202037,
+        "centroid_longitude": 74.5087785,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "विट्ठल मार्तंड चोरमले"
+        ],
+        "khata_numbers": [
+          "1386"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "509",
+            "holder_name": "विट्ठल मार्तंड चोरमले",
+            "khata_no": "1386",
+            "recorded_area": 0.62,
+            "pot_kharaba": 0.01,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

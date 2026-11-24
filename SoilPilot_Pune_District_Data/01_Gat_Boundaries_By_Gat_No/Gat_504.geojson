@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_504_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_504",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5080332,
+              18.1189013
+            ],
+            [
+              74.5079549,
+              18.1183781
+            ],
+            [
+              74.5077607,
+              18.1184073
+            ],
+            [
+              74.5076982,
+              18.1179852
+            ],
+            [
+              74.5061969,
+              18.1180142
+            ],
+            [
+              74.5063699,
+              18.1187216
+            ],
+            [
+              74.5077485,
+              18.1186217
+            ],
+            [
+              74.5077943,
+              18.118924
+            ],
+            [
+              74.5080332,
+              18.1189013
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "504",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12932.7,
+        "area_hectares": 1.2933,
+        "centroid_latitude": 18.1185394,
+        "centroid_longitude": 74.50751,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "दिलीप नंदराम निकम",
+          "प्रमिला सुरेश तावरे",
+          "दिलीप नंदराम निकम, रणजित सुरेश तावरे, प्रमिला सुरेश तावरे",
+          "रणजीत सुरेश तावरे"
+        ],
+        "khata_numbers": [
+          "543",
+          "6291",
+          "544",
+          "278"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "504",
+            "holder_name": "दिलीप नंदराम निकम",
+            "khata_no": "278",
+            "recorded_area": 0.38,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "504",
+            "holder_name": "प्रमिला सुरेश तावरे",
+            "khata_no": "543",
+            "recorded_area": 0.47,
+            "pot_kharaba": 0.01,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "504",
+            "holder_name": "दिलीप नंदराम निकम, रणजित सुरेश तावरे, प्रमिला सुरेश तावरे",
+            "khata_no": "544",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "504",
+            "holder_name": "रणजीत सुरेश तावरे",
+            "khata_no": "6291",
+            "recorded_area": 0.67,
+            "pot_kharaba": 0.01,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

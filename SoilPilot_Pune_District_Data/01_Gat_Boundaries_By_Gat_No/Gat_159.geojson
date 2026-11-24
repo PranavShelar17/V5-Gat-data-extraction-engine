@@ -1,0 +1,102 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_159_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_159",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5272155,
+              18.1216107
+            ],
+            [
+              74.5275421,
+              18.1215448
+            ],
+            [
+              74.5282632,
+              18.121433
+            ],
+            [
+              74.5282764,
+              18.1213333
+            ],
+            [
+              74.5282673,
+              18.1212072
+            ],
+            [
+              74.5280834,
+              18.1212142
+            ],
+            [
+              74.526631,
+              18.1215109
+            ],
+            [
+              74.5266399,
+              18.121636
+            ],
+            [
+              74.5266264,
+              18.1217296
+            ],
+            [
+              74.5272155,
+              18.1216107
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "159",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 4320.19,
+        "area_hectares": 0.432,
+        "centroid_latitude": 18.121483,
+        "centroid_longitude": 74.5274761,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "रविराज यशवंतराव तावरे",
+          "यशवंत शंकरराव तावरे"
+        ],
+        "khata_numbers": [
+          "745",
+          "6577"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "159",
+            "holder_name": "रविराज यशवंतराव तावरे",
+            "khata_no": "6577",
+            "recorded_area": 0.215,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "159",
+            "holder_name": "यशवंत शंकरराव तावरे",
+            "khata_no": "745",
+            "recorded_area": 0.215,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

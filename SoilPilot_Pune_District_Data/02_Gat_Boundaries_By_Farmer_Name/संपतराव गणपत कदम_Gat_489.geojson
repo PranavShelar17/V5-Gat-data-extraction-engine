@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "name": "संपतराव गणपत कदम_Gat_489",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "संपतराव गणपत कदम_Gat_489",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5054527,
+              18.1190989
+            ],
+            [
+              74.505652,
+              18.1190744
+            ],
+            [
+              74.5051403,
+              18.1185149
+            ],
+            [
+              74.5042323,
+              18.1186221
+            ],
+            [
+              74.5043436,
+              18.119098
+            ],
+            [
+              74.5043597,
+              18.1190991
+            ],
+            [
+              74.5054527,
+              18.1190989
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "संपतराव गणपत कदम",
+        "gat_number": "489",
+        "khata_number": "8587",
+        "recorded_area_ha": 0.5,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 7120.98,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1189437,
+        "centroid_longitude": 74.5049476,
+        "all_co_holders_on_gat": [
+          "विजय तुकाराम कदम",
+          "नथुराम अन्याबा तावरे",
+          "रंजना अंकुश तावरे",
+          "संपतराव गणपत कदम",
+          "अंकुश अन्याबा तावरे"
+        ]
+      }
+    }
+  ]
+}

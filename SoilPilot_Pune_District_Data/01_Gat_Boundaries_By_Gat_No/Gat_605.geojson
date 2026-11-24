@@ -1,0 +1,208 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_605_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_605",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4833046,
+              18.1709089
+            ],
+            [
+              74.483575,
+              18.1700713
+            ],
+            [
+              74.484046,
+              18.1686166
+            ],
+            [
+              74.4845823,
+              18.1669477
+            ],
+            [
+              74.4848369,
+              18.1661428
+            ],
+            [
+              74.4850706,
+              18.1654249
+            ],
+            [
+              74.4830789,
+              18.1656177
+            ],
+            [
+              74.4827887,
+              18.1656557
+            ],
+            [
+              74.4827872,
+              18.1656588
+            ],
+            [
+              74.4826351,
+              18.166331
+            ],
+            [
+              74.4821744,
+              18.1684815
+            ],
+            [
+              74.4819879,
+              18.1691352
+            ],
+            [
+              74.4819668,
+              18.1691496
+            ],
+            [
+              74.4820931,
+              18.169285
+            ],
+            [
+              74.4821907,
+              18.1693953
+            ],
+            [
+              74.4826278,
+              18.1700538
+            ],
+            [
+              74.4830684,
+              18.1709541
+            ],
+            [
+              74.4832597,
+              18.1709175
+            ],
+            [
+              74.4833046,
+              18.1709089
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "605",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 107253.57,
+        "area_hectares": 10.7254,
+        "centroid_latitude": 18.168403,
+        "centroid_longitude": 74.4831252,
+        "is_valid_geometry": true,
+        "total_farmers": 9,
+        "farmer_names": [
+          "मोहन तात्याबा घुले",
+          "मारुती कोंडीबा घुले",
+          "रामचंद्र तात्याबा घुले",
+          "रंजना पोपट घुले",
+          "शिवाजीराव कोंडिबा घुले",
+          "नागरबाई बाळासो घुले",
+          "संपत कोंडिबा घुले",
+          "छाया महादेव घुले",
+          "राजेंद्र संपत घुले"
+        ],
+        "khata_numbers": [
+          "6420",
+          "460",
+          "7145",
+          "3094",
+          "7919",
+          "216",
+          "1666",
+          "1667",
+          "215"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "605",
+            "holder_name": "मोहन तात्याबा घुले",
+            "khata_no": "1666",
+            "recorded_area": 1.5967,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "मारुती कोंडीबा घुले",
+            "khata_no": "1667",
+            "recorded_area": 0.9979,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "रामचंद्र तात्याबा घुले",
+            "khata_no": "215",
+            "recorded_area": 1.5967,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "रंजना पोपट घुले",
+            "khata_no": "216",
+            "recorded_area": 0.948,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "शिवाजीराव कोंडिबा घुले",
+            "khata_no": "3094",
+            "recorded_area": 0.948,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "नागरबाई बाळासो घुले",
+            "khata_no": "460",
+            "recorded_area": 0.948,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "संपत कोंडिबा घुले",
+            "khata_no": "6420",
+            "recorded_area": 0.348,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "छाया महादेव घुले",
+            "khata_no": "7145",
+            "recorded_area": 1.5967,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "605",
+            "holder_name": "राजेंद्र संपत घुले",
+            "khata_no": "7919",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_381_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_381",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4961886,
+              18.1021902
+            ],
+            [
+              74.495978,
+              18.1013441
+            ],
+            [
+              74.4952599,
+              18.1015427
+            ],
+            [
+              74.4955636,
+              18.1025063
+            ],
+            [
+              74.4958105,
+              18.102568
+            ],
+            [
+              74.4961725,
+              18.1021934
+            ],
+            [
+              74.4961886,
+              18.1021902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "381",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 8542.18,
+        "area_hectares": 0.8542,
+        "centroid_latitude": 18.1020764,
+        "centroid_longitude": 74.4958802,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "अलका रामचंद्र पैठणकर",
+          "भरतसिंग रामचंद्र  पैठणकर",
+          "जितेंद्र  रामचंद्र  पैठणकर"
+        ],
+        "khata_numbers": [
+          "7813",
+          "46",
+          "7814"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "381",
+            "holder_name": "अलका रामचंद्र पैठणकर",
+            "khata_no": "46",
+            "recorded_area": 0.52,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "381",
+            "holder_name": "भरतसिंग रामचंद्र  पैठणकर",
+            "khata_no": "7813",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "381",
+            "holder_name": "जितेंद्र  रामचंद्र  पैठणकर",
+            "khata_no": "7814",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

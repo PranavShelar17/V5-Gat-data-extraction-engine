@@ -1,0 +1,1002 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_645_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_645",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5014709,
+              18.1406591
+            ],
+            [
+              74.5007816,
+              18.1402687
+            ],
+            [
+              74.4992278,
+              18.1394317
+            ],
+            [
+              74.4990346,
+              18.139342
+            ],
+            [
+              74.4984032,
+              18.1402177
+            ],
+            [
+              74.4986815,
+              18.1403137
+            ],
+            [
+              74.4996845,
+              18.1405821
+            ],
+            [
+              74.5011759,
+              18.1409844
+            ],
+            [
+              74.5014709,
+              18.1406591
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "645",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 24627.58,
+        "area_hectares": 2.4628,
+        "centroid_latitude": 18.1402732,
+        "centroid_longitude": 74.4999923,
+        "is_valid_geometry": true,
+        "total_farmers": 93,
+        "farmer_names": [
+          "सुरेश महादेव साळुंके, दशरथ धुळाजी लोखंडे",
+          "बाळासो लक्ष्मण जाधव",
+          "श्रीनिवास महादेव वायकर",
+          "अरुण यशवंत जाधव",
+          "मंदा किरण पोमणे",
+          "महेंद्र महालिंग भुंजे",
+          "यशवंत  नारायण  भिगवणकर",
+          "प्रविण शिवाजी भापकर",
+          "सुरेखा दिलीप साळुंके",
+          "मंगल कांतीलाल मुळीक",
+          "पोपट दिनकर मंडलिक",
+          "लक्ष्मीबाई बबन जगताप",
+          "संपत तुकाराम कराडे",
+          "श्रीकांत तुकाराम कराडे",
+          "बबन वामनराव जगताप",
+          "शप्पी यासीन इनामदार",
+          "नवनाथ विठ्ठल वाघमोडे",
+          "भालचंद्र पोपटराव साळूंके",
+          "शप्पी यासीन इनामदार",
+          "शशिकला संभाजी भोई, संजीवकुमार संभाजी भोई, शुभांगी संभाजी भोई",
+          "संजीवकुमार संभाजी भोई",
+          "कैलास एकनाथ पवार",
+          "अरविंद विश्वनाथ जगदाळे",
+          "वसंत बाबुराव जगदाळे",
+          "अजित  दत्तात्रय  जगदाळे",
+          "मधुकर श्रीरंग निंबाळकर",
+          "विठ्ठल पांडुरंग भापकर",
+          "निर्मला विठ्ठल भापकर",
+          "वर्षा यशवंत गाडेकर",
+          "भामादेवी महादेव कोकरे",
+          "यशवंत जगन्नाथ गाडेकर",
+          "यशवंत जगन्नाथ गाडेकर",
+          "ओंकार सोपान मदने",
+          "अश्विनी कपिल शिंदे तर्फे कु मु सुजाता नंदकुमार पोळ",
+          "चित्रा मिलींद पोळ",
+          "बाळु रामा बागाव",
+          "राजेश बापुराव कोळेकर",
+          "रामचंद्र भिकाजी लोखंडे",
+          "सुखदेव बाबुराव बोबडे",
+          "हौसाबाई जालिंदर बिबे",
+          "सुखदेव बाबुराव बोबडे",
+          "अनुराधा अरुण पाटसकर",
+          "खंडेराव  आबा  केसकर",
+          "सुलम गणेश भोसले, सागर प्रकाश जगताप",
+          "किर्ती प्रकाश सांळुखे, ज्ञानेश प्रकाश सांळुखे, स्वाती दिनानाथ मोरे",
+          "नलिनी विलास सायकर",
+          "मनोहर शिवाजी जगताप, अशोक शिवाजी जगताप",
+          "शशिकुमार सदाशिवराव शानभाग",
+          "महादेव आण्णा मासाळ",
+          "पांडूरंग नामदेव धायगुडे",
+          "महादेव रामचंद्र घाटे",
+          "मोहन दादासाहेब गोलांडे",
+          "महेश गोपाळ क्षिरसागर, अभिजीत सुभाष माने",
+          "महेंद्र महालिंग भुंजे",
+          "दिलीप अनंतराव कानतोडे, जितेंद्र चुडामन खोमणे",
+          "रणजित रंगराव साळुंके",
+          "शोभा रमेश माने",
+          "संग्राम धारासिंग गोंडे",
+          "समर्थ सुदाम वाईकर",
+          "अमित वसंत साळुंके",
+          "अमित सुभाष सस्ते, सुमित सुभाष सस्ते",
+          "रणजित वसंत साळुंके",
+          "विशाल वसंतराव माने",
+          "दादा  संताजी  यादव",
+          "अजय   रंगराव   साळुंके",
+          "अजय   रंगराव   साळुंके",
+          "राजश्री रमेश महाजन",
+          "शिवराम दास ., राधागोपिनाथ भक्त समाज तर्फे अधिकृत अधिकारी",
+          "शिवराम दास ., राधागोपिनाथ भक्त समाज तर्फे अधिकृत अधिकारी",
+          "राजेश्री हनुमंतराव देवकाते",
+          "स्नेहल श्रीकांत  मोरे, प्रतीक्षा  विकास  निंबाळकर, राजश्री  विकास  निंबाळकर, रविराज  विकास  निंबाळकर, माधुरी अमोल तावरे",
+          "विश्वास ज्ञानदेव शिंदे",
+          "गंगा प्रदिप उनउने",
+          "दयानंद चंद्रकांत भिंगारदेवे",
+          "दयानंद चंद्रकांत भिंगारदेवे",
+          "दयानंद चंद्रकांत भिंगारदेवे",
+          "दयानंद चंद्रकांत भिंगारदेवे",
+          "दिपक सिताराम देशमुख",
+          "नानासो बबन पिंगळे",
+          "श्रीनिवास राव आंदे",
+          "यज्ञेश  राजेंद्र  ढोले, सुरेखा  राजेंद्र  ढोले",
+          "महाराष्ट्र शासन",
+          "देवानंद आण्णाचार्य धर्माधिकारी",
+          "नामदेव भिकाजी लोखंडे",
+          "संजय महादेव वाबळे",
+          "जयश्री प्रमोद भगत, विलास सदाशिव तावरे, प्रदिप सदाशिव तावरे",
+          "दत्तात्रय कृष्णा करडे",
+          "विलास सदाशिव तावरे",
+          "शब्बीर कादर सय्यद, नौशादबी सिराजुद्दीन सय्यद, शकीला ईब्राहीम शेख, शमशाद चाँद महात, सहारा महामूद शेख, शकील कादर सय्यद",
+          "सचिन सिताराम भगत, मच्छिंद्र माणिक मुळीक",
+          "रविंद्र महादेव कोकरे",
+          "सुरेखा तुकाराम भगत",
+          "प्रदिप सदाशिव तावरे"
+        ],
+        "khata_numbers": [
+          "3166",
+          "2166",
+          "8926",
+          "8358",
+          "9155",
+          "6863",
+          "6849",
+          "8243",
+          "2141",
+          "2132",
+          "2164",
+          "2129",
+          "8242",
+          "2179",
+          "2163",
+          "3162",
+          "8693",
+          "2150",
+          "2152",
+          "7750",
+          "2155",
+          "8248",
+          "2367",
+          "2177",
+          "2125",
+          "3108",
+          "8545",
+          "2181",
+          "2182",
+          "2375",
+          "6924",
+          "2148",
+          "2134",
+          "6927",
+          "2183",
+          "2151",
+          "8427",
+          "3161",
+          "2154",
+          "8431",
+          "7223",
+          "3163",
+          "2136",
+          "2165",
+          "8333",
+          "8426",
+          "2133",
+          "2162",
+          "8422",
+          "8744",
+          "8344",
+          "6423",
+          "2137",
+          "8424",
+          "3302",
+          "8708",
+          "6424",
+          "6922",
+          "2144",
+          "2147",
+          "162",
+          "2363",
+          "2368",
+          "2156",
+          "6148",
+          "3147",
+          "9189",
+          "2126",
+          "7611",
+          "8334",
+          "3217",
+          "8357",
+          "6925",
+          "8306",
+          "6794",
+          "6929",
+          "7148",
+          "2142",
+          "3308",
+          "6923",
+          "8330",
+          "6643",
+          "2366",
+          "6926",
+          "8423",
+          "6928",
+          "2158"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "645/प्लॉट1",
+            "holder_name": "सुरेश महादेव साळुंके, दशरथ धुळाजी लोखंडे",
+            "khata_no": "6643",
+            "recorded_area": 0.027,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "645/प्लॉट10",
+            "holder_name": "बाळासो लक्ष्मण जाधव",
+            "khata_no": "2132",
+            "recorded_area": 0.01795,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "645/प्लॉट10",
+            "holder_name": "श्रीनिवास महादेव वायकर",
+            "khata_no": "8306",
+            "recorded_area": 0.00365,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "645/प्लॉट11",
+            "holder_name": "अरुण यशवंत जाधव",
+            "khata_no": "2125",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "645/प्लॉट12",
+            "holder_name": "मंदा किरण पोमणे",
+            "khata_no": "2142",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "645/प्लॉट13",
+            "holder_name": "महेंद्र महालिंग भुंजे",
+            "khata_no": "2148",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "645/प्लॉट14",
+            "holder_name": "यशवंत  नारायण  भिगवणकर",
+            "khata_no": "6794",
+            "recorded_area": 0.0243,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "645/प्लॉट15",
+            "holder_name": "प्रविण शिवाजी भापकर",
+            "khata_no": "3166",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "645/प्लॉट16",
+            "holder_name": "सुरेखा दिलीप साळुंके",
+            "khata_no": "6423",
+            "recorded_area": 0.0198,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "645/प्लॉट17",
+            "holder_name": "मंगल कांतीलाल मुळीक",
+            "khata_no": "2150",
+            "recorded_area": 0.0288,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "645/प्लॉट18",
+            "holder_name": "पोपट दिनकर मंडलिक",
+            "khata_no": "2126",
+            "recorded_area": 0.0182,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "645/प्लॉट19",
+            "holder_name": "लक्ष्मीबाई बबन जगताप",
+            "khata_no": "2147",
+            "recorded_area": 0.01815,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "645/प्लॉट2",
+            "holder_name": "संपत तुकाराम कराडे",
+            "khata_no": "6922",
+            "recorded_area": 0.0108,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "645/प्लॉट2",
+            "holder_name": "श्रीकांत तुकाराम कराडे",
+            "khata_no": "6923",
+            "recorded_area": 0.0108,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "645/प्लॉट20",
+            "holder_name": "बबन वामनराव जगताप",
+            "khata_no": "2141",
+            "recorded_area": 0.01875,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          },
+          {
+            "sub_survey_no": "645/प्लॉट21",
+            "holder_name": "शप्पी यासीन इनामदार",
+            "khata_no": "2155",
+            "recorded_area": 0.0083,
+            "pot_kharaba": 0.0,
+            "holder_order": 16
+          },
+          {
+            "sub_survey_no": "645/प्लॉट21",
+            "holder_name": "नवनाथ विठ्ठल वाघमोडे",
+            "khata_no": "2363",
+            "recorded_area": 0.0172,
+            "pot_kharaba": 0.0,
+            "holder_order": 17
+          },
+          {
+            "sub_survey_no": "645/प्लॉट22",
+            "holder_name": "भालचंद्र पोपटराव साळूंके",
+            "khata_no": "2137",
+            "recorded_area": 0.0172,
+            "pot_kharaba": 0.0,
+            "holder_order": 18
+          },
+          {
+            "sub_survey_no": "645/प्लॉट22",
+            "holder_name": "शप्पी यासीन इनामदार",
+            "khata_no": "2155",
+            "recorded_area": 0.008925,
+            "pot_kharaba": 0.0,
+            "holder_order": 19
+          },
+          {
+            "sub_survey_no": "645/प्लॉट23",
+            "holder_name": "शशिकला संभाजी भोई, संजीवकुमार संभाजी भोई, शुभांगी संभाजी भोई",
+            "khata_no": "2129",
+            "recorded_area": 0.019575,
+            "pot_kharaba": 0.0,
+            "holder_order": 20
+          },
+          {
+            "sub_survey_no": "645/प्लॉट23",
+            "holder_name": "संजीवकुमार संभाजी भोई",
+            "khata_no": "3308",
+            "recorded_area": 0.019575,
+            "pot_kharaba": 0.0,
+            "holder_order": 21
+          },
+          {
+            "sub_survey_no": "645/प्लॉट24",
+            "holder_name": "कैलास एकनाथ पवार",
+            "khata_no": "2366",
+            "recorded_area": 0.026325,
+            "pot_kharaba": 0.0,
+            "holder_order": 22
+          },
+          {
+            "sub_survey_no": "645/प्लॉट25",
+            "holder_name": "अरविंद विश्वनाथ जगदाळे",
+            "khata_no": "2367",
+            "recorded_area": 0.007,
+            "pot_kharaba": 0.0,
+            "holder_order": 23
+          },
+          {
+            "sub_survey_no": "645/प्लॉट25",
+            "holder_name": "वसंत बाबुराव जगदाळे",
+            "khata_no": "2368",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 24
+          },
+          {
+            "sub_survey_no": "645/प्लॉट26",
+            "holder_name": "अजित  दत्तात्रय  जगदाळे",
+            "khata_no": "8693",
+            "recorded_area": 0.02205,
+            "pot_kharaba": 0.0,
+            "holder_order": 25
+          },
+          {
+            "sub_survey_no": "645/प्लॉट27",
+            "holder_name": "मधुकर श्रीरंग निंबाळकर",
+            "khata_no": "2154",
+            "recorded_area": 0.0225,
+            "pot_kharaba": 0.0,
+            "holder_order": 26
+          },
+          {
+            "sub_survey_no": "645/प्लॉट28",
+            "holder_name": "विठ्ठल पांडुरंग भापकर",
+            "khata_no": "6926",
+            "recorded_area": 0.01615,
+            "pot_kharaba": 0.0,
+            "holder_order": 27
+          },
+          {
+            "sub_survey_no": "645/प्लॉट29",
+            "holder_name": "निर्मला विठ्ठल भापकर",
+            "khata_no": "6927",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 28
+          },
+          {
+            "sub_survey_no": "645/प्लॉट29",
+            "holder_name": "वर्षा यशवंत गाडेकर",
+            "khata_no": "6928",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 29
+          },
+          {
+            "sub_survey_no": "645/प्लॉट3",
+            "holder_name": "भामादेवी महादेव कोकरे",
+            "khata_no": "2136",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 30
+          },
+          {
+            "sub_survey_no": "645/प्लॉट30",
+            "holder_name": "यशवंत जगन्नाथ गाडेकर",
+            "khata_no": "7750",
+            "recorded_area": 0.019,
+            "pot_kharaba": 0.0,
+            "holder_order": 31
+          },
+          {
+            "sub_survey_no": "645/प्लॉट31",
+            "holder_name": "यशवंत जगन्नाथ गाडेकर",
+            "khata_no": "2151",
+            "recorded_area": 0.019,
+            "pot_kharaba": 0.0,
+            "holder_order": 32
+          },
+          {
+            "sub_survey_no": "645/प्लॉट32",
+            "holder_name": "ओंकार सोपान मदने",
+            "khata_no": "2144",
+            "recorded_area": 0.019,
+            "pot_kharaba": 0.0,
+            "holder_order": 33
+          },
+          {
+            "sub_survey_no": "645/प्लॉट33",
+            "holder_name": "अश्विनी कपिल शिंदे तर्फे कु मु सुजाता नंदकुमार पोळ",
+            "khata_no": "8242",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 34
+          },
+          {
+            "sub_survey_no": "645/प्लॉट33",
+            "holder_name": "चित्रा मिलींद पोळ",
+            "khata_no": "8243",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 35
+          },
+          {
+            "sub_survey_no": "645/प्लॉट34",
+            "holder_name": "बाळु रामा बागाव",
+            "khata_no": "2152",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 36
+          },
+          {
+            "sub_survey_no": "645/प्लॉट34",
+            "holder_name": "राजेश बापुराव कोळेकर",
+            "khata_no": "7223",
+            "recorded_area": 0.0095,
+            "pot_kharaba": 0.0,
+            "holder_order": 37
+          },
+          {
+            "sub_survey_no": "645/प्लॉट35",
+            "holder_name": "रामचंद्र भिकाजी लोखंडे",
+            "khata_no": "6148",
+            "recorded_area": 0.016388,
+            "pot_kharaba": 0.0,
+            "holder_order": 38
+          },
+          {
+            "sub_survey_no": "645/प्लॉट35",
+            "holder_name": "सुखदेव बाबुराव बोबडे",
+            "khata_no": "6849",
+            "recorded_area": 0.016387,
+            "pot_kharaba": 0.0,
+            "holder_order": 39
+          },
+          {
+            "sub_survey_no": "645/प्लॉट36",
+            "holder_name": "हौसाबाई जालिंदर बिबे",
+            "khata_no": "8744",
+            "recorded_area": 0.016387,
+            "pot_kharaba": 0.0,
+            "holder_order": 40
+          },
+          {
+            "sub_survey_no": "645/प्लॉट36",
+            "holder_name": "सुखदेव बाबुराव बोबडे",
+            "khata_no": "9189",
+            "recorded_area": 0.016388,
+            "pot_kharaba": 0.0,
+            "holder_order": 41
+          },
+          {
+            "sub_survey_no": "645/प्लॉट37",
+            "holder_name": "अनुराधा अरुण पाटसकर",
+            "khata_no": "6929",
+            "recorded_area": 0.001413,
+            "pot_kharaba": 0.0,
+            "holder_order": 42
+          },
+          {
+            "sub_survey_no": "645/प्लॉट37",
+            "holder_name": "खंडेराव  आबा  केसकर",
+            "khata_no": "7148",
+            "recorded_area": 0.012775,
+            "pot_kharaba": 0.0,
+            "holder_order": 43
+          },
+          {
+            "sub_survey_no": "645/प्लॉट37",
+            "holder_name": "सुलम गणेश भोसले, सागर प्रकाश जगताप",
+            "khata_no": "9155",
+            "recorded_area": 0.018587,
+            "pot_kharaba": 0.0,
+            "holder_order": 44
+          },
+          {
+            "sub_survey_no": "645/प्लॉट38",
+            "holder_name": "किर्ती प्रकाश सांळुखे, ज्ञानेश प्रकाश सांळुखे, स्वाती दिनानाथ मोरे",
+            "khata_no": "2165",
+            "recorded_area": 0.032775,
+            "pot_kharaba": 0.0,
+            "holder_order": 45
+          },
+          {
+            "sub_survey_no": "645/प्लॉट39",
+            "holder_name": "नलिनी विलास सायकर",
+            "khata_no": "2166",
+            "recorded_area": 0.009539,
+            "pot_kharaba": 0.0,
+            "holder_order": 46
+          },
+          {
+            "sub_survey_no": "645/प्लॉट39",
+            "holder_name": "मनोहर शिवाजी जगताप, अशोक शिवाजी जगताप",
+            "khata_no": "3302",
+            "recorded_area": 0.023236,
+            "pot_kharaba": 0.0,
+            "holder_order": 47
+          },
+          {
+            "sub_survey_no": "645/प्लॉट4",
+            "holder_name": "शशिकुमार सदाशिवराव शानभाग",
+            "khata_no": "2156",
+            "recorded_area": 0.02565,
+            "pot_kharaba": 0.0,
+            "holder_order": 48
+          },
+          {
+            "sub_survey_no": "645/प्लॉट40",
+            "holder_name": "महादेव आण्णा मासाळ",
+            "khata_no": "2162",
+            "recorded_area": 0.010925,
+            "pot_kharaba": 0.0,
+            "holder_order": 49
+          },
+          {
+            "sub_survey_no": "645/प्लॉट40",
+            "holder_name": "पांडूरंग नामदेव धायगुडे",
+            "khata_no": "2163",
+            "recorded_area": 0.010925,
+            "pot_kharaba": 0.0,
+            "holder_order": 50
+          },
+          {
+            "sub_survey_no": "645/प्लॉट40",
+            "holder_name": "महादेव रामचंद्र घाटे",
+            "khata_no": "2164",
+            "recorded_area": 0.010925,
+            "pot_kharaba": 0.0,
+            "holder_order": 51
+          },
+          {
+            "sub_survey_no": "645/प्लॉट41",
+            "holder_name": "मोहन दादासाहेब गोलांडे",
+            "khata_no": "2134",
+            "recorded_area": 0.032775,
+            "pot_kharaba": 0.0,
+            "holder_order": 52
+          },
+          {
+            "sub_survey_no": "645/प्लॉट42",
+            "holder_name": "महेश गोपाळ क्षिरसागर, अभिजीत सुभाष माने",
+            "khata_no": "8357",
+            "recorded_area": 0.032775,
+            "pot_kharaba": 0.0,
+            "holder_order": 53
+          },
+          {
+            "sub_survey_no": "645/प्लॉट43",
+            "holder_name": "महेंद्र महालिंग भुंजे",
+            "khata_no": "8424",
+            "recorded_area": 0.027,
+            "pot_kharaba": 0.0,
+            "holder_order": 54
+          },
+          {
+            "sub_survey_no": "645/प्लॉट44",
+            "holder_name": "दिलीप अनंतराव कानतोडे, जितेंद्र चुडामन खोमणे",
+            "khata_no": "8334",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 55
+          },
+          {
+            "sub_survey_no": "645/प्लॉट45",
+            "holder_name": "रणजित रंगराव साळुंके",
+            "khata_no": "8427",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 56
+          },
+          {
+            "sub_survey_no": "645/प्लॉट46",
+            "holder_name": "शोभा रमेश माने",
+            "khata_no": "8333",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 57
+          },
+          {
+            "sub_survey_no": "645/प्लॉट47",
+            "holder_name": "संग्राम धारासिंग गोंडे",
+            "khata_no": "8426",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 58
+          },
+          {
+            "sub_survey_no": "645/प्लॉट48",
+            "holder_name": "समर्थ सुदाम वाईकर",
+            "khata_no": "8422",
+            "recorded_area": 0.02205,
+            "pot_kharaba": 0.0,
+            "holder_order": 59
+          },
+          {
+            "sub_survey_no": "645/प्लॉट49",
+            "holder_name": "अमित वसंत साळुंके",
+            "khata_no": "8545",
+            "recorded_area": 0.02225,
+            "pot_kharaba": 0.0,
+            "holder_order": 60
+          },
+          {
+            "sub_survey_no": "645/प्लॉट5",
+            "holder_name": "अमित सुभाष सस्ते, सुमित सुभाष सस्ते",
+            "khata_no": "8344",
+            "recorded_area": 0.0234,
+            "pot_kharaba": 0.0,
+            "holder_order": 61
+          },
+          {
+            "sub_survey_no": "645/प्लॉट50",
+            "holder_name": "रणजित वसंत साळुंके",
+            "khata_no": "8431",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 62
+          },
+          {
+            "sub_survey_no": "645/प्लॉट51",
+            "holder_name": "विशाल वसंतराव माने",
+            "khata_no": "8330",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 63
+          },
+          {
+            "sub_survey_no": "645/प्लॉट52",
+            "holder_name": "दादा  संताजी  यादव",
+            "khata_no": "8423",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 64
+          },
+          {
+            "sub_survey_no": "645/प्लॉट53",
+            "holder_name": "अजय   रंगराव   साळुंके",
+            "khata_no": "8358",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 65
+          },
+          {
+            "sub_survey_no": "645/प्लॉट54",
+            "holder_name": "अजय   रंगराव   साळुंके",
+            "khata_no": "8358",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 66
+          },
+          {
+            "sub_survey_no": "645/प्लॉट55",
+            "holder_name": "राजश्री रमेश महाजन",
+            "khata_no": "2177",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 67
+          },
+          {
+            "sub_survey_no": "645/प्लॉट56",
+            "holder_name": "शिवराम दास ., राधागोपिनाथ भक्त समाज तर्फे अधिकृत अधिकारी",
+            "khata_no": "3147",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 68
+          },
+          {
+            "sub_survey_no": "645/प्लॉट57",
+            "holder_name": "शिवराम दास ., राधागोपिनाथ भक्त समाज तर्फे अधिकृत अधिकारी",
+            "khata_no": "3147",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 69
+          },
+          {
+            "sub_survey_no": "645/प्लॉट58",
+            "holder_name": "राजेश्री हनुमंतराव देवकाते",
+            "khata_no": "3163",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 70
+          },
+          {
+            "sub_survey_no": "645/प्लॉट59",
+            "holder_name": "स्नेहल श्रीकांत  मोरे, प्रतीक्षा  विकास  निंबाळकर, राजश्री  विकास  निंबाळकर, रविराज  विकास  निंबाळकर, माधुरी अमोल तावरे",
+            "khata_no": "6863",
+            "recorded_area": 0.022275,
+            "pot_kharaba": 0.0,
+            "holder_order": 71
+          },
+          {
+            "sub_survey_no": "645/प्लॉट6",
+            "holder_name": "विश्वास ज्ञानदेव शिंदे",
+            "khata_no": "2158",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 72
+          },
+          {
+            "sub_survey_no": "645/प्लॉट60",
+            "holder_name": "गंगा प्रदिप उनउने",
+            "khata_no": "8926",
+            "recorded_area": 0.0253,
+            "pot_kharaba": 0.0,
+            "holder_order": 73
+          },
+          {
+            "sub_survey_no": "645/प्लॉट61",
+            "holder_name": "दयानंद चंद्रकांत भिंगारदेवे",
+            "khata_no": "162",
+            "recorded_area": 0.0276,
+            "pot_kharaba": 0.0,
+            "holder_order": 74
+          },
+          {
+            "sub_survey_no": "645/प्लॉट62",
+            "holder_name": "दयानंद चंद्रकांत भिंगारदेवे",
+            "khata_no": "162",
+            "recorded_area": 0.0276,
+            "pot_kharaba": 0.0,
+            "holder_order": 75
+          },
+          {
+            "sub_survey_no": "645/प्लॉट63",
+            "holder_name": "दयानंद चंद्रकांत भिंगारदेवे",
+            "khata_no": "162",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 76
+          },
+          {
+            "sub_survey_no": "645/प्लॉट64",
+            "holder_name": "दयानंद चंद्रकांत भिंगारदेवे",
+            "khata_no": "162",
+            "recorded_area": 0.0198,
+            "pot_kharaba": 0.0,
+            "holder_order": 77
+          },
+          {
+            "sub_survey_no": "645/प्लॉट65",
+            "holder_name": "दिपक सिताराम देशमुख",
+            "khata_no": "3161",
+            "recorded_area": 0.017156,
+            "pot_kharaba": 0.0,
+            "holder_order": 78
+          },
+          {
+            "sub_survey_no": "645/प्लॉट65",
+            "holder_name": "नानासो बबन पिंगळे",
+            "khata_no": "6424",
+            "recorded_area": 0.017157,
+            "pot_kharaba": 0.0,
+            "holder_order": 79
+          },
+          {
+            "sub_survey_no": "645/प्लॉट66",
+            "holder_name": "श्रीनिवास राव आंदे",
+            "khata_no": "3162",
+            "recorded_area": 0.025319,
+            "pot_kharaba": 0.0,
+            "holder_order": 80
+          },
+          {
+            "sub_survey_no": "645/प्लॉट67",
+            "holder_name": "यज्ञेश  राजेंद्र  ढोले, सुरेखा  राजेंद्र  ढोले",
+            "khata_no": "3217",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_order": 81
+          },
+          {
+            "sub_survey_no": "645/प्लॉट68",
+            "holder_name": "महाराष्ट्र शासन",
+            "khata_no": "2179",
+            "recorded_area": 0.567149,
+            "pot_kharaba": 0.0,
+            "holder_order": 82
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "देवानंद आण्णाचार्य धर्माधिकारी",
+            "khata_no": "2181",
+            "recorded_area": 0.014545,
+            "pot_kharaba": 0.0,
+            "holder_order": 83
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "नामदेव भिकाजी लोखंडे",
+            "khata_no": "2182",
+            "recorded_area": 0.007082,
+            "pot_kharaba": 0.0,
+            "holder_order": 84
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "संजय महादेव वाबळे",
+            "khata_no": "2183",
+            "recorded_area": 0.0121,
+            "pot_kharaba": 0.0,
+            "holder_order": 85
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "जयश्री प्रमोद भगत, विलास सदाशिव तावरे, प्रदिप सदाशिव तावरे",
+            "khata_no": "2375",
+            "recorded_area": 0.014505,
+            "pot_kharaba": 0.0,
+            "holder_order": 86
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "दत्तात्रय कृष्णा करडे",
+            "khata_no": "3108",
+            "recorded_area": 0.005018,
+            "pot_kharaba": 0.0,
+            "holder_order": 87
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "विलास सदाशिव तावरे",
+            "khata_no": "7611",
+            "recorded_area": 0.012205,
+            "pot_kharaba": 0.0,
+            "holder_order": 88
+          },
+          {
+            "sub_survey_no": "645/प्लॉट69",
+            "holder_name": "शब्बीर कादर सय्यद, नौशादबी सिराजुद्दीन सय्यद, शकीला ईब्राहीम शेख, शमशाद चाँद महात, सहारा महामूद शेख, शकील कादर सय्यद",
+            "khata_no": "8708",
+            "recorded_area": 0.014545,
+            "pot_kharaba": 0.0,
+            "holder_order": 89
+          },
+          {
+            "sub_survey_no": "645/प्लॉट7",
+            "holder_name": "सचिन सिताराम भगत, मच्छिंद्र माणिक मुळीक",
+            "khata_no": "8248",
+            "recorded_area": 0.018,
+            "pot_kharaba": 0.0,
+            "holder_order": 90
+          },
+          {
+            "sub_survey_no": "645/प्लॉट8",
+            "holder_name": "रविंद्र महादेव कोकरे",
+            "khata_no": "6924",
+            "recorded_area": 0.01395,
+            "pot_kharaba": 0.0,
+            "holder_order": 91
+          },
+          {
+            "sub_survey_no": "645/प्लॉट8",
+            "holder_name": "सुरेखा तुकाराम भगत",
+            "khata_no": "6925",
+            "recorded_area": 0.01395,
+            "pot_kharaba": 0.0,
+            "holder_order": 92
+          },
+          {
+            "sub_survey_no": "645/प्लॉट9",
+            "holder_name": "प्रदिप सदाशिव तावरे",
+            "khata_no": "2133",
+            "recorded_area": 0.0297,
+            "pot_kharaba": 0.0,
+            "holder_order": 93
+          }
+        ]
+      }
+    }
+  ]
+}

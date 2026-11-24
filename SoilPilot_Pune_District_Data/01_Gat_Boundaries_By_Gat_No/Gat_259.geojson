@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_259_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_259",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5252709,
+              18.1160951
+            ],
+            [
+              74.5265537,
+              18.1158609
+            ],
+            [
+              74.5270821,
+              18.1156789
+            ],
+            [
+              74.5279892,
+              18.1153689
+            ],
+            [
+              74.5281321,
+              18.1153327
+            ],
+            [
+              74.5281769,
+              18.1150968
+            ],
+            [
+              74.5270574,
+              18.1152827
+            ],
+            [
+              74.5253462,
+              18.1155343
+            ],
+            [
+              74.5248249,
+              18.1155808
+            ],
+            [
+              74.5242514,
+              18.1162853
+            ],
+            [
+              74.5252709,
+              18.1160951
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "259",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 19578.05,
+        "area_hectares": 1.9578,
+        "centroid_latitude": 18.1156556,
+        "centroid_longitude": 74.5263596,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "राजेंद्र दत्तात्रय माळवदकर",
+          "मेघश्याम सदाशिव दंडवते"
+        ],
+        "khata_numbers": [
+          "707",
+          "6692"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "259",
+            "holder_name": "राजेंद्र दत्तात्रय माळवदकर",
+            "khata_no": "6692",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "259",
+            "holder_name": "मेघश्याम सदाशिव दंडवते",
+            "khata_no": "707",
+            "recorded_area": 0.99,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

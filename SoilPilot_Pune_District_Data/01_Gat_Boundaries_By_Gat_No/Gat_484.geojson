@@ -1,0 +1,142 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_484_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_484",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5057932,
+              18.1163925
+            ],
+            [
+              74.5056803,
+              18.1159159
+            ],
+            [
+              74.5056127,
+              18.1156308
+            ],
+            [
+              74.505579,
+              18.1154886
+            ],
+            [
+              74.505577,
+              18.1154806
+            ],
+            [
+              74.5036079,
+              18.1156872
+            ],
+            [
+              74.5036137,
+              18.1157113
+            ],
+            [
+              74.5038856,
+              18.116866
+            ],
+            [
+              74.5040126,
+              18.1168221
+            ],
+            [
+              74.5057932,
+              18.1163925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "484",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 24563.94,
+        "area_hectares": 2.4564,
+        "centroid_latitude": 18.1160387,
+        "centroid_longitude": 74.5049155,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "अभिजीत दिलीप तावरे",
+          "दिलीप रामचंद्र तावरे",
+          "विनायक विजय तावरे",
+          "दत्तात्रय रंगराव तावरे",
+          "श्रीकांत दत्तात्रय तावरे",
+          "शोभा  मारुती  तावरे"
+        ],
+        "khata_numbers": [
+          "7165",
+          "275",
+          "2483",
+          "8056",
+          "6778",
+          "6861"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "484",
+            "holder_name": "अभिजीत दिलीप तावरे",
+            "khata_no": "2483",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "484",
+            "holder_name": "दिलीप रामचंद्र तावरे",
+            "khata_no": "275",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "484",
+            "holder_name": "विनायक विजय तावरे",
+            "khata_no": "6778",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "484",
+            "holder_name": "दत्तात्रय रंगराव तावरे",
+            "khata_no": "6861",
+            "recorded_area": 0.64,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "484",
+            "holder_name": "श्रीकांत दत्तात्रय तावरे",
+            "khata_no": "7165",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "484",
+            "holder_name": "शोभा  मारुती  तावरे",
+            "khata_no": "8056",
+            "recorded_area": 0.35,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

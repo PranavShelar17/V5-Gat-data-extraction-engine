@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_189_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_189",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5266264,
+              18.1217296
+            ],
+            [
+              74.5266399,
+              18.121636
+            ],
+            [
+              74.526631,
+              18.1215109
+            ],
+            [
+              74.5266193,
+              18.1213476
+            ],
+            [
+              74.526343,
+              18.121401
+            ],
+            [
+              74.5263316,
+              18.1214492
+            ],
+            [
+              74.526323,
+              18.1217973
+            ],
+            [
+              74.5266264,
+              18.1217296
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "189",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 1370.46,
+        "area_hectares": 0.137,
+        "centroid_latitude": 18.1215751,
+        "centroid_longitude": 74.5265176,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "अशोक आनंदराव तावरे, पार्वती आनंदराव तावरे, मालन नानासाहेब भोसले, शिवाजी आनंदराव तावरे, दिलीप आनंदराव तावरे"
+        ],
+        "khata_numbers": [
+          "76"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "189",
+            "holder_name": "अशोक आनंदराव तावरे, पार्वती आनंदराव तावरे, मालन नानासाहेब भोसले, शिवाजी आनंदराव तावरे, दिलीप आनंदराव तावरे",
+            "khata_no": "76",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

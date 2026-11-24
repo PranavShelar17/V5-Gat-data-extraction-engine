@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "शिवाजी महादु दडस_Gat_278",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "शिवाजी महादु दडस_Gat_278",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5171101,
+              18.1151896
+            ],
+            [
+              74.517089,
+              18.1149804
+            ],
+            [
+              74.5156023,
+              18.1150549
+            ],
+            [
+              74.5134239,
+              18.1151574
+            ],
+            [
+              74.5134185,
+              18.1153646
+            ],
+            [
+              74.5168713,
+              18.1152188
+            ],
+            [
+              74.5171101,
+              18.1151896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "शिवाजी महादु दडस",
+        "gat_number": "278",
+        "khata_number": "1003",
+        "recorded_area_ha": 0.1,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 9308.97,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.115165,
+        "centroid_longitude": 74.5158036,
+        "all_co_holders_on_gat": [
+          "शिवाजी महादु दडस",
+          "दत्तात्रय शिवाजी दडस",
+          "ज्ञानदेव शिवाजी दडस"
+        ]
+      }
+    }
+  ]
+}

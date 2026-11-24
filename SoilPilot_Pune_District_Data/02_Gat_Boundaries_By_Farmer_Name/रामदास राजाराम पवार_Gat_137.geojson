@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "रामदास राजाराम पवार_Gat_137",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "रामदास राजाराम पवार_Gat_137",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5336374,
+              18.1194558
+            ],
+            [
+              74.532321,
+              18.1192475
+            ],
+            [
+              74.5314598,
+              18.1191149
+            ],
+            [
+              74.5314488,
+              18.1191132
+            ],
+            [
+              74.5314414,
+              18.1199151
+            ],
+            [
+              74.5336165,
+              18.1200231
+            ],
+            [
+              74.5336374,
+              18.1194558
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "रामदास  राजाराम पवार",
+        "gat_number": "137",
+        "khata_number": "8229",
+        "recorded_area_ha": 0.4,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 17549.68,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1194751,
+        "centroid_longitude": 74.5325089,
+        "all_co_holders_on_gat": [
+          "राजेश शहाजी जगताप",
+          "सागर शहाजी जगताप",
+          "कुंडलिक राजाराम पवार, सुनिल राजाराम पवार, रामदास  राजाराम पवार, मधुकर राजाराम पवार, लक्ष्मण राजाराम पवार"
+        ]
+      }
+    }
+  ]
+}

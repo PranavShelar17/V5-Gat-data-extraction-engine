@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_274_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_274",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5262224,
+              18.1141351
+            ],
+            [
+              74.5266835,
+              18.1140492
+            ],
+            [
+              74.5266934,
+              18.1140469
+            ],
+            [
+              74.5266195,
+              18.1138437
+            ],
+            [
+              74.5260189,
+              18.1139426
+            ],
+            [
+              74.5247049,
+              18.114108
+            ],
+            [
+              74.5247155,
+              18.1139895
+            ],
+            [
+              74.5238823,
+              18.1140614
+            ],
+            [
+              74.5223203,
+              18.1141701
+            ],
+            [
+              74.5223386,
+              18.1145598
+            ],
+            [
+              74.5232491,
+              18.1144535
+            ],
+            [
+              74.5247717,
+              18.114304
+            ],
+            [
+              74.5262224,
+              18.1141351
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "274",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 14510.03,
+        "area_hectares": 1.451,
+        "centroid_latitude": 18.1141384,
+        "centroid_longitude": 74.5249571,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "किशोर गोपाळकृष्ण दंडवते",
+          "गोपाळकृष्ण आत्माराम दंडवते"
+        ],
+        "khata_numbers": [
+          "227",
+          "186"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "274",
+            "holder_name": "किशोर गोपाळकृष्ण दंडवते",
+            "khata_no": "186",
+            "recorded_area": 0.795,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "274",
+            "holder_name": "गोपाळकृष्ण आत्माराम दंडवते",
+            "khata_no": "227",
+            "recorded_area": 0.795,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

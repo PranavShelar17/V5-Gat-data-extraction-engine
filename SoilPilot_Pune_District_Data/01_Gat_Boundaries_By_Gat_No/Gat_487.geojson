@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_487_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_487",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.506441,
+              18.1190765
+            ],
+            [
+              74.5064565,
+              18.119076
+            ],
+            [
+              74.5063699,
+              18.1187216
+            ],
+            [
+              74.5061969,
+              18.1180142
+            ],
+            [
+              74.5061458,
+              18.1178215
+            ],
+            [
+              74.5049252,
+              18.1179499
+            ],
+            [
+              74.5059328,
+              18.1190441
+            ],
+            [
+              74.5059556,
+              18.11909
+            ],
+            [
+              74.506441,
+              18.1190765
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "487",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12522.63,
+        "area_hectares": 1.2523,
+        "centroid_latitude": 18.1186522,
+        "centroid_longitude": 74.5060961,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "कमल तुकाराम कदम"
+        ],
+        "khata_numbers": [
+          "1425"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "487",
+            "holder_name": "कमल तुकाराम कदम",
+            "khata_no": "1425",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.03,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

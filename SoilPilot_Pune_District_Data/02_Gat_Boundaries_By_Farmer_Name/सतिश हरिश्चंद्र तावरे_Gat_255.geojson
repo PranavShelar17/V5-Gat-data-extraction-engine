@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "सतिश हरिश्चंद्र तावरे_Gat_255",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सतिश हरिश्चंद्र तावरे_Gat_255",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.528216,
+              18.1160776
+            ],
+            [
+              74.5282329,
+              18.1160333
+            ],
+            [
+              74.5282251,
+              18.115887
+            ],
+            [
+              74.527721,
+              18.1160057
+            ],
+            [
+              74.5277341,
+              18.1160617
+            ],
+            [
+              74.5277678,
+              18.1162058
+            ],
+            [
+              74.528216,
+              18.1160776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सतिश हरिश्चंद्र तावरे",
+        "gat_number": "255",
+        "khata_number": "981",
+        "recorded_area_ha": 0.04,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1132.38,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1160498,
+        "centroid_longitude": 74.5280161,
+        "all_co_holders_on_gat": [
+          "रणजित  गजानन  तावरे, सतिश  हरिश्चंद्र  तावरे",
+          "यशवंत संभाजीराव तावरे",
+          "अजित गजानन तावरे, सतिश हरिश्चंद्र तावरे"
+        ]
+      }
+    }
+  ]
+}

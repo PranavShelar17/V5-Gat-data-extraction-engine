@@ -1,0 +1,176 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_243_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_243",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5170273,
+              18.1211417
+            ],
+            [
+              74.5171372,
+              18.1210749
+            ],
+            [
+              74.5184352,
+              18.1206724
+            ],
+            [
+              74.5184462,
+              18.1206689
+            ],
+            [
+              74.5202922,
+              18.120083
+            ],
+            [
+              74.5199797,
+              18.1187497
+            ],
+            [
+              74.5199098,
+              18.1184519
+            ],
+            [
+              74.5189864,
+              18.1187028
+            ],
+            [
+              74.5189758,
+              18.1187057
+            ],
+            [
+              74.5174278,
+              18.1191375
+            ],
+            [
+              74.5163628,
+              18.1194345
+            ],
+            [
+              74.5163404,
+              18.1213083
+            ],
+            [
+              74.5164325,
+              18.1212859
+            ],
+            [
+              74.5169788,
+              18.1211535
+            ],
+            [
+              74.5169842,
+              18.1211522
+            ],
+            [
+              74.5170273,
+              18.1211417
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "243",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 79919.66,
+        "area_hectares": 7.992,
+        "centroid_latitude": 18.120179,
+        "centroid_longitude": 74.5179215,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "विजय श्रीरंग निकम",
+          "अलका यशवंतराव पवार",
+          "बाळकृष्ण गणपत पवार",
+          "मोहन हरि बर्गे",
+          "कुलदिप  यशवंत  पवार, रुपाली  प्रविण  खलाटे, सुजाता  शरद  सुर्यवंशी, अलका  यशवंत  पवार, सारिका  रमेश  धुमाळ",
+          "समीर बाळासाहेब पवार",
+          "अजय बाळासाहेब पवार"
+        ],
+        "khata_numbers": [
+          "609",
+          "3010",
+          "33",
+          "741",
+          "749",
+          "7892",
+          "7893"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "243",
+            "holder_name": "विजय श्रीरंग निकम",
+            "khata_no": "3010",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "अलका यशवंतराव पवार",
+            "khata_no": "33",
+            "recorded_area": 0.99,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "बाळकृष्ण गणपत पवार",
+            "khata_no": "609",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "मोहन हरि बर्गे",
+            "khata_no": "741",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "कुलदिप  यशवंत  पवार, रुपाली  प्रविण  खलाटे, सुजाता  शरद  सुर्यवंशी, अलका  यशवंत  पवार, सारिका  रमेश  धुमाळ",
+            "khata_no": "749",
+            "recorded_area": 2.14,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "समीर बाळासाहेब पवार",
+            "khata_no": "7892",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "243",
+            "holder_name": "अजय बाळासाहेब पवार",
+            "khata_no": "7893",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

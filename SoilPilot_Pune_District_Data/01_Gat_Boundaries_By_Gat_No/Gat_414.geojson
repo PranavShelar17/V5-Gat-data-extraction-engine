@@ -1,0 +1,112 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_414_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_414",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4986941,
+              18.1075258
+            ],
+            [
+              74.4992167,
+              18.1074572
+            ],
+            [
+              74.4991182,
+              18.1068618
+            ],
+            [
+              74.4991118,
+              18.1068227
+            ],
+            [
+              74.4988699,
+              18.1056632
+            ],
+            [
+              74.4982731,
+              18.1056766
+            ],
+            [
+              74.4977203,
+              18.1057296
+            ],
+            [
+              74.4979522,
+              18.1072654
+            ],
+            [
+              74.4980031,
+              18.107604
+            ],
+            [
+              74.4986941,
+              18.1075258
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "414",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26127.67,
+        "area_hectares": 2.6128,
+        "centroid_latitude": 18.1068132,
+        "centroid_longitude": 74.4985654,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "विजयमाला उर्फ सुजाता विरसिंह निंबाळकर",
+          "उत्तम एकनाथ गिऱ्हे",
+          "भिमदेव एकनाथ गिऱ्हे"
+        ],
+        "khata_numbers": [
+          "1117",
+          "669",
+          "137"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "414",
+            "holder_name": "विजयमाला उर्फ सुजाता विरसिंह निंबाळकर",
+            "khata_no": "1117",
+            "recorded_area": 0.825,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "414",
+            "holder_name": "उत्तम एकनाथ गिऱ्हे",
+            "khata_no": "137",
+            "recorded_area": 0.8225,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "414",
+            "holder_name": "भिमदेव एकनाथ गिऱ्हे",
+            "khata_no": "669",
+            "recorded_area": 0.8225,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

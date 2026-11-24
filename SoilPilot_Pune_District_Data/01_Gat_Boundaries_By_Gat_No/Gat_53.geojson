@@ -1,0 +1,128 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_53_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_53",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5254709,
+              18.1273401
+            ],
+            [
+              74.5248071,
+              18.1268823
+            ],
+            [
+              74.5245279,
+              18.1269049
+            ],
+            [
+              74.5245118,
+              18.1273209
+            ],
+            [
+              74.5245098,
+              18.1273728
+            ],
+            [
+              74.524562,
+              18.1281056
+            ],
+            [
+              74.5252527,
+              18.1281739
+            ],
+            [
+              74.5255439,
+              18.1281869
+            ],
+            [
+              74.5254709,
+              18.1273401
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "53",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12491.11,
+        "area_hectares": 1.2491,
+        "centroid_latitude": 18.1275142,
+        "centroid_longitude": 74.5249619,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "अमोद माधवराव  गायकवाड",
+          "श्रेयश  अमोद गायकवाड",
+          "जयश  अमोद गायकवाड",
+          "उज्वला  अमोद गायकवाड",
+          "विरेंद्र माधवराव  गायकवाड"
+        ],
+        "khata_numbers": [
+          "8934",
+          "8938",
+          "8932",
+          "8933",
+          "8935"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "53",
+            "holder_name": "अमोद माधवराव  गायकवाड",
+            "khata_no": "8932",
+            "recorded_area": 0.96,
+            "pot_kharaba": 0.08,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "53",
+            "holder_name": "श्रेयश  अमोद गायकवाड",
+            "khata_no": "8933",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "53",
+            "holder_name": "जयश  अमोद गायकवाड",
+            "khata_no": "8934",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "53",
+            "holder_name": "उज्वला  अमोद गायकवाड",
+            "khata_no": "8935",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "53",
+            "holder_name": "विरेंद्र माधवराव  गायकवाड",
+            "khata_no": "8938",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

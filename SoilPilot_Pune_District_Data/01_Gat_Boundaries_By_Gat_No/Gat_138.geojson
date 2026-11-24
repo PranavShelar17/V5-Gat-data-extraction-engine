@@ -1,0 +1,150 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_138_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_138",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5393879,
+              18.1200605
+            ],
+            [
+              74.5393849,
+              18.1200273
+            ],
+            [
+              74.536722,
+              18.1198867
+            ],
+            [
+              74.5367692,
+              18.1202738
+            ],
+            [
+              74.5382525,
+              18.1203197
+            ],
+            [
+              74.5394158,
+              18.1203642
+            ],
+            [
+              74.5393879,
+              18.1200605
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "138",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 11122.49,
+        "area_hectares": 1.1122,
+        "centroid_latitude": 18.1201418,
+        "centroid_longitude": 74.5384743,
+        "is_valid_geometry": true,
+        "total_farmers": 8,
+        "farmer_names": [
+          "उत्तम रघुनाथ पवार",
+          "रोहिणी  रविराज  तावरे",
+          "सोनल  अविनाश  तावरे",
+          "किरण  सदाशिव  पवार",
+          "रविराज सदाशिवराव तावरे",
+          "मधुकर राजाराम पवार, कुंडलिक राजाराम पवार, सुनिल राजाराम पवार, लक्ष्मण राजाराम पवार",
+          "नागेश चंद्रकांत पवार, हिराबाई चंद्रकांत पवार",
+          "बाळासाहेब रघुनाथ पवार"
+        ],
+        "khata_numbers": [
+          "8230",
+          "7694",
+          "6857",
+          "8231",
+          "8677",
+          "142",
+          "782",
+          "6856"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "138",
+            "holder_name": "उत्तम रघुनाथ पवार",
+            "khata_no": "142",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "रोहिणी  रविराज  तावरे",
+            "khata_no": "6856",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "सोनल  अविनाश  तावरे",
+            "khata_no": "6857",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "किरण  सदाशिव  पवार",
+            "khata_no": "7694",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "रविराज सदाशिवराव तावरे",
+            "khata_no": "782",
+            "recorded_area": 0.54,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "मधुकर राजाराम पवार, कुंडलिक राजाराम पवार, सुनिल राजाराम पवार, लक्ष्मण राजाराम पवार",
+            "khata_no": "8230",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "नागेश चंद्रकांत पवार, हिराबाई चंद्रकांत पवार",
+            "khata_no": "8231",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "138",
+            "holder_name": "बाळासाहेब रघुनाथ पवार",
+            "khata_no": "8677",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          }
+        ]
+      }
+    }
+  ]
+}

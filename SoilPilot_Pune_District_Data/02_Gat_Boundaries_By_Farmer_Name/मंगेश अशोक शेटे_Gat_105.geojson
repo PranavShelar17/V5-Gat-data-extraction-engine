@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "मंगेश अशोक शेटे_Gat_105",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "मंगेश अशोक शेटे_Gat_105",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.526782,
+              18.12691
+            ],
+            [
+              74.5258979,
+              18.1268545
+            ],
+            [
+              74.525907,
+              18.1274142
+            ],
+            [
+              74.5267984,
+              18.1274894
+            ],
+            [
+              74.526782,
+              18.12691
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "मंगेश  अशोक  शेटे",
+        "gat_number": "105",
+        "khata_number": "9096",
+        "recorded_area_ha": 0.54,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 5907.38,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1271156,
+        "centroid_longitude": 74.5264335,
+        "all_co_holders_on_gat": [
+          "मंगेश  अशोक  शेटे"
+        ]
+      }
+    }
+  ]
+}

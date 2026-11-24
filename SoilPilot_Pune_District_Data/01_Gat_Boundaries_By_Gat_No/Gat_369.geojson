@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_369_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_369",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4996387,
+              18.0973084
+            ],
+            [
+              74.4994529,
+              18.096484
+            ],
+            [
+              74.498955,
+              18.0965045
+            ],
+            [
+              74.4967538,
+              18.0966507
+            ],
+            [
+              74.496551,
+              18.0969837
+            ],
+            [
+              74.4964962,
+              18.0970738
+            ],
+            [
+              74.4964566,
+              18.0971388
+            ],
+            [
+              74.4964437,
+              18.0971917
+            ],
+            [
+              74.4964429,
+              18.097195
+            ],
+            [
+              74.4964482,
+              18.097302
+            ],
+            [
+              74.4964025,
+              18.0975191
+            ],
+            [
+              74.4964588,
+              18.0975154
+            ],
+            [
+              74.4996387,
+              18.0973084
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "369",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 29868.05,
+        "area_hectares": 2.9868,
+        "centroid_latitude": 18.0970904,
+        "centroid_longitude": 74.4973953,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "शिवाजी नामदेव नवसारे",
+          "आदेश साहेबराव नवसारे",
+          "साहेबराव शिवाजीराव नवसारे"
+        ],
+        "khata_numbers": [
+          "9034",
+          "9035",
+          "1005"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "369",
+            "holder_name": "शिवाजी नामदेव नवसारे",
+            "khata_no": "1005",
+            "recorded_area": 0.49,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "369",
+            "holder_name": "आदेश साहेबराव नवसारे",
+            "khata_no": "9034",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "369",
+            "holder_name": "साहेबराव शिवाजीराव नवसारे",
+            "khata_no": "9035",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

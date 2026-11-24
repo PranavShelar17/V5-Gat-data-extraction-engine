@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_3_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5151623,
+              18.1345299
+            ],
+            [
+              74.5150813,
+              18.134365
+            ],
+            [
+              74.5149756,
+              18.1341502
+            ],
+            [
+              74.5149661,
+              18.1341518
+            ],
+            [
+              74.5142186,
+              18.1342064
+            ],
+            [
+              74.514439,
+              18.134653
+            ],
+            [
+              74.5151623,
+              18.1345299
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "3",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 3789.27,
+        "area_hectares": 0.3789,
+        "centroid_latitude": 18.1343695,
+        "centroid_longitude": 74.5148579,
+        "is_valid_geometry": true,
+        "total_farmers": 19,
+        "farmer_names": [
+          "अब्दुलगनी मंहमद बागवान  अ पा क आई ममुलाबी, फ़कीर मंहमद बागवान, अब्दुलगनी मंहमद बागवान",
+          "बाळासाहेब  बबन  फडतरे",
+          "शितल मनोहर भोसले",
+          "महावीर तलकचंद दोशी",
+          "वैभव तलकचंद दोशी",
+          "किरण  आण्णासो गाढवे",
+          "दिपक  आण्णासो  गाढवे",
+          "राजेंद्र  गोविंद  काटे",
+          "माया  महादेव  फडतरे",
+          "सुधीर  भगवानराव  जाधव, शुभांगी  भगवानराव  जाधव",
+          "नंदकुमार  बापुराव  दुधे, संजय  शिवलाल  तांबे",
+          "बाळकृष्ण मनोहर कोथमिरे",
+          "तहूर शब्बीर बागवान अ.पा.क आई तबस्सुम, शकीला बशीर  बागवान, शरिफ बशीर  बागवान, शामली बशीर  बागवान, सईदा बशीर  बागवान, तबस्सूम शब्बीर  बागवान, आयन शब्बीर बागवान अ.पा.क आई तबस्सुम",
+          "शोभा सुधिर जगताप",
+          "विलास सदाशिव तावरे",
+          "दिपक शामराव  पवार, सुजित  शामराव  पवार",
+          "सतिश सोपान  देवडे",
+          "सचिन  संपत  पवार, मोहन  संपत  पवार",
+          "अशोक पाटील तावरे"
+        ],
+        "khata_numbers": [
+          "7284",
+          "8380",
+          "8746",
+          "8872",
+          "8745",
+          "9021",
+          "7286",
+          "960",
+          "7952",
+          "8873",
+          "32",
+          "8980",
+          "9119",
+          "8874",
+          "55",
+          "1994",
+          "7285",
+          "1800",
+          "8979"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "3",
+            "holder_name": "अब्दुलगनी मंहमद बागवान  अ पा क आई ममुलाबी, फ़कीर मंहमद बागवान, अब्दुलगनी मंहमद बागवान",
+            "khata_no": "32",
+            "recorded_area": 0.045,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "बाळासाहेब  बबन  फडतरे",
+            "khata_no": "7952",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "शितल मनोहर भोसले",
+            "khata_no": "8380",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "महावीर तलकचंद दोशी",
+            "khata_no": "8745",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "वैभव तलकचंद दोशी",
+            "khata_no": "8746",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "किरण  आण्णासो गाढवे",
+            "khata_no": "8872",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "दिपक  आण्णासो  गाढवे",
+            "khata_no": "8873",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "राजेंद्र  गोविंद  काटे",
+            "khata_no": "8874",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "माया  महादेव  फडतरे",
+            "khata_no": "8979",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "सुधीर  भगवानराव  जाधव, शुभांगी  भगवानराव  जाधव",
+            "khata_no": "8980",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "नंदकुमार  बापुराव  दुधे, संजय  शिवलाल  तांबे",
+            "khata_no": "9021",
+            "recorded_area": 0.0375,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "बाळकृष्ण मनोहर कोथमिरे",
+            "khata_no": "9119",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "3",
+            "holder_name": "तहूर शब्बीर बागवान अ.पा.क आई तबस्सुम, शकीला बशीर  बागवान, शरिफ बशीर  बागवान, शामली बशीर  बागवान, सईदा बशीर  बागवान, तबस्सूम शब्बीर  बागवान, आयन शब्बीर बागवान अ.पा.क आई तबस्सुम",
+            "khata_no": "960",
+            "recorded_area": 0.0475,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.1",
+            "holder_name": "शोभा सुधिर जगताप",
+            "khata_no": "1800",
+            "recorded_area": 0.061763,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.2",
+            "holder_name": "विलास सदाशिव तावरे",
+            "khata_no": "1994",
+            "recorded_area": 0.061763,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.3",
+            "holder_name": "दिपक शामराव  पवार, सुजित  शामराव  पवार",
+            "khata_no": "7284",
+            "recorded_area": 0.024705,
+            "pot_kharaba": 0.0,
+            "holder_order": 16
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.3",
+            "holder_name": "सतिश सोपान  देवडे",
+            "khata_no": "7285",
+            "recorded_area": 0.015441,
+            "pot_kharaba": 0.0,
+            "holder_order": 17
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.3",
+            "holder_name": "सचिन  संपत  पवार, मोहन  संपत  पवार",
+            "khata_no": "7286",
+            "recorded_area": 0.021617,
+            "pot_kharaba": 0.0,
+            "holder_order": 18
+          },
+          {
+            "sub_survey_no": "3/प्लॉटनं.4",
+            "holder_name": "अशोक पाटील तावरे",
+            "khata_no": "55",
+            "recorded_area": 0.061763,
+            "pot_kharaba": 0.0,
+            "holder_order": 19
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_475_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_475",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5079864,
+              18.1148701
+            ],
+            [
+              74.5079429,
+              18.1144891
+            ],
+            [
+              74.5067897,
+              18.1144732
+            ],
+            [
+              74.5053319,
+              18.1144687
+            ],
+            [
+              74.5053341,
+              18.1144772
+            ],
+            [
+              74.5053402,
+              18.1145024
+            ],
+            [
+              74.5054243,
+              18.1148497
+            ],
+            [
+              74.5079864,
+              18.1148701
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "475",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 11624.57,
+        "area_hectares": 1.1625,
+        "centroid_latitude": 18.1146251,
+        "centroid_longitude": 74.506517,
+        "is_valid_geometry": true,
+        "total_farmers": 11,
+        "farmer_names": [
+          "संजय रामचंद्र तावरे",
+          "हनुमंत रामचंद्र जगताप",
+          "शहाजी आण्णा गायकवाड, आण्णा सखाराम खोमणे, धर्मेंद्र आनंदराव हुंबरे, राजश्री सखाराम राजपुरे, शंकर नथु राणे, विठ्ठल आण्णा खोमणे, संतोष मल्हारी मोरे",
+          "कुंडलीक जयवंत जराड",
+          "दिलीप रामचंद्र तावरे",
+          "निर्मला दिलीप तावरे",
+          "पोपट दगडु नांदखिले",
+          "शुभांगी प्रदीप भिंताडे, सोमनाथ पांडुरंग बडे, अनिल मारूती सोंडगे, प्रकाश किसन खैरे, वैभव देवीदास डोंबे, सौ. पुजा वैभव डोंबे",
+          "शुभांगी  प्रदिप  भिंताडे, दत्तात्रय  रंगराव  तावरे, प्रदिप  सुरेश  भिंताडे",
+          "पुजा तुषार खोमणे, भानुदास अर्जुन खोमणे, गुणवंत सोमनाथ चव्हाण, बाळासो मानसिंग खलाटे",
+          "किरण हरिश्चंद्र तावरे"
+        ],
+        "khata_numbers": [
+          "1077",
+          "6347",
+          "8025",
+          "1314",
+          "8681",
+          "452",
+          "1582",
+          "6864",
+          "254",
+          "275",
+          "9194"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "475",
+            "holder_name": "संजय रामचंद्र तावरे",
+            "khata_no": "1077",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "हनुमंत रामचंद्र जगताप",
+            "khata_no": "1314",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "शहाजी आण्णा गायकवाड, आण्णा सखाराम खोमणे, धर्मेंद्र आनंदराव हुंबरे, राजश्री सखाराम राजपुरे, शंकर नथु राणे, विठ्ठल आण्णा खोमणे, संतोष मल्हारी मोरे",
+            "khata_no": "1582",
+            "recorded_area": 0.125,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "कुंडलीक जयवंत जराड",
+            "khata_no": "254",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "दिलीप रामचंद्र तावरे",
+            "khata_no": "275",
+            "recorded_area": 0.27,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "निर्मला दिलीप तावरे",
+            "khata_no": "452",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "पोपट दगडु नांदखिले",
+            "khata_no": "6347",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "शुभांगी प्रदीप भिंताडे, सोमनाथ पांडुरंग बडे, अनिल मारूती सोंडगे, प्रकाश किसन खैरे, वैभव देवीदास डोंबे, सौ. पुजा वैभव डोंबे",
+            "khata_no": "6864",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "शुभांगी  प्रदिप  भिंताडे, दत्तात्रय  रंगराव  तावरे, प्रदिप  सुरेश  भिंताडे",
+            "khata_no": "8025",
+            "recorded_area": 0.195,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "पुजा तुषार खोमणे, भानुदास अर्जुन खोमणे, गुणवंत सोमनाथ चव्हाण, बाळासो मानसिंग खलाटे",
+            "khata_no": "8681",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "475",
+            "holder_name": "किरण हरिश्चंद्र तावरे",
+            "khata_no": "9194",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          }
+        ]
+      }
+    }
+  ]
+}

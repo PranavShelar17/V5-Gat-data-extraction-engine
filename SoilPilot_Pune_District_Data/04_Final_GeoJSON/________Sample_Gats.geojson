@@ -1,0 +1,3545 @@
+{
+  "type": "FeatureCollection",
+  "name": "अमरापूर_Gat_Boundaries",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8863977,
+              19.2032104
+            ],
+            [
+              73.8862947,
+              19.203157
+            ],
+            [
+              73.8856879,
+              19.2032086
+            ],
+            [
+              73.8855976,
+              19.2034639
+            ],
+            [
+              73.8858079,
+              19.2040596
+            ],
+            [
+              73.8861484,
+              19.2044887
+            ],
+            [
+              73.8865867,
+              19.204753
+            ],
+            [
+              73.8862135,
+              19.2042443
+            ],
+            [
+              73.8861594,
+              19.2037457
+            ],
+            [
+              73.8864823,
+              19.2035931
+            ],
+            [
+              73.8863977,
+              19.2032104
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "1",
+        "plot_id": "PJvR5ElbQVqPJZQBSeWjKA",
+        "official_area_sqm": 8299.17,
+        "calculated_area_utm_sqm": 8299.17,
+        "centroid_latitude": 19.2037395,
+        "centroid_longitude": 73.8861612,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 7,
+        "landholders": [
+          {
+            "sub_survey_no": "1/1",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_name": "रफिक हबीब शेख",
+            "khata_no": "151"
+          },
+          {
+            "sub_survey_no": "1/1",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "अरविंद कृष्णाजी मेहेर",
+            "khata_no": "60"
+          },
+          {
+            "sub_survey_no": "1/2",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.01,
+            "holder_name": "शिवाजी रंगनाथ गाडेकर",
+            "khata_no": "56"
+          },
+          {
+            "sub_survey_no": "1/3",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.01,
+            "holder_name": "अमित रामदास गाडेकर, मिनल सुमित शिंदे, प्रतिभा रामदास गाडेकर, तुप्ती सुरेश नाडार",
+            "khata_no": "223"
+          },
+          {
+            "sub_survey_no": "1/4",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रज्ञा उमेश बनसुडे, तुषार हरिभाऊ गाडेकर, मंगल हरिभाऊ गाडेकर, प्रियांका हरिभाऊ गाडेकर",
+            "khata_no": "58"
+          },
+          {
+            "sub_survey_no": "1/5",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.06,
+            "holder_name": "लक्ष्मण रंगनाथ गाडेकर",
+            "khata_no": "59"
+          },
+          {
+            "sub_survey_no": "1/6",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.01,
+            "holder_name": "प्रतिक विठ्ठल डोके, संदिप दत्तात्रय वर्धेकर, जयश्री विठ्ठल डोके",
+            "khata_no": "313"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8899424,
+              19.1995578
+            ],
+            [
+              73.8900692,
+              19.1993849
+            ],
+            [
+              73.8900562,
+              19.198996
+            ],
+            [
+              73.8898175,
+              19.1983202
+            ],
+            [
+              73.8895961,
+              19.1969439
+            ],
+            [
+              73.8891193,
+              19.197008
+            ],
+            [
+              73.8891812,
+              19.1983058
+            ],
+            [
+              73.8895386,
+              19.1996579
+            ],
+            [
+              73.8899424,
+              19.1995578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "10",
+        "plot_id": "s9xOvW9vTaqTcAm0PiMPpg",
+        "official_area_sqm": 18183.01,
+        "calculated_area_utm_sqm": 18183.01,
+        "centroid_latitude": 19.1986369,
+        "centroid_longitude": 73.8896959,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 5,
+        "landholders": [
+          {
+            "sub_survey_no": "10/1",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_name": "विश्वास बाबुराव काळे",
+            "khata_no": "306"
+          },
+          {
+            "sub_survey_no": "10/2",
+            "recorded_area": 0.99,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रथमेश  संजय  काळे",
+            "khata_no": "340"
+          },
+          {
+            "sub_survey_no": "10/3",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_name": "बाळशिराम नारायण  काळे",
+            "khata_no": "221"
+          },
+          {
+            "sub_survey_no": "10/3",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_name": "संजय शिवाजीराव काळे",
+            "khata_no": "400"
+          },
+          {
+            "sub_survey_no": "10/4",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_name": "चारीसाठी संपादीत",
+            "khata_no": "65"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8895386,
+              19.1996579
+            ],
+            [
+              73.8891812,
+              19.1983058
+            ],
+            [
+              73.8891193,
+              19.197008
+            ],
+            [
+              73.8890929,
+              19.1968861
+            ],
+            [
+              73.8890153,
+              19.1965273
+            ],
+            [
+              73.888771,
+              19.1966528
+            ],
+            [
+              73.8886828,
+              19.1967036
+            ],
+            [
+              73.8877326,
+              19.1972516
+            ],
+            [
+              73.8872129,
+              19.1979814
+            ],
+            [
+              73.8867394,
+              19.1982828
+            ],
+            [
+              73.8869775,
+              19.2001329
+            ],
+            [
+              73.8870861,
+              19.2007402
+            ],
+            [
+              73.8895836,
+              19.1998665
+            ],
+            [
+              73.8895386,
+              19.1996579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "11",
+        "plot_id": "K67ybwaNR9yxrH4HOoWWbQ",
+        "official_area_sqm": 88356.34,
+        "calculated_area_utm_sqm": 88356.34,
+        "centroid_latitude": 19.1982611,
+        "centroid_longitude": 73.888448,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 17,
+        "landholders": [
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "अविनाश बाबुराव कवडे, किसन संतु कवडे, कैलास शंकर कवडे, दशरथ संतु कवडे, नरेश रामचंद्र कवडे, प्रभाकर शंकर कवडे, यमुनाबाई रामचंद्र कवडे, रविंद्र बाबुराव कवडे, लक्ष्मण संतु कवडे, विजय शंकर कवडे, विजया बन्सी तोडकर, विलास शंकर कवडे, संगिता नारायण पानसरे, संजय रामचंद्र कवडे, सुभाष शंकर कवडे, सुरेश रामचंद्र कवडे, सुहासिनी सुधिर मनसुख, हिरादेवी रामचंद्र  कवडे",
+            "khata_no": "126"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.02,
+            "holder_name": "किसन संतू कवडे",
+            "khata_no": "342"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.02,
+            "holder_name": "सुहासिनी सुधीर  मनसुख, संगिता नारायण  पानसरे, अविनाश  बाबुराव  कवडे, रविंद्र बाबुराव कवडे",
+            "khata_no": "343"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.02,
+            "holder_name": "अनुसया  मारुती कवडे",
+            "khata_no": "344"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.02,
+            "holder_name": "कैलाश  शंकर  कवडे, विलास  शंकर  कवडे, सुभाष  शंकर  कवडे, विजय  शंकर  कवडे, प्रभाकर  शंकर  कवडे",
+            "khata_no": "345"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.01,
+            "holder_name": "सुरेश  रामचंद्र  कवडे, संजय  रामचंद्र  कवडे, नरेश  रामचंद्र  कवडे, हिरादेवी  रामचंद्र  कवडे",
+            "khata_no": "347"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.02,
+            "holder_name": "दशरथ  संतू कवडे",
+            "khata_no": "348"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.01,
+            "holder_name": "सुभाष शंकर कवडे",
+            "khata_no": "377"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.01,
+            "holder_name": "जयश्री महेश कवडे",
+            "khata_no": "378"
+          },
+          {
+            "sub_survey_no": "11/1",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.02,
+            "holder_name": "जयश्री किरण दुराफे",
+            "khata_no": "379"
+          },
+          {
+            "sub_survey_no": "11/2",
+            "recorded_area": 0.77,
+            "pot_kharaba": 0.0,
+            "holder_name": "लक्ष्मण नारायण काळे, बाळशिराम नारायण काळे",
+            "khata_no": "28"
+          },
+          {
+            "sub_survey_no": "11/3",
+            "recorded_area": 2.07,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रभावती अभिमन्यू ढोबळे, प्रकाश शिवाजीराव काळे, सोनाबाई बाळकृष्ण चव्हाण, अभिजित शिवाजीराव काळे, अरुण शिवाजीराव काळे, ठकुबाई किसन घोगरे, नानूबाई बाजीराव घोलप, सुलोचना तुकाराम भालेराव, सावित्राबाई बाळासो सावंत, समिर शिवाजीराव काळे, संजय शिवाजी राव काळे, विनिता दत्तात्रय थोरात, यशोदाबाई किसन हांडे, मालती सदाशिव डोंगरे, मंगला शिवाजीराव काळे",
+            "khata_no": "123"
+          },
+          {
+            "sub_survey_no": "11/4",
+            "recorded_area": 1.62,
+            "pot_kharaba": 0.0,
+            "holder_name": "संदीप बाबुराव काळे, कमल बाबुराव काळे, विश्वास बाबुराव काळे",
+            "khata_no": "184"
+          },
+          {
+            "sub_survey_no": "11/5",
+            "recorded_area": 0.5,
+            "pot_kharaba": 0.03,
+            "holder_name": "प्रकाश शिवाजीराव काळे, मालती सदाशिव डोंगरे, अरुण शिवाजीराव काळे, समिर शिवाजीराव काळे, संजय शिवाजीराव काळे, विनिता दतात्रय थोरात, अभिजित शिवाजीराव काळे, मंगला शिवाजीराव काळे",
+            "khata_no": "284"
+          },
+          {
+            "sub_survey_no": "11/6",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.02,
+            "holder_name": "लक्ष्मण नारायण काळे, बाळशिराम नारायण काळे",
+            "khata_no": "28"
+          },
+          {
+            "sub_survey_no": "11/7/अ",
+            "recorded_area": 1.8,
+            "pot_kharaba": 0.0,
+            "holder_name": "शोभा चंद्रकांत घेनंद, सुनंदा दशरथ काळे, महेंद्र दशरथ काळे, विकास दशरथ काळे",
+            "khata_no": "16"
+          },
+          {
+            "sub_survey_no": "11/7/ब",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.0,
+            "holder_name": "चारीसाठी संपादीत",
+            "khata_no": "65"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8901086,
+              19.199876
+            ],
+            [
+              73.8899424,
+              19.1995578
+            ],
+            [
+              73.8895386,
+              19.1996579
+            ],
+            [
+              73.8895836,
+              19.1998665
+            ],
+            [
+              73.8870861,
+              19.2007402
+            ],
+            [
+              73.8869775,
+              19.2001329
+            ],
+            [
+              73.8863349,
+              19.2003964
+            ],
+            [
+              73.8866158,
+              19.2016492
+            ],
+            [
+              73.885571,
+              19.2023141
+            ],
+            [
+              73.8857216,
+              19.2025914
+            ],
+            [
+              73.8859051,
+              19.202547
+            ],
+            [
+              73.8864207,
+              19.202306
+            ],
+            [
+              73.8873594,
+              19.2016787
+            ],
+            [
+              73.888803,
+              19.2007385
+            ],
+            [
+              73.8901086,
+              19.199876
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "12",
+        "plot_id": "q60v7NnbR7KvMtvdiROG-w",
+        "official_area_sqm": 41241.36,
+        "calculated_area_utm_sqm": 41241.36,
+        "centroid_latitude": 19.2009286,
+        "centroid_longitude": 73.8877384,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 11,
+        "landholders": [
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रितेश कारभारी भोर, भारती भगवान साळुंके, सविता अभिजित डुंबरे",
+            "khata_no": "174"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.14,
+            "pot_kharaba": 0.0,
+            "holder_name": "रोहन दिलीप जाधव, आश्विनी  गौतम  आझादे, सुजाता संजय चौधरी, हेमंतकुमार देवराम नागरे, रंजना संजय कुटे, प्रसाद दिलीप जाधव, महेश  चंद्रकांत  गायकवाड, धनश्री अजय जाधव, गौतम  दामाजी  आझादे",
+            "khata_no": "175"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.075,
+            "pot_kharaba": 0.0,
+            "holder_name": "हेमंतकुमार देवराम नागरे, दिपक शिवाजी भालेकर, बंडु संभाजी पवार, किरण विश्वनाथ टण्णु, नरेंद्र गजानन टण्णु",
+            "khata_no": "176"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "नितीन श्रीधर माळवदकर",
+            "khata_no": "178"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_name": "भगवान हिरामण खेडकर",
+            "khata_no": "285"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "भारती भगवान साळुंके, भगवान बाबुराव साळुंके, आशा तानाजी चौधरी",
+            "khata_no": "287"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.0,
+            "holder_name": "विनायक हरिभाऊ लोखंडे",
+            "khata_no": "382"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.075,
+            "pot_kharaba": 0.0,
+            "holder_name": "हरकेश चौथमल खुडानिया, विनायक देविदास मांडे, दिपक  हरिभाऊ कुटे",
+            "khata_no": "395"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 2.37,
+            "pot_kharaba": 0.0,
+            "holder_name": "शंकर दगडु बिडवई, सुमन लक्ष्मण बाळसराफ, किसन दगडु बिडवई, लता निवृत्ती झोडगे, उल्हास दगडु बिडवई, मारुती दगडु बिडवई",
+            "khata_no": "442"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_name": "सपना विनोद परदेशी, सुमेराराम भियाराम सुथार, रतनाराम भियाराम सुथार, मासराराम विरमाराम देवासी, अर्जुनराम थानारामजी देवासी",
+            "khata_no": "444"
+          },
+          {
+            "sub_survey_no": "12",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.15,
+            "holder_name": "विजय भालचंद्र पुरवंत, इंदिराबाई भालचंद्र पुरवंत, संजय सुर्यकांत पुरवंत, संपत आवंतीलाल कासार, जयंत भालचंद्र पुरवंत, अमित जालिंदर साखरे, माधुरी मधुकर महाजन, मंजुळा सुभाष मेनकुदळे, शालिनी सुर्यकांत पुरवंत, अमोल शांताराम गोरडे, धनंजय भालचंद्र पुरवंत, दिलीप सुर्यकांत पुरवंत, अमित कांताराम गोरडे",
+            "khata_no": "51"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8869775,
+              19.2001329
+            ],
+            [
+              73.8867394,
+              19.1982828
+            ],
+            [
+              73.8866566,
+              19.1983354
+            ],
+            [
+              73.8864504,
+              19.1982901
+            ],
+            [
+              73.8863893,
+              19.1982769
+            ],
+            [
+              73.8862137,
+              19.1984084
+            ],
+            [
+              73.8860819,
+              19.1987236
+            ],
+            [
+              73.8858827,
+              19.1992001
+            ],
+            [
+              73.8856199,
+              19.1996344
+            ],
+            [
+              73.8849228,
+              19.2012958
+            ],
+            [
+              73.8848072,
+              19.2015621
+            ],
+            [
+              73.8848251,
+              19.2015708
+            ],
+            [
+              73.8852714,
+              19.20169
+            ],
+            [
+              73.885571,
+              19.2023141
+            ],
+            [
+              73.8866158,
+              19.2016492
+            ],
+            [
+              73.8863349,
+              19.2003964
+            ],
+            [
+              73.8869775,
+              19.2001329
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "13",
+        "plot_id": "8J76-HolSKeHuz1rUd4_kg",
+        "official_area_sqm": 51670.26,
+        "calculated_area_utm_sqm": 51670.26,
+        "centroid_latitude": 19.1999939,
+        "centroid_longitude": 73.8860198,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 67,
+        "landholders": [
+          {
+            "sub_survey_no": "13/10",
+            "recorded_area": 0.43,
+            "pot_kharaba": 0.06,
+            "holder_name": "सुभाष दगडू महाबरे",
+            "khata_no": "12"
+          },
+          {
+            "sub_survey_no": "13/11",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "सिमा सचिन  घोगरे, सुभाष दगडू महाबरे, गणेश  सोनू  महाबरे, किशोर  सोनू  महाबरे, किरण  सोनू  महाबरे, अलका  सोनू  महाबरे, अजंना प्रदीप बोचरे, उत्तम महादू महाबरे, हिरा बबन बाणखिले, द्र्वारका बबन महाबरे, सुमन मधुकर पानसरे, सोपान महादू महाबरे, सिताबाई शिवाजी वाळूजं, सकुबाई शिवाजी दुराफे, सईबाई जानकू महाबरे, रामदास दामू महाबरे, रखमाबाई दामू महाबरे, मनोहर दामू महाबरे, मच्छिंद्र महादू महाबरे, बेबी विकास थोरवे, बन्सी महादू महाबरे, पांडूरंग दामू महाबरे, निवृत्ती दामू महाबरे",
+            "khata_no": "229"
+          },
+          {
+            "sub_survey_no": "13/12",
+            "recorded_area": 0.26,
+            "pot_kharaba": 0.0,
+            "holder_name": "नंदा बबन गाडेकर",
+            "khata_no": "103"
+          },
+          {
+            "sub_survey_no": "13/13",
+            "recorded_area": 0.0012,
+            "pot_kharaba": 0.0,
+            "holder_name": "किशोर शिवाजी लोंढे",
+            "khata_no": "100"
+          },
+          {
+            "sub_survey_no": "13/13",
+            "recorded_area": 0.0005,
+            "pot_kharaba": 0.0,
+            "holder_name": "रविंद्र जगन्नाथ महांबरे",
+            "khata_no": "130"
+          },
+          {
+            "sub_survey_no": "13/13",
+            "recorded_area": 0.0006,
+            "pot_kharaba": 0.0,
+            "holder_name": "बबन विठ्ठल मांडे",
+            "khata_no": "384"
+          },
+          {
+            "sub_survey_no": "13/14",
+            "recorded_area": 0.0434,
+            "pot_kharaba": 0.0,
+            "holder_name": "किशोर शिवाजी लोंढे",
+            "khata_no": "100"
+          },
+          {
+            "sub_survey_no": "13/14",
+            "recorded_area": 0.095,
+            "pot_kharaba": 0.0,
+            "holder_name": "उत्तम महादु महाबरे",
+            "khata_no": "143"
+          },
+          {
+            "sub_survey_no": "13/14",
+            "recorded_area": 0.0216,
+            "pot_kharaba": 0.0,
+            "holder_name": "बबन विठ्ठल मांडे",
+            "khata_no": "384"
+          },
+          {
+            "sub_survey_no": "13/15",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_name": "संतोष  सदानंद  वर्धेकर",
+            "khata_no": "183"
+          },
+          {
+            "sub_survey_no": "13/15",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_name": "निवृत्ती दामु महाबरे",
+            "khata_no": "333"
+          },
+          {
+            "sub_survey_no": "13/15",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_name": "शशिकांत सोपान वाडेकर",
+            "khata_no": "401"
+          },
+          {
+            "sub_survey_no": "13/15",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "अंजू व्यंकटेश भोसले, मनिषा रविंद्र दुबे, संगिता विष्णु मगर, ज्ञानेश्वर बबन थोरात",
+            "khata_no": "404"
+          },
+          {
+            "sub_survey_no": "13/16",
+            "recorded_area": 0.115,
+            "pot_kharaba": 0.0,
+            "holder_name": "फरिद युसुफ शेख, ईमखान मेहबुबखान पठाण, शारिफ दादमीयौं मोमीन, जावेद यासिन आत्तार, दिनेशकुमार चंदुलाल पटेल",
+            "khata_no": "102"
+          },
+          {
+            "sub_survey_no": "13/16",
+            "recorded_area": 0.025,
+            "pot_kharaba": 0.0,
+            "holder_name": "संतोष  सदानंद  वर्धेकर",
+            "khata_no": "183"
+          },
+          {
+            "sub_survey_no": "13/16",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "दिनेशकुमार चंदुलाल पटेल",
+            "khata_no": "398"
+          },
+          {
+            "sub_survey_no": "13/17",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "जब्बारखान रशीदखान पठाण",
+            "khata_no": "76"
+          },
+          {
+            "sub_survey_no": "13/17",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_name": "कांतीलाल बबन महाबरे, सावित्राबाई जानकु महाबरे, राहुल बबन महाबरे, द्वारका बबन महाबरे",
+            "khata_no": "86"
+          },
+          {
+            "sub_survey_no": "13/17",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_name": "सोपान महादू महाबरे",
+            "khata_no": "88"
+          },
+          {
+            "sub_survey_no": "13/18",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुभाष दगडू महाबरे",
+            "khata_no": "12"
+          },
+          {
+            "sub_survey_no": "13/18",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "यलप्पा निगप्पा दुधाणे",
+            "khata_no": "125"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.045,
+            "pot_kharaba": 0.04,
+            "holder_name": "गणेश महादेव मोरे, भूषण दगडू थोरवे",
+            "khata_no": "180"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_name": "मोहम्मद असगर शौकत अली सय्यद, सय्यदा बेगम इरफान हैदर सय्यद, हशनाथ बेगम तकी अब्बास सय्यद, अझिम मोहम्मद शौकत अली सय्यद, फरजानाबेगम आसिफअली सय्यद, नूर झहरा मोहम्मद इकरार सय्यद, नुसरतफातेमा हिफाजतअली सय्यद, कैसर अब्बास शौकत अली सय्यद, नासीरअली आसिफअली सय्यद, कमरूनिस्सा शौकत अली सय्यद, औलाद अली शौकत अली सय्यद, इशरत फातेमा मोहम्मद फाजील सय्यद, महंमद हसनैन शौकत अली सय्यद, मोहंमद नुरेएन आसिफअली सय्यद",
+            "khata_no": "233"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.035,
+            "pot_kharaba": 0.0,
+            "holder_name": "संजय रमन भगत",
+            "khata_no": "234"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.055,
+            "pot_kharaba": 0.0,
+            "holder_name": "सय्यद सिराज उदीन अहमद",
+            "khata_no": "235"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रभुदास चंचैया कौलेसकोट",
+            "khata_no": "237"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.045,
+            "pot_kharaba": 0.0,
+            "holder_name": "शांताराम गजानन पिपंळे",
+            "khata_no": "240"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "नजमा मेहबूब आतार",
+            "khata_no": "241"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुभाष दगडु महाबरे, उत्तम बाबुराव शेलार",
+            "khata_no": "243"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "विवेक रतन पवार",
+            "khata_no": "244"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "अलिअअयाज सफरुदिन शेख",
+            "khata_no": "245"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "मंगेश धोंडीभाऊ थोरवे, रमेश बबन भास्कर",
+            "khata_no": "247"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "आनंद चचैया कौलेसकोट",
+            "khata_no": "248"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.08,
+            "pot_kharaba": 0.0,
+            "holder_name": "मोहमंद सुभानफैय्याज कुरेशी",
+            "khata_no": "283"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_name": "लक्ष्मीकांत शिवाजी काजळे",
+            "khata_no": "389"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "विजय  राजाराम  ढोले",
+            "khata_no": "407"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_name": "शोभा  किसन  गोरडे",
+            "khata_no": "408"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "उत्तम  महादु  महाबरे, सोपान  महादु  महाबरे, गणेश सोनू महाबरे, मच्छिंद्र  महादु  महाबरे, अलका सोनू महाबरे, किरण सोनू महाबरे, किशोर सोनू महाबरे, बन्सी  महादु  महाबरे, बेबी  विलास  थोरवे, सुमन  मधुकर  पानसरे, सीमा सचिन घोगरे",
+            "khata_no": "409"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_name": "रमेश सदाशिव कर्पे, संगीता रमेश कर्पे",
+            "khata_no": "411"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "मंगेश धोंडीभाऊ थोरवे",
+            "khata_no": "430"
+          },
+          {
+            "sub_survey_no": "13/1/अ",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_name": "लक्ष्मीकांत शिवाजी काजळे",
+            "khata_no": "443"
+          },
+          {
+            "sub_survey_no": "13/1/ब",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_name": "उत्तम बाबुराव शेलार",
+            "khata_no": "61"
+          },
+          {
+            "sub_survey_no": "13/2",
+            "recorded_area": 27.0,
+            "pot_kharaba": 0.0,
+            "holder_name": "मेहबुब दादमिंयॉ मोमीन",
+            "khata_no": "106"
+          },
+          {
+            "sub_survey_no": "13/2",
+            "recorded_area": 2.0,
+            "pot_kharaba": 0.0,
+            "holder_name": "रामदास दामू महाबरे",
+            "khata_no": "72"
+          },
+          {
+            "sub_survey_no": "13/3/1",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "यमुनाबाई सखाराम काळे",
+            "khata_no": "91"
+          },
+          {
+            "sub_survey_no": "13/3/2",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रमोद लक्ष्मण कवडे, सतिश लक्ष्मण कवडे",
+            "khata_no": "323"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "अहेमदसा करीमसा कागदी, रफिक इस्माईल खान",
+            "khata_no": "131"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "वसिम अहमद इमाम सो शेख, सिराज अहमद इमाम सो शेख, हबीबाबी इमाम  सो शेख",
+            "khata_no": "159"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.055,
+            "pot_kharaba": 0.0,
+            "holder_name": "सोनु  महादु महाबरे",
+            "khata_no": "289"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "खातुनबी  मर्द महमंद इनामदार",
+            "khata_no": "290"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "रशिदा मर्द नजीर शेख",
+            "khata_no": "291"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "तोहरा बेगम इस्माईल शेख",
+            "khata_no": "292"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "गुलाम महमंद नुरे आलम शेख, फरीदाबानो मर्द मुस्ताकअली  शेख",
+            "khata_no": "293"
+          },
+          {
+            "sub_survey_no": "13/4/1",
+            "recorded_area": 0.035,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुरज  भाऊसिंग परदेशी",
+            "khata_no": "294"
+          },
+          {
+            "sub_survey_no": "13/4/2",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रमोद लक्ष्मण कवडे, सतिश लक्ष्मण कवडे",
+            "khata_no": "147"
+          },
+          {
+            "sub_survey_no": "13/5/1",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "मारूती आवंतीलाल कासार, संपत आवंतीलाल कासार",
+            "khata_no": "101"
+          },
+          {
+            "sub_survey_no": "13/5/1",
+            "recorded_area": 0.245,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुभाष दगडू महाबरे",
+            "khata_no": "12"
+          },
+          {
+            "sub_survey_no": "13/5/1",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_name": "जयसिंग सदाशिव परदेशी",
+            "khata_no": "75"
+          },
+          {
+            "sub_survey_no": "13/5/2",
+            "recorded_area": 0.114908,
+            "pot_kharaba": 0.0,
+            "holder_name": "नितीन गजानन शिंन्दे",
+            "khata_no": "138"
+          },
+          {
+            "sub_survey_no": "13/5/2",
+            "recorded_area": 0.025092,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रमोद लक्ष्मण कवडे, सतिश लक्ष्मण कवडे",
+            "khata_no": "323"
+          },
+          {
+            "sub_survey_no": "13/6/1",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "पांडूरंग दशरथ लांडे",
+            "khata_no": "99"
+          },
+          {
+            "sub_survey_no": "13/6/2",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_name": "नितीन गजानन शिंन्दे",
+            "khata_no": "138"
+          },
+          {
+            "sub_survey_no": "13/7",
+            "recorded_area": 0.0598,
+            "pot_kharaba": 0.0,
+            "holder_name": "विजया सतिश कवडे",
+            "khata_no": "316"
+          },
+          {
+            "sub_survey_no": "13/7",
+            "recorded_area": 0.0441,
+            "pot_kharaba": 0.0,
+            "holder_name": "तनुजा प्रमोद कवडे",
+            "khata_no": "317"
+          },
+          {
+            "sub_survey_no": "13/7",
+            "recorded_area": 0.1061,
+            "pot_kharaba": 0.0,
+            "holder_name": "विजया सतिश कवडे, तनुजा प्रमोद कवडे",
+            "khata_no": "89"
+          },
+          {
+            "sub_survey_no": "13/8",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0,
+            "holder_name": "नंदा बबन गाडेकर",
+            "khata_no": "103"
+          },
+          {
+            "sub_survey_no": "13/9",
+            "recorded_area": 0.31,
+            "pot_kharaba": 0.0,
+            "holder_name": "नंदा बबन गाडेकर",
+            "khata_no": "103"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_14",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8857216,
+              19.2025914
+            ],
+            [
+              73.885571,
+              19.2023141
+            ],
+            [
+              73.8852714,
+              19.20169
+            ],
+            [
+              73.8848251,
+              19.2015708
+            ],
+            [
+              73.8848072,
+              19.2015621
+            ],
+            [
+              73.8847428,
+              19.2017104
+            ],
+            [
+              73.8845144,
+              19.2022492
+            ],
+            [
+              73.8845077,
+              19.2022638
+            ],
+            [
+              73.884291,
+              19.202818
+            ],
+            [
+              73.8842739,
+              19.2028624
+            ],
+            [
+              73.884274,
+              19.2029042
+            ],
+            [
+              73.8842742,
+              19.2030043
+            ],
+            [
+              73.8844243,
+              19.20296
+            ],
+            [
+              73.8855476,
+              19.2026573
+            ],
+            [
+              73.8857216,
+              19.2025914
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "14",
+        "plot_id": "SyEg9XnPTHiYFFBw9ewzrg",
+        "official_area_sqm": 13536.55,
+        "calculated_area_utm_sqm": 13536.55,
+        "centroid_latitude": 19.2023833,
+        "centroid_longitude": 73.8848512,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 2,
+        "landholders": [
+          {
+            "sub_survey_no": "14/1/अ",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.11,
+            "holder_name": "अभिजित शिवाजीराव काळे, अरुण शिवाजीराव काळे, ठकुबाई किसन घोगरे, नानूबाई बाजीराव घोलप, प्रकाश शिवाजीराव काळे, प्रभावती अभिमन्यू ढोबळे, मालती सदाशिव डोंगरे, यशोदाबाई किसन हांडे, विनिता दत्तात्रय थोरात, संजय शिवाजीराव काळे, समिर शिवाजीराव काळे, सावित्राबाई बाळासो सावंत, सुलोचना तुकाराम भालेराव, सोनाबाई बाळकृष्ण चव्हाण, मंगला शिवाजीराव काळे",
+            "khata_no": "226"
+          },
+          {
+            "sub_survey_no": "14/1/ब",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.0,
+            "holder_name": "अशोक शंकर काळे, कमल बाबुराव काळे, जयश्री विलास भालेराव, दिलीप शंकर काळे, प्रसाद राजेंद्र काळे, प्राजक्ता कुमार भालेराव, भरत शंकर काळे, महेंद्र दशरथ काळे, वसंत शंकर काळे, विकास दशरथ काळे, विश्वास बाबुराव काळे, शिल्पा राजेंद्र काळे, शोभा चंद्रकांत घेनंद, संदीप बाबुराव काळे, सुनंदा दशरथ काळे",
+            "khata_no": "10"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_15",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8829197,
+              19.2046504
+            ],
+            [
+              73.8831734,
+              19.2044132
+            ],
+            [
+              73.8838,
+              19.2038273
+            ],
+            [
+              73.8838554,
+              19.2037222
+            ],
+            [
+              73.8839869,
+              19.2034728
+            ],
+            [
+              73.8840222,
+              19.203406
+            ],
+            [
+              73.8840402,
+              19.2033717
+            ],
+            [
+              73.8837489,
+              19.2035056
+            ],
+            [
+              73.882964,
+              19.2038655
+            ],
+            [
+              73.8823011,
+              19.2042163
+            ],
+            [
+              73.8827321,
+              19.2045602
+            ],
+            [
+              73.8828846,
+              19.2046832
+            ],
+            [
+              73.8829197,
+              19.2046504
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "15",
+        "plot_id": "oJj0pr-CQKKqxA0-39En3Q",
+        "official_area_sqm": 9108.98,
+        "calculated_area_utm_sqm": 9108.98,
+        "centroid_latitude": 19.2040265,
+        "centroid_longitude": 73.8833345,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 8,
+        "landholders": [
+          {
+            "sub_survey_no": "15/1",
+            "recorded_area": 0.00085,
+            "pot_kharaba": 0.0,
+            "holder_name": "नफिसा शफी तिरंदाज, सोहेल शफी  तिरंदाज  अ.पा.क आई नफिसा, महमंदसोफी उस्मान तिरंदाज, आयशा शफी  तिरंदाज  अ.पा.क आई नफिसा",
+            "khata_no": "187"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.0137,
+            "pot_kharaba": 0.0,
+            "holder_name": "आरीफ कासम  फकीर",
+            "khata_no": "215"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "मुस्ताक  शब्बीर  इनामदार",
+            "khata_no": "216"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.005,
+            "pot_kharaba": 0.0,
+            "holder_name": "चेतन गुलाब पारखे",
+            "khata_no": "329"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.0009,
+            "pot_kharaba": 0.0363,
+            "holder_name": "किरण सावकार महाबरे, रविंद्र सावकार महाबरे, शंकर कोडांजी थोरवे, दक्षिणेकडून रस्ता जातो",
+            "khata_no": "330"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.0,
+            "pot_kharaba": 0.085,
+            "holder_name": "अनिल रमणलाल शहा, संदिप जयंतीलाल शहा, अलका अनिल शहा",
+            "khata_no": "403"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.0054,
+            "pot_kharaba": 0.0,
+            "holder_name": "योगेश नारायण बोचरे",
+            "khata_no": "434"
+          },
+          {
+            "sub_survey_no": "15/2",
+            "recorded_area": 0.0087,
+            "pot_kharaba": 0.0,
+            "holder_name": "निर्मला देवराम खाणेकर, जालंदर रघुनाथ थोरवे",
+            "khata_no": "435"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_16",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8847341,
+              19.2036041
+            ],
+            [
+              73.8848375,
+              19.2035836
+            ],
+            [
+              73.8851639,
+              19.2035188
+            ],
+            [
+              73.8854536,
+              19.2034613
+            ],
+            [
+              73.8855976,
+              19.2034639
+            ],
+            [
+              73.8856879,
+              19.2032086
+            ],
+            [
+              73.8857735,
+              19.2027311
+            ],
+            [
+              73.8856008,
+              19.2027807
+            ],
+            [
+              73.8846198,
+              19.2030316
+            ],
+            [
+              73.8844417,
+              19.2031083
+            ],
+            [
+              73.8840222,
+              19.203406
+            ],
+            [
+              73.8839869,
+              19.2034728
+            ],
+            [
+              73.8838554,
+              19.2037222
+            ],
+            [
+              73.8838,
+              19.2038273
+            ],
+            [
+              73.8842048,
+              19.2037091
+            ],
+            [
+              73.8847341,
+              19.2036041
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "16",
+        "plot_id": "qpki2ZrZR2-mocDguot-Gw",
+        "official_area_sqm": 11787.93,
+        "calculated_area_utm_sqm": 11787.93,
+        "centroid_latitude": 19.2033896,
+        "centroid_longitude": 73.8847821,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 10,
+        "landholders": [
+          {
+            "sub_survey_no": "16/1",
+            "recorded_area": 0.202,
+            "pot_kharaba": 0.0,
+            "holder_name": "मगबुल अहमद शेख",
+            "khata_no": "118"
+          },
+          {
+            "sub_survey_no": "16/1",
+            "recorded_area": 0.138,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रविण रामजी पटेल",
+            "khata_no": "222"
+          },
+          {
+            "sub_survey_no": "16/1",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.0,
+            "holder_name": "चंदुलाल खिमजी पटेल",
+            "khata_no": "85"
+          },
+          {
+            "sub_survey_no": "16/2",
+            "recorded_area": 0.039,
+            "pot_kharaba": 0.0,
+            "holder_name": "गफूर उस्मानगणी पिरजादे, चाँदबी जन्नतखान खान, तबसुमबी इस्माईल शेख, सत्तार उस्मानगणी पिरजादे, हमीदाबी उस्मानगणी पिरजादे, अक्रम उस्मानगणी पिरजादे, करीम उस्मानगणी पिरजादे",
+            "khata_no": "249"
+          },
+          {
+            "sub_survey_no": "16/2",
+            "recorded_area": 0.0388,
+            "pot_kharaba": 0.0,
+            "holder_name": "जरीनाबी पिरमहमंद मनसुरी, हुस्नाबी आरीफ खान, अब्दुलगणी अब्दुल पिरजादे, नगमाबी नवाब खान",
+            "khata_no": "250"
+          },
+          {
+            "sub_survey_no": "16/2",
+            "recorded_area": 0.1166,
+            "pot_kharaba": 0.0,
+            "holder_name": "अब्दुलगणी अब्दुला पिरजादे",
+            "khata_no": "251"
+          },
+          {
+            "sub_survey_no": "16/2",
+            "recorded_area": 0.1166,
+            "pot_kharaba": 0.07,
+            "holder_name": "शरीफाबी नूरमहमंद शेख, हजरा जाफर पठाण, हलीमाबी मुन्वर इनामदार, राजबी अशरफअली पिरजादे, तायरा नुरबानोततबलीन इनामदार, आयशा नुरमहमंद शेख, आफरोज नाझीम शेख, आफरीन मुस्ताक कागदी, अहमंदअली अशरफअली पिरजादे, अशिखाना बाबा जमादार, अमीनाबी अहमदअली पिरजादे, शाहिसत्ता मुन्ना पठाण",
+            "khata_no": "252"
+          },
+          {
+            "sub_survey_no": "16/2",
+            "recorded_area": 0.039,
+            "pot_kharaba": 0.0,
+            "holder_name": "अफसाना  आसिफ मोमीन, खातीजा सिराज  सय्यद, आलियाबी अब्दुल हमीद  पिरजादे, अजीजाबी  इसाक अली  पिरजादे, महमद शादाब  अब्दुल हमीद  पिरजादे, अब्दुल रऊफ इसाक अली  पिरजादे, फातिमा शेख  अहमद  इनामदार, रिजवाना इम्रान  पठाण, इब्राहिम  इसाक अली  पिरजादे, गुलनाजबी हमीद  पिरजादे",
+            "khata_no": "297"
+          },
+          {
+            "sub_survey_no": "16/3",
+            "recorded_area": 0.31,
+            "pot_kharaba": 0.0,
+            "holder_name": "कुरेशी सुन्नी कब्रस्तान तर्फे पंच अब्दुल मन्नाम हाजी गुलाम मो. कुरेशी, इकबाल अब्दुल रहेमान फकीर, आबेदा इस्वक फकीर, शहीयाबी अब्दुल रहेमान फकीर, लतीफ करीम सो इनामदार, रोशनबी इस्माइल फकीर, रामनूर इस्वक फकीर, युसुफ अब्दुल रहेमान फकीर, मोहमद अकबर कमल सो कुरेशी, मो. अब्दुल गफार अ. जब्बार बेपारी, मो. अतहर हाजी चांद सो कुरेशी, गुल्वमुनबी इस्माइल फकीर, अकबर अब्दुल रहेमान फकीर, हसन सो करीम सो इनामदार, महीबुब मिया सो इनामदार, बिबिज्वम इस्वक फकीर",
+            "khata_no": "115"
+          },
+          {
+            "sub_survey_no": "16/3",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "गृप ग्रामपंचायत आगर तर्फे ग्रामसेवक",
+            "khata_no": "308"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8874725,
+              19.2029659
+            ],
+            [
+              73.8871349,
+              19.2030991
+            ],
+            [
+              73.886793,
+              19.2031243
+            ],
+            [
+              73.8863977,
+              19.2032104
+            ],
+            [
+              73.8864823,
+              19.2035931
+            ],
+            [
+              73.8861594,
+              19.2037457
+            ],
+            [
+              73.8862135,
+              19.2042443
+            ],
+            [
+              73.8865867,
+              19.204753
+            ],
+            [
+              73.8873722,
+              19.2048198
+            ],
+            [
+              73.8874778,
+              19.2048286
+            ],
+            [
+              73.887533,
+              19.2048327
+            ],
+            [
+              73.8873795,
+              19.203884
+            ],
+            [
+              73.8875878,
+              19.2033467
+            ],
+            [
+              73.8874725,
+              19.2029659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "2",
+        "plot_id": "wUtqUKPNR1itQCOabddebA",
+        "official_area_sqm": 22272.3,
+        "calculated_area_utm_sqm": 22272.3,
+        "centroid_latitude": 19.2038153,
+        "centroid_longitude": 73.8870045,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 18,
+        "landholders": [
+          {
+            "sub_survey_no": "2/1/अ",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.07,
+            "holder_name": "शिवाजी रंगनाथ गाडेकर",
+            "khata_no": "56"
+          },
+          {
+            "sub_survey_no": "2/1/क",
+            "recorded_area": 0.28,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रज्ञा उमेश बनसुडे, प्रियांका हरिभाऊ गाडेकर, मंगल हरिभाऊ गाडेकर, तुषार हरिभाऊ गाडेकर",
+            "khata_no": "58"
+          },
+          {
+            "sub_survey_no": "2/1/ड",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.02,
+            "holder_name": "गणेश किसन कासार",
+            "khata_no": "162"
+          },
+          {
+            "sub_survey_no": "2/1/ड",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.02,
+            "holder_name": "मिरा लक्ष्मण घोडेकर",
+            "khata_no": "163"
+          },
+          {
+            "sub_survey_no": "2/1/ड",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.01,
+            "holder_name": "सुभाष शंकर कवडे",
+            "khata_no": "164"
+          },
+          {
+            "sub_survey_no": "2/1/ब",
+            "recorded_area": 0.28,
+            "pot_kharaba": 0.0,
+            "holder_name": "शिवाजी रंगनाथ गाडेकर",
+            "khata_no": "56"
+          },
+          {
+            "sub_survey_no": "2/2",
+            "recorded_area": 0.095,
+            "pot_kharaba": 0.0,
+            "holder_name": "रवींद्र पांडुरंग गाडेकर, शारदा विजय गाडेकर, सुरेश पांडुरंग गाडेकर, वसंत पांडुरंग गाडेकर, अनिशा विजय गाडेकर, अर्जुन विजय गाडेकर अ . पा . क .  शारदा विजय गाडेकर, गणेश पांडुरंग गाडेकर",
+            "khata_no": "105"
+          },
+          {
+            "sub_survey_no": "2/2",
+            "recorded_area": 0.095,
+            "pot_kharaba": 0.0,
+            "holder_name": "पार्वताबाई दशरथ गाडेकर, राजेंद्र दशरथ गाडेकर, प्रकाश दशरथ गाडेकर अ.पा.क.आई पार्वताबाई, विठ्ठल दशरथ गाडेकर      अ.पा.क.आई  पार्वताबाई",
+            "khata_no": "13"
+          },
+          {
+            "sub_survey_no": "2/3",
+            "recorded_area": 0.0233,
+            "pot_kharaba": 0.0,
+            "holder_name": "संध्या शंकर घोणे",
+            "khata_no": "140"
+          },
+          {
+            "sub_survey_no": "2/3",
+            "recorded_area": 0.0467,
+            "pot_kharaba": 0.0,
+            "holder_name": "विश्वास भगवान गाडेकर, उल्हासा भगवान गाडेकर, संध्या शंकर घोणे",
+            "khata_no": "304"
+          },
+          {
+            "sub_survey_no": "2/4",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रतिभा रामदास गाडेकर, मिनल सुमित शिंदे, तृप्ती सुरेश नाडार, अमित रामदास गाडेकर",
+            "khata_no": "57"
+          },
+          {
+            "sub_survey_no": "2/5",
+            "recorded_area": 0.14,
+            "pot_kharaba": 0.0,
+            "holder_name": "रंगनाथ मल्हारी गाडेकर, हरिभाऊ रंगनाथ गाडेकर",
+            "khata_no": "158"
+          },
+          {
+            "sub_survey_no": "2/6",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.005,
+            "holder_name": "शारदा विजय गाडेकर, गणेश पांडुरंग गाडेकर, अर्जुन विजय गाडेकर अ . पा . क .  शारदा विजय गाडेकर, अनिशा विजय गाडेकर, रवींद्र पांडुरंग गाडेकर, सुरेश पांडुरंग गाडेकर, वसंत पांडुरंग गाडेकर",
+            "khata_no": "105"
+          },
+          {
+            "sub_survey_no": "2/6",
+            "recorded_area": 0.06,
+            "pot_kharaba": 0.005,
+            "holder_name": "शारदा जिजाबा शेलार, अनिल रामचंद्र शेटे, कमल सुभाष शिंदे, कुंदा रामचंद्र शेटे, नंदा भाऊराव मंडलिक, प्रकाश मुरलीधर शेटे, मीना मुरलीधर डोके, रघुनाथ महादेव शेटे, राजेंद्र मुरलीधर शेटे, शामसुंदर महादेव शेटे, शोभा गणेश पाद्रे",
+            "khata_no": "30"
+          },
+          {
+            "sub_survey_no": "2/7",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0,
+            "holder_name": "चंद्रकला रमेश गाडेकर, शांताराम अंबुजी गाडेकर, एकनाथ अंबुजी गाडेकर",
+            "khata_no": "288"
+          },
+          {
+            "sub_survey_no": "2/8/अ",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0,
+            "holder_name": "रामचंद्र तुकाराम गाडेकर, यशोदा गणपत इळवे, लक्ष्मी गंगाराम शिंदे, शोभा महादेव इळवे, मच्छिंद्र रामचंद्र गाडेकर, सुगंधा बबन भुजबळ",
+            "khata_no": "19"
+          },
+          {
+            "sub_survey_no": "2/8/क",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "जयवंत  दत्तात्रय गाडेकर, यशवंत  लक्ष्मण गाडेकर, रामचंद्र  जनाजी  गाडेकर, रामचंद्र तुकाराम गाडेकर, सुमन लक्ष्मण गाडेकर, उल्हास दत्तात्रय गाडेकर",
+            "khata_no": "373"
+          },
+          {
+            "sub_survey_no": "2/8/ब",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "उल्हास दत्तात्रय गाडेकर, महेंद्र रामचंद्र गाडेकर",
+            "khata_no": "381"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8902619,
+              19.204737
+            ],
+            [
+              73.8900261,
+              19.2046235
+            ],
+            [
+              73.8897776,
+              19.2034441
+            ],
+            [
+              73.889748,
+              19.2033041
+            ],
+            [
+              73.8898367,
+              19.2031279
+            ],
+            [
+              73.8899369,
+              19.2031247
+            ],
+            [
+              73.8899594,
+              19.2031239
+            ],
+            [
+              73.8899777,
+              19.203123
+            ],
+            [
+              73.8896368,
+              19.202117
+            ],
+            [
+              73.8886433,
+              19.2023367
+            ],
+            [
+              73.8880129,
+              19.2026439
+            ],
+            [
+              73.8874725,
+              19.2029659
+            ],
+            [
+              73.8875878,
+              19.2033467
+            ],
+            [
+              73.8873795,
+              19.203884
+            ],
+            [
+              73.887533,
+              19.2048327
+            ],
+            [
+              73.8890422,
+              19.2049411
+            ],
+            [
+              73.8891632,
+              19.2049496
+            ],
+            [
+              73.8902648,
+              19.2049766
+            ],
+            [
+              73.8902619,
+              19.204737
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "3",
+        "plot_id": "41GBo7hDQ-qNM9Uo8YO_5Q",
+        "official_area_sqm": 70230.36,
+        "calculated_area_utm_sqm": 70230.36,
+        "centroid_latitude": 19.2037021,
+        "centroid_longitude": 73.8891854,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 38,
+        "landholders": [
+          {
+            "sub_survey_no": "3/1",
+            "recorded_area": 0.145,
+            "pot_kharaba": 0.0,
+            "holder_name": "अनिल रामचंद्र शेटे, कमल सुभाष शिंदे, कुंदा रामचंद्र शेटे, रघुनाथ महादेव शेटे, नंदा भाऊराव मंडलिक, प्रकाश मुरलीधर शेटे, मीना मुरलीधर डोके, राजेंद्र मुरलीधर शेटे, शारदा जिजाबा शेलार, शोभा गणेश पाद्रे, शामसुंदर महादेव शेटे",
+            "khata_no": "30"
+          },
+          {
+            "sub_survey_no": "3/1",
+            "recorded_area": 0.145,
+            "pot_kharaba": 0.0,
+            "holder_name": "नंदा ज्ञानेश्वर शेटे, ऋषिकेश ज्ञानेश्वर शेटे, वृषाली मयुर शेवकरी",
+            "khata_no": "69"
+          },
+          {
+            "sub_survey_no": "3/10",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "आक्रम अजमोद्दीन पिरजादे",
+            "khata_no": "3"
+          },
+          {
+            "sub_survey_no": "3/11",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.02,
+            "holder_name": "रमेश अंबुजी गाडेकर, बळवंत तात्या पुरवंत, सोनाबाई दगडू गाडेकर, अरूण बबन गाडेकर, आशा  अजय  गाडेकर, शाहू रामजी खाटिक, शांताराम अंबुजी गाडेकर, शंकर विठू गाडेकर, रावसो बजरंग संगमनेरकर, रामचंद्र तुकाराम गाडेकर, रामचंद्र जनाजी गाडेकर, एकनाथ अंबुजी गाडेकर, यशवंतराव लक्ष्मण गाडेकर, मल्हारी रखमा गाडेकर, बाबू धोंडू पुरवंत, पूजा  अजय  गाडेकर, दत्तात्रय जनाजी गाडेकर, चिनकाबाई लक्ष्मण गाडेकर, कोंडाजी धोंडिबा जाधव, कैलास बबन गाडेकर, सुमन लक्ष्मण गाडेकर, सुनिता लक्ष्मण गाडेकर, सिद्धी  अजय  गाडेकर, सखुबाई जनाजी गाडेकर, अनिता लक्ष्मण गाडेकर",
+            "khata_no": "110"
+          },
+          {
+            "sub_survey_no": "3/12/अ/1/अ",
+            "recorded_area": 0.107,
+            "pot_kharaba": 0.0,
+            "holder_name": "ज्ञानेश्वर रघुनाथ गाडेकर, राजश्री योगेश खरपुडे, संकेत शंकर गाडेकर अ.पा.क. आई कविता, सारिका अमित जाधव, राजेंद्र युवराज गाडेकर, कविता शंकर गाडेकर, ओंकार शंकर गाडेकर अ.पा.क. आई कविता, जोधाबाई रघुनाथ गाडेकर, एकनाथ रघुनाथ गाडेकर, आशा युवराज गाडेकर",
+            "khata_no": "38"
+          },
+          {
+            "sub_survey_no": "3/12/अ/1/ब",
+            "recorded_area": 0.108,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुरेश पांडुरंग गाडेकर, वसंत पांडुरंग गाडेकर, शारदा विजय गाडेकर, रवींद्र पांडुरंग गाडेकर, गणेश पांडुरंग गाडेकर, अर्जुन विजय गाडेकर अ . पा . क .  शारदा विजय गाडेकर, अनिशा विजय गाडेकर",
+            "khata_no": "20"
+          },
+          {
+            "sub_survey_no": "3/12/अ/2",
+            "recorded_area": 0.005,
+            "pot_kharaba": 0.0,
+            "holder_name": "विठ्ठल बाबू गाडेकर",
+            "khata_no": "43"
+          },
+          {
+            "sub_survey_no": "3/12/ब",
+            "recorded_area": 0.055,
+            "pot_kharaba": 0.0,
+            "holder_name": "वसंत रामचंद्र गाडेकर, सत्यभामा रामचंद्र गाडेकर, बाळकृष्ण रामचंद्र गाडेकर, शांताबाई रामचंद्र गाडेकर, कांताबाई रमेश काफरे",
+            "khata_no": "40"
+          },
+          {
+            "sub_survey_no": "3/12/ब",
+            "recorded_area": 0.055,
+            "pot_kharaba": 0.0,
+            "holder_name": "हरिभाऊ सबाजी गाडेकर",
+            "khata_no": "53"
+          },
+          {
+            "sub_survey_no": "3/13/अ",
+            "recorded_area": 0.17,
+            "pot_kharaba": 0.0,
+            "holder_name": "साहिल विजय जाधव, सुजाता विजय जाधव, अजय धनंजय जाधव, संस्कृती विजय जाधव",
+            "khata_no": "432"
+          },
+          {
+            "sub_survey_no": "3/13/ब",
+            "recorded_area": 0.17,
+            "pot_kharaba": 0.0,
+            "holder_name": "मिनल सुमित शिंदे, तृप्ती सुरेश नाडार, प्रतिभा रामदास गाडेकर, अमित रामदास गाडेकर",
+            "khata_no": "57"
+          },
+          {
+            "sub_survey_no": "3/14",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "अजय धनंजय जाधव, संस्कृती विजय जाधव, साहिल विजय जाधव, सुजाता विजय जाधव",
+            "khata_no": "432"
+          },
+          {
+            "sub_survey_no": "3/15",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "मिनल सुमित शिंदे, अमित रामदास गाडेकर, प्रतिभा रामदास गाडेकर, तृप्ती सुरेश नाडार",
+            "khata_no": "57"
+          },
+          {
+            "sub_survey_no": "3/16",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0,
+            "holder_name": "विजय विठ्ठल गाडेकर, संजय विठ्ठल गाडेकर",
+            "khata_no": "188"
+          },
+          {
+            "sub_survey_no": "3/17",
+            "recorded_area": 0.143,
+            "pot_kharaba": 0.0,
+            "holder_name": "राहुल शांताराम गाडेकर",
+            "khata_no": "189"
+          },
+          {
+            "sub_survey_no": "3/17",
+            "recorded_area": 0.287,
+            "pot_kharaba": 0.0,
+            "holder_name": "रमेश अंबुजी गाडेकर, एकनाथ अंबुजी गाडेकर",
+            "khata_no": "4"
+          },
+          {
+            "sub_survey_no": "3/18/अ",
+            "recorded_area": 0.146,
+            "pot_kharaba": 0.0,
+            "holder_name": "राहुल शांताराम गाडेकर",
+            "khata_no": "189"
+          },
+          {
+            "sub_survey_no": "3/18/अ",
+            "recorded_area": 0.294,
+            "pot_kharaba": 0.0,
+            "holder_name": "एकनाथ अंबुजी गाडेकर, रमेश अंबुजी गाडेकर",
+            "khata_no": "4"
+          },
+          {
+            "sub_survey_no": "3/18/ब",
+            "recorded_area": 0.047,
+            "pot_kharaba": 0.0,
+            "holder_name": "राहुल शांताराम गाडेकर",
+            "khata_no": "189"
+          },
+          {
+            "sub_survey_no": "3/18/ब",
+            "recorded_area": 0.383,
+            "pot_kharaba": 0.0,
+            "holder_name": "एकनाथ अंबुजी गाडेकर, वसंत  गंगाराम  गाडेकर, सुनिता  दत्तात्रय  फुलावरे, संजय  विजय  गाडेकर, राहुल शांताराम गाडेकर, रमेश अंबुजी गाडेकर",
+            "khata_no": "315"
+          },
+          {
+            "sub_survey_no": "3/19/अ",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_name": "मच्छिंद्र रामचंद्र गाडेकर",
+            "khata_no": "136"
+          },
+          {
+            "sub_survey_no": "3/19/क",
+            "recorded_area": 0.42,
+            "pot_kharaba": 0.0,
+            "holder_name": "यशोदा गणपत इळवे, मच्छिंद्र रामचंद्र गाडेकर, सुगंधा बबन भुजबळ, शोभा महादेव इळवे, लक्ष्मी गंगाराम शिंदे, रामचंद्र तुकाराम गाडेकर",
+            "khata_no": "19"
+          },
+          {
+            "sub_survey_no": "3/19/ड",
+            "recorded_area": 0.225,
+            "pot_kharaba": 0.0,
+            "holder_name": "रामचंद्र  जनाजी  गाडेकर",
+            "khata_no": "371"
+          },
+          {
+            "sub_survey_no": "3/19/ड",
+            "recorded_area": 0.1125,
+            "pot_kharaba": 0.0,
+            "holder_name": "उल्हास दत्तात्रय गाडेकर",
+            "khata_no": "425"
+          },
+          {
+            "sub_survey_no": "3/19/ड",
+            "recorded_area": 0.1125,
+            "pot_kharaba": 0.0,
+            "holder_name": "गणेश यशवंत गाडेकर",
+            "khata_no": "426"
+          },
+          {
+            "sub_survey_no": "3/19/ब",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_name": "जयवंत  दत्तात्रय गाडेकर, उल्हास दत्तात्रय गाडेकर",
+            "khata_no": "370"
+          },
+          {
+            "sub_survey_no": "3/2",
+            "recorded_area": 0.36,
+            "pot_kharaba": 0.0,
+            "holder_name": "लक्ष्मण रंगनाथ गाडेकर",
+            "khata_no": "59"
+          },
+          {
+            "sub_survey_no": "3/3",
+            "recorded_area": 0.29,
+            "pot_kharaba": 0.0,
+            "holder_name": "आशा  अजय  गाडेकर, सिद्धी  अजय  गाडेकर, पूजा  अजय  गाडेकर, कैलास बबन गाडेकर, अरूण बबन गाडेकर",
+            "khata_no": "22"
+          },
+          {
+            "sub_survey_no": "3/4",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0,
+            "holder_name": "संजय विठ्ठल गाडेकर",
+            "khata_no": "168"
+          },
+          {
+            "sub_survey_no": "3/4",
+            "recorded_area": 0.19,
+            "pot_kharaba": 0.01,
+            "holder_name": "विजय विठ्ठल गाडेकर",
+            "khata_no": "170"
+          },
+          {
+            "sub_survey_no": "3/5",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.01,
+            "holder_name": "पूजा  अजय  गाडेकर, कैलास बबन गाडेकर, अरूण बबन गाडेकर, आशा  अजय  गाडेकर, सिद्धी  अजय  गाडेकर",
+            "khata_no": "22"
+          },
+          {
+            "sub_survey_no": "3/6",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_name": "अनिल विठ्ठल गाडेकर",
+            "khata_no": "169"
+          },
+          {
+            "sub_survey_no": "3/6",
+            "recorded_area": 0.26,
+            "pot_kharaba": 0.0,
+            "holder_name": "गणेश विठ्ठल गाडेकर",
+            "khata_no": "171"
+          },
+          {
+            "sub_survey_no": "3/6",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "संजय विठ्ठल गाडेकर, गणेश विठ्ठल गाडेकर, अनिल विठ्ठल गाडेकर, विजय विठ्ठल गाडेकर",
+            "khata_no": "172"
+          },
+          {
+            "sub_survey_no": "3/7",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0,
+            "holder_name": "आशा  अजय  गाडेकर, सिद्धी  अजय  गाडेकर, पूजा  अजय  गाडेकर, कैलास बबन गाडेकर, अरूण बबन गाडेकर",
+            "khata_no": "22"
+          },
+          {
+            "sub_survey_no": "3/8",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुरेखा दगडु गाडेकर, भरत दगडु गाडेकर, सोनाबाई दगडु गाडेकर",
+            "khata_no": "141"
+          },
+          {
+            "sub_survey_no": "3/8",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_name": "मिना रामभाऊ गाडेकर, धोंडू मारूती गाडेकर, भरत दगडू गाडेकर, सुरेखा दगडू गाडेकर, सोनाबाई दगडू गाडेकर",
+            "khata_no": "302"
+          },
+          {
+            "sub_survey_no": "3/9",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_name": "तुषार हरिभाऊ गाडेकर, प्रज्ञा उमेश बनसुडे, प्रियांका हरिभाऊ गाडेकर, मंगल हरिभाऊ गाडेकर",
+            "khata_no": "58"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8874725,
+              19.2029659
+            ],
+            [
+              73.8880129,
+              19.2026439
+            ],
+            [
+              73.8886433,
+              19.2023367
+            ],
+            [
+              73.88849,
+              19.2020831
+            ],
+            [
+              73.8878384,
+              19.2023047
+            ],
+            [
+              73.8876965,
+              19.2021614
+            ],
+            [
+              73.8866334,
+              19.2025163
+            ],
+            [
+              73.8864236,
+              19.2025863
+            ],
+            [
+              73.8864194,
+              19.2027988
+            ],
+            [
+              73.8865529,
+              19.2029114
+            ],
+            [
+              73.8867118,
+              19.2028847
+            ],
+            [
+              73.886793,
+              19.2031243
+            ],
+            [
+              73.8871349,
+              19.2030991
+            ],
+            [
+              73.8874725,
+              19.2029659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "4",
+        "plot_id": "00OjDjnGSw2kna94E2wMPA",
+        "official_area_sqm": 13272.98,
+        "calculated_area_utm_sqm": 13272.98,
+        "centroid_latitude": 19.2026702,
+        "centroid_longitude": 73.8873068,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 4,
+        "landholders": [
+          {
+            "sub_survey_no": "4/1",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.02,
+            "holder_name": "संगिता नारायण पानसरे, रविद्र बाबुराव कवडे, सुवासिनी सुधिर मनसुख, अविनाश बाबुराव कवडे",
+            "khata_no": "26"
+          },
+          {
+            "sub_survey_no": "4/2",
+            "recorded_area": 0.1633,
+            "pot_kharaba": 0.0067,
+            "holder_name": "मेघा  शैलेश  ताजणे, गणेश  यशवंत  गाडेकर, निर्मला  यशवंत  गाडेकर, सुमन लक्ष्मण गाडेकर, स्वाती  शिवाजी  जाधव, अनिता  रमेश  शिंदे, वैशाली  सोपान  ताजणे, सुनिता शरद  शिंदे",
+            "khata_no": "369"
+          },
+          {
+            "sub_survey_no": "4/2",
+            "recorded_area": 0.2834,
+            "pot_kharaba": 0.0066,
+            "holder_name": "जयवंत  दत्तात्रय गाडेकर, उल्हास दत्तात्रय गाडेकर",
+            "khata_no": "370"
+          },
+          {
+            "sub_survey_no": "4/2",
+            "recorded_area": 0.1633,
+            "pot_kharaba": 0.0067,
+            "holder_name": "रामचंद्र  जनाजी  गाडेकर",
+            "khata_no": "371"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8886433,
+              19.2023367
+            ],
+            [
+              73.8896368,
+              19.202117
+            ],
+            [
+              73.889668,
+              19.2020829
+            ],
+            [
+              73.8897382,
+              19.202007
+            ],
+            [
+              73.8901445,
+              19.2016939
+            ],
+            [
+              73.8904121,
+              19.2012201
+            ],
+            [
+              73.8901197,
+              19.2001638
+            ],
+            [
+              73.8888113,
+              19.2009703
+            ],
+            [
+              73.8873829,
+              19.2018322
+            ],
+            [
+              73.886593,
+              19.2023095
+            ],
+            [
+              73.8866334,
+              19.2025163
+            ],
+            [
+              73.8876965,
+              19.2021614
+            ],
+            [
+              73.8878384,
+              19.2023047
+            ],
+            [
+              73.88849,
+              19.2020831
+            ],
+            [
+              73.8886433,
+              19.2023367
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "5",
+        "plot_id": "Fgeqc8UOTlaQ9JAWftXf_Q",
+        "official_area_sqm": 42479.45,
+        "calculated_area_utm_sqm": 42479.45,
+        "centroid_latitude": 19.2018757,
+        "centroid_longitude": 73.8886968,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 18,
+        "landholders": [
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.01,
+            "holder_name": "लक्ष्मण बबन जाधव",
+            "khata_no": "337"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_name": "पांडुरंग बबन जाधव",
+            "khata_no": "338"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.01,
+            "holder_name": "मारुती बबन जाधव",
+            "khata_no": "339"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 1.0,
+            "pot_kharaba": 0.0,
+            "holder_name": "निर्मला प्रमोद ओसवाल, राहुल प्रमोद ओसवाल",
+            "khata_no": "351"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "दिनेशकुमार चंदुलाल पटेल",
+            "khata_no": "354"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.135,
+            "pot_kharaba": 0.0,
+            "holder_name": "विलास सखाराम बोऱ्हाडे",
+            "khata_no": "361"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_name": "विजया उत्तम निमसे, शांताराम कोंडीबा गलांडे",
+            "khata_no": "362"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रदीप नारायण परदेशी",
+            "khata_no": "365"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुखदेव विष्णू दुराफे",
+            "khata_no": "388"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "जफरखान  वजीरखान इनामदार",
+            "khata_no": "391"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.135,
+            "pot_kharaba": 0.0,
+            "holder_name": "निरंजन रविंद्र ढोबळे",
+            "khata_no": "394"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "मोहन  केशव दुबे",
+            "khata_no": "406"
+          },
+          {
+            "sub_survey_no": "5/1/अ",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुर्यकांत दगडू जाधव, सचिन सुर्यकांत जाधव, प्रमोद दिनकर भुजबळ",
+            "khata_no": "427"
+          },
+          {
+            "sub_survey_no": "5/1/ब",
+            "recorded_area": 0.42,
+            "pot_kharaba": 0.0,
+            "holder_name": "रोहिदास किसन थोरात, शशिकांत किसन थोरात, सुर्यकांत किसन थोरात",
+            "khata_no": "7"
+          },
+          {
+            "sub_survey_no": "5/2/अ",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_name": "दौलतराव कोंडाजी जाधव, चंद्रकांत कोंडाजी जाधव, दिलीप कोंडाजी जाधव, अजय धनंजय जाधव, संस्कृती विजय जाधव, साहिल विजय जाधव, सुजाता विजय जाधव",
+            "khata_no": "433"
+          },
+          {
+            "sub_survey_no": "5/2/क",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_name": "लक्ष्मण बबन जाधव, पांडुरंग बबन जाधव, लक्ष्मीबाई बबन जाधव, मारुती बबन जाधव",
+            "khata_no": "208"
+          },
+          {
+            "sub_survey_no": "5/2/ड",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_name": "जितेंद्र किसन ढोमसे",
+            "khata_no": "393"
+          },
+          {
+            "sub_survey_no": "5/2/ब",
+            "recorded_area": 0.105,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुर्यकांत दगडू जाधव",
+            "khata_no": "52"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8907287,
+              19.2011798
+            ],
+            [
+              73.8912388,
+              19.2010981
+            ],
+            [
+              73.8913265,
+              19.201084
+            ],
+            [
+              73.8924142,
+              19.2008577
+            ],
+            [
+              73.8929479,
+              19.2007283
+            ],
+            [
+              73.8938193,
+              19.2005171
+            ],
+            [
+              73.8944637,
+              19.2002315
+            ],
+            [
+              73.8945412,
+              19.200197
+            ],
+            [
+              73.8943298,
+              19.1996934
+            ],
+            [
+              73.8943437,
+              19.1996845
+            ],
+            [
+              73.8916707,
+              19.1991047
+            ],
+            [
+              73.8901197,
+              19.2001638
+            ],
+            [
+              73.8904121,
+              19.2012201
+            ],
+            [
+              73.8904232,
+              19.2012004
+            ],
+            [
+              73.8907287,
+              19.2011798
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "6",
+        "plot_id": "0BT2qpWmS_q55yysUNdddA",
+        "official_area_sqm": 66655.81,
+        "calculated_area_utm_sqm": 66655.81,
+        "centroid_latitude": 19.2005427,
+        "centroid_longitude": 73.8922339,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 10,
+        "landholders": [
+          {
+            "sub_survey_no": "6/1",
+            "recorded_area": 2.47,
+            "pot_kharaba": 0.01,
+            "holder_name": "समिर शिवाजीराव काळे, अभिजित शिवाजीराव काळे",
+            "khata_no": "196"
+          },
+          {
+            "sub_survey_no": "6/1",
+            "recorded_area": 1.235,
+            "pot_kharaba": 0.01,
+            "holder_name": "मंगल शिवाजीराव काळे, संजय शिवाजीराव काळे, समिर शिवाजीराव काळे, अरुण शिवाजीराव काळे, मालती सदाशिव डोंगरे, अभिजित शिवाजीराव काळे, प्रकाश शिवाजीराव काळे, विनिता दत्तात्रय थोरात",
+            "khata_no": "197"
+          },
+          {
+            "sub_survey_no": "6/1",
+            "recorded_area": 1.235,
+            "pot_kharaba": 0.0,
+            "holder_name": "प्रकाश शिवाजीराव काळे, अरुण शिवाजीराव काळे",
+            "khata_no": "198"
+          },
+          {
+            "sub_survey_no": "6/2/अ",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_name": "चंद्रकांत कोंडाजी जाधव",
+            "khata_no": "431"
+          },
+          {
+            "sub_survey_no": "6/2/अ",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुर्यकांत दगडू जाधव",
+            "khata_no": "52"
+          },
+          {
+            "sub_survey_no": "6/2/क",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "मारुती बबन जाधव",
+            "khata_no": "320"
+          },
+          {
+            "sub_survey_no": "6/2/क",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_name": "बाळासो मुरलीधर जाधव, मिरा संतोष भट, शाम मुरलीधर जाधव, रामदास मुरलीधर जाधव",
+            "khata_no": "34"
+          },
+          {
+            "sub_survey_no": "6/2/ड",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_name": "बाळासो मुरलीधर जाधव, मिरा संतोष भट, शाम मुरलीधर जाधव, रामदास मुरलीधर जाधव",
+            "khata_no": "34"
+          },
+          {
+            "sub_survey_no": "6/2/ब",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_name": "रामदास मुरलीधर जाधव, बाळासो मुरलीधर जाधव, मिरा संतोष भट, शाम मुरलीधर जाधव",
+            "khata_no": "34"
+          },
+          {
+            "sub_survey_no": "6/2/ब",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_name": "सुर्यकांत दगडू जाधव",
+            "khata_no": "52"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8945079,
+              19.1995811
+            ],
+            [
+              73.8946374,
+              19.1994998
+            ],
+            [
+              73.895726,
+              19.1996317
+            ],
+            [
+              73.8961824,
+              19.1995832
+            ],
+            [
+              73.8967421,
+              19.1995236
+            ],
+            [
+              73.8971647,
+              19.1994792
+            ],
+            [
+              73.8971479,
+              19.1994371
+            ],
+            [
+              73.8971438,
+              19.1994331
+            ],
+            [
+              73.8971399,
+              19.1994296
+            ],
+            [
+              73.8971359,
+              19.1994256
+            ],
+            [
+              73.8971321,
+              19.1994216
+            ],
+            [
+              73.8971283,
+              19.1994176
+            ],
+            [
+              73.8971247,
+              19.1994136
+            ],
+            [
+              73.8971209,
+              19.1994096
+            ],
+            [
+              73.8971172,
+              19.1994056
+            ],
+            [
+              73.8971138,
+              19.1994016
+            ],
+            [
+              73.8971103,
+              19.199397
+            ],
+            [
+              73.897107,
+              19.199393
+            ],
+            [
+              73.8971038,
+              19.1993885
+            ],
+            [
+              73.8971004,
+              19.1993839
+            ],
+            [
+              73.8970975,
+              19.1993793
+            ],
+            [
+              73.8970945,
+              19.1993753
+            ],
+            [
+              73.8970914,
+              19.1993708
+            ],
+            [
+              73.8970887,
+              19.1993657
+            ],
+            [
+              73.8970858,
+              19.1993611
+            ],
+            [
+              73.897083,
+              19.1993565
+            ],
+            [
+              73.8970806,
+              19.199352
+            ],
+            [
+              73.897078,
+              19.1993469
+            ],
+            [
+              73.8970755,
+              19.1993423
+            ],
+            [
+              73.8970733,
+              19.1993372
+            ],
+            [
+              73.897071,
+              19.1993326
+            ],
+            [
+              73.8970687,
+              19.1993275
+            ],
+            [
+              73.8970667,
+              19.1993224
+            ],
+            [
+              73.8970647,
+              19.1993173
+            ],
+            [
+              73.8970629,
+              19.1993122
+            ],
+            [
+              73.897061,
+              19.1993071
+            ],
+            [
+              73.8970595,
+              19.199302
+            ],
+            [
+              73.8970577,
+              19.1992968
+            ],
+            [
+              73.8970562,
+              19.1992917
+            ],
+            [
+              73.8970548,
+              19.1992866
+            ],
+            [
+              73.8970535,
+              19.1992815
+            ],
+            [
+              73.8970523,
+              19.1992764
+            ],
+            [
+              73.8970512,
+              19.1992708
+            ],
+            [
+              73.89705,
+              19.1992657
+            ],
+            [
+              73.8970491,
+              19.1992606
+            ],
+            [
+              73.8970484,
+              19.1992549
+            ],
+            [
+              73.8970476,
+              19.1992498
+            ],
+            [
+              73.8970469,
+              19.1992447
+            ],
+            [
+              73.8970463,
+              19.199239
+            ],
+            [
+              73.8970459,
+              19.199234
+            ],
+            [
+              73.8970456,
+              19.1992283
+            ],
+            [
+              73.8970453,
+              19.1992232
+            ],
+            [
+              73.8970451,
+              19.1992181
+            ],
+            [
+              73.8970451,
+              19.1992125
+            ],
+            [
+              73.8970451,
+              19.1992074
+            ],
+            [
+              73.8970452,
+              19.1992017
+            ],
+            [
+              73.8970454,
+              19.1991967
+            ],
+            [
+              73.8970462,
+              19.1991859
+            ],
+            [
+              73.8970461,
+              19.1991758
+            ],
+            [
+              73.8970458,
+              19.1991701
+            ],
+            [
+              73.8970455,
+              19.1991639
+            ],
+            [
+              73.8970451,
+              19.1991588
+            ],
+            [
+              73.8970445,
+              19.1991531
+            ],
+            [
+              73.8970438,
+              19.1991475
+            ],
+            [
+              73.8970433,
+              19.1991418
+            ],
+            [
+              73.8970423,
+              19.1991361
+            ],
+            [
+              73.8970414,
+              19.1991305
+            ],
+            [
+              73.8970409,
+              19.1991254
+            ],
+            [
+              73.8970389,
+              19.1991197
+            ],
+            [
+              73.897037,
+              19.1991146
+            ],
+            [
+              73.8970367,
+              19.1991089
+            ],
+            [
+              73.8970351,
+              19.1991033
+            ],
+            [
+              73.8970336,
+              19.1990982
+            ],
+            [
+              73.897032,
+              19.1990925
+            ],
+            [
+              73.8970303,
+              19.1990874
+            ],
+            [
+              73.8970285,
+              19.1990817
+            ],
+            [
+              73.8970264,
+              19.1990766
+            ],
+            [
+              73.8970244,
+              19.1990715
+            ],
+            [
+              73.8970223,
+              19.1990664
+            ],
+            [
+              73.8970201,
+              19.1990612
+            ],
+            [
+              73.8970178,
+              19.1990556
+            ],
+            [
+              73.8970149,
+              19.199051
+            ],
+            [
+              73.8970131,
+              19.1990459
+            ],
+            [
+              73.8970112,
+              19.1990402
+            ],
+            [
+              73.8970076,
+              19.1990356
+            ],
+            [
+              73.8970048,
+              19.1990305
+            ],
+            [
+              73.8970021,
+              19.199026
+            ],
+            [
+              73.896999,
+              19.1990208
+            ],
+            [
+              73.896996,
+              19.1990163
+            ],
+            [
+              73.8969929,
+              19.1990111
+            ],
+            [
+              73.8969896,
+              19.1990066
+            ],
+            [
+              73.8969864,
+              19.199002
+            ],
+            [
+              73.8969826,
+              19.1989957
+            ],
+            [
+              73.896979,
+              19.1989889
+            ],
+            [
+              73.8969757,
+              19.1989821
+            ],
+            [
+              73.8969724,
+              19.1989753
+            ],
+            [
+              73.8969692,
+              19.1989684
+            ],
+            [
+              73.8969662,
+              19.1989616
+            ],
+            [
+              73.8969633,
+              19.1989548
+            ],
+            [
+              73.8969605,
+              19.1989474
+            ],
+            [
+              73.8969577,
+              19.1989406
+            ],
+            [
+              73.8969553,
+              19.1989332
+            ],
+            [
+              73.8969528,
+              19.1989264
+            ],
+            [
+              73.8969505,
+              19.198919
+            ],
+            [
+              73.8969485,
+              19.1989122
+            ],
+            [
+              73.8969464,
+              19.1989048
+            ],
+            [
+              73.8969444,
+              19.1988974
+            ],
+            [
+              73.8969427,
+              19.1988901
+            ],
+            [
+              73.8969412,
+              19.1988827
+            ],
+            [
+              73.8969397,
+              19.1988753
+            ],
+            [
+              73.8969383,
+              19.198868
+            ],
+            [
+              73.8969371,
+              19.1988606
+            ],
+            [
+              73.896936,
+              19.1988533
+            ],
+            [
+              73.8969351,
+              19.1988459
+            ],
+            [
+              73.8969343,
+              19.1988385
+            ],
+            [
+              73.8969337,
+              19.1988312
+            ],
+            [
+              73.896933,
+              19.1988238
+            ],
+            [
+              73.8969327,
+              19.1988159
+            ],
+            [
+              73.8969324,
+              19.1988086
+            ],
+            [
+              73.8969323,
+              19.1988012
+            ],
+            [
+              73.8969325,
+              19.1987933
+            ],
+            [
+              73.8969315,
+              19.1987859
+            ],
+            [
+              73.8969318,
+              19.198778
+            ],
+            [
+              73.8969468,
+              19.1986714
+            ],
+            [
+              73.8969534,
+              19.1986291
+            ],
+            [
+              73.8969607,
+              19.1985857
+            ],
+            [
+              73.8969688,
+              19.198544
+            ],
+            [
+              73.8969778,
+              19.1985018
+            ],
+            [
+              73.8969827,
+              19.1984804
+            ],
+            [
+              73.8969877,
+              19.1984578
+            ],
+            [
+              73.8969938,
+              19.1984332
+            ],
+            [
+              73.8965044,
+              19.1985303
+            ],
+            [
+              73.8958343,
+              19.1986499
+            ],
+            [
+              73.8958218,
+              19.1986119
+            ],
+            [
+              73.8957148,
+              19.1982855
+            ],
+            [
+              73.8954782,
+              19.197564
+            ],
+            [
+              73.8952534,
+              19.1968285
+            ],
+            [
+              73.895147,
+              19.1968685
+            ],
+            [
+              73.8939383,
+              19.1975321
+            ],
+            [
+              73.8932674,
+              19.1979404
+            ],
+            [
+              73.8924967,
+              19.1985153
+            ],
+            [
+              73.8916707,
+              19.1991047
+            ],
+            [
+              73.8943437,
+              19.1996845
+            ],
+            [
+              73.8945079,
+              19.1995811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "7",
+        "plot_id": "C0VPH2txQTqapKBdMxEeEg",
+        "official_area_sqm": 91089.47,
+        "calculated_area_utm_sqm": 91089.47,
+        "centroid_latitude": 19.199045,
+        "centroid_longitude": 73.8967569,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 11,
+        "landholders": [
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 1.56,
+            "pot_kharaba": 0.0,
+            "holder_name": "वैभव एकनाथ भास्कर",
+            "khata_no": "127"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 1.56,
+            "pot_kharaba": 0.0,
+            "holder_name": "सविता शाम भास्कर, केतन शाम भास्कर, शंतनु शाम भास्कर",
+            "khata_no": "128"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.77,
+            "pot_kharaba": 0.0,
+            "holder_name": "भाऊसाहेब दत्तात्रय भास्कर",
+            "khata_no": "129"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_name": "मनिषा गणपत घोडेकर",
+            "khata_no": "139"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.54,
+            "pot_kharaba": 0.0,
+            "holder_name": "जयश्री भाऊसाहेब भास्कर",
+            "khata_no": "309"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.59,
+            "pot_kharaba": 0.0,
+            "holder_name": "सविता शाम भास्कर",
+            "khata_no": "310"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0,
+            "holder_name": "विशाल एकनाथ भास्कर",
+            "khata_no": "311"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 2.02,
+            "pot_kharaba": 0.0,
+            "holder_name": "पुनर्वसना करिता राखीव",
+            "khata_no": "312"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_name": "मंगेश देवराम विधाटे",
+            "khata_no": "387"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_name": "अर्चना मंगेश विधाटे",
+            "khata_no": "397"
+          },
+          {
+            "sub_survey_no": "7",
+            "recorded_area": 0.08,
+            "pot_kharaba": 0.0,
+            "holder_name": "अर्चना मंगेश विधाटे",
+            "khata_no": "439"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8938343,
+              19.197404
+            ],
+            [
+              73.8938069,
+              19.1973257
+            ],
+            [
+              73.8935316,
+              19.1965341
+            ],
+            [
+              73.8934014,
+              19.1965476
+            ],
+            [
+              73.8919289,
+              19.1966969
+            ],
+            [
+              73.8923882,
+              19.1984426
+            ],
+            [
+              73.8938343,
+              19.197404
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "8",
+        "plot_id": "SxQvqKJ5TZm9BjjIkheGRA",
+        "official_area_sqm": 25858.31,
+        "calculated_area_utm_sqm": 25858.31,
+        "centroid_latitude": 19.1971936,
+        "centroid_longitude": 73.8932465,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 3,
+        "landholders": [
+          {
+            "sub_survey_no": "8/1",
+            "recorded_area": 0.82,
+            "pot_kharaba": 0.0,
+            "holder_name": "मनिषा गणपत घोडेकर, वनिता फकिरनाथ मंडलिक, दत्तात्रय बाबुराव भास्कर",
+            "khata_no": "437"
+          },
+          {
+            "sub_survey_no": "8/2",
+            "recorded_area": 0.82,
+            "pot_kharaba": 0.0,
+            "holder_name": "अजित एकनाथ भास्कर",
+            "khata_no": "336"
+          },
+          {
+            "sub_survey_no": "8/3",
+            "recorded_area": 0.81,
+            "pot_kharaba": 0.0,
+            "holder_name": "चंद्रकांत बाबुराव भास्कर",
+            "khata_no": "11"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_जुन्नर_अमरापूर_Gat_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8923882,
+              19.1984426
+            ],
+            [
+              73.8919289,
+              19.1966969
+            ],
+            [
+              73.8898932,
+              19.1969039
+            ],
+            [
+              73.8895961,
+              19.1969439
+            ],
+            [
+              73.8898175,
+              19.1983202
+            ],
+            [
+              73.8900562,
+              19.198996
+            ],
+            [
+              73.8900692,
+              19.1993849
+            ],
+            [
+              73.8899424,
+              19.1995578
+            ],
+            [
+              73.8901086,
+              19.199876
+            ],
+            [
+              73.8915109,
+              19.1990493
+            ],
+            [
+              73.8923882,
+              19.1984426
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "जुन्नर",
+        "village": "अमरापूर",
+        "giscode": "RVM2501272500010302160000",
+        "gat_number": "9",
+        "plot_id": "0giMeLNFR-GdyLfJ10pOgg",
+        "official_area_sqm": 68125.66,
+        "calculated_area_utm_sqm": 68125.66,
+        "centroid_latitude": 19.1984195,
+        "centroid_longitude": 73.8906999,
+        "geometry_is_valid": true,
+        "total_recorded_holders": 10,
+        "landholders": [
+          {
+            "sub_survey_no": "9/1/अ",
+            "recorded_area": 2.56,
+            "pot_kharaba": 0.0,
+            "holder_name": "कमल बाबुराव काळे, राजश्री शशिकांत वाडेकर, सुनंदा दशरथ काळे, संदीप बाबुराव काळे, शोभा चंद्रकांत घेनंद, शशिकांत सोपान वाडेकर, विश्वास बाबुराव काळे, विकास दशरथ काळे, वसंत शंकर काळे, रमेश बाळाजी सावंत, महेंद्र दशरथ काळे, भरत शंकर काळे, दिलीप शंकर काळे",
+            "khata_no": "423"
+          },
+          {
+            "sub_survey_no": "9/1/ब",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_name": "चारीसाठी संपादीत",
+            "khata_no": "65"
+          },
+          {
+            "sub_survey_no": "9/2/अ",
+            "recorded_area": 0.2025,
+            "pot_kharaba": 0.0,
+            "holder_name": "बाळकृष्ण दत्तात्रय कासार",
+            "khata_no": "418"
+          },
+          {
+            "sub_survey_no": "9/2/अ",
+            "recorded_area": 0.2025,
+            "pot_kharaba": 0.0,
+            "holder_name": "गणेश किसन कासार",
+            "khata_no": "419"
+          },
+          {
+            "sub_survey_no": "9/2/अ",
+            "recorded_area": 0.2025,
+            "pot_kharaba": 0.0,
+            "holder_name": "शांताबाई  विठ्ठल  कासार, शैलेश  विठ्ठल  कासार, शरद  विठ्ठल  कासार",
+            "khata_no": "421"
+          },
+          {
+            "sub_survey_no": "9/2/अ",
+            "recorded_area": 0.2025,
+            "pot_kharaba": 0.0,
+            "holder_name": "संपत  अवंतीलाल  कासार, मारुती  अवंतीलाल  कासार, नवनाथ  अवंतीलाल  कासार",
+            "khata_no": "422"
+          },
+          {
+            "sub_survey_no": "9/2/क",
+            "recorded_area": 0.87,
+            "pot_kharaba": 0.0,
+            "holder_name": "नामदेव भागुजी कासार, उल्हास एकनाथ कासार, शंकर भागुजी कासार, धनंजय  गजानन  माशेरे, नरेंद्र एकनाथ कासार",
+            "khata_no": "29"
+          },
+          {
+            "sub_survey_no": "9/2/ब",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.17,
+            "holder_name": "अरुण शिवाजीराव काळे",
+            "khata_no": "202"
+          },
+          {
+            "sub_survey_no": "9/2/ब",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.18,
+            "holder_name": "प्रकाश शिवाजीराव काळे",
+            "khata_no": "203"
+          },
+          {
+            "sub_survey_no": "9/2/ब",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.18,
+            "holder_name": "प्रकाश  शिवाजीराव  काळे, मालती  सदाशिव  डोंगरे, विनिता  दत्तात्रय  थोरात, संजय  शिवाजीराव  काळे, अरुण  शिवाजीराव  काळे",
+            "khata_no": "204"
+          }
+        ],
+        "source_crs": "EPSG:32643",
+        "output_crs": "EPSG:4326"
+      }
+    }
+  ]
+}

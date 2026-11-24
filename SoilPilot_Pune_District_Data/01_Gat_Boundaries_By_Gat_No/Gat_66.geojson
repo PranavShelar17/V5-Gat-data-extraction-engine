@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_66_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_66",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5186452,
+              18.1344314
+            ],
+            [
+              74.5178226,
+              18.1341905
+            ],
+            [
+              74.5175951,
+              18.1345016
+            ],
+            [
+              74.5182052,
+              18.1347858
+            ],
+            [
+              74.5184819,
+              18.1347987
+            ],
+            [
+              74.5186326,
+              18.1344534
+            ],
+            [
+              74.5186452,
+              18.1344314
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "66",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 4416.89,
+        "area_hectares": 0.4417,
+        "centroid_latitude": 18.1345132,
+        "centroid_longitude": 74.5182897,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "नगरपंचायत  माळेगाव  बुद्रुक"
+        ],
+        "khata_numbers": [
+          "8068"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "66",
+            "holder_name": "नगरपंचायत  माळेगाव  बुद्रुक",
+            "khata_no": "8068",
+            "recorded_area": 0.0,
+            "pot_kharaba": 0.43,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

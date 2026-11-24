@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "आशा भीमदेव तावरे ए.कु.मॅ_Gat_249",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "आशा भीमदेव तावरे ए.कु.मॅ_Gat_249",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5272755,
+              18.1166781
+            ],
+            [
+              74.5272351,
+              18.1165347
+            ],
+            [
+              74.5270003,
+              18.1166248
+            ],
+            [
+              74.5266358,
+              18.1167837
+            ],
+            [
+              74.5266514,
+              18.1169332
+            ],
+            [
+              74.5272953,
+              18.116781
+            ],
+            [
+              74.5272755,
+              18.1166781
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "आशा भीमदेव तावरे ए.कु.मॅ",
+        "gat_number": "249",
+        "khata_number": "6598",
+        "recorded_area_ha": 0.19,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1563.03,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1167162,
+        "centroid_longitude": 74.5270527,
+        "all_co_holders_on_gat": [
+          "आशा भीमदेव तावरे ए.कु.मॅ"
+        ]
+      }
+    }
+  ]
+}

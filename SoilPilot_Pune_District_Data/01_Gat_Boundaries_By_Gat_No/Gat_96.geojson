@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_96_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_96",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5363237,
+              18.1302095
+            ],
+            [
+              74.5363274,
+              18.1300037
+            ],
+            [
+              74.5351622,
+              18.1299741
+            ],
+            [
+              74.5351554,
+              18.1302125
+            ],
+            [
+              74.5351735,
+              18.1302124
+            ],
+            [
+              74.5363065,
+              18.130209
+            ],
+            [
+              74.5363237,
+              18.1302095
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "96",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 3029.37,
+        "area_hectares": 0.3029,
+        "centroid_latitude": 18.1301472,
+        "centroid_longitude": 74.5358246,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "निलीमा राजेंद्र शेलार, शितल हनुमंत तावरे, सुमन नानासो तावरे, अरुणा हनुमंत तावरे, गणेश हनुमंत तावरे",
+          "दिलीप बाबुराव तावरे",
+          "अनिल संपतराव तावरे, सुनिल संपतराव तावरे, कमलादेवी संपतराव तावरे",
+          "वसंत बाबुराव तावरे"
+        ],
+        "khata_numbers": [
+          "378",
+          "886",
+          "665",
+          "1272"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "96",
+            "holder_name": "निलीमा राजेंद्र शेलार, शितल हनुमंत तावरे, सुमन नानासो तावरे, अरुणा हनुमंत तावरे, गणेश हनुमंत तावरे",
+            "khata_no": "1272",
+            "recorded_area": 0.0667,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "96",
+            "holder_name": "दिलीप बाबुराव तावरे",
+            "khata_no": "378",
+            "recorded_area": 0.0333,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "96",
+            "holder_name": "अनिल संपतराव तावरे, सुनिल संपतराव तावरे, कमलादेवी संपतराव तावरे",
+            "khata_no": "665",
+            "recorded_area": 0.0667,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "96",
+            "holder_name": "वसंत बाबुराव तावरे",
+            "khata_no": "886",
+            "recorded_area": 0.0333,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

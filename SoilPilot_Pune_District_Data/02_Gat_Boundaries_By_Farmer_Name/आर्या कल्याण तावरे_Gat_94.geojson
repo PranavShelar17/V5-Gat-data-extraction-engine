@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "name": "आर्या कल्याण तावरे_Gat_94",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "आर्या कल्याण तावरे_Gat_94",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5342337,
+              18.1302218
+            ],
+            [
+              74.5341674,
+              18.1302316
+            ],
+            [
+              74.5332098,
+              18.130185
+            ],
+            [
+              74.5318355,
+              18.1301125
+            ],
+            [
+              74.5317047,
+              18.1300834
+            ],
+            [
+              74.5316777,
+              18.1301843
+            ],
+            [
+              74.531541,
+              18.1306023
+            ],
+            [
+              74.5330773,
+              18.130697
+            ],
+            [
+              74.5342109,
+              18.1307622
+            ],
+            [
+              74.5342337,
+              18.1302218
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "आर्या  कल्याण  तावरे",
+        "gat_number": "94",
+        "khata_number": "7407",
+        "recorded_area_ha": 1.68,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 15768.14,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1303302,
+        "centroid_longitude": 74.5329892,
+        "all_co_holders_on_gat": [
+          "करण  कल्याण  तावरे, आर्या  कल्याण  तावरे"
+        ]
+      }
+    }
+  ]
+}

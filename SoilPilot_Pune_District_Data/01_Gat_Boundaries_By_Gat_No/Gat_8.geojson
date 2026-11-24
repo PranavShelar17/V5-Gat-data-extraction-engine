@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_8_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5158279,
+              18.1354012
+            ],
+            [
+              74.515518,
+              18.1344675
+            ],
+            [
+              74.5154781,
+              18.1344669
+            ],
+            [
+              74.5154013,
+              18.1342672
+            ],
+            [
+              74.5151886,
+              18.1343278
+            ],
+            [
+              74.5153074,
+              18.1345052
+            ],
+            [
+              74.5151623,
+              18.1345299
+            ],
+            [
+              74.514439,
+              18.134653
+            ],
+            [
+              74.5144295,
+              18.1346547
+            ],
+            [
+              74.5141805,
+              18.1347015
+            ],
+            [
+              74.5146877,
+              18.1357755
+            ],
+            [
+              74.5150039,
+              18.1357025
+            ],
+            [
+              74.5151269,
+              18.1356578
+            ],
+            [
+              74.5151579,
+              18.1356466
+            ],
+            [
+              74.5155901,
+              18.1354894
+            ],
+            [
+              74.5158279,
+              18.1354012
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "8",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 16727.59,
+        "area_hectares": 1.6728,
+        "centroid_latitude": 18.134978,
+        "centroid_longitude": 74.5151454,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "संजय राजाराम भुंजे",
+          "प्रभावती राजाराम भुंजे",
+          "महेंद्र राजाराम भुंजे"
+        ],
+        "khata_numbers": [
+          "679",
+          "480",
+          "1255"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "8",
+            "holder_name": "संजय राजाराम भुंजे",
+            "khata_no": "1255",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "8",
+            "holder_name": "प्रभावती राजाराम भुंजे",
+            "khata_no": "480",
+            "recorded_area": 0.53,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "8",
+            "holder_name": "महेंद्र राजाराम भुंजे",
+            "khata_no": "679",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

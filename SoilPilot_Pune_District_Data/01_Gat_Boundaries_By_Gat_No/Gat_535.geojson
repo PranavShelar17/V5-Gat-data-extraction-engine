@@ -1,0 +1,156 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_535_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_535",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5075659,
+              18.1265655
+            ],
+            [
+              74.5075385,
+              18.126548
+            ],
+            [
+              74.5058574,
+              18.1259153
+            ],
+            [
+              74.5058292,
+              18.1259056
+            ],
+            [
+              74.5059794,
+              18.1264424
+            ],
+            [
+              74.5060398,
+              18.1266582
+            ],
+            [
+              74.5062253,
+              18.1268777
+            ],
+            [
+              74.5067489,
+              18.1274884
+            ],
+            [
+              74.507794,
+              18.1278607
+            ],
+            [
+              74.5078164,
+              18.1278631
+            ],
+            [
+              74.5075659,
+              18.1265655
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "535",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 22317.48,
+        "area_hectares": 2.2317,
+        "centroid_latitude": 18.12679,
+        "centroid_longitude": 74.5068146,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "रमाकांत शिवलींग भुंजे",
+          "रेखा रमाकांत भुंजे",
+          "शोभा चंद्रकांत भुंजे",
+          "सुनंदा महालिंग भुंजे",
+          "मकरंद रमाकांत भुंजे",
+          "महेंद्र महालिंग भुंजे",
+          "चद्रंकांत शिवलींग भुंजे"
+        ],
+        "khata_numbers": [
+          "1516",
+          "1438",
+          "1439",
+          "2148",
+          "290",
+          "1449",
+          "1483"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "535",
+            "holder_name": "रमाकांत शिवलींग भुंजे",
+            "khata_no": "1438",
+            "recorded_area": 1.45,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "रेखा रमाकांत भुंजे",
+            "khata_no": "1439",
+            "recorded_area": 1.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "शोभा चंद्रकांत भुंजे",
+            "khata_no": "1449",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "सुनंदा महालिंग भुंजे",
+            "khata_no": "1483",
+            "recorded_area": 2.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "मकरंद रमाकांत भुंजे",
+            "khata_no": "1516",
+            "recorded_area": 1.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "महेंद्र महालिंग भुंजे",
+            "khata_no": "2148",
+            "recorded_area": 1.86,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "535",
+            "holder_name": "चद्रंकांत शिवलींग भुंजे",
+            "khata_no": "290",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

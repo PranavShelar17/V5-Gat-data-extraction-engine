@@ -1,0 +1,168 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_436_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_436",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5062542,
+              18.1117939
+            ],
+            [
+              74.5058601,
+              18.110423
+            ],
+            [
+              74.5057704,
+              18.1101064
+            ],
+            [
+              74.5056737,
+              18.1097653
+            ],
+            [
+              74.5055981,
+              18.1094984
+            ],
+            [
+              74.5055926,
+              18.1094793
+            ],
+            [
+              74.5055252,
+              18.1092897
+            ],
+            [
+              74.5043192,
+              18.1095864
+            ],
+            [
+              74.5042963,
+              18.1095928
+            ],
+            [
+              74.5044672,
+              18.1101039
+            ],
+            [
+              74.5044696,
+              18.1101115
+            ],
+            [
+              74.5050326,
+              18.1118774
+            ],
+            [
+              74.5062295,
+              18.1117954
+            ],
+            [
+              74.5062542,
+              18.1117939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "436",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 36069.4,
+        "area_hectares": 3.6069,
+        "centroid_latitude": 18.1103727,
+        "centroid_longitude": 74.5053816,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "सुनिल शंकर ढोले",
+          "योंगेंद्रसिंह विक्रमसिंह जाधवराव",
+          "विरेंद्रसिंह विक्रमसिंह जाधवराव",
+          "लालासो शंकर ढोले",
+          "रेखा लालासो  ढोले",
+          "रणजित  लालासो  ढोले",
+          "सुजित  लालासो  ढोले"
+        ],
+        "khata_numbers": [
+          "1095",
+          "1138",
+          "7838",
+          "6293",
+          "7836",
+          "7837",
+          "2449"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "436",
+            "holder_name": "सुनिल शंकर ढोले",
+            "khata_no": "1095",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "योंगेंद्रसिंह विक्रमसिंह जाधवराव",
+            "khata_no": "1138",
+            "recorded_area": 1.05,
+            "pot_kharaba": 0.01,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "विरेंद्रसिंह विक्रमसिंह जाधवराव",
+            "khata_no": "2449",
+            "recorded_area": 1.04,
+            "pot_kharaba": 0.01,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "लालासो शंकर ढोले",
+            "khata_no": "6293",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "रेखा लालासो  ढोले",
+            "khata_no": "7836",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "रणजित  लालासो  ढोले",
+            "khata_no": "7837",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "436",
+            "holder_name": "सुजित  लालासो  ढोले",
+            "khata_no": "7838",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

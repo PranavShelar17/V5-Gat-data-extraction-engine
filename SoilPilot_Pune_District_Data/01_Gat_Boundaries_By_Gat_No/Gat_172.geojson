@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_172_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_172",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5213232,
+              18.1256044
+            ],
+            [
+              74.521304,
+              18.1255387
+            ],
+            [
+              74.5211578,
+              18.1250388
+            ],
+            [
+              74.520974,
+              18.1250902
+            ],
+            [
+              74.5210078,
+              18.1252203
+            ],
+            [
+              74.5208572,
+              18.1252499
+            ],
+            [
+              74.5206997,
+              18.124813
+            ],
+            [
+              74.520514,
+              18.1248915
+            ],
+            [
+              74.520751,
+              18.1255895
+            ],
+            [
+              74.5198754,
+              18.1258896
+            ],
+            [
+              74.519969,
+              18.1260807
+            ],
+            [
+              74.5213232,
+              18.1256044
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "172",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6670.69,
+        "area_hectares": 0.6671,
+        "centroid_latitude": 18.1253842,
+        "centroid_longitude": 74.520813,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "बेबी  पांडुरंग  रासकर",
+          "रुपाली  सिद्धार्थ  रासकर"
+        ],
+        "khata_numbers": [
+          "6971",
+          "6972"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "172",
+            "holder_name": "बेबी  पांडुरंग  रासकर",
+            "khata_no": "6971",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "172",
+            "holder_name": "रुपाली  सिद्धार्थ  रासकर",
+            "khata_no": "6972",
+            "recorded_area": 0.39,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

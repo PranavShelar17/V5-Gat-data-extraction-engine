@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "आप्पासो भिकोबा तावरे_Gat_34",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "आप्पासो भिकोबा तावरे_Gat_34",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5213124,
+              18.1281129
+            ],
+            [
+              74.5212306,
+              18.1281193
+            ],
+            [
+              74.5204966,
+              18.1281709
+            ],
+            [
+              74.5205296,
+              18.1286196
+            ],
+            [
+              74.5208639,
+              18.1284792
+            ],
+            [
+              74.5210915,
+              18.1283213
+            ],
+            [
+              74.5213124,
+              18.1281129
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "आप्पासो भिकोबा  तावरे",
+        "gat_number": "34",
+        "khata_number": "8203",
+        "recorded_area_ha": 0.11,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2572.43,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1282766,
+        "centroid_longitude": 74.5209767,
+        "all_co_holders_on_gat": [
+          "आप्पासो भिकोबा  तावरे",
+          "धनंजय  भिकोबा  तावरे"
+        ]
+      }
+    }
+  ]
+}

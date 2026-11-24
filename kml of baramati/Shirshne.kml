@@ -1,0 +1,2984 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Shirshne Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> _Y7wUwJ7SviD4BP0Jcbvrg<br/>
+        <b>Calculated Area:</b> 1652.0 Sq. Mtr. (0.1652 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप बबन दळवी ए.कु.मॅ. (Khata: 68)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4364835,18.0854211,0 74.4364685,18.0852246,0 74.4359202,18.0852862,0 74.4357922,18.0853102,0 74.4358077,18.0855191,0 74.4364835,18.0854211,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> AGMqHQKxTO2Yc5R_uuRGYQ<br/>
+        <b>Calculated Area:</b> 2743.98 Sq. Mtr. (0.2744 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो विनायक चव्हाण ए.कु.मॅ. (Khata: 109)<br/>• उषा दादासो दानवले, कांतीलाल बबन दळवी, गितांजली गणेश मचाले, ज्योती विनोद भोईटे, नागेश तुळशीदास  दळवी, आशा बाळासो आवटे, मिनाक्षी तुळशीदास दळवी, विजया मारुती काळकुटे, सुशीला सुरेश ढोरे, दिलीप बबन दळवी, पुष्पा कैलास भांडवलकर (Khata: 149)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4368752,18.0846315,0 74.4368671,18.0846327,0 74.4365029,18.0849569,0 74.4364648,18.0851753,0 74.4364685,18.0852246,0 74.4364835,18.0854211,0 74.4367811,18.0854081,0 74.436851,18.0854335,0 74.4368752,18.0846315,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> L6OQyiKqSQed1oE7UMd-YA<br/>
+        <b>Calculated Area:</b> 1660.18 Sq. Mtr. (0.1660 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वंसत शामराव दुरगुडे (Khata: 154)<br/>• कृष्णा आबाजी बेंगरुट, बाळासो विनायक चव्हाण ए.कु.मॅ., महादु राजाराम बेंगरुट, तुकाराम हरी बेंगरुट (Khata: 57)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4370517,18.0846002,0 74.4370374,18.0846069,0 74.4368752,18.0846315,0 74.436851,18.0854335,0 74.4370093,18.0854911,0 74.4370517,18.0846002,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> emsEAQeuT9ymRrwD7IKuZA<br/>
+        <b>Calculated Area:</b> 1552.95 Sq. Mtr. (0.1553 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो विनायक चव्हाण ए.कु.मॅ. (Khata: 109)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.437462,18.0856772,0 74.4375034,18.0854054,0 74.437063,18.0855105,0 74.4370093,18.0854911,0 74.4369842,18.0858132,0 74.4369992,18.0858139,0 74.437432,18.0856773,0 74.437462,18.0856772,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> 1M41DI9fTMivTsrdJCIHIw<br/>
+        <b>Calculated Area:</b> 6065.21 Sq. Mtr. (0.6065 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बारकु विष्णु नवले (Khata: 205)<br/>• जयसिंग हरिभाऊ नवले, बारकु विष्णु नवले, बाळु रामा नवले, संपत हरिभाऊ नवले, विठ्ठल रामा नवले, हनुमंत रामा नवले, बजरंग रामा नवले (Khata: 206)<br/>• प्रतिभा विठ्ठल भेलके, गणेश  सत्यवान  भेलके (Khata: 275)<br/>• अंकुश बबन पडार, वैभव सुखदेव जाधव, दत्तात्रय बबनराव पडार, राहुल बबन पडार (Khata: 324)<br/>• विठ्ठल रामभाऊ नवले (Khata: 349)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4375034,18.0854054,0 74.4375649,18.0850009,0 74.4376321,18.0845898,0 74.4374983,18.0843936,0 74.4370517,18.0846002,0 74.4370093,18.0854911,0 74.437063,18.0855105,0 74.4375034,18.0854054,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> Dp-4A5qVQ6aOGhUC1BALcA<br/>
+        <b>Calculated Area:</b> 6325.27 Sq. Mtr. (0.6325 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश भाऊसो शितोळे, सुभाष भाऊसो शितोळे (Khata: 121)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4368529,18.0865887,0 74.4366087,18.0857976,0 74.4360323,18.0857841,0 74.4360447,18.0859269,0 74.4360618,18.0860398,0 74.4360794,18.0862022,0 74.4360884,18.086228,0 74.4361003,18.0862619,0 74.436143,18.0864926,0 74.4361622,18.0865917,0 74.4361773,18.0866741,0 74.4361782,18.0866789,0 74.4363097,18.086658,0 74.4367775,18.0865936,0 74.4368529,18.0865887,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> IoT71GCYTtK2dVfC9GSPVg<br/>
+        <b>Calculated Area:</b> 7038.45 Sq. Mtr. (0.7038 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दि महा. स्टेट को. ऑफ़ लॅड डे. बॅक. मुंबई (Khata: 128)<br/>• सचिन मोतीचंद दोशी, संतोष मोतीचंद दोशी (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4371048,18.0874047,0 74.4369405,18.0868725,0 74.4368529,18.0865887,0 74.4367775,18.0865936,0 74.4363097,18.086658,0 74.4361782,18.0866789,0 74.4362152,18.086873,0 74.4361849,18.0868756,0 74.436197,18.0869204,0 74.4361906,18.0869339,0 74.4362094,18.0869873,0 74.4362902,18.0872855,0 74.4363318,18.087445,0 74.4370163,18.087415,0 74.4371048,18.0874047,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> HQLT7B0yStG2w0hIyJbV5g<br/>
+        <b>Calculated Area:</b> 638.83 Sq. Mtr. (0.0639 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशव नानासो जगदाळे, जयसिंग महादु, तुळशिराम तुकाराम खलाटे, दादा आबा, नारायण बाळा, बाजी बाळा, मारुती नामदेव, रमेश भाऊसो शितोळे, विरचंद फ़ुलचंद, सदु नारायण खलाटे, सिद्राम रंगु, सुभाष भाऊसो शितोळे, नानासो गणपतराव (Khata: 120)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4358162,18.0870007,0 74.4358603,18.0869941,0 74.4360412,18.0869611,0 74.4361906,18.0869339,0 74.436197,18.0869204,0 74.4361849,18.0868756,0 74.4362152,18.086873,0 74.4361782,18.0866789,0 74.4361773,18.0866741,0 74.4361622,18.0865917,0 74.4361124,18.0866059,0 74.4361006,18.0866244,0 74.4360252,18.0867178,0 74.4360672,18.0868122,0 74.4360539,18.0869221,0 74.4359754,18.0869374,0 74.435778,18.0869746,0 74.4357808,18.0870054,0 74.4357892,18.0870046,0 74.4358162,18.0870007,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> JldCXMuoQUmZeSDyoCncvQ<br/>
+        <b>Calculated Area:</b> 1336.35 Sq. Mtr. (0.1336 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभेदार सदाशिव खलाटे ए.कु.मॅ. (Khata: 184)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4361064,18.087455,0 74.4360767,18.0872402,0 74.4360412,18.0869611,0 74.4358603,18.0869941,0 74.4358162,18.0870007,0 74.4358397,18.0872544,0 74.4358587,18.0874659,0 74.4361064,18.087455,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> 910v10DpQpe55IRq9k1WDA<br/>
+        <b>Calculated Area:</b> 1322.81 Sq. Mtr. (0.1323 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम तुकाराम नलवडे (Khata: 107)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4361622,18.0865917,0 74.436143,18.0864926,0 74.4361003,18.0862619,0 74.4360884,18.086228,0 74.4358938,18.0862513,0 74.435906,18.0863543,0 74.4359672,18.0868822,0 74.4359754,18.0869374,0 74.4360539,18.0869221,0 74.4360672,18.0868122,0 74.4360252,18.0867178,0 74.4361006,18.0866244,0 74.4361124,18.0866059,0 74.4361622,18.0865917,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> eMbFLKj1Sk2TtkaZs-eV9g<br/>
+        <b>Calculated Area:</b> 1026.97 Sq. Mtr. (0.1027 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश भाऊसो शितोळे, सुभाष भाऊसो शितोळे (Khata: 121)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4360884,18.086228,0 74.4360794,18.0862022,0 74.4360618,18.0860398,0 74.4360447,18.0859269,0 74.4360323,18.0857841,0 74.435854,18.08578,0 74.4358404,18.0857809,0 74.4358552,18.0859254,0 74.4358938,18.0862513,0 74.4360884,18.086228,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> 4oKDz6rjTtqwy85j2lADcQ<br/>
+        <b>Calculated Area:</b> 2600.37 Sq. Mtr. (0.2600 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छबुबाई मानसिंग जगताप, तुळशीराम तुकाराम खलाटे, भिकाबाई शामराव पिसाळ, मारुती तुकाराम खलाटे (Khata: 131)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4359754,18.0869374,0 74.4359672,18.0868822,0 74.435906,18.0863543,0 74.4358938,18.0862513,0 74.4358552,18.0859254,0 74.4358404,18.0857809,0 74.4356601,18.0857933,0 74.4357072,18.0862668,0 74.4357717,18.0869074,0 74.435778,18.0869746,0 74.4359754,18.0869374,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> nX41NEoyQtSTRerOAx1r3Q<br/>
+        <b>Calculated Area:</b> 5530.75 Sq. Mtr. (0.5531 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट सखाराम घुले (Khata: 218)<br/>• जालींदर सखाराम घुले (Khata: 51)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4355838,18.0874779,0 74.4355522,18.0872496,0 74.4355275,18.0870305,0 74.4357808,18.0870054,0 74.435778,18.0869746,0 74.4357717,18.0869074,0 74.4357072,18.0862668,0 74.4356601,18.0857933,0 74.4356378,18.0857948,0 74.4354065,18.0858172,0 74.4354128,18.0860064,0 74.4354299,18.0865309,0 74.4353634,18.0865405,0 74.4353587,18.0865408,0 74.435382,18.0871616,0 74.435385,18.0874836,0 74.435409,18.0874855,0 74.4355838,18.0874779,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> uxVHZHqbQXiYl4jOddu9Fg<br/>
+        <b>Calculated Area:</b> 1974.27 Sq. Mtr. (0.1974 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो सखाराम घुले (Khata: 108)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4353587,18.0865408,0 74.4351834,18.0865513,0 74.435188,18.086778,0 74.4352044,18.0874693,0 74.435385,18.0874836,0 74.435382,18.0871616,0 74.4353587,18.0865408,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> Q50pa-m1TCazb8dLcdQJ5Q<br/>
+        <b>Calculated Area:</b> 6374.94 Sq. Mtr. (0.6375 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष मोतीचंद दोशी (Khata: 193)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4353587,18.0865408,0 74.4353634,18.0865405,0 74.4354299,18.0865309,0 74.4354128,18.0860064,0 74.4354065,18.0858172,0 74.4349294,18.0858632,0 74.4349397,18.0861844,0 74.4349695,18.0870885,0 74.4349815,18.0874515,0 74.4352044,18.0874693,0 74.435188,18.086778,0 74.4351834,18.0865513,0 74.4353587,18.0865408,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> dTMgduFBSjG_zZbIyrYkkw<br/>
+        <b>Calculated Area:</b> 9224.13 Sq. Mtr. (0.9224 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन मोतीचंद दोशी, संतोष मोतीचंद दोशी (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4349294,18.0858632,0 74.434698,18.0858855,0 74.4343178,18.086933,0 74.4342183,18.0871382,0 74.4341851,18.0871782,0 74.4343126,18.0872579,0 74.434569,18.0874185,0 74.4349815,18.0874515,0 74.4349695,18.0870885,0 74.4349397,18.0861844,0 74.4349294,18.0858632,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> HJsSB8A6SRyVxcXsjIPofA<br/>
+        <b>Calculated Area:</b> 7048.0 Sq. Mtr. (0.7048 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संदिप महादेव बरकडे, मारुती बयाजी बरकडे (Khata: 47)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.435385,18.0874836,0 74.4352044,18.0874693,0 74.4349815,18.0874515,0 74.434569,18.0874185,0 74.4343126,18.0872579,0 74.4340955,18.0878916,0 74.4353482,18.0879526,0 74.435385,18.0874836,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> 0mhGKaewTPWGpPwF0eUOEQ<br/>
+        <b>Calculated Area:</b> 32546.49 Sq. Mtr. (3.2546 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबनराव किसन चव्हाण (Khata: 104)<br/>• बेबीताई भिमराव चव्हाण (Khata: 115)<br/>• नंदकुमार आनंदराव दुरगुडे, सुजाता बाळासो बनकर, सुरज पोपट दुरगुडे, मंगल गोपाळ बुनगे, मनिषा साधू जाधव, महादेव आनंदराव दुरगुडे, मिनाक्षी पोपट दुरगुडे, राहुल बाळासो दुरगुडे, रेखा दत्तात्रय बनकर, लताबाई बाळासो दुरगुडे, सागर पोपट दुरगुडे, सीमा संदीप नेवसे (Khata: 190)<br/>• दत्तात्रय मारुती बरकडे (Khata: 240)<br/>• हिम्मत बबनराव चव्हाण (Khata: 305)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4371048,18.0874047,0 74.4370163,18.087415,0 74.4363318,18.087445,0 74.4361064,18.087455,0 74.4358587,18.0874659,0 74.4355838,18.0874779,0 74.435409,18.0874855,0 74.435385,18.0874836,0 74.4353482,18.0879526,0 74.4340955,18.0878916,0 74.4343126,18.0872579,0 74.4341851,18.0871782,0 74.433951,18.0874596,0 74.4337254,18.0877308,0 74.433686,18.0879034,0 74.4336584,18.0880242,0 74.4335866,18.0883383,0 74.433487,18.0884167,0 74.434703,18.0883788,0 74.434892,18.0883955,0 74.4359703,18.0884581,0 74.4360227,18.0884605,0 74.4361344,18.0884655,0 74.4363351,18.0884746,0 74.4366234,18.0884875,0 74.4368158,18.0884962,0 74.4368712,18.0884986,0 74.4369993,18.0885301,0 74.437044,18.0880097,0 74.4371048,18.0874047,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> b6icdlf4S6SZE3N7il8z6A<br/>
+        <b>Calculated Area:</b> 28599.83 Sq. Mtr. (2.8600 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रतनबाई त्रिंबकराव खलाटे (Khata: 137)<br/>• रणजित त्रिंबकराव खलाटे (Khata: 138)<br/>• गौरी  रणजीत  खलाटे (Khata: 321)<br/>• हिमांशु अनिल खलाटे (Khata: 340)<br/>• सिमा अनिल खलाटे (Khata: 341)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4359998,18.0892909,0 74.4360418,18.0892342,0 74.4360415,18.0892192,0 74.4360227,18.0884605,0 74.4359703,18.0884581,0 74.434892,18.0883955,0 74.434703,18.0883788,0 74.433487,18.0884167,0 74.4333706,18.0885081,0 74.4331682,18.0886672,0 74.4331731,18.0888414,0 74.4331835,18.0892133,0 74.4331752,18.0892257,0 74.4341239,18.0892639,0 74.4341522,18.0892646,0 74.4343639,18.0892694,0 74.4345789,18.0892784,0 74.4345806,18.0893226,0 74.4359998,18.0892909,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> SeaX88mCQb6qtURVGO2-pw<br/>
+        <b>Calculated Area:</b> 4267.68 Sq. Mtr. (0.4268 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुळशीराम  तुकाराम  खलाटे (Khata: 238)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4359927,18.0895645,0 74.4359898,18.0893045,0 74.4359998,18.0892909,0 74.4345806,18.0893226,0 74.4345902,18.0895742,0 74.4350687,18.0895643,0 74.4359927,18.0895645,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> e9N0YGhsS82FrDoj4nFUzw<br/>
+        <b>Calculated Area:</b> 4455.6 Sq. Mtr. (0.4456 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• त्रिंबक दगडोबा खलाटे (Khata: 53)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4359957,18.0898426,0 74.4359927,18.0895645,0 74.4350687,18.0895643,0 74.4345902,18.0895742,0 74.4346004,18.0898405,0 74.4352343,18.0898345,0 74.4359957,18.0898426,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> HSO-0bToRvi2IjkVKKQKzA<br/>
+        <b>Calculated Area:</b> 4117.78 Sq. Mtr. (0.4118 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय विठ्ठल खलाटे, फ़ुलाबाई विठ्ठल खलाटे, रामचंद्र विठ्ठल खलाटे, रुपाली  महेश  कदम, संजय विठ्ठल खलाटे, सागर  शिवाजी  खलाटे (Khata: 173)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4360035,18.0901067,0 74.4359985,18.0900916,0 74.4359957,18.0898426,0 74.4352343,18.0898345,0 74.4346004,18.0898405,0 74.4346059,18.0899864,0 74.4346091,18.0900695,0 74.4352733,18.0900915,0 74.4354402,18.0900971,0 74.4360035,18.0901067,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> K4xFetc-RS65qN4h1pslmg<br/>
+        <b>Calculated Area:</b> 4231.17 Sq. Mtr. (0.4231 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• त्रिबंक दगडोबा खलाटे, दत्तात्रय विठ्ठल खलाटे, नानासो गणपत खलाटे, पांडुरंग केशव खलाटे, फ़ुलाबाई विठ्ठल खलाटे, रामचंद्र विठ्ठल खलाटे, वासुदेव अनंत उंडे, शिवाजी विठ्ठल खलाटे, संजय विठ्ठल खलाटे, हनुमंत जयसिंग खलाटे, तुळशीराम तुकाराम खलाटे (Khata: 55)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4360067,18.0901163,0 74.4360035,18.0901067,0 74.4354402,18.0900971,0 74.4352733,18.0900915,0 74.4346091,18.0900695,0 74.4346059,18.0899864,0 74.4346004,18.0898405,0 74.4345902,18.0895742,0 74.4345806,18.0893226,0 74.4345789,18.0892784,0 74.4343639,18.0892694,0 74.4343764,18.0894222,0 74.4344475,18.0894202,0 74.4344956,18.089969,0 74.4344988,18.0900065,0 74.4345119,18.0901551,0 74.43458,18.0901648,0 74.4353654,18.0901913,0 74.435425,18.0901934,0 74.4354807,18.0903688,0 74.4355206,18.0903684,0 74.4356415,18.0903669,0 74.4360973,18.0903836,0 74.4360349,18.0901995,0 74.4360067,18.0901163,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> CxruOF3XSjWCG00L4I12_Q<br/>
+        <b>Calculated Area:</b> 2166.53 Sq. Mtr. (0.2167 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• त्रिंबक दगडोबा खलाटे (Khata: 53)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4343639,18.0892694,0 74.4341522,18.0892646,0 74.4342305,18.0899272,0 74.4342363,18.0899764,0 74.4344988,18.0900065,0 74.4344956,18.089969,0 74.4344475,18.0894202,0 74.4343764,18.0894222,0 74.4343639,18.0892694,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> oCyvgU0TSj-2CARHL7nSLA<br/>
+        <b>Calculated Area:</b> 6926.3 Sq. Mtr. (0.6926 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ठकुबाई भ्र. आनंदराव नाळे (Khata: 52)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4338267,18.0900812,0 74.43406,18.0900912,0 74.4340391,18.0898971,0 74.4340219,18.089737,0 74.4338801,18.0897098,0 74.4328151,18.0896225,0 74.4325933,18.0898245,0 74.4323734,18.0900249,0 74.4323272,18.090067,0 74.4333001,18.0900585,0 74.4338267,18.0900812,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> 6-x_oyhFTHiT8qmSBn7dcQ<br/>
+        <b>Calculated Area:</b> 7342.34 Sq. Mtr. (0.7342 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अथर्व  रणजीत  खलाटे (Khata: 320)<br/>• अनिल त्रिंबकराव खलाटे (Khata: 4)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4344988,18.0900065,0 74.4342363,18.0899764,0 74.4342305,18.0899272,0 74.4341522,18.0892646,0 74.4341239,18.0892639,0 74.4331752,18.0892257,0 74.4330554,18.0894038,0 74.4328151,18.0896225,0 74.4338801,18.0897098,0 74.4340219,18.089737,0 74.4340391,18.0898971,0 74.43406,18.0900912,0 74.4345119,18.0901551,0 74.4344988,18.0900065,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> hvF8A_mvT4KHbMjoPJmXrA<br/>
+        <b>Calculated Area:</b> 2701.03 Sq. Mtr. (0.2701 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहित  दशरथ  गायकवाड (Khata: 317)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.436926,18.0901802,0 74.4360067,18.0901163,0 74.4360349,18.0901995,0 74.4360973,18.0903836,0 74.4363602,18.0903931,0 74.4369356,18.090414,0 74.4370462,18.0904234,0 74.4369533,18.0902355,0 74.436926,18.0901802,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> wWRlOx9XQ1mxRhLE2b0W9Q<br/>
+        <b>Calculated Area:</b> 3238.87 Sq. Mtr. (0.3239 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक रामचंद्र थोपटे, उत्तम रामचंद्र थोपटे, जिजाबाई रामचंद्र थोपटे, पांडुरंग धोंडीबा थोपटे, विठाबाई पंढरीनाथ भोसले, शशिकांत धोंडीबा थोपटे, सुखदेव रामचंद्र थोपटे, गणपत धोंडीबा थोपटे (Khata: 91)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4368856,18.0898368,0 74.4359957,18.0898426,0 74.4359985,18.0900916,0 74.4360035,18.0901067,0 74.4360067,18.0901163,0 74.436926,18.0901802,0 74.4369053,18.0901384,0 74.4368856,18.0898368,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> 9xsle_JEQmq52eTbkGkXeg<br/>
+        <b>Calculated Area:</b> 5841.7 Sq. Mtr. (0.5842 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र विठ्ठल गायकवाड (Khata: 144)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4368856,18.0898368,0 74.4368794,18.089742,0 74.4367921,18.0893315,0 74.4367933,18.0892766,0 74.4360415,18.0892192,0 74.4360418,18.0892342,0 74.4359998,18.0892909,0 74.4359898,18.0893045,0 74.4359927,18.0895645,0 74.4359957,18.0898426,0 74.4368856,18.0898368,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> Qc6Wx_rvTfaY3BK2ZBwR6Q<br/>
+        <b>Calculated Area:</b> 2705.86 Sq. Mtr. (0.2706 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कैलास दिनकर दुरगुडे (Khata: 34)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4367958,18.0891628,0 74.4366606,18.0891725,0 74.4366491,18.0889759,0 74.436592,18.0889753,0 74.4363365,18.0889728,0 74.4361227,18.0889708,0 74.4361344,18.0884655,0 74.4360227,18.0884605,0 74.4360415,18.0892192,0 74.4367933,18.0892766,0 74.4367958,18.0891628,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> NZDNm6fDSoySoZlXqQinSQ<br/>
+        <b>Calculated Area:</b> 1217.62 Sq. Mtr. (0.1218 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वर महादेव दुरगुडे (Khata: 359)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4363365,18.0889728,0 74.4363351,18.0884746,0 74.4361344,18.0884655,0 74.4361227,18.0889708,0 74.4363365,18.0889728,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> n1as1nscRjiPQ7lfELwehA<br/>
+        <b>Calculated Area:</b> 1570.69 Sq. Mtr. (0.1571 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वर महादेव दुरगुडे (Khata: 359)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.436592,18.0889753,0 74.4366234,18.0884875,0 74.4363351,18.0884746,0 74.4363365,18.0889728,0 74.436592,18.0889753,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> dVjW4KeJRAuYYHhL-Y2org<br/>
+        <b>Calculated Area:</b> 1131.52 Sq. Mtr. (0.1132 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वर महादेव दुरगुडे (Khata: 359)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4366491,18.0889759,0 74.4368,18.0889773,0 74.4368044,18.0887833,0 74.4368158,18.0884962,0 74.4366234,18.0884875,0 74.436592,18.0889753,0 74.4366491,18.0889759,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> FNzG3gs4S4ytSly9D3Cgxw<br/>
+        <b>Calculated Area:</b> 320.16 Sq. Mtr. (0.0320 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम श्रीपती, धोंडीबा गोविंदा थोपटे, नानासो धोंडीबा थोपटे ए.कु.मॅ, बाबु भाऊ थोपटे, विठ्ठल माधव गायकवाड, सुभाष नारायण थोपटे, इंदुमती यशवंत थोपटे (Khata: 17)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4367958,18.0891628,0 74.4368,18.0889773,0 74.4366491,18.0889759,0 74.4366606,18.0891725,0 74.4367958,18.0891628,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> qX9UVLNcR5Cxl75jI9yn9A<br/>
+        <b>Calculated Area:</b> 40771.91 Sq. Mtr. (4.0772 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा रविंद्र थोपटे, आदित्य रविंद्र थोपटे, ऋतिक रविंद्र थोपटे (Khata: 140)<br/>• चंद्रशेखर यशवंत थोपटे (Khata: 45)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4387313,18.0900133,0 74.4386287,18.0891535,0 74.4385496,18.0885981,0 74.4382795,18.0885935,0 74.4370511,18.0885428,0 74.4369993,18.0885301,0 74.4368712,18.0884986,0 74.4368158,18.0884962,0 74.4368044,18.0887833,0 74.4368,18.0889773,0 74.4367958,18.0891628,0 74.4367933,18.0892766,0 74.4367921,18.0893315,0 74.4368794,18.089742,0 74.4368856,18.0898368,0 74.4369053,18.0901384,0 74.436926,18.0901802,0 74.4369533,18.0902355,0 74.4370462,18.0904234,0 74.4371351,18.0904309,0 74.4385692,18.0905371,0 74.438797,18.0905652,0 74.4387759,18.090387,0 74.4387313,18.0900133,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> Qax5NONgSIe-RlimrK-t7A<br/>
+        <b>Calculated Area:</b> 17785.22 Sq. Mtr. (1.7785 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विलास दिनकर दुरगुडे (Khata: 161)<br/>• सिंधुताई शिवाजी सरक (Khata: 189)<br/>• कैलास दिनकर दुरगुडे (Khata: 34)<br/>• भिमदेव भिकाजी टेंगले (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4399,18.0899864,0 74.4398118,18.0896095,0 74.4397017,18.0891388,0 74.4396466,18.0889397,0 74.4395576,18.0886182,0 74.4394207,18.0886233,0 74.4392384,18.0886097,0 74.4391248,18.0886078,0 74.4385496,18.0885981,0 74.4386287,18.0891535,0 74.4387313,18.0900133,0 74.4394739,18.0899962,0 74.4399,18.0899864,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> yVNJmG1NSDKCVXhoMpkM1g<br/>
+        <b>Calculated Area:</b> 9225.9 Sq. Mtr. (0.9226 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मिना भानुदास धायगुडे (Khata: 297)<br/>• मयूर भानुदास धायगुडे (Khata: 298)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4400204,18.0905011,0 74.4400157,18.090481,0 74.4399,18.0899864,0 74.4394739,18.0899962,0 74.4387313,18.0900133,0 74.4387759,18.090387,0 74.438797,18.0905652,0 74.438818,18.0905678,0 74.4388618,18.0905737,0 74.4397812,18.0906979,0 74.439954,18.0907212,0 74.4400742,18.090731,0 74.4400204,18.0905011,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> On--NNelRb2ju-spHMS08Q<br/>
+        <b>Calculated Area:</b> 12902.32 Sq. Mtr. (1.2902 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन दामोदर पिंगळे (Khata: 303)<br/>• दिपक दामोदर पिंगळे (Khata: 304)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4421668,18.0907904,0 74.4421361,18.0905739,0 74.4420833,18.0902016,0 74.4420319,18.0896092,0 74.441975,18.0894885,0 74.4418375,18.0894901,0 74.4416706,18.0895123,0 74.4417056,18.0899151,0 74.4416395,18.0899795,0 74.441675,18.0903998,0 74.4401593,18.0904926,0 74.4400204,18.0905011,0 74.4400742,18.090731,0 74.4413318,18.0908339,0 74.4416404,18.09084,0 74.4421668,18.0907904,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> 3DqQMH4FRmCvJXdomZsAGg<br/>
+        <b>Calculated Area:</b> 7785.75 Sq. Mtr. (0.7786 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल निवृत्ती पिंगळे, बबन निवृत्ती पिंगळे (Khata: 103)<br/>• लक्ष्मण बाजी पिंगळे (Khata: 151)<br/>• धनंजय  अंकुश  पिंगळे, आशा  हिम्मत  कोळपे, यशवंत  अंकुश  पिंगळे, द्वारका  अंकुश  पिंगळे (Khata: 335)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4429622,18.0907013,0 74.4429422,18.0905599,0 74.4428647,18.090011,0 74.442218,18.0899992,0 74.4421303,18.0894867,0 74.441975,18.0894885,0 74.4420319,18.0896092,0 74.4420833,18.0902016,0 74.4421361,18.0905739,0 74.4421668,18.0907904,0 74.4422885,18.0907789,0 74.4428592,18.0907014,0 74.4429622,18.0907013,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> ZNlAKNrcR6y_48RdJM2uSg<br/>
+        <b>Calculated Area:</b> 7592.87 Sq. Mtr. (0.7593 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजाराम मल्हारी पिंगळे (Khata: 241)<br/>• शिवाजी मल्हारी पिंगळे (Khata: 242)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4428647,18.090011,0 74.4428617,18.0899897,0 74.4423977,18.0889109,0 74.4423784,18.0887626,0 74.4419898,18.0887931,0 74.4419468,18.0888362,0 74.4419735,18.08929,0 74.4421145,18.0892796,0 74.4421303,18.0894867,0 74.442218,18.0899992,0 74.4428647,18.090011,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> NqLS6l9xSyOfDsi6GiWapw<br/>
+        <b>Calculated Area:</b> 7332.28 Sq. Mtr. (0.7332 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संपतराव मारुती भेलके (Khata: 191)<br/>• धनंजय मारुतराव भेलके (Khata: 74)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4423784,18.0887626,0 74.4423713,18.0887072,0 74.4420935,18.0872463,0 74.4416582,18.0865401,0 74.4415697,18.086412,0 74.4414777,18.086469,0 74.4415714,18.0866886,0 74.4417022,18.087076,0 74.4418062,18.0870874,0 74.4418789,18.0871463,0 74.4419564,18.0881534,0 74.4419416,18.0886607,0 74.4419898,18.0887931,0 74.4423784,18.0887626,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> X7mr8VsnQy-yVHJb8xmg3g<br/>
+        <b>Calculated Area:</b> 12995.34 Sq. Mtr. (1.2995 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सत्यवान गुलाब भेलके (Khata: 176)<br/>• संपतराव मारुती भेलके (Khata: 191)<br/>• हनुमंत गुलाबराव भेलके (Khata: 197)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4417924,18.0893791,0 74.4417822,18.0887445,0 74.4419416,18.0886607,0 74.4419564,18.0881534,0 74.4418789,18.0871463,0 74.4418062,18.0870874,0 74.4417022,18.087076,0 74.4415714,18.0866886,0 74.4414777,18.086469,0 74.4411667,18.0866618,0 74.4412923,18.0871427,0 74.441343,18.087256,0 74.441405,18.0881689,0 74.4415719,18.0881818,0 74.4416171,18.0888506,0 74.4416491,18.0893883,0 74.4417924,18.0893791,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> d75Oy-iqSCWd4s9XELYnqA<br/>
+        <b>Calculated Area:</b> 19799.42 Sq. Mtr. (1.9799 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अकुंश गुलाबराव भेलके (Khata: 10)<br/>• रामचंद्र आबा भेलके (Khata: 145)<br/>• विठ्ठल गुलाबराव भेलके (Khata: 159)<br/>• हनुमंत गुलाबराव भेलके (Khata: 197)<br/>• शरद  गुलाबराव  भेलके (Khata: 246)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4416491,18.0893883,0 74.4416171,18.0888506,0 74.4415719,18.0881818,0 74.441405,18.0881689,0 74.441343,18.087256,0 74.4412923,18.0871427,0 74.4411667,18.0866618,0 74.4407218,18.0869375,0 74.4403584,18.0871565,0 74.4405091,18.0886228,0 74.4408961,18.0885749,0 74.4409512,18.0884521,0 74.4414599,18.0884443,0 74.4415003,18.0889274,0 74.4415152,18.089397,0 74.4416491,18.0893883,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> kdJzkrrZQJyzZnchxHeoAQ<br/>
+        <b>Calculated Area:</b> 352.41 Sq. Mtr. (0.0352 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अकुंश गुलाब भेलके, गणपत गंगाराम पिंगळे ए.कु.मॅ, गुलाबराव मारुती आबा भेलके, दामोदर पांडुरंग पिंगळे, नंदादेवी महादेव पिंगळे, नवनाथ पांडुरंग पिंगळे, बबन पांडुरंग पिंगळे, बाजी बयाजी पिंगळे, बापु येसु भेलके, मल्हारी गणु पिंगळे, मारुती लक्ष्मण दरेकर, यशवंत पांडुरंग पिंगळे, रंजना भगवान मदने, रतन संपत धायगुडे, रामचंद्र आबाजी भेलके, लिलाबाई दादासो सोलनकर, शांताबाई पांडुरंग पिंगळे, शालन लक्ष्मण कोळेकर, सोपाना येसु भेलके (Khata: 90)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4421303,18.0894867,0 74.4421145,18.0892796,0 74.4419735,18.08929,0 74.4419741,18.0893674,0 74.441975,18.0894885,0 74.4421303,18.0894867,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> i8NVqNzYQSWEnhZerOGEbA<br/>
+        <b>Calculated Area:</b> 17916.84 Sq. Mtr. (1.7917 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश  हरिभाऊ  दुरगुडे, दिक्षा लव्हू  दुरगुडे, मयूर  लव्हू  दुरगुडे, लता  जनार्दन  कुदळे, वर्षा  लव्हू दुरगुडे, सुमन  मारुती  दगडे, हनुमंत  हरिभाऊ  दुरगुडे (Khata: 196)<br/>• प्रतिभा विठ्ठल भेलके (Khata: 283)<br/>• कमल हनुमंत भेलके (Khata: 284)<br/>• उषा सत्यवान भेलके (Khata: 285)<br/>• नंदा शरद भेलके (Khata: 286)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4416706,18.0895123,0 74.4416554,18.0895143,0 74.4414223,18.0895314,0 74.4414324,18.0897099,0 74.4410548,18.0897521,0 74.4410314,18.0894844,0 74.4402271,18.0895735,0 74.4398118,18.0896095,0 74.4399,18.0899864,0 74.4400157,18.090481,0 74.4400204,18.0905011,0 74.4401593,18.0904926,0 74.441675,18.0903998,0 74.4416395,18.0899795,0 74.4417056,18.0899151,0 74.4416706,18.0895123,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> W23iBIr4Q1GoOv1-U3tR1g<br/>
+        <b>Calculated Area:</b> 3375.65 Sq. Mtr. (0.3376 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अकुंश गुलाबराव भेलके (Khata: 10)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4416706,18.0895123,0 74.4418375,18.0894901,0 74.441975,18.0894885,0 74.4419741,18.0893674,0 74.4417924,18.0893791,0 74.4416491,18.0893883,0 74.4415152,18.089397,0 74.4413927,18.0894049,0 74.4413669,18.0891282,0 74.4409882,18.0891842,0 74.4410314,18.0894844,0 74.4410548,18.0897521,0 74.4414324,18.0897099,0 74.4414223,18.0895314,0 74.4416554,18.0895143,0 74.4416706,18.0895123,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> 6wdSU8VQRH24Tgb22Pkcqw<br/>
+        <b>Calculated Area:</b> 9388.89 Sq. Mtr. (0.9389 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भानुदास दशरथ धायगुडे (Khata: 156)<br/>• पोपट राजाराम पिंगळे (Khata: 277)<br/>• रेखा भगवान पिंगळे (Khata: 278)<br/>• प्रतिभा विठ्ठल भेलके (Khata: 283)<br/>• कमल हनुमंत भेलके (Khata: 284)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4410314,18.0894844,0 74.4409882,18.0891842,0 74.4413669,18.0891282,0 74.4413927,18.0894049,0 74.4415152,18.089397,0 74.4415003,18.0889274,0 74.4410795,18.0889906,0 74.4399536,18.0891054,0 74.4399023,18.0888638,0 74.4396466,18.0889397,0 74.4397017,18.0891388,0 74.4398118,18.0896095,0 74.4402271,18.0895735,0 74.4410314,18.0894844,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> zKseTC8rSbaSCCRUdk-Q4w<br/>
+        <b>Calculated Area:</b> 16029.36 Sq. Mtr. (1.6029 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भानुदास सुदामराव खलाटे (Khata: 119)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4415003,18.0889274,0 74.4414599,18.0884443,0 74.4409512,18.0884521,0 74.4408961,18.0885749,0 74.4405091,18.0886228,0 74.44005,18.0886797,0 74.4399426,18.0878877,0 74.4398945,18.0874362,0 74.4394654,18.087695,0 74.4394207,18.0886233,0 74.4395576,18.0886182,0 74.4396466,18.0889397,0 74.4399023,18.0888638,0 74.4399536,18.0891054,0 74.4410795,18.0889906,0 74.4415003,18.0889274,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> Hdn_BtnbR3ajh9R8KDYCqw<br/>
+        <b>Calculated Area:</b> 7684.09 Sq. Mtr. (0.7684 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शशिकांत नामदेव पिंगळे (Khata: 171)<br/>• देवीदास नामदेव पिंगळे (Khata: 72)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4405091,18.0886228,0 74.4403584,18.0871565,0 74.4398945,18.0874362,0 74.4399426,18.0878877,0 74.44005,18.0886797,0 74.4405091,18.0886228,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> a5aQoSErQzua_x8vYWcZsw<br/>
+        <b>Calculated Area:</b> 58914.52 Sq. Mtr. (5.8915 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विमल मानसिंग मोरे, आशा संपत काकडे, मिस्टर विठोबा  जगताप, माया सुरेश झेंडे, कलावती मोहन मोरे, हौसाबाई दिगांबर साळवे, भारत भालचंद्र जगताप, शकुंतला निवृत्ती सोनवणे, अशोक विठोबा जगताप, झुंबर विठोबा जगताप (Khata: 117)<br/>• सदाशिव सखाराम ननवरे, केशरबाई दिनकर बल्लाळ, गणेश बाबु गायकवाड, निलम चंद्रकांत कांबळे, विलास भगवान अहिवळे, संतोष बाबु गायकवाड (Khata: 177)<br/>• सुवर्णा विलास जगताप, विजय  शिवाजी  जगताप, किरण विलास जगताप, कैलास विलास जगताप, लिलाबाई  शिवाजी  जगताप, प्रतीक्षा विलास जगताप, संतोष  शिवाजी  जगताप (Khata: 233)<br/>• अंकुश  नाना  जगताप, स्वाती  सचिन  काकडे, राजश्री  शंकर  जगताप, बाळू  संभाजी  जगताप, प्रिया  अविनाश  पानसरे, महेश  अशोक  जगताप, योगेश  नाना  जगताप, रंजना  अशोक  जगताप, राजेंद्र  शंकर  जगताप, लता  नाना  जगताप, ताई  बाळासो  मोरे, अमर  अशोक  जगताप (Khata: 243)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4385496,18.0885981,0 74.4391248,18.0886078,0 74.4392384,18.0886097,0 74.4393093,18.0872284,0 74.439338,18.0866706,0 74.4393352,18.0866717,0 74.4392329,18.0867101,0 74.4383984,18.0869043,0 74.4383519,18.0869152,0 74.4383479,18.0869162,0 74.4382556,18.0869376,0 74.4376459,18.0862796,0 74.4376377,18.0862708,0 74.4376163,18.0856773,0 74.4376034,18.0856773,0 74.437462,18.0856772,0 74.437432,18.0856773,0 74.4369992,18.0858139,0 74.4369842,18.0858132,0 74.4366087,18.0857976,0 74.4368529,18.0865887,0 74.4369405,18.0868725,0 74.4371048,18.0874047,0 74.437044,18.0880097,0 74.4369993,18.0885301,0 74.4370511,18.0885428,0 74.4382795,18.0885935,0 74.4385496,18.0885981,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> mG8QQ4vTTrObfJg-jmo1dQ<br/>
+        <b>Calculated Area:</b> 2229.98 Sq. Mtr. (0.2230 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेंद्र ज्ञानेश्वर रणवरे (Khata: 210)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.439338,18.0866706,0 74.439342,18.0865927,0 74.4393792,18.0863866,0 74.4392497,18.0865107,0 74.4391555,18.0866005,0 74.438769,18.0866388,0 74.4382997,18.0866847,0 74.4383194,18.0867724,0 74.4383519,18.0869152,0 74.4383984,18.0869043,0 74.4392329,18.0867101,0 74.4393352,18.0866717,0 74.439338,18.0866706,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> P9m3h5UzQUWIih-oyeGpTg<br/>
+        <b>Calculated Area:</b> 2402.78 Sq. Mtr. (0.2403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नामदेव बळीबा पिंगळे (Khata: 82)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4393792,18.0863866,0 74.4393914,18.0863194,0 74.4394123,18.0860625,0 74.4393586,18.0860558,0 74.4393247,18.0860446,0 74.4393138,18.0860412,0 74.4392395,18.086067,0 74.4392128,18.0862316,0 74.439178,18.0864432,0 74.4391593,18.0864611,0 74.4384905,18.0865264,0 74.4382686,18.0865459,0 74.4382997,18.0866847,0 74.438769,18.0866388,0 74.4391555,18.0866005,0 74.4392497,18.0865107,0 74.4393792,18.0863866,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> fnAFsjmJThW1ar_Xesr1Ug<br/>
+        <b>Calculated Area:</b> 2446.58 Sq. Mtr. (0.2447 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री  अंकुश  जाधव, ज्ञानेश्वर निवृत्ती धाडवे ए.कु.मॅ., नारायण गणपत धाडवे, पोपट विठ्ठल धाडवे, बबन श्रीरंग धाडवे, भानुदास काका धाडवे, रतन  महादेव  धाडवे, राजेंद्र  महादेव  धाडवे, शंकर विठ्ठल धाडवे, शांताबाई विठ्ठल धाडवे, संतोष  महादेव  धाडवे, सविता  चंद्रकांत  काळंगे, साधना  वसंत  तुपे, काशीनाथ आण्णा काळंगे (Khata: 24)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4399767,18.0848574,0 74.4398073,18.0848172,0 74.4397919,18.0848888,0 74.4397172,18.0851989,0 74.4396735,18.0853957,0 74.439626,18.0855936,0 74.4396179,18.0856287,0 74.4395787,18.0860837,0 74.43968,18.0860986,0 74.4396884,18.0860905,0 74.4397166,18.0859901,0 74.4398874,18.0852319,0 74.4399767,18.0848574,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> lni-8yLrRhm4fOBmu-Tigw<br/>
+        <b>Calculated Area:</b> 589.64 Sq. Mtr. (0.0590 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल दिलीप कोळी, काशिनाथ  मारुती  कदम, गणेश श्रीराम  कदम, पल्लवी प्रमोद कोळी, रोहिणी दादासो वाघमारे, ललिता विशाल मोरे, सुमन  जगन्नाथ  गायकवाड, मालन श्रीराम कदम (Khata: 133)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4398073,18.0848172,0 74.4396902,18.0847895,0 74.4396179,18.0856287,0 74.439626,18.0855936,0 74.4396735,18.0853957,0 74.4397172,18.0851989,0 74.4397919,18.0848888,0 74.4398073,18.0848172,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> GLe4mgPETOS0cSz1jB8f5g<br/>
+        <b>Calculated Area:</b> 8257.7 Sq. Mtr. (0.8258 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्पना अनिल देशमुख (Khata: 336)<br/>• रोहिणी प्रवीण कांबळे (Khata: 352)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4394124,18.0854959,0 74.4394243,18.0854229,0 74.4395035,18.0849416,0 74.4395048,18.0849258,0 74.4395197,18.0847415,0 74.439153,18.0846475,0 74.438916,18.0847332,0 74.438775,18.0855119,0 74.4388392,18.0855145,0 74.4388089,18.0861022,0 74.4389972,18.0860686,0 74.4391414,18.0860398,0 74.4391678,18.0858702,0 74.4392236,18.08548,0 74.4394124,18.0854959,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> HM6hTVdCSfSDoNCcSTJ7og<br/>
+        <b>Calculated Area:</b> 5354.07 Sq. Mtr. (0.5354 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहिणी प्रवीण कांबळे (Khata: 352)<br/>• नामदेव बळीबा पिंगळे (Khata: 82)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4393247,18.0860446,0 74.4393746,18.0857344,0 74.4394124,18.0854959,0 74.4392236,18.08548,0 74.4391678,18.0858702,0 74.4391414,18.0860398,0 74.4389972,18.0860686,0 74.4388089,18.0861022,0 74.4385448,18.0861492,0 74.4384395,18.086165,0 74.4382372,18.0864057,0 74.4382385,18.0864116,0 74.4382686,18.0865459,0 74.4384905,18.0865264,0 74.4391593,18.0864611,0 74.439178,18.0864432,0 74.4392128,18.0862316,0 74.4392395,18.086067,0 74.4393138,18.0860412,0 74.4393247,18.0860446,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> 9vL80ZHkSCapgb97d7R_0Q<br/>
+        <b>Calculated Area:</b> 6132.29 Sq. Mtr. (0.6132 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री  अंकुश  जाधव, ज्ञानेश्वर निवृत्ती धाडवे ए.कु.मॅ., नारायण गणपत धाडवे, पोपट विठ्ठल धाडवे, प्रशांत बबन धाडवे, भानुदास काका धाडवे, रतन  महादेव  धाडवे, राजेंद्र  महादेव  धाडवे, शंकर विठ्ठल धाडवे, शांताबाई बबन धाडवे, शांताबाई विठ्ठल धाडवे, संतोष  महादेव  धाडवे, सविता  चंद्रकांत  काळंगे, साधना  वसंत  तुपे, सुनिता जयसिंग नवले, स्वाती राजेंद्र जगताप, काशिनाथ आण्णा काळंगे (Khata: 204)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4388089,18.0861022,0 74.4388392,18.0855145,0 74.438775,18.0855119,0 74.438916,18.0847332,0 74.4386042,18.0848459,0 74.438441,18.0849035,0 74.4384271,18.0849908,0 74.4383901,18.0853322,0 74.4384092,18.0853378,0 74.4384695,18.0853355,0 74.4384472,18.0856338,0 74.4384182,18.0860625,0 74.4384395,18.086165,0 74.4385448,18.0861492,0 74.4388089,18.0861022,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> yNDViFQNQSSX8TY78UNcog<br/>
+        <b>Calculated Area:</b> 3556.74 Sq. Mtr. (0.3557 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहिणी प्रवीण कांबळे (Khata: 358)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4384182,18.0860625,0 74.4384472,18.0856338,0 74.4384695,18.0853355,0 74.4384092,18.0853378,0 74.4383901,18.0853322,0 74.4380705,18.0853436,0 74.4380811,18.0854219,0 74.4379998,18.0855769,0 74.4381044,18.0861605,0 74.4384182,18.0860625,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> 1oxfQRN8RU-BzpdHQszieA<br/>
+        <b>Calculated Area:</b> 682.23 Sq. Mtr. (0.0682 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशिनाथ आण्णा काऴंगे, जगन्नाथ खाशाबा खुटवड, जयश्री  अंकुश  जाधव, दादासो रघुनाथ दानवले, नारायण गणपत धाडवे, पोपट विठ्ठल धाडवे, प्रशांत बबन धाडवे, बबई नारायण धाडवे, भानुदास काका धाडवे, महादेव तुकाराम धाडवे, रतन  महादेव  धाडवे, राजेंद्र  महादेव  धाडवे, शंकर विठ्ठल धाडवे, शांताबाई बबन धाडवे, शांताबाई विठ्ठल धाडवे, संतोष  महादेव  धाडवे, सविता  चंद्रकांत  काळंगे, साधना  वसंत  तुपे, सुनिता जयसिंग नवले, स्वाती राजेंद्र जगताप, नाथसो बाळा खुटवड (Khata: 80)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4384395,18.086165,0 74.4384182,18.0860625,0 74.4381044,18.0861605,0 74.4381252,18.0862819,0 74.4382093,18.0862828,0 74.4382372,18.0864057,0 74.4384395,18.086165,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> fncJBgxcSkyihT9P1dmjnQ<br/>
+        <b>Calculated Area:</b> 2538.84 Sq. Mtr. (0.2539 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण बळिबा माने (Khata: 152)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4383519,18.0869152,0 74.4383194,18.0867724,0 74.4382997,18.0866847,0 74.4382686,18.0865459,0 74.4382385,18.0864116,0 74.4382372,18.0864057,0 74.4382093,18.0862828,0 74.4381252,18.0862819,0 74.4378576,18.0862791,0 74.4376503,18.0862797,0 74.4376459,18.0862796,0 74.4382556,18.0869376,0 74.4383479,18.0869162,0 74.4383519,18.0869152,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> iaS7xBd2T-qTnXmkOzsfww<br/>
+        <b>Calculated Area:</b> 2349.9 Sq. Mtr. (0.2350 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण बळिबा माने (Khata: 152)<br/>• रोहिणी प्रवीण कांबळे (Khata: 358)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4381252,18.0862819,0 74.4381044,18.0861605,0 74.4379998,18.0855769,0 74.4380811,18.0854219,0 74.4380705,18.0853436,0 74.4378272,18.0853524,0 74.4378611,18.0862299,0 74.4378576,18.0862791,0 74.4381252,18.0862819,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> s9yytOkpQwqXUnTO3BBEdQ<br/>
+        <b>Calculated Area:</b> 2266.32 Sq. Mtr. (0.2266 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण बळिबा माने (Khata: 152)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4378576,18.0862791,0 74.4378611,18.0862299,0 74.4378272,18.0853524,0 74.4376988,18.085357,0 74.4376034,18.0856773,0 74.4376163,18.0856773,0 74.4376377,18.0862708,0 74.4376459,18.0862796,0 74.4376503,18.0862797,0 74.4378576,18.0862791,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> 9Z26tnpcRgaYhke6ePW-ig<br/>
+        <b>Calculated Area:</b> 259.61 Sq. Mtr. (0.0260 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छाया शिवाजी काळे, दत्तात्रय नाथ्याबा खुटवड, मंगल विठ्ठल नवले, चांगुणाबाई नाथ्याबा खुटवड (Khata: 79)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4378272,18.0853524,0 74.4380705,18.0853436,0 74.4380633,18.0852891,0 74.4379193,18.0852882,0 74.4377195,18.0852875,0 74.4376988,18.085357,0 74.4378272,18.0853524,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> A9-oBIgoRkKCqwbth6cKBg<br/>
+        <b>Calculated Area:</b> 2595.21 Sq. Mtr. (0.2595 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ताराबाई तुकाराम धाडवे, धोंडाबाई साहेबराव खुटवड, भिकुबाई एकनाथ पवार, भिकुबाई बंडु जगताप, महादेव तुकाराम धाडवे, बबई नारायण धाडवे अ.पा.क. गिताबाई (Khata: 102)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4383901,18.0853322,0 74.4384271,18.0849908,0 74.438441,18.0849035,0 74.4381502,18.0850063,0 74.4378178,18.0849575,0 74.4377195,18.0852875,0 74.4379193,18.0852882,0 74.4380633,18.0852891,0 74.4380705,18.0853436,0 74.4383901,18.0853322,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> MUDmDyWOROOTh_mEjpT35A<br/>
+        <b>Calculated Area:</b> 21486.03 Sq. Mtr. (2.1486 Ha)<br/>
+        <b>Pot Kharaba:</b> 4.9975 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरकारी गायरान  . (Khata: 180)<br/>• ग्रामपंचायत शिरष्णे तर्फे गट  विकास अधिकारी पंचायत  समिती बारामती (Khata: 293)<br/>• उत्तम सिताराम खरात, गुलाब श्रीपती भोसले, झुंबर विठ्ठल जगताप, तुकाराम बाबुराव जगताप, दादा फ़क्कड गायकवाड, नंदु सिताराम खरात, बबन कृष्णा खरात, बादशाह रहिमान शेख, मिस्टर विठ्ठल जगताप, शंकर संभाजी जगताप, शिवाजी लाला जगताप, हणमंत कृष्णा खरात (Khata: 113)<br/>• हिंदु स्मशान भुमी (Khata: 50)<br/>• मुस्लीम दफन भुमी  . (Khata: 201)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.439227,18.0823751,0 74.439087,18.0825817,0 74.4385773,18.083333,0 74.438027,18.0841434,0 74.4380412,18.084148,0 74.4381725,18.084191,0 74.4395335,18.0845724,0 74.4395354,18.0845488,0 74.4396136,18.0835861,0 74.4395129,18.0832583,0 74.439227,18.0823751,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> xln8EUKgTTaX1-EhxODXvg<br/>
+        <b>Calculated Area:</b> 17143.68 Sq. Mtr. (1.7144 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विलास हरिभाऊ खलाटे (Khata: 162)<br/>• संदीप रविराज खलाटे, अर्जुन रविराज खलाटे, नीता सतीश जगताप, रंजना रविराज खलाटे, सुषमा संतोष शितोळे (Khata: 234)<br/>• कृष्णांत संपतराव खलाटे (Khata: 31)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4437541,18.0859541,0 74.4436751,18.0855903,0 74.443589,18.0852605,0 74.4412933,18.0854443,0 74.4411389,18.0854466,0 74.4408841,18.0854902,0 74.4409216,18.0855546,0 74.4410779,18.0857126,0 74.4411117,18.0857299,0 74.4418076,18.0858063,0 74.4419725,18.08562,0 74.4420792,18.086046,0 74.4437541,18.0859541,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> JnaJT5D6QnSTu9ehq3Sd1A<br/>
+        <b>Calculated Area:</b> 18702.8 Sq. Mtr. (1.8703 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल विलास खलाटे (Khata: 134)<br/>• विलास हरिभाऊ खलाटे (Khata: 162)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4430677,18.0866412,0 74.4438836,18.0865989,0 74.4438763,18.0865176,0 74.4437541,18.0859541,0 74.4420792,18.086046,0 74.4419725,18.08562,0 74.4418076,18.0858063,0 74.4411117,18.0857299,0 74.4411762,18.0857629,0 74.4419028,18.0866004,0 74.44199,18.0867052,0 74.4430677,18.0866412,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> i3AFgE5qSAKuiEG2L8wNoQ<br/>
+        <b>Calculated Area:</b> 8850.57 Sq. Mtr. (0.8851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी शंकर बिचकुले (Khata: 174)<br/>• रोहन  संतोष  बिचकुले  अ.पा.क आई स्वाती (Khata: 301)<br/>• गणपत शंकर बिचकुले (Khata: 36)<br/>• छाया ज्ञानेश्वर बिचकुले, मारुती ज्ञानेश्वर बिचकुले, भानुदास ज्ञानेश्वर बिचकुले (Khata: 49)<br/>• नारायण शंकर बिचकुले (Khata: 78)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4432298,18.087284,0 74.4432253,18.0872595,0 74.4431815,18.0870223,0 74.4430677,18.0866412,0 74.44199,18.0867052,0 74.4420552,18.0867836,0 74.4422539,18.087294,0 74.4422863,18.0874359,0 74.4422924,18.0874545,0 74.4431779,18.0873794,0 74.4432298,18.087284,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> KTfz48vyTG-E5ru0jcbptA<br/>
+        <b>Calculated Area:</b> 5793.03 Sq. Mtr. (0.5793 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन शंकर बिचकुले, गणपत शंकर बिचकुले, छाया ज्ञानेश्वर बिचकुले, भानुदास ज्ञानेश्वर बिचकुले, मारुती ज्ञानेश्वर बिचकुले, शिवाजी शंकर बिचकुले, नारायण शंकर बिचकुले (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4440016,18.0872128,0 74.4438924,18.0866957,0 74.4438836,18.0865989,0 74.4430677,18.0866412,0 74.4431815,18.0870223,0 74.4432253,18.0872595,0 74.4435956,18.0872537,0 74.4440016,18.0872128,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> f_nMwMRFQ0ax0tN-h5cfEA<br/>
+        <b>Calculated Area:</b> 2299.3 Sq. Mtr. (0.2299 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल सुभाष निगडे, लक्ष्मी सदाशिव रणशिंग, शारदा रमेश जाधव, अशोक सदाशिव रणशिंग (Khata: 7)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.444056,18.08747,0 74.4440016,18.0872128,0 74.4435956,18.0872537,0 74.4432253,18.0872595,0 74.4432298,18.087284,0 74.4432747,18.0875266,0 74.4438864,18.0874718,0 74.444056,18.08747,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> NlIFMbcDTXy6dMQ4_3R5mQ<br/>
+        <b>Calculated Area:</b> 5115.51 Sq. Mtr. (0.5116 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश अशोक रणसिंग (Khata: 16)<br/>• अजय अशोक रणशिंग (Khata: 60)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4435277,18.0880619,0 74.444163,18.0879825,0 74.4441592,18.0879275,0 74.4440949,18.0875747,0 74.444056,18.08747,0 74.4438864,18.0874718,0 74.4432747,18.0875266,0 74.4432832,18.0875725,0 74.443372,18.0880814,0 74.4435277,18.0880619,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> OKJAKitoR4a7I3Qns9DmOA<br/>
+        <b>Calculated Area:</b> 7776.39 Sq. Mtr. (0.7776 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशालता  शिवाजी  बिचकुले (Khata: 264)<br/>• छाया  ज्ञानेश्वर  बिचकुले (Khata: 265)<br/>• विठ्ठल  गुलाबराव  भेलके, किसन  दादासो  दानवले (Khata: 271)<br/>• गणपत शंकर बिचकुले (Khata: 36)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4428085,18.0881466,0 74.443372,18.0880814,0 74.4432832,18.0875725,0 74.4432747,18.0875266,0 74.4432298,18.087284,0 74.4431779,18.0873794,0 74.4422924,18.0874545,0 74.4424897,18.0880536,0 74.4425052,18.0881818,0 74.4428085,18.0881466,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> Y4FhqZiGSw2BVm28P1nw9A<br/>
+        <b>Calculated Area:</b> 2873.72 Sq. Mtr. (0.2874 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुशांत विलास पिंगळे (Khata: 313)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4429262,18.0887047,0 74.442931,18.0886875,0 74.4428815,18.0884117,0 74.4428085,18.0881466,0 74.4425052,18.0881818,0 74.4425296,18.088384,0 74.4426084,18.0889181,0 74.4428766,18.0888855,0 74.4429262,18.0887047,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> bKx1U5o3SbiDXdfnYNva0g<br/>
+        <b>Calculated Area:</b> 4624.26 Sq. Mtr. (0.4624 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विलास शिवाजी पिंगळे (Khata: 160)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4432408,18.0886792,0 74.4435702,18.0886524,0 74.4435652,18.0883767,0 74.4435277,18.0880619,0 74.443372,18.0880814,0 74.4428085,18.0881466,0 74.4428815,18.0884117,0 74.442931,18.0886875,0 74.4429262,18.0887047,0 74.4432408,18.0886792,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> bVqqe7qJTJ-nih5bjxpX8w<br/>
+        <b>Calculated Area:</b> 5408.3 Sq. Mtr. (0.5408 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शुभम  नरसिंग  भोसले, साक्षी  नरसिंग  भोसले, विश्वास  पांडुरंग  भोसले (Khata: 92)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4433198,18.0895998,0 74.4432097,18.089097,0 74.443333,18.0890694,0 74.4432408,18.0886792,0 74.4429262,18.0887047,0 74.4428766,18.0888855,0 74.4426084,18.0889181,0 74.442616,18.0889692,0 74.4428968,18.0895851,0 74.4429083,18.089666,0 74.4433198,18.0895998,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> Pcz-whkURxiGNWZbay5hYg<br/>
+        <b>Calculated Area:</b> 11402.5 Sq. Mtr. (1.1402 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो विनायक चव्हाण ए.कु.मॅ. (Khata: 109)<br/>• बाळासो मुगुटराव भोईटे (Khata: 110)<br/>• राजेंद्र महादेव भोईटे (Khata: 214)<br/>• तेजस्वी मनोज खलाटे, सचिन दशरथ भोईटे, शुभांगी दिपक चव्हाण, कालिंदी सचिन फडतरे (Khata: 61)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4444456,18.0894189,0 74.4444482,18.0893958,0 74.444267,18.0885726,0 74.4435702,18.0886524,0 74.4432408,18.0886792,0 74.443333,18.0890694,0 74.4432097,18.089097,0 74.4433198,18.0895998,0 74.4444456,18.0894189,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> OT0GQq5fQoq_DW--tmmVuw<br/>
+        <b>Calculated Area:</b> 9314.96 Sq. Mtr. (0.9315 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कालिंदी सचिन फडतरे, तेजस्वी मनोज खलाटे, शुभम  नरसिंग  भोसले, शुभांगी दिपक चव्हाण, सचिन दशरथ भोईटे, साक्षी  नरसिंग  भोसले, विश्वास  पांडुरंग  भोसले (Khata: 93)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4454871,18.0892316,0 74.4454161,18.0889319,0 74.44567,18.0888899,0 74.4455456,18.0888011,0 74.4444107,18.0878529,0 74.4444164,18.087974,0 74.4446067,18.0886221,0 74.4447766,18.089297,0 74.4454871,18.0892316,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> 0N3ibvguRzG8uTEKqpY1FQ<br/>
+        <b>Calculated Area:</b> 1684.24 Sq. Mtr. (0.1684 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रघुनाथ लक्ष्मण साठे, दत्तात्रय लक्ष्मण साठे (Khata: 141)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458254,18.0892006,0 74.4461336,18.0891726,0 74.445919,18.0890354,0 74.445805,18.0889862,0 74.44567,18.0888899,0 74.4454161,18.0889319,0 74.4454871,18.0892316,0 74.4457098,18.0892111,0 74.4458254,18.0892006,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> AAmSwjw1R3uJBtzaSIgqug<br/>
+        <b>Calculated Area:</b> 10499.09 Sq. Mtr. (1.0499 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन लक्ष्मण पिंगळे (Khata: 111)<br/>• कैलास हनुमंत माने (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.443551,18.0901812,0 74.4440801,18.0901102,0 74.4443696,18.0900713,0 74.4444456,18.0894189,0 74.4433198,18.0895998,0 74.4429083,18.089666,0 74.4429169,18.0897269,0 74.4430051,18.0901513,0 74.4430372,18.0902503,0 74.443551,18.0901812,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> Fc6nNfepRaeRNs4mrs028Q<br/>
+        <b>Calculated Area:</b> 8839.58 Sq. Mtr. (0.8840 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विकास हनुमंत माने (Khata: 252)<br/>• विलास हनुमंत माने (Khata: 253)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.444022,18.0912951,0 74.4439814,18.0911681,0 74.4439142,18.091014,0 74.443551,18.0901812,0 74.4430372,18.0902503,0 74.4430558,18.0903079,0 74.4430931,18.0905572,0 74.4431147,18.0907014,0 74.4431445,18.0910632,0 74.4431658,18.0913204,0 74.4433745,18.0913142,0 74.444022,18.0912951,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> _4pXGx1qR6WUyv80lmOrBA<br/>
+        <b>Calculated Area:</b> 5965.53 Sq. Mtr. (0.5966 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी  मुगुटराव  भोईटे (Khata: 331)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4442365,18.0912523,0 74.444261,18.0910272,0 74.4442985,18.0906824,0 74.4440801,18.0901102,0 74.443551,18.0901812,0 74.4439142,18.091014,0 74.4439814,18.0911681,0 74.444022,18.0912951,0 74.4440596,18.091294,0 74.44419,18.0912512,0 74.4442365,18.0912523,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> qAKOKlxOTqSVimhvFyJq2w<br/>
+        <b>Calculated Area:</b> 16009.29 Sq. Mtr. (1.6009 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रभागा बहिरु खोमणे, मल्हारी बहिरु खोमणे (Khata: 100)<br/>• सतिश महादेव भोईटे (Khata: 212)<br/>• राजेंद्र महादेव भोईटे (Khata: 308)<br/>• जय सतिश भोईटे तर्फे अ.पा.क.आई राणी सतिश भोईटे (Khata: 309)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458222,18.0912842,0 74.4457976,18.0910546,0 74.4457418,18.0905347,0 74.4446485,18.0897227,0 74.4445713,18.090913,0 74.4445581,18.0910384,0 74.4445348,18.0912593,0 74.444806,18.0912679,0 74.4455666,18.0912918,0 74.4458222,18.0912842,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> zOAbr1zOR-mnMWr8_CqsdA<br/>
+        <b>Calculated Area:</b> 3665.18 Sq. Mtr. (0.3665 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.31 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोमनाथ बबन खोमणे (Khata: 27)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4465002,18.0912578,0 74.4466326,18.0912363,0 74.4464893,18.0911236,0 74.4464179,18.0910673,0 74.4457418,18.0905347,0 74.4457976,18.0910546,0 74.4458222,18.0912842,0 74.4464527,18.0912654,0 74.4465002,18.0912578,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> 1XFQ93n7TcC_aFT7iFZo2Q<br/>
+        <b>Calculated Area:</b> 7866.62 Sq. Mtr. (0.7867 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र महादेव भोईटे (Khata: 214)<br/>• बापु शंकर खोमणे, पोपट शंकर खोमणे (Khata: 217)<br/>• प्रवीण पोपटराव जगताप (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4458254,18.0892006,0 74.4457098,18.0892111,0 74.4454871,18.0892316,0 74.4447766,18.089297,0 74.4447955,18.0893723,0 74.4454822,18.089902,0 74.4460941,18.0903989,0 74.4458254,18.0892006,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> HnwtQ7R7SqOaOEak0d5Czg<br/>
+        <b>Calculated Area:</b> 13614.92 Sq. Mtr. (1.3615 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0225 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मोहन जगन्नाथ खोमणे, शांतीलाल जगन्नाथ खोमणे, सुषमा मारुती जाधव, कांतीलाल जगन्नाथ खोमणे (Khata: 231)<br/>• यशवंत मारुती खोमणे (Khata: 259)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4465233,18.0891404,0 74.4461336,18.0891726,0 74.4458254,18.0892006,0 74.4460941,18.0903989,0 74.4469211,18.0910704,0 74.447012,18.0911444,0 74.4469912,18.0910596,0 74.4468028,18.0902923,0 74.4465233,18.0891404,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> J72dGghlR-qLQUoUnHgHEA<br/>
+        <b>Calculated Area:</b> 6181.63 Sq. Mtr. (0.6182 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गेना सिताराम खोमणे (Khata: 42)<br/>• कल्पना पंढरीनाथ भंडलकर, बाबु तुकाराम खोमणे, संगिता शंकर जाधव, सिताबाई तुकाराम भंडलकर, राजेंद्र तुकाराम खोमणे (Khata: 59)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4472411,18.091124,0 74.4472225,18.0910255,0 74.447177,18.0907846,0 74.4467947,18.0891172,0 74.446763,18.0891206,0 74.4465233,18.0891404,0 74.4468028,18.0902923,0 74.4469912,18.0910596,0 74.447012,18.0911444,0 74.4470422,18.0911688,0 74.4472411,18.091124,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> pEKeXBZQSrCNEHalHihu0Q<br/>
+        <b>Calculated Area:</b> 34291.99 Sq. Mtr. (3.4292 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विश्वनाथ दादा खोमणे (Khata: 155)<br/>• दत्तात्रय दादा खोमणे (Khata: 64)<br/>• नामदेव दादा खोमणे (Khata: 83)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4482003,18.091017,0 74.4482059,18.0910163,0 74.4492124,18.0909044,0 74.4495604,18.0908657,0 74.4496172,18.0908594,0 74.4496449,18.0908538,0 74.4497994,18.0908221,0 74.4497564,18.0903477,0 74.4488131,18.0902767,0 74.4479387,18.090214,0 74.4477733,18.0892187,0 74.4473114,18.0890619,0 74.4467947,18.0891172,0 74.447177,18.0907846,0 74.4472225,18.0910255,0 74.4472411,18.091124,0 74.4472923,18.0911125,0 74.4482003,18.091017,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> iUs-1Jr3Q16IOigWb6r-GA<br/>
+        <b>Calculated Area:</b> 15774.64 Sq. Mtr. (1.5775 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापु शंकर खोमणे (Khata: 112)<br/>• शत्रुघन पोपट खोमणे अ.पा.क मालनबाई (Khata: 172)<br/>• ज्ञानदेव गेनबा खोमणे (Khata: 199)<br/>• लक्ष्मण पोपट खोमणे (Khata: 263)<br/>• भरत पोपट खोमणे (Khata: 314)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4496775,18.0898478,0 74.4490885,18.0896459,0 74.4480997,18.0893297,0 74.4477733,18.0892187,0 74.4479387,18.090214,0 74.4488131,18.0902767,0 74.4497564,18.0903477,0 74.4497535,18.0903148,0 74.4497268,18.0901508,0 74.4496775,18.0898478,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> Iu7IbkbISB6pTKxDugMemg<br/>
+        <b>Calculated Area:</b> 30540.47 Sq. Mtr. (3.0540 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुदामराव जयवंतराव धुमाळ (Khata: 182)<br/>• अनिल सुदामराव धुमाळ (Khata: 5)<br/>• दिपक सुदामराव धुमाळ (Khata: 67)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4494826,18.0886732,0 74.4494795,18.088634,0 74.4492546,18.0883326,0 74.4485783,18.0874313,0 74.447099,18.0876406,0 74.447001,18.0876629,0 74.4471514,18.0887762,0 74.4471777,18.0887568,0 74.4476241,18.0889295,0 74.4494826,18.0886732,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> mmZ7UIALQ3-nnpyJAeGWnw<br/>
+        <b>Calculated Area:</b> 19620.01 Sq. Mtr. (1.9620 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय पोपटराव जगताप (Khata: 163)<br/>• उमेश संभाजीराव जगताप (Khata: 20)<br/>• विशाल  केशवराव  जगताप (Khata: 257)<br/>• ऋजुता  विशाल  जगताप (Khata: 258)<br/>• वंदना विनोद देसाई (Khata: 325)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4466442,18.0877127,0 74.4468834,18.0876897,0 74.447001,18.0876629,0 74.447099,18.0876406,0 74.4485783,18.0874313,0 74.4484822,18.087303,0 74.4482007,18.0868614,0 74.4481785,18.0867955,0 74.446983,18.0869075,0 74.446058,18.0869891,0 74.4460698,18.0871088,0 74.4461448,18.0877609,0 74.4466442,18.0877127,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> QPSzX98ESEO8sMOmsoH2qw<br/>
+        <b>Calculated Area:</b> 6389.37 Sq. Mtr. (0.6389 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित शंकरराव जगताप, काजल सुभाषराव जगताप, किरण सुभाषराव जगताप, कोमल मिलिंद जाधवराव, चंद्रकांत संभाजी जगताप, पोपट शंकरराव जगताप, सुजाता उर्फ विजया सुभाषराव जगताप, तुकाराम मुगुटराव जगताप (Khata: 56)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4471514,18.0887762,0 74.447001,18.0876629,0 74.4468834,18.0876897,0 74.4466442,18.0877127,0 74.446621,18.0879961,0 74.4466051,18.0882012,0 74.4465699,18.0886531,0 74.4462632,18.0887357,0 74.446319,18.0887426,0 74.4470838,18.0888264,0 74.4471514,18.0887762,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> dLlaTqJCSb2m0g9weRj7Lw<br/>
+        <b>Calculated Area:</b> 5565.38 Sq. Mtr. (0.5565 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैशाली  विजय  जगताप (Khata: 256)<br/>• प्रवीण पोपटराव जगताप (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4466051,18.0882012,0 74.4452848,18.0883257,0 74.4457379,18.0886708,0 74.4462632,18.0887357,0 74.4465699,18.0886531,0 74.4466051,18.0882012,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> 7tNbb9MRT9KUYyrr3-pkZw<br/>
+        <b>Calculated Area:</b> 8941.14 Sq. Mtr. (0.8941 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत संभाजी जगताप (Khata: 48)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4466051,18.0882012,0 74.446621,18.0879961,0 74.4466442,18.0877127,0 74.4461448,18.0877609,0 74.4455322,18.08782,0 74.4454352,18.0878351,0 74.4449499,18.0879107,0 74.4447852,18.0879451,0 74.4452848,18.0883257,0 74.4466051,18.0882012,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> whzOqeJsS3Czqu44cup6Pg<br/>
+        <b>Calculated Area:</b> 12419.89 Sq. Mtr. (1.2420 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय पोपटराव जगताप (Khata: 163)<br/>• विनोद बुवासो जगताप (Khata: 167)<br/>• शरद बुवासो जगताप (Khata: 222)<br/>• रविराज प्रल्हाद शिर्के (Khata: 294)<br/>• श्रीकांत प्रल्हाद शिर्के (Khata: 295)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4454352,18.0878351,0 74.4452553,18.0864656,0 74.4452078,18.0864723,0 74.4445506,18.0865046,0 74.4445951,18.0872305,0 74.44463,18.0878268,0 74.4447852,18.0879451,0 74.4449499,18.0879107,0 74.4454352,18.0878351,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> XmihHzynSbCCj-Oz0bsK1A<br/>
+        <b>Calculated Area:</b> 11861.72 Sq. Mtr. (1.1862 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रमोद बुवासो जगताप (Khata: 221)<br/>• शरद बुवासो जगताप (Khata: 222)<br/>• इंद्रसेन दिपक जगताप (Khata: 310)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4461448,18.0877609,0 74.4460698,18.0871088,0 74.446058,18.0869891,0 74.4459958,18.0863608,0 74.4452553,18.0864656,0 74.4454352,18.0878351,0 74.4455322,18.08782,0 74.4461448,18.0877609,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> K0kDHIpOQFiXTdxJorbh6w<br/>
+        <b>Calculated Area:</b> 14413.26 Sq. Mtr. (1.4413 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित शंकरराव जगताप (Khata: 15)<br/>• शांताबाई  केशवराव  जगताप (Khata: 272)<br/>• संगिता अजित जगताप (Khata: 302)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4481785,18.0867955,0 74.4481614,18.0867446,0 74.4477831,18.086212,0 74.4459958,18.0863608,0 74.446058,18.0869891,0 74.446983,18.0869075,0 74.4481785,18.0867955,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> kYzuPNSrTmG3_ZYLll-Yww<br/>
+        <b>Calculated Area:</b> 14715.75 Sq. Mtr. (1.4716 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशवराव सर्जेराव जगताप (Khata: 32)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4489689,18.0859657,0 74.4482048,18.0860895,0 74.4479188,18.0861359,0 74.4481281,18.0864765,0 74.4487435,18.0873326,0 74.4487868,18.0874977,0 74.4494379,18.0883122,0 74.4491693,18.0873011,0 74.449018,18.0862928,0 74.4489689,18.0859657,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> 8yykBTCPT1SYJy5zAaPWJQ<br/>
+        <b>Calculated Area:</b> 7575.95 Sq. Mtr. (0.7576 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुजाता युवराज खलाटे (Khata: 186)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4489689,18.0859657,0 74.4489556,18.0858769,0 74.4488582,18.0852277,0 74.4479464,18.0853334,0 74.4482048,18.0860895,0 74.4489689,18.0859657,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> fPnZpopORY6F8GcjJHOeQA<br/>
+        <b>Calculated Area:</b> 3745.66 Sq. Mtr. (0.3746 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामराजे बाळकृष्ण कदम (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4482048,18.0860895,0 74.4479464,18.0853334,0 74.4474322,18.085393,0 74.4475964,18.0856681,0 74.4477204,18.0858131,0 74.4479188,18.0861359,0 74.4482048,18.0860895,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> xDSqXliqSACIJRd1Dwiyvg<br/>
+        <b>Calculated Area:</b> 15307.15 Sq. Mtr. (1.5307 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विद्या नंदकुमार जगताप (Khata: 157)<br/>• अक्षय  नंदकुमार  जगताप (Khata: 266)<br/>• छाया प्रदिप जगताप (Khata: 281)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4477831,18.086212,0 74.4473422,18.0855913,0 74.4472732,18.0854928,0 74.4463405,18.0856011,0 74.4453252,18.0857215,0 74.4453475,18.0859278,0 74.4459446,18.0859086,0 74.4459958,18.0863608,0 74.4477831,18.086212,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> 8QXLF8nOTtamCBc25TxwLA<br/>
+        <b>Calculated Area:</b> 10445.69 Sq. Mtr. (1.0446 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनसिंग नानासो जगताप (Khata: 215)<br/>• पुनम सुजित जगताप (Khata: 306)<br/>• दिपक  नानासो  जगताप (Khata: 322)<br/>• नानासो रावसो जगताप (Khata: 81)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4452553,18.0864656,0 74.4459958,18.0863608,0 74.4459446,18.0859086,0 74.4453475,18.0859278,0 74.4453252,18.0857215,0 74.444491,18.0858204,0 74.4445252,18.0860925,0 74.4445506,18.0865046,0 74.4452078,18.0864723,0 74.4452553,18.0864656,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> 4iYwvLnlS8O9hqK03M1R5g<br/>
+        <b>Calculated Area:</b> 22367.53 Sq. Mtr. (2.2368 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुजित प्रल्हाद जगताप (Khata: 187)<br/>• धनसिंग नानासो जगताप (Khata: 215)<br/>• दिपक नानासो जगताप (Khata: 70)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4453252,18.0857215,0 74.4463405,18.0856011,0 74.4472732,18.0854928,0 74.4467535,18.0847522,0 74.4466365,18.084819,0 74.4444173,18.0851038,0 74.4444161,18.0852232,0 74.444491,18.0858204,0 74.4453252,18.0857215,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> 5Yn4qV88SrCJX-BoaGKWoQ<br/>
+        <b>Calculated Area:</b> 14643.99 Sq. Mtr. (1.4644 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजिंक्य प्रदिप जगताप (Khata: 282)<br/>• नंदकुमार काशिनाथ जगताप (Khata: 87)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4479464,18.0853334,0 74.4488582,18.0852277,0 74.4487503,18.0845098,0 74.4487428,18.0844604,0 74.4469305,18.084684,0 74.447364,18.085279,0 74.4474322,18.085393,0 74.4479464,18.0853334,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> I4359vPpS2yPe3LV5sljsA<br/>
+        <b>Calculated Area:</b> 35673.77 Sq. Mtr. (3.5674 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय ज्ञानदेव कदम (Khata: 164)<br/>• कमल ज्ञानदेव कदम (Khata: 21)<br/>• सारिका विजय कदम (Khata: 219)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4487428,18.0844604,0 74.4485387,18.0831167,0 74.4478909,18.0831776,0 74.4468396,18.083285,0 74.4459723,18.0833735,0 74.4460259,18.0834384,0 74.4464483,18.0840222,0 74.4469305,18.084684,0 74.4487428,18.0844604,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> hDZltg9LSFubDAKQj0ySrQ<br/>
+        <b>Calculated Area:</b> 19948.02 Sq. Mtr. (1.9948 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरविंद आबासो कोकरे (Khata: 1)<br/>• अशोक आबासो कोकरे (Khata: 6)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4467535,18.0847522,0 74.4466751,18.0846405,0 74.4462198,18.0840131,0 74.4458302,18.0840743,0 74.445809,18.0840042,0 74.4452248,18.0841866,0 74.4447387,18.0843384,0 74.4443862,18.0844668,0 74.4444,18.0848096,0 74.4444179,18.0850469,0 74.4444173,18.0851038,0 74.4466365,18.084819,0 74.4467535,18.0847522,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> bFPJwzubR9SIqF-oslh5Jw<br/>
+        <b>Calculated Area:</b> 10075.81 Sq. Mtr. (1.0076 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशा बाळासो आवटे, उषा दादासो दानवले, कांतीलाल बबन दळवी, गितांजली गणेश मचाले, ज्योती विनोद भोईटे, नागेश तुळशीदास  दळवी, पुष्पा कैलास भांडवलकर, मिनाक्षी तुळशीदास दळवी, विजया मारुती काळकुटे, सुशीला सुरेश ढोरे, दिलीप बबन दळवी (Khata: 149)<br/>• प्रशांत ज्ञानदेव कदम (Khata: 245)<br/>• दिलीप बबन दळवी ए.कु.मॅ. (Khata: 68)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.443589,18.0852605,0 74.4435857,18.0852477,0 74.4431489,18.084888,0 74.441715,18.0850491,0 74.4410354,18.0851323,0 74.441039,18.0851426,0 74.4411389,18.0854466,0 74.4412933,18.0854443,0 74.443589,18.0852605,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> QNJNpVp9R8uAUFORChrjQQ<br/>
+        <b>Calculated Area:</b> 13403.35 Sq. Mtr. (1.3403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रुपाली प्रशांत कदम (Khata: 220)<br/>• प्रशांत ज्ञानदेव कदम (Khata: 245)<br/>• हेमंत  ज्ञानदेव  पवार (Khata: 329)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4431489,18.084888,0 74.4430874,18.0848374,0 74.4424876,18.084332,0 74.4408407,18.0845757,0 74.4408462,18.0845886,0 74.4410354,18.0851323,0 74.441715,18.0850491,0 74.4431489,18.084888,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> snLwX3GoSz6VpPZgT9OFPg<br/>
+        <b>Calculated Area:</b> 5840.34 Sq. Mtr. (0.5840 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कृष्णनाथ बबन पवार (Khata: 211)<br/>• भानुदास बबन पवार, रंजना गोपाळ माने, पार्वती बबन पवार, सुमन रोहिदास डोईफोडे, हनुमंत बबन पवार (Khata: 226)<br/>• भास्कर महादेव पवार, बळीराम भगवान भगत, संजय बळीराम भगत, दत्तात्रय महादेव पवार, शालिनी महादेव पवार (Khata: 229)<br/>• सुनंदा  गजानन  कांबळे, लक्ष्मीबाई  गणपत  पवार, आशा  किरण  भोसले, वर्षा  राजेश  बागडे, मंगल  नंदकिशोर  डोईफोडे, सुशिला  चंद्रकांत  मराठे (Khata: 38)<br/>• संपत निवृत्ती  पवार, वसंत  निवृत्ती  पवार, कविता  दिलीप  बोबडे (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4424876,18.084332,0 74.4421158,18.0840185,0 74.4420388,18.0840505,0 74.4407243,18.0843024,0 74.4408407,18.0845757,0 74.4424876,18.084332,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> U0ng4Vo3RW64uXbFfxlV-g<br/>
+        <b>Calculated Area:</b> 7106.09 Sq. Mtr. (0.7106 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रविराज प्रल्हाद शिर्के (Khata: 294)<br/>• श्रीकांत प्रल्हाद शिर्के (Khata: 295)<br/>• बापु महादेव भापकर (Khata: 357)<br/>• द्रौपदा नारायण खोमणे, विठ्ठल नारायण खोमणे, कृष्णांत नारायण खोमणे (Khata: 77)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4451046,18.083973,0 74.4448743,18.0835635,0 74.4446998,18.0835834,0 74.443423,18.0837656,0 74.443466,18.0838006,0 74.4437094,18.0841417,0 74.4451046,18.083973,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> PgjIjGceTr-0XSZHcKO9bw<br/>
+        <b>Calculated Area:</b> 7135.1 Sq. Mtr. (0.7135 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत ज्ञानदेव कदम (Khata: 245)<br/>• वैभव पोपट दानवले, दादासो  सदाशिव दानवले (Khata: 355)<br/>• निलेश हनुमंत दानवले, रमेश बाळासो दानवले (Khata: 356)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4462198,18.0840131,0 74.4458445,18.0834959,0 74.4458088,18.0834297,0 74.4450309,18.0835457,0 74.4448743,18.0835635,0 74.4451046,18.083973,0 74.4452248,18.0841866,0 74.445809,18.0840042,0 74.4458302,18.0840743,0 74.4462198,18.0840131,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> DRNd4NOqRrGW55OMJwx4Nw<br/>
+        <b>Calculated Area:</b> 9797.55 Sq. Mtr. (0.9798 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुज नामदेव जगताप तर्फे अ.पा.क. वडील नामदेव ज्ञानदेव जगताप (Khata: 338)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4468396,18.083285,0 74.4462367,18.0826616,0 74.4459171,18.0823374,0 74.445772,18.0823531,0 74.445353,18.0823982,0 74.4451818,18.0824167,0 74.4459723,18.0833735,0 74.4468396,18.083285,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> shmd0K8BTauQMUb_lD0u0A<br/>
+        <b>Calculated Area:</b> 25426.75 Sq. Mtr. (2.5427 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल मारुतराव इंगळे, राजेंद्र सर्जेराव दानवले, अरुण सर्जेराव दानवले, कुंडलिक सर्जेराव दानवले, शारदा राजेंद्र गायकवाड, कुसूम दत्तात्रय गायकवाड, छाया बारीकराव पिसाळ (Khata: 179)<br/>• विठ्ठल नामदेव दानवले (Khata: 132)<br/>• विश्वास तुकाराम दानवले (Khata: 332)<br/>• लता जनार्दन दानवले (Khata: 147)<br/>• कमल शिवाजी दानवले (Khata: 22)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4485387,18.0831167,0 74.4483798,18.0820721,0 74.4483187,18.0820821,0 74.4469268,18.0822362,0 74.4465823,18.0822744,0 74.446367,18.0822948,0 74.4459171,18.0823374,0 74.4462367,18.0826616,0 74.4468396,18.083285,0 74.4478909,18.0831776,0 74.4485387,18.0831167,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> scbF6okKR8mPv_GTdib-wQ<br/>
+        <b>Calculated Area:</b> 7822.72 Sq. Mtr. (0.7823 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र भिकाजी लोखंडे (Khata: 118)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4483798,18.0820721,0 74.4483084,18.0816017,0 74.4469223,18.0817775,0 74.4469268,18.0822362,0 74.4483187,18.0820821,0 74.4483798,18.0820721,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> LtFhAcF9QKqaw4K9nguK8Q<br/>
+        <b>Calculated Area:</b> 3242.53 Sq. Mtr. (0.3243 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• योगेश  पांडुरंग  धाडवे, संगिता पाडुरंग धाडवे (Khata: 192)<br/>• कृष्णांत भानुदास धाडवे (Khata: 29)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4469268,18.0822362,0 74.4469223,18.0817775,0 74.4462654,18.0818569,0 74.446367,18.0822948,0 74.4465823,18.0822744,0 74.4469268,18.0822362,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> N7Jz7eTgRHqmUrlVsauJLQ<br/>
+        <b>Calculated Area:</b> 3071.11 Sq. Mtr. (0.3071 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• योगेश  पांडुरंग  धाडवे, संगिता पाडुरंग धाडवे (Khata: 192)<br/>• कृष्णांत भानुदास धाडवे (Khata: 29)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4459171,18.0823374,0 74.446367,18.0822948,0 74.4462654,18.0818569,0 74.4456718,18.0819287,0 74.445772,18.0823531,0 74.4459171,18.0823374,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> heBCvmT1SLOrWzn6bcxHqg<br/>
+        <b>Calculated Area:</b> 1933.62 Sq. Mtr. (0.1934 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• योगेश  पांडुरंग  धाडवे, संगिता पाडुरंग धाडवे (Khata: 192)<br/>• कृष्णांत भानुदास धाडवे (Khata: 29)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.445772,18.0823531,0 74.4456718,18.0819287,0 74.4453284,18.0819702,0 74.445353,18.0823982,0 74.445772,18.0823531,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> -EqP9GT1RtyaIW4Ra9W6LA<br/>
+        <b>Calculated Area:</b> 13346.26 Sq. Mtr. (1.3346 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा सुदामराव धुमाळ (Khata: 3)<br/>• आनंदराव भिकाजी लोखंडे (Khata: 13)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.445353,18.0823982,0 74.4453284,18.0819702,0 74.4456718,18.0819287,0 74.4462654,18.0818569,0 74.4469223,18.0817775,0 74.4483084,18.0816017,0 74.4482679,18.0813355,0 74.4474543,18.0814322,0 74.4449164,18.081725,0 74.4446581,18.0817657,0 74.4451818,18.0824167,0 74.445353,18.0823982,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> VrgFJ4BbTIu4rT91nt8Jlw<br/>
+        <b>Calculated Area:</b> 2251.1 Sq. Mtr. (0.2251 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उज्वला  राजेंद्र  ढमाळ, धनसिंग  माणिक खोपडे, मालन  शिवाजी  ढमाळ, राणीबाई  नामदेव  ढमाळ, शालन  दत्तात्रय  पिसाळ, सुनिता  राजाराम  कदम, सुभद्रा  नवनाथ  शिंदे, गोकुळाबाई  माणिक  खोपडे (Khata: 126)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4446207,18.0819817,0 74.4441977,18.0814674,0 74.444122,18.081364,0 74.444092,18.0815183,0 74.4440538,18.0820406,0 74.4446207,18.0819817,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> mwLm7BJAQVOr0eI8F8Rj_g<br/>
+        <b>Calculated Area:</b> 4734.32 Sq. Mtr. (0.4734 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल दिलीप कोळी, काशिनाथ  मारुती  कदम, गणेश श्रीराम  कदम, पल्लवी प्रमोद कोळी, रोहिणी दादासो वाघमारे, ललिता विशाल मोरे, सुमन  जगन्नाथ  गायकवाड, मालन श्रीराम कदम (Khata: 133)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4449895,18.0824584,0 74.4448518,18.0822628,0 74.4446207,18.0819817,0 74.4440538,18.0820406,0 74.4440151,18.0825687,0 74.4449895,18.0824584,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> HbbtecAzQCOhR4FpI84_YA<br/>
+        <b>Calculated Area:</b> 64536.04 Sq. Mtr. (6.4536 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेंद्र यशवंत थोपटे (Khata: 124)<br/>• सुर्यकांत यशवंत थोपटे (Khata: 185)<br/>• संतोष यशवंत थोपटे (Khata: 194)<br/>• सविता काळुराम कड (Khata: 353)<br/>• अमोल दादाराम कड (Khata: 354)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4448743,18.0835635,0 74.4450309,18.0835457,0 74.4458088,18.0834297,0 74.4457721,18.0833615,0 74.4449937,18.0824645,0 74.4449895,18.0824584,0 74.4440151,18.0825687,0 74.4440538,18.0820406,0 74.444092,18.0815183,0 74.444122,18.081364,0 74.4440812,18.0813082,0 74.443306,18.0804758,0 74.4428587,18.0799954,0 74.4427908,18.0799005,0 74.4427636,18.0799056,0 74.4425765,18.0799241,0 74.4426955,18.0810166,0 74.4428749,18.0827162,0 74.4428849,18.0829259,0 74.4425307,18.0829787,0 74.4425864,18.0830853,0 74.443423,18.0837656,0 74.4446998,18.0835834,0 74.4448743,18.0835635,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> IDeXDjdORUi-M5fF-KnEIQ<br/>
+        <b>Calculated Area:</b> 49633.59 Sq. Mtr. (4.9634 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अकुंशराव रामदास निंबाळकर (Khata: 11)<br/>• लक्ष्मीबाई रामदास निंबाळकर (Khata: 148)<br/>• विक्रम रमेश निंबाळकर (Khata: 165)<br/>• विक्रम  रमेश  निंबाळकर, विशाल  रमेश  निंबाळकर (Khata: 166)<br/>• इंदुबाई सुरेशराव निंबाळकर (Khata: 18)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4481411,18.0804736,0 74.44814,18.0804658,0 74.448013,18.079583,0 74.4479604,18.079586,0 74.4472421,18.0796281,0 74.446092,18.0796853,0 74.4443115,18.079783,0 74.4442141,18.0798005,0 74.4442141,18.0798019,0 74.4442391,18.0810762,0 74.4444854,18.0810448,0 74.4463549,18.0807543,0 74.4481411,18.0804736,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> EpBkcsIYSYeDJEEsDnv0_w<br/>
+        <b>Calculated Area:</b> 33500.35 Sq. Mtr. (3.3500 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माणिक पानाचंद दोशी (Khata: 127)<br/>• विशाल  केशवराव  जगताप (Khata: 257)<br/>• ऋजुता  विशाल  जगताप (Khata: 258)<br/>• अमोल माणिक दोशी (Khata: 287)<br/>• अनुप माणिक दोशी (Khata: 288)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4425765,18.0799241,0 74.4415177,18.0800289,0 74.4414486,18.0800358,0 74.4413901,18.0800926,0 74.4418872,18.0821656,0 74.4418907,18.0821676,0 74.4425307,18.0829787,0 74.4428849,18.0829259,0 74.4428749,18.0827162,0 74.4426955,18.0810166,0 74.4425765,18.0799241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> शिरष्णे (Shirshne)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> ajmU6euFS4iwxU_IgUceDw<br/>
+        <b>Calculated Area:</b> 17182.0 Sq. Mtr. (1.7182 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन मोतीचंद दोशी (Khata: 181)<br/>• संतोष मोतीचंद दोशी (Khata: 193)<br/>• मोहन राजाराम जाधव, विजय बबनराव साळुंखे, शिवदास त्रिंबक काशिद, गणेश बबनराव साळुंखे, संदिप त्रिंबक काशिद (Khata: 289)<br/>• सचिन मोतीलाल दोशी, संतोष मोतीलाल दोशी (Khata: 33)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.4422187,18.0830608,0 74.4422002,18.0830314,0 74.4416941,18.0824772,0 74.4416929,18.0823814,0 74.4409558,18.0818882,0 74.440317,18.0814702,0 74.4402955,18.0814577,0 74.4402875,18.0823867,0 74.44137,18.0830704,0 74.4415665,18.0831779,0 74.441603,18.0832079,0 74.4422187,18.0830608,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

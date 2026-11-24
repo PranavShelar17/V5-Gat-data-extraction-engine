@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "राहुल शांताराम गराडे_Gat_412",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "राहुल शांताराम गराडे_Gat_412",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4982731,
+              18.1056766
+            ],
+            [
+              74.4981528,
+              18.1049793
+            ],
+            [
+              74.4979039,
+              18.1036439
+            ],
+            [
+              74.4974703,
+              18.103711
+            ],
+            [
+              74.497609,
+              18.1048598
+            ],
+            [
+              74.4977203,
+              18.1057296
+            ],
+            [
+              74.4982731,
+              18.1056766
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "राहुल शांताराम गराडे",
+        "gat_number": "412",
+        "khata_number": "8366",
+        "recorded_area_ha": 1.13,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 12030.98,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1048967,
+        "centroid_longitude": 74.4979146,
+        "all_co_holders_on_gat": [
+          "मनिषा अमेय शिंदे, राहुल शांताराम गराडे, रुद्रेश दत्तात्रय तावरे"
+        ]
+      }
+    }
+  ]
+}

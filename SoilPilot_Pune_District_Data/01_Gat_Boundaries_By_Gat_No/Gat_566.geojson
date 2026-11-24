@@ -1,0 +1,128 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_566_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_566",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4905999,
+              18.1422683
+            ],
+            [
+              74.49076,
+              18.1406428
+            ],
+            [
+              74.4896489,
+              18.1405657
+            ],
+            [
+              74.4895049,
+              18.139325
+            ],
+            [
+              74.4889486,
+              18.1393554
+            ],
+            [
+              74.4889897,
+              18.1413172
+            ],
+            [
+              74.4890033,
+              18.142251
+            ],
+            [
+              74.4890156,
+              18.142251
+            ],
+            [
+              74.4905999,
+              18.1422683
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "566",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 41926.06,
+        "area_hectares": 4.1926,
+        "centroid_latitude": 18.1411383,
+        "centroid_longitude": 74.4896745,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "नंदकुमार  गणपत लोणकर",
+          "शिवाजी  गणपत लोणकर",
+          "संदीप शिवाजी लोणकर",
+          "अमोल  शिवाजी  लोणकर",
+          "दिपाली  नंदकुमार लोणकर"
+        ],
+        "khata_numbers": [
+          "8295",
+          "8294",
+          "8293",
+          "8292",
+          "8291"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "566",
+            "holder_name": "नंदकुमार  गणपत लोणकर",
+            "khata_no": "8291",
+            "recorded_area": 0.81,
+            "pot_kharaba": 0.15,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "566",
+            "holder_name": "शिवाजी  गणपत लोणकर",
+            "khata_no": "8292",
+            "recorded_area": 0.76,
+            "pot_kharaba": 0.15,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "566",
+            "holder_name": "संदीप शिवाजी लोणकर",
+            "khata_no": "8293",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "566",
+            "holder_name": "अमोल  शिवाजी  लोणकर",
+            "khata_no": "8294",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "566",
+            "holder_name": "दिपाली  नंदकुमार लोणकर",
+            "khata_no": "8295",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

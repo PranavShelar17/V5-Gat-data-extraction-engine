@@ -1,0 +1,154 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_633_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_633",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4968155,
+              18.1499918
+            ],
+            [
+              74.4966135,
+              18.1500033
+            ],
+            [
+              74.4956266,
+              18.1500593
+            ],
+            [
+              74.4933824,
+              18.1508645
+            ],
+            [
+              74.4933719,
+              18.1508682
+            ],
+            [
+              74.4933856,
+              18.1509081
+            ],
+            [
+              74.4936282,
+              18.151616
+            ],
+            [
+              74.4938274,
+              18.1521972
+            ],
+            [
+              74.4946273,
+              18.1518762
+            ],
+            [
+              74.4948891,
+              18.1520647
+            ],
+            [
+              74.4963256,
+              18.1517752
+            ],
+            [
+              74.4966017,
+              18.1507464
+            ],
+            [
+              74.4968155,
+              18.1499918
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "633",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 57957.2,
+        "area_hectares": 5.7957,
+        "centroid_latitude": 18.1509971,
+        "centroid_longitude": 74.49507,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "विलास मुगुटराव तावरे, निशिगंध विलास तावरे",
+          "वृषाली प्रदिप तावरे",
+          "वर्षा धीरज तावरे",
+          "निशिगंध विलासराव तावरे",
+          "धिरज नामदेव तावरे",
+          "ओम प्रदिप  तावरे"
+        ],
+        "khata_numbers": [
+          "7786",
+          "535",
+          "1219",
+          "3281",
+          "3278",
+          "459"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "633",
+            "holder_name": "विलास मुगुटराव तावरे, निशिगंध विलास तावरे",
+            "khata_no": "1219",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "633",
+            "holder_name": "वृषाली प्रदिप तावरे",
+            "khata_no": "3278",
+            "recorded_area": 1.4,
+            "pot_kharaba": 0.07,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "633",
+            "holder_name": "वर्षा धीरज तावरे",
+            "khata_no": "3281",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "633",
+            "holder_name": "निशिगंध विलासराव तावरे",
+            "khata_no": "459",
+            "recorded_area": 1.8,
+            "pot_kharaba": 0.07,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "633",
+            "holder_name": "धिरज नामदेव तावरे",
+            "khata_no": "535",
+            "recorded_area": 1.2,
+            "pot_kharaba": 0.07,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "633",
+            "holder_name": "ओम प्रदिप  तावरे",
+            "khata_no": "7786",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

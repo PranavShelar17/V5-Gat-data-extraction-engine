@@ -1,0 +1,180 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_269_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_269",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5166394,
+              18.1158927
+            ],
+            [
+              74.5185035,
+              18.115686
+            ],
+            [
+              74.5186044,
+              18.1156748
+            ],
+            [
+              74.5194001,
+              18.1155727
+            ],
+            [
+              74.5194162,
+              18.1155674
+            ],
+            [
+              74.5194614,
+              18.1155524
+            ],
+            [
+              74.5194411,
+              18.1152849
+            ],
+            [
+              74.5188118,
+              18.1153375
+            ],
+            [
+              74.5188073,
+              18.1153379
+            ],
+            [
+              74.5188027,
+              18.1153383
+            ],
+            [
+              74.5187928,
+              18.1153391
+            ],
+            [
+              74.5175566,
+              18.1154425
+            ],
+            [
+              74.515393,
+              18.1156545
+            ],
+            [
+              74.513407,
+              18.1157766
+            ],
+            [
+              74.5133928,
+              18.1162636
+            ],
+            [
+              74.5154067,
+              18.1160313
+            ],
+            [
+              74.5166394,
+              18.1158927
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "269",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26354.41,
+        "area_hectares": 2.6354,
+        "centroid_latitude": 18.1156262,
+        "centroid_longitude": 74.5175574,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "नकुसा  सुरेश  सकुंडे, पुष्पा  चंद्रकांत  पवार, रुक्मिणी  बाळासाहेब  यादव, लता  तानाजी  वाघ, कुसुम  हरिभाऊ  चव्हाण",
+          "संजय व्यंकटराव गाढवे",
+          "मंगल  संजय गाढवे",
+          "बंडू व्यंकटराव गाढवे",
+          "वैभव बंडू गाढवे",
+          "वैशाली बंडू गाढवे",
+          "शोभा महादेव गाढवे"
+        ],
+        "khata_numbers": [
+          "8467",
+          "8470",
+          "8466",
+          "8465",
+          "8468",
+          "7498",
+          "8469"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "269",
+            "holder_name": "नकुसा  सुरेश  सकुंडे, पुष्पा  चंद्रकांत  पवार, रुक्मिणी  बाळासाहेब  यादव, लता  तानाजी  वाघ, कुसुम  हरिभाऊ  चव्हाण",
+            "khata_no": "7498",
+            "recorded_area": 1.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "संजय व्यंकटराव गाढवे",
+            "khata_no": "8465",
+            "recorded_area": 0.265,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "मंगल  संजय गाढवे",
+            "khata_no": "8466",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "बंडू व्यंकटराव गाढवे",
+            "khata_no": "8467",
+            "recorded_area": 0.27,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "वैभव बंडू गाढवे",
+            "khata_no": "8468",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "वैशाली बंडू गाढवे",
+            "khata_no": "8469",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "269",
+            "holder_name": "शोभा महादेव गाढवे",
+            "khata_no": "8470",
+            "recorded_area": 0.265,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

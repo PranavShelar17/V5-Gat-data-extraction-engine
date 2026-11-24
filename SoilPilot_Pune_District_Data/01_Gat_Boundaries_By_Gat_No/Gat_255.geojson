@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_255_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_255",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.528216,
+              18.1160776
+            ],
+            [
+              74.5282329,
+              18.1160333
+            ],
+            [
+              74.5282251,
+              18.115887
+            ],
+            [
+              74.527721,
+              18.1160057
+            ],
+            [
+              74.5277341,
+              18.1160617
+            ],
+            [
+              74.5277678,
+              18.1162058
+            ],
+            [
+              74.528216,
+              18.1160776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "255",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 1132.38,
+        "area_hectares": 0.1132,
+        "centroid_latitude": 18.1160498,
+        "centroid_longitude": 74.5280161,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "रणजित  गजानन  तावरे, सतिश  हरिश्चंद्र  तावरे",
+          "यशवंत संभाजीराव तावरे",
+          "अजित गजानन तावरे, सतिश हरिश्चंद्र तावरे"
+        ],
+        "khata_numbers": [
+          "981",
+          "6790",
+          "750"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "255",
+            "holder_name": "रणजित  गजानन  तावरे, सतिश  हरिश्चंद्र  तावरे",
+            "khata_no": "6790",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "255",
+            "holder_name": "यशवंत संभाजीराव तावरे",
+            "khata_no": "750",
+            "recorded_area": 0.15,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "255",
+            "holder_name": "अजित गजानन तावरे, सतिश हरिश्चंद्र तावरे",
+            "khata_no": "981",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

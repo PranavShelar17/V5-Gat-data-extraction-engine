@@ -1,0 +1,86 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_185_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_185",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5205213,
+              18.123924
+            ],
+            [
+              74.5212871,
+              18.1236598
+            ],
+            [
+              74.5212631,
+              18.1235046
+            ],
+            [
+              74.5193824,
+              18.1241635
+            ],
+            [
+              74.5194402,
+              18.1243008
+            ],
+            [
+              74.5205213,
+              18.123924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "185",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 3485.08,
+        "area_hectares": 0.3485,
+        "centroid_latitude": 18.1239128,
+        "centroid_longitude": 74.5204026,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "सचिन  प्रकाश  तावरे",
+          "धीरज प्रकाश तावरे"
+        ],
+        "khata_numbers": [
+          "8146",
+          "8568"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "185",
+            "holder_name": "सचिन  प्रकाश  तावरे",
+            "khata_no": "8146",
+            "recorded_area": 0.22,
+            "pot_kharaba": 0.005,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "185",
+            "holder_name": "धीरज प्रकाश तावरे",
+            "khata_no": "8568",
+            "recorded_area": 0.22,
+            "pot_kharaba": 0.005,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

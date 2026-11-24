@@ -1,0 +1,86 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_445_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_445",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5090755,
+              18.1120637
+            ],
+            [
+              74.5090719,
+              18.1120538
+            ],
+            [
+              74.5089816,
+              18.1118
+            ],
+            [
+              74.5087753,
+              18.1118367
+            ],
+            [
+              74.5088397,
+              18.1120968
+            ],
+            [
+              74.5090755,
+              18.1120637
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "445",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 709.74,
+        "area_hectares": 0.071,
+        "centroid_latitude": 18.1119858,
+        "centroid_longitude": 74.5089699,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "सरकार सेक्रेटरी फॉर इंडिया .",
+          "भुजंग कृष्णा शितोळे"
+        ],
+        "khata_numbers": [
+          "1342",
+          "1054"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "445",
+            "holder_name": "सरकार सेक्रेटरी फॉर इंडिया .",
+            "khata_no": "1054",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "445",
+            "holder_name": "भुजंग कृष्णा शितोळे",
+            "khata_no": "1342",
+            "recorded_area": 0.04,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "name": "सुभाष मारुतराव तावरे_Gat_222",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सुभाष मारुतराव तावरे_Gat_222",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5245794,
+              18.1200991
+            ],
+            [
+              74.5245771,
+              18.120092
+            ],
+            [
+              74.5244712,
+              18.1197205
+            ],
+            [
+              74.5235036,
+              18.1199273
+            ],
+            [
+              74.5236248,
+              18.1203884
+            ],
+            [
+              74.5245794,
+              18.1200991
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सुभाष मारुतराव तावरे",
+        "gat_number": "222",
+        "khata_number": "1233",
+        "recorded_area_ha": 0.39,
+        "pot_kharaba_ha": 0.02,
+        "total_gat_area_sqm": 5056.01,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1200544,
+        "centroid_longitude": 74.5242226,
+        "all_co_holders_on_gat": [
+          "सुभाष मारुतराव तावरे"
+        ]
+      }
+    }
+  ]
+}

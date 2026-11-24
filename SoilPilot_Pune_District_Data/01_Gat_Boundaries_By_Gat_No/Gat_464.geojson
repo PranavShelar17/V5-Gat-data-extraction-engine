@@ -1,0 +1,116 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_464_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_464",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5042323,
+              18.1186221
+            ],
+            [
+              74.5039495,
+              18.1172816
+            ],
+            [
+              74.5038632,
+              18.1172374
+            ],
+            [
+              74.5031063,
+              18.1166769
+            ],
+            [
+              74.5030928,
+              18.1166669
+            ],
+            [
+              74.5029383,
+              18.1166848
+            ],
+            [
+              74.503207,
+              18.1179406
+            ],
+            [
+              74.5034299,
+              18.1190331
+            ],
+            [
+              74.5034549,
+              18.119034
+            ],
+            [
+              74.5043436,
+              18.119098
+            ],
+            [
+              74.5042323,
+              18.1186221
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "464",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 22131.79,
+        "area_hectares": 2.2132,
+        "centroid_latitude": 18.1178998,
+        "centroid_longitude": 74.5036228,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "विश्वास नाथबुवा जगताप",
+          "कमल विश्वास जगताप",
+          "प्रदिप विश्वास जगताप"
+        ],
+        "khata_numbers": [
+          "1126",
+          "253",
+          "523"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "464",
+            "holder_name": "विश्वास नाथबुवा जगताप",
+            "khata_no": "1126",
+            "recorded_area": 1.91,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "464",
+            "holder_name": "कमल विश्वास जगताप",
+            "khata_no": "253",
+            "recorded_area": 1.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "464",
+            "holder_name": "प्रदिप विश्वास जगताप",
+            "khata_no": "523",
+            "recorded_area": 1.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

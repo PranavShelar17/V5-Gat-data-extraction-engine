@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_426_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_426",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5036035,
+              18.1079578
+            ],
+            [
+              74.5049372,
+              18.1076863
+            ],
+            [
+              74.5044346,
+              18.1064314
+            ],
+            [
+              74.5038794,
+              18.1064266
+            ],
+            [
+              74.5033508,
+              18.1064899
+            ],
+            [
+              74.5033338,
+              18.106492
+            ],
+            [
+              74.502318,
+              18.1066209
+            ],
+            [
+              74.5026901,
+              18.1080627
+            ],
+            [
+              74.5027275,
+              18.1081685
+            ],
+            [
+              74.5035516,
+              18.107839
+            ],
+            [
+              74.5036035,
+              18.1079578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "426",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 37133.74,
+        "area_hectares": 3.7134,
+        "centroid_latitude": 18.1072848,
+        "centroid_longitude": 74.5034936,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "भारती अशोक निंबाळकर",
+          "अशोक रघुनाथ निंबाळकर",
+          "भारती अशोक निंबाळकर, अशोक रघुनाथ निंबाळकर",
+          "आकाश  अशोक  निंबाळकर"
+        ],
+        "khata_numbers": [
+          "7196",
+          "7474",
+          "7198",
+          "7197"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "426",
+            "holder_name": "भारती अशोक निंबाळकर",
+            "khata_no": "7196",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "426",
+            "holder_name": "अशोक रघुनाथ निंबाळकर",
+            "khata_no": "7197",
+            "recorded_area": 1.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "426",
+            "holder_name": "भारती अशोक निंबाळकर, अशोक रघुनाथ निंबाळकर",
+            "khata_no": "7198",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "426",
+            "holder_name": "आकाश  अशोक  निंबाळकर",
+            "khata_no": "7474",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

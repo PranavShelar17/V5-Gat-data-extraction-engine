@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "महेंद्र महालिंग भुंजे_Gat_534",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "महेंद्र महालिंग भुंजे_Gat_534",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5057758,
+              18.1204743
+            ],
+            [
+              74.5056425,
+              18.1199068
+            ],
+            [
+              74.5054527,
+              18.1190989
+            ],
+            [
+              74.5043597,
+              18.1190991
+            ],
+            [
+              74.5043436,
+              18.119098
+            ],
+            [
+              74.5044016,
+              18.1194112
+            ],
+            [
+              74.5044437,
+              18.1196383
+            ],
+            [
+              74.5046061,
+              18.1206173
+            ],
+            [
+              74.504607,
+              18.1206239
+            ],
+            [
+              74.5057758,
+              18.1204743
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "महेंद्र महालिंग भुंजे",
+        "gat_number": "534",
+        "khata_number": "2148",
+        "recorded_area_ha": 1.22,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 19526.26,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1198442,
+        "centroid_longitude": 74.5049409,
+        "all_co_holders_on_gat": [
+          "रमाकांत शिवलींग भुंजे",
+          "महेंद्र महालिंग भुंजे"
+        ]
+      }
+    }
+  ]
+}

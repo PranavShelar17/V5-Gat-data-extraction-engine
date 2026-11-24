@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_630_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_630",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4940786,
+              18.1529696
+            ],
+            [
+              74.4938346,
+              18.152218
+            ],
+            [
+              74.4901639,
+              18.1529571
+            ],
+            [
+              74.4903764,
+              18.1533316
+            ],
+            [
+              74.4934978,
+              18.153021
+            ],
+            [
+              74.4940786,
+              18.1529696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "630",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 25646.63,
+        "area_hectares": 2.5647,
+        "centroid_latitude": 18.1529112,
+        "centroid_longitude": 74.4926716,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "दत्तात्रय भाऊसो कोकरे",
+          "जीवन तुकाराम कोकरे",
+          "श्रीनिवास  बापूराव  कोकरे",
+          "स्वराज  राजेंद्र  कोकरे"
+        ],
+        "khata_numbers": [
+          "265",
+          "8993",
+          "8994",
+          "8711"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "630",
+            "holder_name": "दत्तात्रय भाऊसो कोकरे",
+            "khata_no": "265",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.04,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "630",
+            "holder_name": "जीवन तुकाराम कोकरे",
+            "khata_no": "8711",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.05,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "630",
+            "holder_name": "श्रीनिवास  बापूराव  कोकरे",
+            "khata_no": "8993",
+            "recorded_area": 0.615,
+            "pot_kharaba": 0.045,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "630",
+            "holder_name": "स्वराज  राजेंद्र  कोकरे",
+            "khata_no": "8994",
+            "recorded_area": 0.615,
+            "pot_kharaba": 0.045,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

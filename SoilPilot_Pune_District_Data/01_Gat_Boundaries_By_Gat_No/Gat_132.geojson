@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_132_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_132",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5330741,
+              18.1222538
+            ],
+            [
+              74.5330775,
+              18.1215119
+            ],
+            [
+              74.5324325,
+              18.121559
+            ],
+            [
+              74.5325293,
+              18.1222709
+            ],
+            [
+              74.5330741,
+              18.1222538
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "132",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 5079.4,
+        "area_hectares": 0.5079,
+        "centroid_latitude": 18.1219699,
+        "centroid_longitude": 74.5328375,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "विकास हनुमंत जगताप, अंजना हनुमंत जगताप"
+        ],
+        "khata_numbers": [
+          "1282"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "132",
+            "holder_name": "विकास हनुमंत जगताप, अंजना हनुमंत जगताप",
+            "khata_no": "1282",
+            "recorded_area": 0.54,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

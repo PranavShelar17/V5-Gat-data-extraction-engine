@@ -1,0 +1,120 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_489_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_489",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5054527,
+              18.1190989
+            ],
+            [
+              74.505652,
+              18.1190744
+            ],
+            [
+              74.5051403,
+              18.1185149
+            ],
+            [
+              74.5042323,
+              18.1186221
+            ],
+            [
+              74.5043436,
+              18.119098
+            ],
+            [
+              74.5043597,
+              18.1190991
+            ],
+            [
+              74.5054527,
+              18.1190989
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "489",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7120.98,
+        "area_hectares": 0.7121,
+        "centroid_latitude": 18.1189437,
+        "centroid_longitude": 74.5049476,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "विजय तुकाराम कदम",
+          "नथुराम अन्याबा तावरे",
+          "रंजना अंकुश तावरे",
+          "संपतराव गणपत कदम",
+          "अंकुश अन्याबा तावरे"
+        ],
+        "khata_numbers": [
+          "8529",
+          "1382",
+          "437",
+          "98",
+          "8587"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "489",
+            "holder_name": "विजय तुकाराम कदम",
+            "khata_no": "1382",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "489",
+            "holder_name": "नथुराम अन्याबा तावरे",
+            "khata_no": "437",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "489",
+            "holder_name": "रंजना अंकुश तावरे",
+            "khata_no": "8529",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "489",
+            "holder_name": "संपतराव गणपत कदम",
+            "khata_no": "8587",
+            "recorded_area": 0.5,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "489",
+            "holder_name": "अंकुश अन्याबा तावरे",
+            "khata_no": "98",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

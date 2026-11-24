@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "name": "कुसुम विष्णुपंत भोसले_Gat_143",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "कुसुम विष्णुपंत भोसले_Gat_143",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5440102,
+              18.1204284
+            ],
+            [
+              74.5440489,
+              18.1200216
+            ],
+            [
+              74.5416654,
+              18.120048
+            ],
+            [
+              74.5393879,
+              18.1200605
+            ],
+            [
+              74.5394158,
+              18.1203642
+            ],
+            [
+              74.5394322,
+              18.1205437
+            ],
+            [
+              74.5416139,
+              18.1205007
+            ],
+            [
+              74.5440102,
+              18.1204284
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "कुसुम विष्णुपंत भोसले",
+        "gat_number": "143",
+        "khata_number": "1629",
+        "recorded_area_ha": 2.45,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 24205.25,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1202994,
+        "centroid_longitude": 74.5416981,
+        "all_co_holders_on_gat": [
+          "कुसुम विष्णुपंत भोसले"
+        ]
+      }
+    }
+  ]
+}

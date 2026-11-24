@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "अमित सुरेश बनसोडे_Gat_653",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "अमित सुरेश बनसोडे_Gat_653",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5035028,
+              18.1415647
+            ],
+            [
+              74.5032685,
+              18.1414939
+            ],
+            [
+              74.5031752,
+              18.1414718
+            ],
+            [
+              74.5030214,
+              18.1423298
+            ],
+            [
+              74.5046074,
+              18.1425543
+            ],
+            [
+              74.5056039,
+              18.1426894
+            ],
+            [
+              74.5056769,
+              18.1421173
+            ],
+            [
+              74.5035028,
+              18.1415647
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "अमित   सुरेश   बनसोडे",
+        "gat_number": "653",
+        "khata_number": "1776",
+        "recorded_area_ha": 1.055,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 21881.08,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1419733,
+        "centroid_longitude": 74.5040449,
+        "all_co_holders_on_gat": [
+          "बापुराव निवृत्ती बनसोडे",
+          "अमित   सुरेश   बनसोडे, कोमल सुरेश  बनसोडे, मनिषा सुरेश बनसोडे"
+        ]
+      }
+    }
+  ]
+}

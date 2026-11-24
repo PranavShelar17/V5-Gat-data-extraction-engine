@@ -1,0 +1,240 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_380_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_380",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4961886,
+              18.1021902
+            ],
+            [
+              74.4962044,
+              18.1021871
+            ],
+            [
+              74.4962446,
+              18.1021792
+            ],
+            [
+              74.4970091,
+              18.1012132
+            ],
+            [
+              74.4966341,
+              18.0992201
+            ],
+            [
+              74.4966176,
+              18.0992279
+            ],
+            [
+              74.4956195,
+              18.0993309
+            ],
+            [
+              74.494837,
+              18.1013738
+            ],
+            [
+              74.4948642,
+              18.1015002
+            ],
+            [
+              74.4947988,
+              18.101505
+            ],
+            [
+              74.4949716,
+              18.1020694
+            ],
+            [
+              74.4949821,
+              18.1021027
+            ],
+            [
+              74.4950705,
+              18.1023829
+            ],
+            [
+              74.4955636,
+              18.1025063
+            ],
+            [
+              74.4952599,
+              18.1015427
+            ],
+            [
+              74.495978,
+              18.1013441
+            ],
+            [
+              74.4961886,
+              18.1021902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "380",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 49907.56,
+        "area_hectares": 4.9908,
+        "centroid_latitude": 18.1014156,
+        "centroid_longitude": 74.4957078,
+        "is_valid_geometry": true,
+        "total_farmers": 13,
+        "farmer_names": [
+          "हरिश्चंद्र रामचंद्र येळे",
+          "अलका रामचंद्र पैठणकर",
+          "पारुबाई संभाजी वावरे",
+          "बाळासो मल्हारी वावरे",
+          "राजेंद्र  भिमदेव  येळे",
+          "संजय  भिमदेव  येळे",
+          "वैभव नंदकुमार घोरपडे",
+          "सिराज लतिब शेख, जब्बार लतिब शेख",
+          "दत्तात्रय  साहेबराव  वावरे",
+          "चंद्रकांत बाळासो वावरे",
+          "सुरज शिवाजी वावरे",
+          "रामचंद्र कृष्णराव पैठणकर",
+          "रामचंद्र मल्हारी वावरे"
+        ],
+        "khata_numbers": [
+          "6758",
+          "7947",
+          "833",
+          "1306",
+          "7806",
+          "6814",
+          "7349",
+          "521",
+          "595",
+          "6759",
+          "834",
+          "46",
+          "7668"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "380",
+            "holder_name": "हरिश्चंद्र रामचंद्र येळे",
+            "khata_no": "1306",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "अलका रामचंद्र पैठणकर",
+            "khata_no": "46",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.12,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "पारुबाई संभाजी वावरे",
+            "khata_no": "521",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "बाळासो मल्हारी वावरे",
+            "khata_no": "595",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "राजेंद्र  भिमदेव  येळे",
+            "khata_no": "6758",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "संजय  भिमदेव  येळे",
+            "khata_no": "6759",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "वैभव नंदकुमार घोरपडे",
+            "khata_no": "6814",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "सिराज लतिब शेख, जब्बार लतिब शेख",
+            "khata_no": "7349",
+            "recorded_area": 0.37,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "दत्तात्रय  साहेबराव  वावरे",
+            "khata_no": "7668",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "चंद्रकांत बाळासो वावरे",
+            "khata_no": "7806",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "सुरज शिवाजी वावरे",
+            "khata_no": "7947",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "रामचंद्र कृष्णराव पैठणकर",
+            "khata_no": "833",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "380",
+            "holder_name": "रामचंद्र मल्हारी वावरे",
+            "khata_no": "834",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          }
+        ]
+      }
+    }
+  ]
+}

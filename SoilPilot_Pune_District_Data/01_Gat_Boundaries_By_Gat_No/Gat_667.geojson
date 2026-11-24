@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_667_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_667",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5093982,
+              18.1419625
+            ],
+            [
+              74.5091173,
+              18.1414766
+            ],
+            [
+              74.5089017,
+              18.1415788
+            ],
+            [
+              74.5091177,
+              18.1420072
+            ],
+            [
+              74.5091426,
+              18.1420873
+            ],
+            [
+              74.509282,
+              18.1420193
+            ],
+            [
+              74.5093982,
+              18.1419625
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "667",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 1679.26,
+        "area_hectares": 0.1679,
+        "centroid_latitude": 18.1418706,
+        "centroid_longitude": 74.509194,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "ऋषिकेश  वसंतराव  काटे"
+        ],
+        "khata_numbers": [
+          "8017"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "667",
+            "holder_name": "ऋषिकेश  वसंतराव  काटे",
+            "khata_no": "8017",
+            "recorded_area": 0.19,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

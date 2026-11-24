@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "बाळकृष्ण जगन्नाथ नरुटे_Gat_302",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "बाळकृष्ण जगन्नाथ नरुटे_Gat_302",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5085367,
+              18.1098717
+            ],
+            [
+              74.5092402,
+              18.1097334
+            ],
+            [
+              74.5092039,
+              18.1096185
+            ],
+            [
+              74.5091773,
+              18.1095342
+            ],
+            [
+              74.5084121,
+              18.1097131
+            ],
+            [
+              74.5084765,
+              18.109887
+            ],
+            [
+              74.5085367,
+              18.1098717
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "बाळकृष्ण जगन्नाथ नरुटे",
+        "gat_number": "302",
+        "khata_number": "9154",
+        "recorded_area_ha": 0.03,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1778.52,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1097471,
+        "centroid_longitude": 74.5087976,
+        "all_co_holders_on_gat": [
+          "शंकर गणपत ढोले",
+          "बाळकृष्ण जगन्नाथ नरुटे"
+        ]
+      }
+    }
+  ]
+}

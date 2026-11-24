@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_93_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_93",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5331187,
+              18.1287988
+            ],
+            [
+              74.5316868,
+              18.1286907
+            ],
+            [
+              74.5305805,
+              18.1286039
+            ],
+            [
+              74.5305702,
+              18.1292326
+            ],
+            [
+              74.5295964,
+              18.1291917
+            ],
+            [
+              74.529989,
+              18.1299115
+            ],
+            [
+              74.5317047,
+              18.1300834
+            ],
+            [
+              74.5318355,
+              18.1301125
+            ],
+            [
+              74.5332098,
+              18.130185
+            ],
+            [
+              74.5331187,
+              18.1287988
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "93",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 48636.62,
+        "area_hectares": 4.8637,
+        "centroid_latitude": 18.1293609,
+        "centroid_longitude": 74.531541,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "अक्षय  संजय  सावंत, वैशाली  संजय  सावंत",
+          "अशोक दौलतराव सावंत",
+          "बाळासो येदु सावंत",
+          "राजेंद्र दौलतराव सावंत"
+        ],
+        "khata_numbers": [
+          "802",
+          "1247",
+          "624",
+          "623"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "93",
+            "holder_name": "अक्षय  संजय  सावंत, वैशाली  संजय  सावंत",
+            "khata_no": "1247",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "93",
+            "holder_name": "अशोक दौलतराव सावंत",
+            "khata_no": "623",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "93",
+            "holder_name": "बाळासो येदु सावंत",
+            "khata_no": "624",
+            "recorded_area": 2.19,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "93",
+            "holder_name": "राजेंद्र दौलतराव सावंत",
+            "khata_no": "802",
+            "recorded_area": 0.73,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

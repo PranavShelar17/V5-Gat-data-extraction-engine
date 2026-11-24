@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "विरसिंह राजेंद्र निंबाळकर_Gat_295",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "विरसिंह राजेंद्र निंबाळकर_Gat_295",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5095597,
+              18.1108038
+            ],
+            [
+              74.5094915,
+              18.1105679
+            ],
+            [
+              74.5088477,
+              18.110722
+            ],
+            [
+              74.5089294,
+              18.1109542
+            ],
+            [
+              74.5095597,
+              18.1108038
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "विरसिंह राजेंद्र निंबाळकर",
+        "gat_number": "295",
+        "khata_number": "932",
+        "recorded_area_ha": 0.19,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1878.73,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1107704,
+        "centroid_longitude": 74.5092776,
+        "all_co_holders_on_gat": [
+          "विरसिंह राजेंद्र निंबाळकर"
+        ]
+      }
+    }
+  ]
+}

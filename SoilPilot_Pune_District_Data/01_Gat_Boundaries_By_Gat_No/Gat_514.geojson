@@ -1,0 +1,102 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_514_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_514",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5092309,
+              18.1217268
+            ],
+            [
+              74.5093154,
+              18.121705
+            ],
+            [
+              74.5101731,
+              18.1216261
+            ],
+            [
+              74.5101719,
+              18.1211146
+            ],
+            [
+              74.5095873,
+              18.1212126
+            ],
+            [
+              74.5094757,
+              18.1210955
+            ],
+            [
+              74.5089643,
+              18.1212594
+            ],
+            [
+              74.508915,
+              18.1217161
+            ],
+            [
+              74.5092129,
+              18.1217315
+            ],
+            [
+              74.5092309,
+              18.1217268
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "514",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7397.89,
+        "area_hectares": 0.7398,
+        "centroid_latitude": 18.1214914,
+        "centroid_longitude": 74.5094277,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "वसंत गणपत कदम",
+          "अश्विनी  हनुमंत  कदम"
+        ],
+        "khata_numbers": [
+          "7973",
+          "1387"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "514",
+            "holder_name": "वसंत गणपत कदम",
+            "khata_no": "1387",
+            "recorded_area": 0.38,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "514",
+            "holder_name": "अश्विनी  हनुमंत  कदम",
+            "khata_no": "7973",
+            "recorded_area": 0.38,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

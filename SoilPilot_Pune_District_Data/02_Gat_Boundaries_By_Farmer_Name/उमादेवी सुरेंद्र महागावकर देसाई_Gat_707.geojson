@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "उमादेवी सुरेंद्र महागावकर देसाई_Gat_707",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "उमादेवी सुरेंद्र महागावकर देसाई_Gat_707",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.511292,
+              18.1338622
+            ],
+            [
+              74.5121938,
+              18.1338873
+            ],
+            [
+              74.5128814,
+              18.1338967
+            ],
+            [
+              74.5126286,
+              18.1338018
+            ],
+            [
+              74.5117583,
+              18.1338275
+            ],
+            [
+              74.5114891,
+              18.1337418
+            ],
+            [
+              74.511292,
+              18.1338622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "उमादेवी  सुरेंद्र  महागावकर देसाई",
+        "gat_number": "707",
+        "khata_number": "2311",
+        "recorded_area_ha": 0.19,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1277.77,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1338399,
+        "centroid_longitude": 74.5119336,
+        "all_co_holders_on_gat": [
+          "उमादेवी  सुरेंद्र  महागावकर देसाई, विजयलक्ष्मी  विजयसिंह  शिंदे"
+        ]
+      }
+    }
+  ]
+}

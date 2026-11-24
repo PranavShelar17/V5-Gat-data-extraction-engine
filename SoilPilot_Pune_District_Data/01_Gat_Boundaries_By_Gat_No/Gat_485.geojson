@@ -1,0 +1,138 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_485_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_485",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5058876,
+              18.116806
+            ],
+            [
+              74.5058383,
+              18.1165901
+            ],
+            [
+              74.5057932,
+              18.1163925
+            ],
+            [
+              74.5040126,
+              18.1168221
+            ],
+            [
+              74.5038856,
+              18.116866
+            ],
+            [
+              74.5038667,
+              18.1169077
+            ],
+            [
+              74.5042382,
+              18.1171997
+            ],
+            [
+              74.5042914,
+              18.1172617
+            ],
+            [
+              74.5042987,
+              18.1172696
+            ],
+            [
+              74.5049501,
+              18.1171145
+            ],
+            [
+              74.5049826,
+              18.1168877
+            ],
+            [
+              74.5052369,
+              18.1168281
+            ],
+            [
+              74.5053266,
+              18.1169446
+            ],
+            [
+              74.5058876,
+              18.116806
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "485",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 9387.84,
+        "area_hectares": 0.9388,
+        "centroid_latitude": 18.1169069,
+        "centroid_longitude": 74.5048926,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "वैशाली संजय तावरे",
+          "निर्मला दिलीप तावरे",
+          "विनायक विजय तावरे",
+          "शहाजी  नवनाथ  भोसले"
+        ],
+        "khata_numbers": [
+          "6778",
+          "7555",
+          "452",
+          "1380"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "485",
+            "holder_name": "वैशाली संजय तावरे",
+            "khata_no": "1380",
+            "recorded_area": 0.34,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "485",
+            "holder_name": "निर्मला दिलीप तावरे",
+            "khata_no": "452",
+            "recorded_area": 0.28,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "485",
+            "holder_name": "विनायक विजय तावरे",
+            "khata_no": "6778",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "485",
+            "holder_name": "शहाजी  नवनाथ  भोसले",
+            "khata_no": "7555",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

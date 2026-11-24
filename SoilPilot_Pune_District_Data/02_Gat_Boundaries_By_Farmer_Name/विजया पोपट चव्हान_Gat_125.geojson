@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "विजया पोपट चव्हान_Gat_125",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "विजया पोपट चव्हान_Gat_125",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5417712,
+              18.1209257
+            ],
+            [
+              74.5409802,
+              18.1209395
+            ],
+            [
+              74.54096,
+              18.1210428
+            ],
+            [
+              74.5409616,
+              18.1234409
+            ],
+            [
+              74.5416414,
+              18.1235615
+            ],
+            [
+              74.5416535,
+              18.1235635
+            ],
+            [
+              74.5416682,
+              18.1233225
+            ],
+            [
+              74.5417712,
+              18.1209257
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "विजया पोपट चव्हान",
+        "gat_number": "125",
+        "khata_number": "393",
+        "recorded_area_ha": 1.06,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 22691.71,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1222153,
+        "centroid_longitude": 74.5414259,
+        "all_co_holders_on_gat": [
+          "कल्याण वामन चव्हाण",
+          "रूपाली व्यंकट चव्हान, लंकाबाई धनसिंग आडके, विजया पोपट चव्हान, सुनिता संजय चव्हान, राजेंद्र धनसिंग आडके"
+        ]
+      }
+    }
+  ]
+}

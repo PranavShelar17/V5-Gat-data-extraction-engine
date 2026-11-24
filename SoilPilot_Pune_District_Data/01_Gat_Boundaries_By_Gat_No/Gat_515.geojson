@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_515_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_515",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.508915,
+              18.1217161
+            ],
+            [
+              74.5089643,
+              18.1212594
+            ],
+            [
+              74.5087628,
+              18.1212737
+            ],
+            [
+              74.5087081,
+              18.1209686
+            ],
+            [
+              74.5077701,
+              18.1210647
+            ],
+            [
+              74.5077728,
+              18.1210762
+            ],
+            [
+              74.5079423,
+              18.1218547
+            ],
+            [
+              74.508882,
+              18.1217144
+            ],
+            [
+              74.508915,
+              18.1217161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "515",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 9224.41,
+        "area_hectares": 0.9224,
+        "centroid_latitude": 18.1214049,
+        "centroid_longitude": 74.5085147,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "सहदेव गणपतराव जगताप"
+        ],
+        "khata_numbers": [
+          "3326"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "515",
+            "holder_name": "सहदेव गणपतराव जगताप",
+            "khata_no": "3326",
+            "recorded_area": 0.87,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

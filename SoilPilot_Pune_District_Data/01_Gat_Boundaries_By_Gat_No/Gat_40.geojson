@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_40_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_40",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.517319,
+              18.128512
+            ],
+            [
+              74.5173332,
+              18.1285101
+            ],
+            [
+              74.5177933,
+              18.1284536
+            ],
+            [
+              74.5179284,
+              18.128437
+            ],
+            [
+              74.5179585,
+              18.1284332
+            ],
+            [
+              74.5178101,
+              18.1277379
+            ],
+            [
+              74.5175205,
+              18.1277815
+            ],
+            [
+              74.5165718,
+              18.1279142
+            ],
+            [
+              74.5166281,
+              18.1282439
+            ],
+            [
+              74.5166847,
+              18.1285979
+            ],
+            [
+              74.517319,
+              18.128512
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "40",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 10343.6,
+        "area_hectares": 1.0344,
+        "centroid_latitude": 18.1282848,
+        "centroid_longitude": 74.5173515,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "अनिल  चंदर  तावरे, लालासो  चंदर  तावरे, संतोष  चंदर  तावरे, विमल  चंदर  तावरे",
+          "रमेश  दगडू  तावरे, सुरेश  दगडू  तावरे, संजय दगडू  तावरे",
+          "बाबु तुकाराम तावरे",
+          "बाळासाहेब संभाजी तावरे"
+        ],
+        "khata_numbers": [
+          "293",
+          "617",
+          "625",
+          "351"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "40",
+            "holder_name": "अनिल  चंदर  तावरे, लालासो  चंदर  तावरे, संतोष  चंदर  तावरे, विमल  चंदर  तावरे",
+            "khata_no": "293",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "40",
+            "holder_name": "रमेश  दगडू  तावरे, सुरेश  दगडू  तावरे, संजय दगडू  तावरे",
+            "khata_no": "351",
+            "recorded_area": 0.39,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "40",
+            "holder_name": "बाबु तुकाराम तावरे",
+            "khata_no": "617",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "40",
+            "holder_name": "बाळासाहेब संभाजी तावरे",
+            "khata_no": "625",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

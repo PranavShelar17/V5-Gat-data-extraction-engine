@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>बडंगरवाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> n430MwIZS--smatjEzBh3Q<br/>
+        <b>Calculated Area:</b> 11516.11 Sq. Mtr. (1.1516 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल विष्णु बंडगर (Khata: 176)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7625887,18.2653126,0 74.762481,18.264435,0 74.7624433,18.2642201,0 74.7615187,18.2643253,0 74.7615402,18.2651625,0 74.7626079,18.2653719,0 74.7625887,18.2653126,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> elbfTiTWS6WchdmhxEImkg<br/>
+        <b>Calculated Area:</b> 6183.39 Sq. Mtr. (0.6183 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आण्णा गेनबा बंडगर (Khata: 298)<br/>• नवनाथ दशरथ बंडगर (Khata: 314)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7624433,18.2642201,0 74.7623382,18.2636209,0 74.7615039,18.2637372,0 74.7615187,18.2643253,0 74.7624433,18.2642201,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> jiRIxnlkQrS98CcX2GVZpg<br/>
+        <b>Calculated Area:</b> 7289.36 Sq. Mtr. (0.7289 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.विशेष भुमी संपादन अधिकारी बारामती औद्योगिक नळ पाणी पुरवठा योजना (Khata: 192)<br/>• केरबा  विठोबा बंडगर (Khata: 250)<br/>• नामदेव विठोबा बंडगर (Khata: 253)<br/>• भानुदास विठोबा बंडगर (Khata: 52)<br/>• महादेव विठोबा बंडगर (Khata: 64)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7623382,18.2636209,0 74.7622664,18.2632138,0 74.76221,18.263031,0 74.7614781,18.2627297,0 74.7615039,18.2637372,0 74.7623382,18.2636209,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> rr4JaxEJRQ6r7TEzWjz4-g<br/>
+        <b>Calculated Area:</b> 37152.06 Sq. Mtr. (3.7152 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.045 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय विठोबा बंडगर (Khata: 17)<br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• मा.विशेष भुमी संपादन अधिकारी बारामती औद्योगिक नळ पाणी पुरवठा योजना (Khata: 192)<br/>• मल्हारी कोंडीबा बंडगर (Khata: 240)<br/>• गणेश कोंडीबा बंडगर (Khata: 300)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7643299,18.2648186,0 74.7638124,18.2628113,0 74.7624214,18.2628136,0 74.7624535,18.2629337,0 74.7628587,18.2651502,0 74.7643299,18.2648186,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> b-d9FQdoR5aS7kIvMfy66w<br/>
+        <b>Calculated Area:</b> 25280.25 Sq. Mtr. (2.5280 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• श्रेयश  नामदेव  बंडगर (Khata: 235)<br/>• मल्हारी कोंडीबा बंडगर (Khata: 240)<br/>• श्रयेस  नामदेव  बंडगर (Khata: 244)<br/>• धनाजी दगडु पवार, लक्ष्मीबाई तात्याबा लांडगे, सुमन सदाशिव मोहिते, बापुराव दगडु पवार (Khata: 273)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7648836,18.2640769,0 74.7647083,18.2635554,0 74.7647436,18.2634597,0 74.7647336,18.2633984,0 74.7646168,18.2626567,0 74.763587,18.262472,0 74.7623248,18.2624524,0 74.7624214,18.2628136,0 74.7638124,18.2628113,0 74.7643299,18.2648186,0 74.7650899,18.2646669,0 74.7648836,18.2640769,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> 7ULQnNU7QKqGSOpsL1LBtg<br/>
+        <b>Calculated Area:</b> 15952.07 Sq. Mtr. (1.5952 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश नारायण बंडगर, अभिजित  गणपत  बंडगर, अभिलाषा  बापू  मारकड, अशोक  साहेबराव कचरे, आण्णा साहेबराव  कचरे, उज्वला नारायण बंडगर, उमेश दादा  बंडगर, कमल नारायण बंडगर, कमल साधु चोरमले, कल्पना नारायण बंडगर, ललिता नारायण बंडगर, शोभा  गणपत  बंडगर, संजय  दादा  बंडगर, सुजाता  मल्हारी  घुले, सुदाम तुकाराम बंडगर, भामाबाई  दादा बंडगर (Khata: 35)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7674484,18.2632664,0 74.7647336,18.2633984,0 74.7647436,18.2634597,0 74.7647083,18.2635554,0 74.7648836,18.2640769,0 74.7673098,18.2636333,0 74.7674484,18.2632664,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> FQ_XYIpVR1SvIGEINi0NNQ<br/>
+        <b>Calculated Area:</b> 20911.98 Sq. Mtr. (2.0912 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• सुभाष मल्हारी बंडगर (Khata: 87)<br/>• सोमनाथ मल्हारी बंडगर (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7674484,18.2632664,0 74.7676335,18.2627772,0 74.7672906,18.26283,0 74.7656074,18.2626775,0 74.7655808,18.2625423,0 74.7646168,18.2626567,0 74.7647336,18.2633984,0 74.7674484,18.2632664,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> L6EmFvqGQ_CkLxmYu-0z_Q<br/>
+        <b>Calculated Area:</b> 47333.74 Sq. Mtr. (4.7334 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वप्नील भानुदास बंडगर, आजिनाथ  कोयना  खारतोडे, झुंबरबाई  बापु  नाजीरकर (Khata: 14)<br/>• कल्पना बाळु खटके (Khata: 15)<br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• नवनाथ  दगडु खारतोडे (Khata: 260)<br/>• दिलीप दगडु खारतोडे (Khata: 261)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7655808,18.2625423,0 74.765423,18.2617336,0 74.7653259,18.2612364,0 74.7620332,18.2613646,0 74.7623248,18.2624524,0 74.763587,18.262472,0 74.7646168,18.2626567,0 74.7655808,18.2625423,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> C-f65UBoT0CxRJ6i5-bsGQ<br/>
+        <b>Calculated Area:</b> 22025.5 Sq. Mtr. (2.2026 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• आदिकराव साहेबराव बंडगर (Khata: 288)<br/>• नंदु अधिकराव बंडगर (Khata: 289)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7672056,18.2615991,0 74.765423,18.2617336,0 74.7655808,18.2625423,0 74.7656074,18.2626775,0 74.7672906,18.26283,0 74.7672056,18.2615991,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> MOJyx94fRa-sUbOepa969g<br/>
+        <b>Calculated Area:</b> 8810.84 Sq. Mtr. (0.8811 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• आण्णा भागुजी बंडगर (Khata: 2)<br/>• सोमनाथ  तात्याराम  बंडगर (Khata: 257)<br/>• रामदास  तात्याराम बंडगर (Khata: 258)<br/>• दादाराम भागुजी बंडगर (Khata: 280)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7672056,18.2615991,0 74.7671956,18.2614533,0 74.7668805,18.2613947,0 74.7667713,18.2612042,0 74.7660416,18.2612088,0 74.7653259,18.2612364,0 74.765423,18.2617336,0 74.7672056,18.2615991,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> NeGtNNx-QbOOnUD0H2l4sg<br/>
+        <b>Calculated Area:</b> 33302.67 Sq. Mtr. (3.3303 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मधुकर नानासो बंडगर (Khata: 165)<br/>• आप्पा धोंडिबा बंडगर (Khata: 174)<br/>• अनिल धोडिबा बंड्गर (Khata: 183)<br/>• गेनदेव धुळाजी बंडगर (Khata: 20)<br/>• द्रौपदाबाई नारायण नगरे, अंकुश धुळाजी बंडगर, गेनदेव धुळाजी बंडगर, सुमन रामदास मारकड, धोंडिबा धुळाजी बंडगर (Khata: 217)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7695267,18.2619646,0 74.7690865,18.2616045,0 74.7690107,18.2616299,0 74.7671956,18.2614533,0 74.7672056,18.2615991,0 74.7672906,18.26283,0 74.7676335,18.2627772,0 74.769566,18.2629061,0 74.769517,18.2620767,0 74.7695267,18.2619646,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> J5XxLrm1Rn-0DwE56snvRQ<br/>
+        <b>Calculated Area:</b> 36597.34 Sq. Mtr. (3.6597 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्राम शिवराम बंडगर (Khata: 166)<br/>• जनार्धन एकनाथ बंडगर (Khata: 22)<br/>• श्री दादा महादेव बंडगर (Khata: 230)<br/>• प्रदिप मधुकर बंडगर (Khata: 285)<br/>• आप्पा एकनाथ बंडगर (Khata: 5)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7690865,18.2616045,0 74.7681087,18.2608242,0 74.7669869,18.2604317,0 74.7666547,18.2602553,0 74.7662622,18.2592689,0 74.7655109,18.2595055,0 74.7660416,18.2612088,0 74.7667713,18.2612042,0 74.7668805,18.2613947,0 74.7671956,18.2614533,0 74.7690107,18.2616299,0 74.7690865,18.2616045,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> -myfLpHfRdSb9ifRqRkAsw<br/>
+        <b>Calculated Area:</b> 264414.41 Sq. Mtr. (26.4414 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण महादेव बंडगर (Khata: 149)<br/>• सुनंदा हनुमंत वाघमोडे, मोहन बाबा बंडगर, कमलबाई धोंडिबा सुळ, हनुमंत बाबा बंडगर, सुरेश लक्ष्मण बंडगर, सुंदराबाई नारायण कचरे, बनाबाई साहेबु चोरमले, रामदास दगडु बंडगर, मंडाबाई बाबा बंडगर (Khata: 19)<br/>• अंबादास बाबुराव बंडगर (Khata: 219)<br/>• जनार्धन एकनाथ बंडगर (Khata: 22)<br/>• संगिता लालासो बंडगर, बाबुराव लालासो बंडगर, मयुर लालासो बंडगर (Khata: 248)<br/>...and 19 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7715969,18.2586077,0 74.7711925,18.2580766,0 74.7712274,18.2575148,0 74.7718807,18.2574244,0 74.7717526,18.2572344,0 74.7713251,18.2566027,0 74.7712768,18.2565313,0 74.7712633,18.2565113,0 74.7710878,18.2561464,0 74.771022,18.2559351,0 74.7709779,18.2557937,0 74.7709352,18.2556996,0 74.7706797,18.2557992,0 74.7703021,18.2558565,0 74.7701359,18.2558812,0 74.7698054,18.2562787,0 74.7697051,18.2563016,0 74.7695561,18.2563357,0 74.7656999,18.2576216,0 74.7659861,18.2584984,0 74.7661261,18.2589266,0 74.7662622,18.2592689,0 74.7666547,18.2602553,0 74.7669869,18.2604317,0 74.7681087,18.2608242,0 74.7690865,18.2616045,0 74.7695267,18.2619646,0 74.7695573,18.2616093,0 74.769815,18.2613102,0 74.7699336,18.261233,0 74.7700003,18.2612248,0 74.7700162,18.2612325,0 74.7700608,18.2612947,0 74.7701233,18.2614535,0 74.770209,18.261559,0 74.7704096,18.2616429,0 74.7705266,18.2616236,0 74.7707199,18.2614985,0 74.7707554,18.261437,0 74.7707509,18.2612018,0 74.7706706,18.260929,0 74.7706188,18.2607492,0 74.7707465,18.2600537,0 74.7708488,18.2599385,0 74.7712509,18.2597206,0 74.7713255,18.2596725,0 74.7713946,18.2595613,0 74.7715395,18.2591117,0 74.7716354,18.2587836,0 74.7715969,18.2586077,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> S7ZbFkz3TtaZS9dVBdLoTw<br/>
+        <b>Calculated Area:</b> 181936.31 Sq. Mtr. (18.1936 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.78 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पार्वतीबाई वसंत मलगुंडे, भिवा  ज्ञानदेव  मलगुंडे, राजेंद्र अरुण मलगुंडे (Khata: 109)<br/>• बाबासो आत्माराम मासाळ (Khata: 139)<br/>• मनिषा   बाबासो  कचरे (Khata: 3436)<br/>• भिवा बाळा बंडगर (Khata: 53)<br/>• भागुबाई भिवा बंडगर (Khata: 140)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7695561,18.2563357,0 74.7695466,18.2563379,0 74.7693591,18.2556828,0 74.7694008,18.2553817,0 74.7694285,18.2551849,0 74.7695473,18.2545364,0 74.7695769,18.2542487,0 74.7694847,18.2541287,0 74.7693669,18.2538964,0 74.7693277,18.2535824,0 74.768998,18.2535412,0 74.7661969,18.2534992,0 74.7649505,18.2534627,0 74.7646688,18.2545635,0 74.7651791,18.256028,0 74.7656999,18.2576216,0 74.7695561,18.2563357,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> wLIfwMeiQZ6AWot1cZ0wwg<br/>
+        <b>Calculated Area:</b> 101772.51 Sq. Mtr. (10.1773 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.42 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शालन ह्नुमंत पवार, संगिता लच्चा पवार, राजेश काळु भोसले, महाराष्ट्र शासन- राखीव  वन (Khata: 3470)<br/>• महाराष्ट्र शासन- राखीव  वन, शशिकला भानुदास भोसले, अरविंद भानुदास भोसले, उमेश भानुदास भोसले अ . पा . क .  शशिकला भानुदास भोसले, करण  भानुदास भोसले अ . पा . क . शशिकला भानुदास भोसले (Khata: 3471)<br/>• बंडु सामत्या भोसले, महाराष्ट्र शासन- राखीव  वन (Khata: 3472)<br/>• बाजीराव सामत्या भोसले, महाराष्ट्र शासन- राखीव  वन (Khata: 3473)<br/>• महाराष्ट्र शासन- राखीव  वन, श्रीदेवी  भानुदास  भोसले, बकुळाबाई  लाला  भोसले, अक्षय भानुदास  भोसले, पल्लवी  भानुदास  भोसले, सुरज भानुदास  भोसले, रिमा सतीश  पवार, रेश्मा  संदीप  काळे, आशाबाई  रतेश पवार (Khata: 3475)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7687264,18.2485321,0 74.7686002,18.2485205,0 74.7672147,18.2483935,0 74.766261,18.2483061,0 74.7662925,18.2483814,0 74.7669382,18.2499259,0 74.7675156,18.2513635,0 74.7690728,18.2519826,0 74.7695151,18.2528852,0 74.7695449,18.2528559,0 74.7699109,18.2525774,0 74.7700387,18.252432,0 74.7701055,18.2522662,0 74.7700913,18.2521494,0 74.7699825,18.2519815,0 74.7699085,18.2517499,0 74.7697212,18.2510237,0 74.7695252,18.2505285,0 74.7694794,18.2503826,0 74.7695262,18.2500622,0 74.7694811,18.2497902,0 74.7693499,18.2495597,0 74.76906,18.2491215,0 74.7688812,18.2488905,0 74.7687267,18.2486124,0 74.7687264,18.2485321,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> 4Yu_PXbdRW-OuH7mecdp3Q<br/>
+        <b>Calculated Area:</b> 236628.9 Sq. Mtr. (23.6629 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.81 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट गंगाराम शिंदे, महाराष्ट्र शासन- राखीव  वन (Khata: 3461)<br/>• राहुल  वाल्मीक कचरे, सुभाष  वाल्मीक कचरे, महाराष्ट्र शासन- राखीव  वन (Khata: 3462)<br/>• गणेश दादासो कांबळे, महाराष्ट्र शासन- राखीव  वन (Khata: 3463)<br/>• दादा बापुराव सलगर, महाराष्ट्र शासन- राखीव  वन (Khata: 3464)<br/>• महाराष्ट्र शासन-राखीव वन राखीव  वन, अंबादास बापुराव सलगर (Khata: 3465)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7695151,18.2528852,0 74.7690728,18.2519826,0 74.7675156,18.2513635,0 74.7669382,18.2499259,0 74.7662925,18.2483814,0 74.766261,18.2483061,0 74.7655589,18.2481426,0 74.7631523,18.2482833,0 74.7631563,18.2483661,0 74.7632107,18.2495127,0 74.7632791,18.2505166,0 74.7635541,18.2511231,0 74.7652474,18.2523025,0 74.7649505,18.2534627,0 74.7661969,18.2534992,0 74.768998,18.2535412,0 74.7693277,18.2535824,0 74.7693253,18.253563,0 74.7693241,18.2531462,0 74.7693977,18.2530002,0 74.7695151,18.2528852,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> ELPn0JHzSzWaXXQUowl3Sw<br/>
+        <b>Calculated Area:</b> 21182.46 Sq. Mtr. (2.1182 Ha)<br/>
+        <b>Pot Kharaba:</b> 13.96 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र शासन- वन विभाग  -राखीव वन (Khata: 3460)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7604175,18.2482885,0 74.7596023,18.2482962,0 74.7596144,18.2484673,0 74.7597818,18.2508134,0 74.7598725,18.2518139,0 74.7600059,18.2522423,0 74.7603986,18.24847,0 74.7604175,18.2482885,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> BcJMStPlR4aeTsoRpXG_9A<br/>
+        <b>Calculated Area:</b> 274468.14 Sq. Mtr. (27.4468 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.41 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मयुर  दत्तात्रय   बंडगर (Khata: 311)<br/>• दशरथ आण्णा बंडगर (Khata: 36)<br/>• धनश्री दत्तात्रय बंडगर (Khata: 38)<br/>• सुरवंता दशरथ बंडगर (Khata: 86)<br/>• कृष्णा दशरथ बंडगर (Khata: 287)<br/>...and 38 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7649505,18.2534627,0 74.7652474,18.2523025,0 74.7635541,18.2511231,0 74.7621939,18.2513456,0 74.7606896,18.2519032,0 74.7605051,18.2532802,0 74.7605862,18.2538584,0 74.7608675,18.2559587,0 74.7610622,18.2567239,0 74.763847,18.2568612,0 74.7656999,18.2576216,0 74.7651791,18.256028,0 74.7646688,18.2545635,0 74.7649505,18.2534627,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> YAhqRqUiSoyetQyuJrBSUA<br/>
+        <b>Calculated Area:</b> 111136.76 Sq. Mtr. (11.1137 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ नामदेव बंडगर (Khata: 118)<br/>• आजिनाथ नामदेव बंडगर (Khata: 119)<br/>• शिवाजी विठोबा बंडगर (Khata: 143)<br/>• देविदास विठोबा बंडगर (Khata: 144)<br/>• तुळशिराम बापु बंडगर (Khata: 145)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7659861,18.2584984,0 74.7656999,18.2576216,0 74.763847,18.2568612,0 74.7610622,18.2567239,0 74.7611302,18.256992,0 74.7614741,18.2581644,0 74.7616738,18.2597214,0 74.7659861,18.2584984,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> RILsaSibQxetTZAZGjupdQ<br/>
+        <b>Calculated Area:</b> 47181.72 Sq. Mtr. (4.7182 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 196)<br/>• हनुमंत दत्तात्रय बंडगर (Khata: 231)<br/>• प्रथमेश सतिश बंडगर अ.पा.क. आई सविता सतिश बंडगर (Khata: 232)<br/>• प्रेम सतिश बंडगर अ.पा.क. आई सविता सतिश बंडगर (Khata: 233)<br/>• साखरबाई सदाशिव बंडगर (Khata: 284)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7655109,18.2595055,0 74.7662622,18.2592689,0 74.7661261,18.2589266,0 74.7659861,18.2584984,0 74.7616738,18.2597214,0 74.7617481,18.260299,0 74.7618449,18.2606614,0 74.7655109,18.2595055,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> uChkMakURfaRQq7Kwx87NA<br/>
+        <b>Calculated Area:</b> 56748.72 Sq. Mtr. (5.6749 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसनाबाई बाबुराव बंडगर (Khata: 115)<br/>• चित्रलेखा श्रीमंत ढोले (Khata: 133)<br/>• सुशिला पोपट ढोले (Khata: 134)<br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 196)<br/>• ॠषीकेश वसंत बंडगर, रोहित वसंत बंडगर, सविता वसंत बंडगर, रोहिणी वसंत बंडगर (Khata: 294)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7653259,18.2612364,0 74.7660416,18.2612088,0 74.7655109,18.2595055,0 74.7618449,18.2606614,0 74.7620332,18.2613646,0 74.7653259,18.2612364,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> t-6ZAjSyQ7e0Z7J6GZrVrw<br/>
+        <b>Calculated Area:</b> 110048.13 Sq. Mtr. (11.0048 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रामपंचायत पोंदवडी सरपंच (Khata: 102)<br/>• भानुदास दादासो बंडगर (Khata: 157)<br/>• राजेंद्र दादासो बंडगर (Khata: 158)<br/>• संजय दादासो बंडगर (Khata: 159)<br/>• सचिन हनुमंत बंडगर अपाक आई मनिषा, मनिषा हनुमंत बंडगर (Khata: 160)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7615187,18.2643253,0 74.7615039,18.2637372,0 74.7614781,18.2627297,0 74.76221,18.263031,0 74.7620766,18.2625976,0 74.7615425,18.2603625,0 74.7613393,18.2586511,0 74.76118,18.2586674,0 74.760995,18.2588927,0 74.7603697,18.2589254,0 74.7599101,18.2589876,0 74.7600152,18.2621939,0 74.7603223,18.2637931,0 74.7605197,18.2649588,0 74.7606993,18.2649977,0 74.7615402,18.2651625,0 74.7615187,18.2643253,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> xqU14v07Sjy9O7FxGGa-YQ<br/>
+        <b>Calculated Area:</b> 31888.88 Sq. Mtr. (3.1889 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.435 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णु दौलती बंडगर, अर्जुन दौलती बंडगर, नवनाथ अर्जुन बंडगर, सोनाबाई दौलती बंडगर, दत्तात्रय  आण्णा  बंडगर (Khata: 10)<br/>• कुसुमबाई आदिकराव बंडगर (Khata: 11)<br/>• धनंजय आदिकराव बंडगर (Khata: 18)<br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 196)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7599101,18.2589876,0 74.7595423,18.2590371,0 74.7594998,18.2610228,0 74.7595586,18.2621302,0 74.7596158,18.2630445,0 74.7597638,18.2630853,0 74.7599642,18.2648399,0 74.7605197,18.2649588,0 74.7603223,18.2637931,0 74.7600152,18.2621939,0 74.7599101,18.2589876,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> VH6ATIuuS8iK8mDP0oIXVg<br/>
+        <b>Calculated Area:</b> 37429.63 Sq. Mtr. (3.7430 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकल्प संचालक, भारतीय राष्ट्रीय राजमार्ग प्राधिकरण नवी दिल्ली,पुणे युनिट (Khata: 308)<br/>• मधुकर नानासो बंडगर (Khata: 165)<br/>• आप्पा धोंडिबा बंडगर (Khata: 174)<br/>• अनिल धोडिबा बंड्गर (Khata: 183)<br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7595423,18.2590371,0 74.7594791,18.2590458,0 74.7589105,18.2619282,0 74.7589022,18.2641656,0 74.7592444,18.2641837,0 74.7592521,18.2644338,0 74.7589013,18.2644366,0 74.7589007,18.2646118,0 74.7599642,18.2648399,0 74.7597638,18.2630853,0 74.7596158,18.2630445,0 74.7595586,18.2621302,0 74.7594998,18.2610228,0 74.7595423,18.2590371,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> wg_gUgC7SViTbsOgnaz9rA<br/>
+        <b>Calculated Area:</b> 7732.51 Sq. Mtr. (0.7733 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक खडकवासला कॅनॉल पुणे (Khata: 195)<br/>• प्रकल्प संचालक, भारतीय राष्ट्रीय राजमार्ग प्राधिकरण नवी दिल्ली,पुणे युनिट (Khata: 308)<br/>• विष्णू दौलता बंडगर (Khata: 77)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7589013,18.2644366,0 74.7589022,18.2641656,0 74.7589105,18.2619282,0 74.7586713,18.26314,0 74.7584139,18.2645074,0 74.7586485,18.2645577,0 74.7586766,18.2645638,0 74.7589007,18.2646118,0 74.7589013,18.2644366,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> dxWctEsiRLaWNf5nhuZULw<br/>
+        <b>Calculated Area:</b> 3560.73 Sq. Mtr. (0.3561 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता सार्वजनिक बांधकाम विभाग पुणे (Khata: 186)<br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 214)<br/>• ललित कोंडीबा बंडगर (Khata: 251)<br/>• लतिका  माधव  माने (Khata: 306)<br/>• प्रकल्प संचालक, भारतीय राष्ट्रीय राजमार्ग प्राधिकरण नवी दिल्ली,पुणे युनिट (Khata: 308)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7588071,18.2589129,0 74.7587594,18.2589012,0 74.7584822,18.2598838,0 74.7583157,18.2618862,0 74.7584534,18.2611949,0 74.7588071,18.2589129,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> 07BHgaY0Sje9-JHqizLvUA<br/>
+        <b>Calculated Area:</b> 11142.7 Sq. Mtr. (1.1143 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 196)<br/>• प्रकल्प संचालक, भारतीय राष्ट्रीय राजमार्ग प्राधिकरण नवी दिल्ली,पुणे युनिट (Khata: 308)<br/>• यशवंत बापु बंडगर (Khata: 68)<br/>• मंजीरी मधुसुदन बचुटे, सुधीर देवराव देशमुख, शितल रामचंद्र बचुटे (Khata: 83)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7583157,18.2618862,0 74.7584822,18.2598838,0 74.7587594,18.2589012,0 74.7586066,18.2588637,0 74.7584098,18.2597061,0 74.7578805,18.2624755,0 74.7579525,18.2637121,0 74.7583157,18.2618862,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> qBFXBDYQSSiXpElbSCYpww<br/>
+        <b>Calculated Area:</b> 23616.82 Sq. Mtr. (2.3617 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता खडकवासला कॅनाल पुणे (Khata: 196)<br/>• प्रकल्प संचालक, भारतीय राष्ट्रीय राजमार्ग प्राधिकरण नवी दिल्ली,पुणे युनिट (Khata: 308)<br/>• सुभाष मल्हारी बंडगर (Khata: 87)<br/>• सोमनाथ मल्हारी बंडगर (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7579525,18.2637121,0 74.7578805,18.2624755,0 74.7584098,18.2597061,0 74.7586066,18.2588637,0 74.7583094,18.2587908,0 74.7581382,18.259206,0 74.7578231,18.2601762,0 74.7578051,18.2602318,0 74.7577884,18.2602835,0 74.7577779,18.2603969,0 74.7577836,18.2606433,0 74.7577985,18.2612768,0 74.7576796,18.2622969,0 74.7575097,18.2636937,0 74.7574468,18.2642105,0 74.7574435,18.2642668,0 74.7578391,18.26437,0 74.7579525,18.2637121,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> Cn854nERQP6mOIyOV2rzXg<br/>
+        <b>Calculated Area:</b> 1055.32 Sq. Mtr. (0.1055 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश धुळाजी बंडगर, द्रोपदाबाई नारायण वगरे, धोंडीबा धुळाजी बंडगर, सुमन रामदास मारकड, गेनदेव धुळाजी बंडगर (Khata: 216)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7589022,18.2641656,0 74.7589013,18.2644366,0 74.7592521,18.2644338,0 74.7592444,18.2641837,0 74.7589022,18.2641656,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बडंगरवाडी (बडंगरवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> HTqOF8A8TqeHKGG1vDEMfA<br/>
+        <b>Calculated Area:</b> 34013.44 Sq. Mtr. (3.4013 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र औद्योगिक विकास महामंडळ (Khata: 135)<br/>• अंकुश नारायण बंडगर, अंबादास बाबुराव बंडगर, अभिजित  गणपत  बंडगर, अभिलाषा  बापू  मारकड, अर्जुन दौलती बंडगर, आण्णा भागुजी बंडगर, आनंदराव उर्फ आण्णा मारुती बंडगर, आप्पा एकनाथ बंडगर, इंदुबाई  गुलाब  बंडगर, उज्वला नारायण बंडगर, उमेश दादा  बंडगर, ॠषीकेश वसंत बंडगर, कमल नारायण बंडगर, कमलबाई धोंडीबा सुळ, कमल साधु चोरमले, कलावती लक्ष्मण तांबे, कल्पना नारायण बंडगर, किसन आप्पा बंडगर, किसनाबाई बाबुराव बंडगर, किसनाबाई हैबती करे, केरबा विठोबा बंडगर, कोंडाबाई मारुती कचरे, कोंडीबा बापु बंडगर, कौशल्या तात्याराम  बंडगर, गंगुबाई लाला मासाळ, गजराबाई साहेबराव कचरे, गेनदेव धुळाजी बंडगर एकुमॅ, जनार्धन एकनाथ बंडगर, जयश्री  अमृत  कचरे, जयश्री  तुकाराम  शिंदे, जयाबाई सुखदेव चितळकर, तानाजी  बाळासाहेब  शेळके, दगडाबाई भिमराव चोरमले, दादाराम भागुजी बंडगर, दादा विठोबा बंडगर, द्रौपदाबाई नारायण वगरे, धोंडाबाई एकनाथ बंडगर, धोंडीबा धुळाजी बंडगर, नामदेव विठोबा बंडगर, निलेश  नारायण  मारकड, पारुबाई श्रीपती वाघमोडे, फ़ुलाबाई बबन करे, बनाबाई साहेबु चोरमले, बापुराव शंकर  सोलनकर, भागुबाई देवबा बंडगर, भागुबाई सिताराम करे, भानुदास बाबुराव बंडगर, भानुदास विठोबा बंडगर, भामाबाई  दादा बंडगर, भिवा बाळा बंडगर, मंडाबाई बाबा बंडगर, मथुबाई लक्ष्मण बंडगर, ममताबाई निवृत्ती करे, महादेव एकनाथ बंडगर, महादेव विठोबा बंडगर, मारुती  नारायण  मारकड, मालन विठोबा करे, मोहन बाबा बंडगर, यशवंत मरीबा हाके, रंजना  साधू  करे, रामदास  तात्याराम  बंडगर, रामदास दगडु बंडगर, रोहिणी वसंत बंडगर, रोहित वसंत बंडगर, लक्ष्मीबाई तुकाराम चितळकर, लता दत्तात्रय करगळ, ललिता नारायण बंडगर, लोचनाबाई विठोबा बंडगर, विध्या  शंकर  नेमाने, विमल निवृत्ती बनसुडे, विष्णु दौलती बंडगर, वैजताबाई निवृत्ती डोंबाळे, शालन सोमनाथ खटके, शिवराम एकनाथ बंडगर, शोभा  गणपत  बंडगर, सखुबाई सदाशिव वायसे, सगिता अ.पा.क.बाबुराव लालासो बंडगर, सगिता अ.पा.क.राजेंद्र लालासो बंडगर, संगिता लालासो बंडगर, संजय  दादा  बंडगर, संभाजी विठोबा बंडगर, समाबाई तुकाराम करे, सविता अ.पा.क.रोहिणी वसंत बंडगर, सविता अ.पा.क.रोहित वसंत बंडगर, सविता वसंत बंडगर, साहेबराव मारुती बंडगर, सुजाता  मल्हारी  घुले, सुंदराबाई नारायण कचरे, सुदाम तुकाराम बंडगर, विठोबा शंकर बंडगर ए.कु.मॅ, सुनंदा हनुमंत वाघमोडे, सुनिता  सुखदेव  मारकड, सुमन रामदास मारकड, सुरेश बापुराव सोलनकर, सुरेश लक्ष्मण बंडगर, सुवर्णा  रमेश  मारकड, सोनाबाई दौलती बंडगर, सोमनाथ  तात्याराम  बंडगर, हनुमंत बाबा बंडगर, हरीबा पांडुरंग बंडगर, अंकुश धुळाजी बंडगर, सुनंदा  गुलाब  बंडगर (Khata: 78)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7626079,18.2653719,0 74.7615402,18.2651625,0 74.7606993,18.2649977,0 74.7607679,18.2663782,0 74.7630877,18.2668492,0 74.7628848,18.2662108,0 74.7626079,18.2653719,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

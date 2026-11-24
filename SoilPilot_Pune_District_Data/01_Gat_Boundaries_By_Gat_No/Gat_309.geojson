@@ -1,0 +1,104 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_309_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_309",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5083345,
+              18.1081733
+            ],
+            [
+              74.5078286,
+              18.1071169
+            ],
+            [
+              74.5073191,
+              18.1060597
+            ],
+            [
+              74.5072441,
+              18.1059497
+            ],
+            [
+              74.5064002,
+              18.1037843
+            ],
+            [
+              74.5056285,
+              18.1039268
+            ],
+            [
+              74.5056379,
+              18.1039519
+            ],
+            [
+              74.5057707,
+              18.104265
+            ],
+            [
+              74.5064605,
+              18.1058065
+            ],
+            [
+              74.5070487,
+              18.1068259
+            ],
+            [
+              74.5078506,
+              18.1082865
+            ],
+            [
+              74.5078566,
+              18.1083011
+            ],
+            [
+              74.5083345,
+              18.1081733
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "309",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 35818.72,
+        "area_hectares": 3.5819,
+        "centroid_latitude": 18.1062016,
+        "centroid_longitude": 74.507055,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "माणिकबाई नामदेव सस्ते"
+        ],
+        "khata_numbers": [
+          "701"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "309",
+            "holder_name": "माणिकबाई नामदेव सस्ते",
+            "khata_no": "701",
+            "recorded_area": 3.1,
+            "pot_kharaba": 0.01,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

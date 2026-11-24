@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_439_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_439",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5081687,
+              18.1095922
+            ],
+            [
+              74.5081115,
+              18.1094516
+            ],
+            [
+              74.5056737,
+              18.1097653
+            ],
+            [
+              74.5057704,
+              18.1101064
+            ],
+            [
+              74.5081687,
+              18.1095922
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "439",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7188.94,
+        "area_hectares": 0.7189,
+        "centroid_latitude": 18.1097015,
+        "centroid_longitude": 74.5071786,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "रामचंद्र  सोपान  भिलारे, मनोहर  सोपान  भिलारे, अर्चना  अमोल  शेळके, कुसुम  बाळासो  भिलारे, सिंधू  सोमनाथ  नलगे, वामन  सोपान  भिलारे, सोनाली  उमेश  चांदगुडे, बेबीताई  विश्वास  हिंगे, मंदा  हनुमंत  निंबाळकर, अजित  बाळासो  भिलारे",
+          "प्रितम वसंत गायकवाड, भरत तुकाराम गायकवाड",
+          "आरिफ याकुब शेख, याकुब  गफूर शेख, आसिफ याकुब शेख",
+          "योगेश भरत गायकवाड, राहुल भरत गायकवाड",
+          "रोहिदास हरिचंद्र दडस",
+          "चंद्रकांत विश्वनाथ नांदखिले, रविंद्र विश्वनाथ नांदखिले",
+          "गणेश बाळासाहेब राऊत"
+        ],
+        "khata_numbers": [
+          "1086",
+          "1152",
+          "6699",
+          "8773",
+          "1110",
+          "9177",
+          "757"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "439",
+            "holder_name": "रामचंद्र  सोपान  भिलारे, मनोहर  सोपान  भिलारे, अर्चना  अमोल  शेळके, कुसुम  बाळासो  भिलारे, सिंधू  सोमनाथ  नलगे, वामन  सोपान  भिलारे, सोनाली  उमेश  चांदगुडे, बेबीताई  विश्वास  हिंगे, मंदा  हनुमंत  निंबाळकर, अजित  बाळासो  भिलारे",
+            "khata_no": "1086",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "प्रितम वसंत गायकवाड, भरत तुकाराम गायकवाड",
+            "khata_no": "1110",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "आरिफ याकुब शेख, याकुब  गफूर शेख, आसिफ याकुब शेख",
+            "khata_no": "1152",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "योगेश भरत गायकवाड, राहुल भरत गायकवाड",
+            "khata_no": "6699",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "रोहिदास हरिचंद्र दडस",
+            "khata_no": "757",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "चंद्रकांत विश्वनाथ नांदखिले, रविंद्र विश्वनाथ नांदखिले",
+            "khata_no": "8773",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "439",
+            "holder_name": "गणेश बाळासाहेब राऊत",
+            "khata_no": "9177",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_147_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_147",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5440489,
+              18.1200216
+            ],
+            [
+              74.5440596,
+              18.1199092
+            ],
+            [
+              74.5440935,
+              18.119553
+            ],
+            [
+              74.5413901,
+              18.1195557
+            ],
+            [
+              74.5393955,
+              18.1195728
+            ],
+            [
+              74.5393949,
+              18.119586
+            ],
+            [
+              74.5393833,
+              18.1198461
+            ],
+            [
+              74.5393784,
+              18.1199569
+            ],
+            [
+              74.5393849,
+              18.1200273
+            ],
+            [
+              74.5393879,
+              18.1200605
+            ],
+            [
+              74.5416654,
+              18.120048
+            ],
+            [
+              74.5440489,
+              18.1200216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "147",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26630.52,
+        "area_hectares": 2.6631,
+        "centroid_latitude": 18.1198466,
+        "centroid_longitude": 74.5413026,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "विवेक वामनराव तावरे",
+          "ऋतुजा किशोर तावरे, शिला किशोर तावरे",
+          "मंगलाबाई शिवाजीराव तावरे",
+          "वामनराव गुलाबराव तावरे"
+        ],
+        "khata_numbers": [
+          "3319",
+          "738",
+          "890",
+          "6870"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "147",
+            "holder_name": "विवेक वामनराव तावरे",
+            "khata_no": "3319",
+            "recorded_area": 0.205,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "147",
+            "holder_name": "ऋतुजा किशोर तावरे, शिला किशोर तावरे",
+            "khata_no": "6870",
+            "recorded_area": 0.82,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "147",
+            "holder_name": "मंगलाबाई शिवाजीराव तावरे",
+            "khata_no": "738",
+            "recorded_area": 0.82,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "147",
+            "holder_name": "वामनराव गुलाबराव तावरे",
+            "khata_no": "890",
+            "recorded_area": 0.615,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

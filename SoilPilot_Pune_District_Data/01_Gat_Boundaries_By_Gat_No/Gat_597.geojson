@@ -1,0 +1,160 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_597_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_597",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4865113,
+              18.1573969
+            ],
+            [
+              74.4865119,
+              18.1573934
+            ],
+            [
+              74.4865614,
+              18.1571037
+            ],
+            [
+              74.4865984,
+              18.1568871
+            ],
+            [
+              74.4866534,
+              18.1565651
+            ],
+            [
+              74.4866915,
+              18.1563419
+            ],
+            [
+              74.4866929,
+              18.1563345
+            ],
+            [
+              74.4851618,
+              18.1562229
+            ],
+            [
+              74.4850934,
+              18.1562179
+            ],
+            [
+              74.4849568,
+              18.1571601
+            ],
+            [
+              74.4849147,
+              18.1575103
+            ],
+            [
+              74.484908,
+              18.157566
+            ],
+            [
+              74.4849008,
+              18.1576754
+            ],
+            [
+              74.4849002,
+              18.1576793
+            ],
+            [
+              74.4849523,
+              18.1576827
+            ],
+            [
+              74.4864427,
+              18.1577805
+            ],
+            [
+              74.4865113,
+              18.1573969
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "597",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 27142.43,
+        "area_hectares": 2.7142,
+        "centroid_latitude": 18.1571126,
+        "centroid_longitude": 74.4858213,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "अलका विजय कोकरे",
+          "विजय नाना कोकरे",
+          "इंदु नाना कोकरे",
+          "हेमंत  विजय  कोकरे",
+          "स्वाती हेमंत कोकरे"
+        ],
+        "khata_numbers": [
+          "1636",
+          "8001",
+          "7000",
+          "1404",
+          "1370"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "597",
+            "holder_name": "अलका विजय कोकरे",
+            "khata_no": "1370",
+            "recorded_area": 0.9734,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "597",
+            "holder_name": "विजय नाना कोकरे",
+            "khata_no": "1404",
+            "recorded_area": 0.8733,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "597",
+            "holder_name": "इंदु नाना कोकरे",
+            "khata_no": "1636",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "597",
+            "holder_name": "हेमंत  विजय  कोकरे",
+            "khata_no": "7000",
+            "recorded_area": 0.5733,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "597",
+            "holder_name": "स्वाती हेमंत कोकरे",
+            "khata_no": "8001",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

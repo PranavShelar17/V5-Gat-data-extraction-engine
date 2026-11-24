@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_217_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_217",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5264146,
+              18.1194458
+            ],
+            [
+              74.5260797,
+              18.1184192
+            ],
+            [
+              74.5252161,
+              18.1186176
+            ],
+            [
+              74.5252394,
+              18.1192461
+            ],
+            [
+              74.5252549,
+              18.1192986
+            ],
+            [
+              74.5252408,
+              18.1195953
+            ],
+            [
+              74.5255379,
+              18.1194347
+            ],
+            [
+              74.5257776,
+              18.1193625
+            ],
+            [
+              74.5258589,
+              18.1196036
+            ],
+            [
+              74.5264146,
+              18.1194458
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "217",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 11872.2,
+        "area_hectares": 1.1872,
+        "centroid_latitude": 18.1192469,
+        "centroid_longitude": 74.5257035,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "अरुण सोपानराव तावरे"
+        ],
+        "khata_numbers": [
+          "28"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "217",
+            "holder_name": "अरुण सोपानराव तावरे",
+            "khata_no": "28",
+            "recorded_area": 1.28,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

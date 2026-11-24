@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_266_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_266",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5166586,
+              18.116711
+            ],
+            [
+              74.5166394,
+              18.1158927
+            ],
+            [
+              74.5154067,
+              18.1160313
+            ],
+            [
+              74.5133928,
+              18.1162636
+            ],
+            [
+              74.5131518,
+              18.1171919
+            ],
+            [
+              74.5132833,
+              18.1172088
+            ],
+            [
+              74.5155496,
+              18.1169194
+            ],
+            [
+              74.5166586,
+              18.116711
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "266",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 35607.74,
+        "area_hectares": 3.5608,
+        "centroid_latitude": 18.1166162,
+        "centroid_longitude": 74.5150926,
+        "is_valid_geometry": true,
+        "total_farmers": 14,
+        "farmer_names": [
+          "सुनिलकुमार धन्यकुमार गांधी",
+          "उमर बाबालाल शिकिलकर",
+          "राहुल दयाराम दंडवते",
+          "हर्षदा राहुल दंडवते",
+          "अविनाश दयाराम दंडवते",
+          "अविनाश दयाराम दंडवते, राहुल दयाराम दंडवते",
+          "दयाराम विष्णुपंत दंडवते",
+          "अरविंद रामचंद्र पांढरे",
+          "पोपट केरु माने",
+          "पांडुरंग भगवान गायकवाड",
+          "रामदास संतराम शिंदे",
+          "सुनिलकुमार धन्यकुमार गांधी",
+          "आबाजी शंकर पवार",
+          "बिस्मिल्ला शब्बीर शेख"
+        ],
+        "khata_numbers": [
+          "784",
+          "135",
+          "36",
+          "3078",
+          "520",
+          "8498",
+          "353",
+          "8499",
+          "3080",
+          "8654",
+          "1197",
+          "509",
+          "3079",
+          "3077"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "266",
+            "holder_name": "सुनिलकुमार धन्यकुमार गांधी",
+            "khata_no": "1197",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "उमर बाबालाल शिकिलकर",
+            "khata_no": "135",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "राहुल दयाराम दंडवते",
+            "khata_no": "3077",
+            "recorded_area": 1.14,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "हर्षदा राहुल दंडवते",
+            "khata_no": "3078",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "अविनाश दयाराम दंडवते",
+            "khata_no": "3079",
+            "recorded_area": 1.74,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "अविनाश दयाराम दंडवते, राहुल दयाराम दंडवते",
+            "khata_no": "3080",
+            "recorded_area": 0.025,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "दयाराम विष्णुपंत दंडवते",
+            "khata_no": "353",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "अरविंद रामचंद्र पांढरे",
+            "khata_no": "36",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "पोपट केरु माने",
+            "khata_no": "509",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "पांडुरंग भगवान गायकवाड",
+            "khata_no": "520",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "रामदास संतराम शिंदे",
+            "khata_no": "784",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "सुनिलकुमार धन्यकुमार गांधी",
+            "khata_no": "8498",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "आबाजी शंकर पवार",
+            "khata_no": "8499",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "266",
+            "holder_name": "बिस्मिल्ला शब्बीर शेख",
+            "khata_no": "8654",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          }
+        ]
+      }
+    }
+  ]
+}

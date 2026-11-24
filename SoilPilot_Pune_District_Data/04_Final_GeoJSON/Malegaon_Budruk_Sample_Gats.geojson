@@ -1,0 +1,1651 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pune_Baramati_Malegaon_Budruk_Sample_Gat_Boundaries",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5136465,
+              18.1335315
+            ],
+            [
+              74.5132953,
+              18.1335845
+            ],
+            [
+              74.5134339,
+              18.1339046
+            ],
+            [
+              74.5138169,
+              18.1339166
+            ],
+            [
+              74.5136465,
+              18.1335315
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "1",
+        "plot_id": "XQ--SqQzS4GJp78zpmvloQ",
+        "area_sqm": 1552.04,
+        "centroid_latitude": 18.1336938,
+        "centroid_longitude": 74.5135678,
+        "geometry_is_valid": true,
+        "total_holders": 10,
+        "landholders": [
+          {
+            "sub_survey_no": "1",
+            "holder_name": "श्री भवानी शंकर महादेव वहिवाटदार",
+            "khata_no": "7601",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1",
+            "holder_name": "चेअरमन बाळासो पाटील तावरे, राजहंस सह. दुध व्यवसाय संस्था मर्या",
+            "khata_no": "809",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 1",
+            "holder_name": "शामाली  बशीर  बागवान, सईदा    बशीर  बागवान, शरीफ   बशीर  बागवान, तबस्सूम शब्बीर   बागवान, तहूर शब्बीर   बागवान, शकील  बशीर  बागवान, आयन शब्बीर   बागवान",
+            "khata_no": "7278",
+            "recorded_area": 0.000241,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 1",
+            "holder_name": "शिवराजसिंह लक्ष्मणसिंह राजे जाधवराव",
+            "khata_no": "7279",
+            "recorded_area": 0.001839,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 1",
+            "holder_name": "शरीफ बशीर  बागवान",
+            "khata_no": "7280",
+            "recorded_area": 0.000151,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 2",
+            "holder_name": "महाराष्ट्र शासन",
+            "khata_no": "8057",
+            "recorded_area": 0.000298,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 3",
+            "holder_name": "शामाली  बशीर  बागवान, आयन शब्बीर   बागवान, सईदा    बशीर  बागवान, तबस्सूम शब्बीर   बागवान, शरीफ   बशीर  बागवान, शकील  बशीर  बागवान, तहूर शब्बीर   बागवान",
+            "khata_no": "7278",
+            "recorded_area": 4.8e-05,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 3",
+            "holder_name": "शिवराजसिंह लक्ष्मणसिंह राजे जाधवराव",
+            "khata_no": "7279",
+            "recorded_area": 0.000368,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 3",
+            "holder_name": "शरीफ बशीर  बागवान",
+            "khata_no": "7280",
+            "recorded_area": 3e-05,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "1/2/3/प्लॉट 4/रस्ता",
+            "holder_name": "महाराष्ट्र शासन . .",
+            "khata_no": "6588",
+            "recorded_area": 0.000725,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5161923,
+              18.1352659
+            ],
+            [
+              74.5160111,
+              18.1344743
+            ],
+            [
+              74.5156274,
+              18.134469
+            ],
+            [
+              74.5159533,
+              18.1353546
+            ],
+            [
+              74.5160496,
+              18.1353189
+            ],
+            [
+              74.5161923,
+              18.1352659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "10",
+        "plot_id": "EH1vB1cNSEmxxOwGjz3_8w",
+        "area_sqm": 3179.86,
+        "centroid_latitude": 18.1350248,
+        "centroid_longitude": 74.5160043,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "10",
+            "holder_name": "दशरथ दादु चव्हाण",
+            "khata_no": "370",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5164134,
+              18.1351839
+            ],
+            [
+              74.5164357,
+              18.134478
+            ],
+            [
+              74.5160111,
+              18.1344743
+            ],
+            [
+              74.5161923,
+              18.1352659
+            ],
+            [
+              74.5162961,
+              18.1352274
+            ],
+            [
+              74.5164134,
+              18.1351839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "11",
+        "plot_id": "ZH_i8nsdSFG5ttBP7ChSRw",
+        "area_sqm": 2866.0,
+        "centroid_latitude": 18.1349689,
+        "centroid_longitude": 74.5162937,
+        "geometry_is_valid": true,
+        "total_holders": 2,
+        "landholders": [
+          {
+            "sub_survey_no": "11",
+            "holder_name": "सचिन छबन लोणकर, लक्ष्मी छबन लोणकर, मंगल मोहन बारवकर, सुनिल छबन लोणकर",
+            "khata_no": "321",
+            "recorded_area": 0.33,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "11",
+            "holder_name": "सविता  श्रीकांत  जळक, श्रीरंग  बयाजी  लोणकर, विठ्ठल  बयाजी  लोणकर",
+            "khata_no": "590",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_100",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5381126,
+              18.1281573
+            ],
+            [
+              74.5380956,
+              18.1281562
+            ],
+            [
+              74.5359026,
+              18.1280094
+            ],
+            [
+              74.5339107,
+              18.1278656
+            ],
+            [
+              74.5338675,
+              18.1278625
+            ],
+            [
+              74.5325687,
+              18.1277459
+            ],
+            [
+              74.5303973,
+              18.1275875
+            ],
+            [
+              74.5292631,
+              18.1274947
+            ],
+            [
+              74.5291097,
+              18.1280188
+            ],
+            [
+              74.5291053,
+              18.1280346
+            ],
+            [
+              74.5309199,
+              18.1281541
+            ],
+            [
+              74.5328574,
+              18.1282979
+            ],
+            [
+              74.5358913,
+              18.128502
+            ],
+            [
+              74.5379233,
+              18.1286476
+            ],
+            [
+              74.5379465,
+              18.1286492
+            ],
+            [
+              74.5379503,
+              18.1286379
+            ],
+            [
+              74.5381126,
+              18.1281573
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "100",
+        "plot_id": "mgplilNVTc-v7tMC49mdWw",
+        "area_sqm": 53310.1,
+        "centroid_latitude": 18.1281164,
+        "centroid_longitude": 74.5342314,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "100",
+            "holder_name": "अनिल संपतराव तावरे, सुनिल संपतराव तावरे, कमलादेवी संपतराव तावरे",
+            "khata_no": "665",
+            "recorded_area": 4.84,
+            "pot_kharaba": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_101",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4886088,
+              18.1598975
+            ],
+            [
+              74.4881336,
+              18.1594662
+            ],
+            [
+              74.4881283,
+              18.1594755
+            ],
+            [
+              74.4876893,
+              18.1602501
+            ],
+            [
+              74.4886088,
+              18.1598975
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "101",
+        "plot_id": "lPbkT3v1QxiC_M3592UCIw",
+        "area_sqm": 3301.14,
+        "centroid_latitude": 18.1597974,
+        "centroid_longitude": 74.4882337,
+        "geometry_is_valid": true,
+        "total_holders": 3,
+        "landholders": [
+          {
+            "sub_survey_no": "101",
+            "holder_name": "सुनिल संपतराव तावरे",
+            "khata_no": "1213",
+            "recorded_area": 0.7867,
+            "pot_kharaba": 0.02
+          },
+          {
+            "sub_survey_no": "101",
+            "holder_name": "गणेश हनुमंत तावरे, शितल हनुमंत तावरे, अरूणा हनुमंत तावरे",
+            "khata_no": "6490",
+            "recorded_area": 0.762,
+            "pot_kharaba": 0.02
+          },
+          {
+            "sub_survey_no": "101",
+            "holder_name": "वसंत बाबुराव तावरे",
+            "khata_no": "886",
+            "recorded_area": 0.8113,
+            "pot_kharaba": 0.02
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_102",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5339065,
+              18.1273522
+            ],
+            [
+              74.5326803,
+              18.1272424
+            ],
+            [
+              74.5308418,
+              18.127144
+            ],
+            [
+              74.5293918,
+              18.1270606
+            ],
+            [
+              74.529374,
+              18.1270596
+            ],
+            [
+              74.5292723,
+              18.1274635
+            ],
+            [
+              74.5292631,
+              18.1274947
+            ],
+            [
+              74.5303973,
+              18.1275875
+            ],
+            [
+              74.5325687,
+              18.1277459
+            ],
+            [
+              74.5338675,
+              18.1278625
+            ],
+            [
+              74.5339107,
+              18.1278656
+            ],
+            [
+              74.5339065,
+              18.1273522
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "102",
+        "plot_id": "SkaGHIGLTXKRHwnxj1DFbg",
+        "area_sqm": 26223.08,
+        "centroid_latitude": 18.1274359,
+        "centroid_longitude": 74.531615,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "102",
+            "holder_name": "वृषाली वसंतराव तावरे",
+            "khata_no": "928",
+            "recorded_area": 2.62,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_103",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5291053,
+              18.1280346
+            ],
+            [
+              74.5291097,
+              18.1280188
+            ],
+            [
+              74.5292631,
+              18.1274947
+            ],
+            [
+              74.5292723,
+              18.1274635
+            ],
+            [
+              74.529374,
+              18.1270596
+            ],
+            [
+              74.5286443,
+              18.1270195
+            ],
+            [
+              74.526782,
+              18.12691
+            ],
+            [
+              74.5267984,
+              18.1274894
+            ],
+            [
+              74.5267988,
+              18.1275034
+            ],
+            [
+              74.5268515,
+              18.1282927
+            ],
+            [
+              74.5284931,
+              18.1284543
+            ],
+            [
+              74.5289805,
+              18.1284883
+            ],
+            [
+              74.5291053,
+              18.1280346
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "103",
+        "plot_id": "GyyvKTQMR-ieNB9AT3rNwg",
+        "area_sqm": 39426.37,
+        "centroid_latitude": 18.1277126,
+        "centroid_longitude": 74.5283522,
+        "geometry_is_valid": true,
+        "total_holders": 8,
+        "landholders": [
+          {
+            "sub_survey_no": "103",
+            "holder_name": "भारत सर्जेराव खोमणे",
+            "khata_no": "2358",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "प्रकाश हनुमंतराव  जगताप",
+            "khata_no": "474",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "विठाबाई अनंत खटाटे",
+            "khata_no": "7009",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "किशोर  संजय  जगताप",
+            "khata_no": "7086",
+            "recorded_area": 1.38,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "अभिजीत गणपत खटाटे",
+            "khata_no": "7835",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "दिपाली प्रफुल पवार",
+            "khata_no": "8588",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "देवयानी प्रमोद जगताप, रुपाली प्रमोद जगताप, यश प्रमोद जगताप",
+            "khata_no": "8633",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "विठ्ठल सर्जेराव खोमणे",
+            "khata_no": "915",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_104",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5267984,
+              18.1274894
+            ],
+            [
+              74.525907,
+              18.1274142
+            ],
+            [
+              74.5259199,
+              18.1282043
+            ],
+            [
+              74.5268515,
+              18.1282927
+            ],
+            [
+              74.5267988,
+              18.1275034
+            ],
+            [
+              74.5267984,
+              18.1274894
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "104",
+        "plot_id": "_1xp9dGgSjyj4PHjqIXGfA",
+        "area_sqm": 8465.72,
+        "centroid_latitude": 18.1277322,
+        "centroid_longitude": 74.5265123,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "104",
+            "holder_name": "मंगेश  अशोक  शेटे",
+            "khata_no": "9096",
+            "recorded_area": 0.81,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_105",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.526782,
+              18.12691
+            ],
+            [
+              74.5258979,
+              18.1268545
+            ],
+            [
+              74.525907,
+              18.1274142
+            ],
+            [
+              74.5267984,
+              18.1274894
+            ],
+            [
+              74.526782,
+              18.12691
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "105",
+        "plot_id": "0uq1sNVpQEKs7Q-CTb2bwA",
+        "area_sqm": 5907.38,
+        "centroid_latitude": 18.1271156,
+        "centroid_longitude": 74.5264335,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "105",
+            "holder_name": "मंगेश  अशोक  शेटे",
+            "khata_no": "9096",
+            "recorded_area": 0.54,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_106",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5326341,
+              18.1265131
+            ],
+            [
+              74.530863,
+              18.1265689
+            ],
+            [
+              74.5299531,
+              18.1264949
+            ],
+            [
+              74.5288371,
+              18.1263859
+            ],
+            [
+              74.5273471,
+              18.1263462
+            ],
+            [
+              74.5259123,
+              18.1263062
+            ],
+            [
+              74.5258979,
+              18.1268545
+            ],
+            [
+              74.526782,
+              18.12691
+            ],
+            [
+              74.5286443,
+              18.1270195
+            ],
+            [
+              74.529374,
+              18.1270596
+            ],
+            [
+              74.5293918,
+              18.1270606
+            ],
+            [
+              74.5308418,
+              18.127144
+            ],
+            [
+              74.5326803,
+              18.1272424
+            ],
+            [
+              74.5326347,
+              18.1265201
+            ],
+            [
+              74.5326341,
+              18.1265131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "106",
+        "plot_id": "wqtQ_gSxRYCkXEOtc_xfkQ",
+        "area_sqm": 48574.6,
+        "centroid_latitude": 18.1267293,
+        "centroid_longitude": 74.5296285,
+        "geometry_is_valid": true,
+        "total_holders": 13,
+        "landholders": [
+          {
+            "sub_survey_no": "106",
+            "holder_name": "सचिन मुकुंदराव पैठणकर",
+            "khata_no": "158",
+            "recorded_area": 1.0,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "चित्रादेवी मुकुंद पैठणकर",
+            "khata_no": "299",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "प्रदिप शिवाजीराव पैठणकर",
+            "khata_no": "483",
+            "recorded_area": 0.79,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "निलम  सचिन  पैठणकर",
+            "khata_no": "7172",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "रुपाली  धैर्यशील  पैठणकर",
+            "khata_no": "7173",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "धैर्यशील मुकुंदराव पैठणकर",
+            "khata_no": "722",
+            "recorded_area": 0.61,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "आदित्य धैर्यशील  पैठणकर",
+            "khata_no": "8220",
+            "recorded_area": 0.21,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "वसंत बाबुराव तावरे",
+            "khata_no": "886",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "विरसिंह शिवाजीराव पैठणकर",
+            "khata_no": "899",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "विद्यादेवी प्रदिपकुमार पैठणकर",
+            "khata_no": "903",
+            "recorded_area": 0.41,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "शर्विल सचिन पैठणकर तर्फे अज्ञान पालनकर्ता जनक माता  निलम सचिन पैठणकर",
+            "khata_no": "9040",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "अर्पिता सचिन पैठणकर",
+            "khata_no": "9041",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "106",
+            "holder_name": "प्रदिप शिवाजीराव  पैठणकर, विरसिंह शिवाजीराव  पैठणकर, धैर्यशिल मुकुंदराव  पैठणकर",
+            "khata_no": "995",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_107",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5302068,
+              18.1257044
+            ],
+            [
+              74.5283082,
+              18.1255726
+            ],
+            [
+              74.5273591,
+              18.125639
+            ],
+            [
+              74.5273471,
+              18.1263462
+            ],
+            [
+              74.5288371,
+              18.1263859
+            ],
+            [
+              74.5299531,
+              18.1264949
+            ],
+            [
+              74.530863,
+              18.1265689
+            ],
+            [
+              74.5309011,
+              18.1261743
+            ],
+            [
+              74.5303835,
+              18.1261742
+            ],
+            [
+              74.5302068,
+              18.1257044
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "107",
+        "plot_id": "x-Gkg4zWQdO7JlSBPqLIPg",
+        "area_sqm": 29451.04,
+        "centroid_latitude": 18.1260765,
+        "centroid_longitude": 74.5294366,
+        "geometry_is_valid": true,
+        "total_holders": 5,
+        "landholders": [
+          {
+            "sub_survey_no": "107",
+            "holder_name": "सदाशिव पाटील तावरे",
+            "khata_no": "1026",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "107",
+            "holder_name": "संग्राम सदाशिव तावरे",
+            "khata_no": "1244",
+            "recorded_area": 0.26,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "107",
+            "holder_name": "संदिप सदाशिव तावरे",
+            "khata_no": "1249",
+            "recorded_area": 1.5,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "107",
+            "holder_name": "बाळासो पाटील तावरे",
+            "khata_no": "626",
+            "recorded_area": 0.14,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "107",
+            "holder_name": "बेबीनंदा दिलीप तावरे",
+            "khata_no": "629",
+            "recorded_area": 0.76,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_108",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5326341,
+              18.1265131
+            ],
+            [
+              74.5325802,
+              18.1258503
+            ],
+            [
+              74.5325818,
+              18.1258416
+            ],
+            [
+              74.5302068,
+              18.1257044
+            ],
+            [
+              74.5303835,
+              18.1261742
+            ],
+            [
+              74.5309011,
+              18.1261743
+            ],
+            [
+              74.530863,
+              18.1265689
+            ],
+            [
+              74.5326341,
+              18.1265131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "108",
+        "plot_id": "n8kNWTriSm6GXLbdeqk2vA",
+        "area_sqm": 18172.66,
+        "centroid_latitude": 18.1261675,
+        "centroid_longitude": 74.5315981,
+        "geometry_is_valid": true,
+        "total_holders": 1,
+        "landholders": [
+          {
+            "sub_survey_no": "108",
+            "holder_name": "अनिल संपतराव तावरे",
+            "khata_no": "22",
+            "recorded_area": 1.82,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_109",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5383737,
+              18.1274137
+            ],
+            [
+              74.5383737,
+              18.1274062
+            ],
+            [
+              74.5383751,
+              18.1272496
+            ],
+            [
+              74.5385112,
+              18.1268052
+            ],
+            [
+              74.538609,
+              18.1264855
+            ],
+            [
+              74.5386502,
+              18.1263359
+            ],
+            [
+              74.5378832,
+              18.126258
+            ],
+            [
+              74.5358685,
+              18.126063
+            ],
+            [
+              74.5358629,
+              18.1260624
+            ],
+            [
+              74.5358574,
+              18.1260619
+            ],
+            [
+              74.5358518,
+              18.1260614
+            ],
+            [
+              74.5358462,
+              18.1260608
+            ],
+            [
+              74.5358271,
+              18.126059
+            ],
+            [
+              74.5356804,
+              18.1260448
+            ],
+            [
+              74.5356311,
+              18.12604
+            ],
+            [
+              74.5325802,
+              18.1258503
+            ],
+            [
+              74.5326341,
+              18.1265131
+            ],
+            [
+              74.5326347,
+              18.1265201
+            ],
+            [
+              74.5326803,
+              18.1272424
+            ],
+            [
+              74.5339065,
+              18.1273522
+            ],
+            [
+              74.5340655,
+              18.1273665
+            ],
+            [
+              74.534092,
+              18.126226
+            ],
+            [
+              74.5358465,
+              18.1263839
+            ],
+            [
+              74.5364111,
+              18.1264347
+            ],
+            [
+              74.5363398,
+              18.1275925
+            ],
+            [
+              74.5363502,
+              18.1275934
+            ],
+            [
+              74.5382559,
+              18.1277321
+            ],
+            [
+              74.5382561,
+              18.1277321
+            ],
+            [
+              74.5382587,
+              18.1277251
+            ],
+            [
+              74.5382681,
+              18.1277009
+            ],
+            [
+              74.5383735,
+              18.1274327
+            ],
+            [
+              74.5383737,
+              18.1274137
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "109",
+        "plot_id": "J4O0ysi6Qqiied8AAhKSAw",
+        "area_sqm": 67529.65,
+        "centroid_latitude": 18.1267881,
+        "centroid_longitude": 74.536329,
+        "geometry_is_valid": true,
+        "total_holders": 11,
+        "landholders": [
+          {
+            "sub_survey_no": "109",
+            "holder_name": "शांताराम आप्पासो पैठणकर",
+            "khata_no": "1012",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "प्रफुलता चंद्रशेखर जगताप, संजिवराजे संपतराव पैठणकर, शिवांजली संभाजीराव चव्हाण, रेखा आबासाहेब पैठणकर, वैशाली निखिल शिंदे, योगेश आबासाहेब पैठणकर",
+            "khata_no": "489",
+            "recorded_area": 1.24,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "जितेंद्र शांताराम पैठणकर",
+            "khata_no": "6545",
+            "recorded_area": 0.84,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "सुजाता जितेंद्र पैठणकर",
+            "khata_no": "6546",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "नागेंद्र शांताराम पैठणकर",
+            "khata_no": "6547",
+            "recorded_area": 0.84,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "वनश्री नागेंद्र पैठणकर",
+            "khata_no": "6548",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "मंगलाबाई यशवंतराव पैठणकर",
+            "khata_no": "737",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "शांताराम  आप्पासो  पैठणकर, जितेंद्र शांताराम  पैठणकर, नागेंद्र शांताराम  पैठणकर",
+            "khata_no": "765",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "करण   सुभाष   पैठणकर",
+            "khata_no": "8224",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "वैष्णवी  सुभाष  पैठणकर",
+            "khata_no": "8225",
+            "recorded_area": 0.22,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "109",
+            "holder_name": "योगेश  आबासाहेब  पैठणकर",
+            "khata_no": "8565",
+            "recorded_area": 1.24,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_110",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.490783,
+              18.1540478
+            ],
+            [
+              74.4907747,
+              18.1540338
+            ],
+            [
+              74.4903764,
+              18.1533316
+            ],
+            [
+              74.4901639,
+              18.1529571
+            ],
+            [
+              74.489932,
+              18.1525482
+            ],
+            [
+              74.48971,
+              18.1521568
+            ],
+            [
+              74.4896967,
+              18.1523467
+            ],
+            [
+              74.4896823,
+              18.1525504
+            ],
+            [
+              74.4896641,
+              18.1528101
+            ],
+            [
+              74.4896483,
+              18.1530351
+            ],
+            [
+              74.489632,
+              18.1532661
+            ],
+            [
+              74.4896316,
+              18.1532723
+            ],
+            [
+              74.4896116,
+              18.153538
+            ],
+            [
+              74.489593,
+              18.1537849
+            ],
+            [
+              74.489574,
+              18.1540365
+            ],
+            [
+              74.4895569,
+              18.1542638
+            ],
+            [
+              74.490783,
+              18.1540478
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "110",
+        "plot_id": "I4faWTBXTuWD5MrxYd_VBw",
+        "area_sqm": 14886.51,
+        "centroid_latitude": 18.1532957,
+        "centroid_longitude": 74.4899302,
+        "geometry_is_valid": true,
+        "total_holders": 8,
+        "landholders": [
+          {
+            "sub_survey_no": "110",
+            "holder_name": "संजिवराजे संपतराव पैठणकर, योगेश आबासाहेब पैठणकर, रेखा आबासाहेब पैठणकर, वैशाली निखिल शिंदे, शिवांजली संभाजीराव चव्हाण, प्रफुलता चंद्रशेखर जगताप",
+            "khata_no": "489",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "मंगलाबाई यशवंतराव पैठणकर",
+            "khata_no": "737",
+            "recorded_area": 0.79,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "विजयादेवी वसंतराव पैठणकर",
+            "khata_no": "746",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "संग्राम वसंतराव पैठणकर",
+            "khata_no": "8168",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "निलेश  वसंतराव  पैठणकर",
+            "khata_no": "8169",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "चैत्राली संग्राम पैठणकर",
+            "khata_no": "8223",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "योगेश  आबासाहेब  पैठणकर",
+            "khata_no": "8565",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "110",
+            "holder_name": "वसंत यशवंत पैठणकर",
+            "khata_no": "887",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_MALEGAON_BUDRUK_GAT_111",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5395144,
+              18.1252595
+            ],
+            [
+              74.5395163,
+              18.1252148
+            ],
+            [
+              74.5373078,
+              18.1253034
+            ],
+            [
+              74.5371559,
+              18.1253001
+            ],
+            [
+              74.5349631,
+              18.1249751
+            ],
+            [
+              74.5344491,
+              18.1249444
+            ],
+            [
+              74.5341395,
+              18.1249251
+            ],
+            [
+              74.5328122,
+              18.1248427
+            ],
+            [
+              74.5328092,
+              18.1248538
+            ],
+            [
+              74.5326952,
+              18.1252254
+            ],
+            [
+              74.5326911,
+              18.1252386
+            ],
+            [
+              74.5325818,
+              18.1258416
+            ],
+            [
+              74.5325802,
+              18.1258503
+            ],
+            [
+              74.5356311,
+              18.12604
+            ],
+            [
+              74.5356804,
+              18.1260448
+            ],
+            [
+              74.5358271,
+              18.126059
+            ],
+            [
+              74.5358462,
+              18.1260608
+            ],
+            [
+              74.5358518,
+              18.1260614
+            ],
+            [
+              74.5358574,
+              18.1260619
+            ],
+            [
+              74.5358629,
+              18.1260624
+            ],
+            [
+              74.5358685,
+              18.126063
+            ],
+            [
+              74.5378832,
+              18.126258
+            ],
+            [
+              74.5386502,
+              18.1263359
+            ],
+            [
+              74.5386553,
+              18.1263173
+            ],
+            [
+              74.5388887,
+              18.1254691
+            ],
+            [
+              74.5395139,
+              18.1252596
+            ],
+            [
+              74.5395144,
+              18.1252595
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "district": "Pune",
+        "taluka": "Baramati",
+        "village": "Malegaon Budruk",
+        "village_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "giscode": "RVM2513272500130317880000",
+        "gat_number": "111",
+        "plot_id": "_kcaTmCOSsyMfXap6pjf0A",
+        "area_sqm": 71625.07,
+        "centroid_latitude": 18.1255973,
+        "centroid_longitude": 74.5360277,
+        "geometry_is_valid": true,
+        "total_holders": 3,
+        "landholders": [
+          {
+            "sub_survey_no": "111",
+            "holder_name": "हर्षवर्धन गंगाधर तावरे",
+            "khata_no": "1277",
+            "recorded_area": 3.07,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "111",
+            "holder_name": "जनकोजी हर्षवर्धन तावरे",
+            "khata_no": "2364",
+            "recorded_area": 2.4,
+            "pot_kharaba": 0.0
+          },
+          {
+            "sub_survey_no": "111",
+            "holder_name": "मनिषा हर्षवर्धन तावरे",
+            "khata_no": "2369",
+            "recorded_area": 2.0,
+            "pot_kharaba": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

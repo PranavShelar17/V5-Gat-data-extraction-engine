@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "नगरपंचायत माळेगाव बु. मसणवटा_Gat_549",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "नगरपंचायत माळेगाव बु. मसणवटा_Gat_549",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5039411,
+              18.1298235
+            ],
+            [
+              74.5034036,
+              18.1296416
+            ],
+            [
+              74.5032077,
+              18.1301629
+            ],
+            [
+              74.5035729,
+              18.130314
+            ],
+            [
+              74.5039411,
+              18.1298235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "नगरपंचायत  माळेगाव बु. मसणवटा",
+        "gat_number": "549",
+        "khata_number": "8073",
+        "recorded_area_ha": 0.0,
+        "pot_kharaba_ha": 0.24,
+        "total_gat_area_sqm": 3222.41,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1299531,
+        "centroid_longitude": 74.5036133,
+        "all_co_holders_on_gat": [
+          "नगरपंचायत  माळेगाव बु. मसणवटा"
+        ]
+      }
+    }
+  ]
+}

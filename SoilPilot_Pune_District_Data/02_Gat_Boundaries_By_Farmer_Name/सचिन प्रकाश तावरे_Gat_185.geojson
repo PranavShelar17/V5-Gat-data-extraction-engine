@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "name": "सचिन प्रकाश तावरे_Gat_185",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सचिन प्रकाश तावरे_Gat_185",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5205213,
+              18.123924
+            ],
+            [
+              74.5212871,
+              18.1236598
+            ],
+            [
+              74.5212631,
+              18.1235046
+            ],
+            [
+              74.5193824,
+              18.1241635
+            ],
+            [
+              74.5194402,
+              18.1243008
+            ],
+            [
+              74.5205213,
+              18.123924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सचिन  प्रकाश  तावरे",
+        "gat_number": "185",
+        "khata_number": "8146",
+        "recorded_area_ha": 0.22,
+        "pot_kharaba_ha": 0.005,
+        "total_gat_area_sqm": 3485.08,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1239128,
+        "centroid_longitude": 74.5204026,
+        "all_co_holders_on_gat": [
+          "सचिन  प्रकाश  तावरे",
+          "धीरज प्रकाश तावरे"
+        ]
+      }
+    }
+  ]
+}

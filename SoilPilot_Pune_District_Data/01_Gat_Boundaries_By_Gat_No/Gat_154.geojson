@@ -1,0 +1,86 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_154_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_154",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5314333,
+              18.1200604
+            ],
+            [
+              74.5298035,
+              18.1199988
+            ],
+            [
+              74.5297544,
+              18.120777
+            ],
+            [
+              74.5314369,
+              18.1208105
+            ],
+            [
+              74.5314446,
+              18.1208107
+            ],
+            [
+              74.5314333,
+              18.1200604
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "154",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 14859.55,
+        "area_hectares": 1.486,
+        "centroid_latitude": 18.1204196,
+        "centroid_longitude": 74.5308843,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "शितल योगेश दंडवते",
+          "योगेश हरिभाऊ दंडवते"
+        ],
+        "khata_numbers": [
+          "747",
+          "6382"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "154",
+            "holder_name": "शितल योगेश दंडवते",
+            "khata_no": "6382",
+            "recorded_area": 1.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "154",
+            "holder_name": "योगेश हरिभाऊ दंडवते",
+            "khata_no": "747",
+            "recorded_area": 1.97,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

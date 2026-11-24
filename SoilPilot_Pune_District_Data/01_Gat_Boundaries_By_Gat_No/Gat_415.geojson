@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_415_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_415",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4986941,
+              18.1075258
+            ],
+            [
+              74.4980031,
+              18.107604
+            ],
+            [
+              74.4981645,
+              18.1086873
+            ],
+            [
+              74.4989322,
+              18.1087625
+            ],
+            [
+              74.4986941,
+              18.1075258
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "415",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 9907.27,
+        "area_hectares": 0.9907,
+        "centroid_latitude": 18.1080211,
+        "centroid_longitude": 74.4984976,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "विजयमाला उर्फ सुजाता विरसिंह निंबाळकर"
+        ],
+        "khata_numbers": [
+          "1117"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "415",
+            "holder_name": "विजयमाला उर्फ सुजाता विरसिंह निंबाळकर",
+            "khata_no": "1117",
+            "recorded_area": 1.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

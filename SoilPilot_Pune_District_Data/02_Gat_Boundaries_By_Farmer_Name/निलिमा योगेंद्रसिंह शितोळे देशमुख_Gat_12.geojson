@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "निलिमा योगेंद्रसिंह शितोळे देशमुख_Gat_12",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "निलिमा योगेंद्रसिंह शितोळे देशमुख_Gat_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5167321,
+              18.1349824
+            ],
+            [
+              74.5167554,
+              18.1344808
+            ],
+            [
+              74.5164357,
+              18.134478
+            ],
+            [
+              74.5164134,
+              18.1351839
+            ],
+            [
+              74.5164676,
+              18.1351638
+            ],
+            [
+              74.5165342,
+              18.1351181
+            ],
+            [
+              74.5167321,
+              18.1349824
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "निलिमा योगेंद्रसिंह शितोळे देशमुख",
+        "gat_number": "12",
+        "khata_number": "8376",
+        "recorded_area_ha": 0.25,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2255.16,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1349128,
+        "centroid_longitude": 74.5165815,
+        "all_co_holders_on_gat": [
+          "रणजित प्रतापसिंह जाधवराव, निलिमा योगेंद्रसिंह शितोळे देशमुख"
+        ]
+      }
+    }
+  ]
+}

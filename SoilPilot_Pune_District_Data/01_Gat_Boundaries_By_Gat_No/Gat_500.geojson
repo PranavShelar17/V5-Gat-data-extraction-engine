@@ -1,0 +1,144 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_500_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_500",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5120642,
+              18.1189185
+            ],
+            [
+              74.5122635,
+              18.1185503
+            ],
+            [
+              74.5122712,
+              18.1185363
+            ],
+            [
+              74.5115632,
+              18.118529
+            ],
+            [
+              74.5114659,
+              18.1186389
+            ],
+            [
+              74.510361,
+              18.1186028
+            ],
+            [
+              74.5103569,
+              18.1189752
+            ],
+            [
+              74.5120642,
+              18.1189185
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "500",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7537.63,
+        "area_hectares": 0.7538,
+        "centroid_latitude": 18.1187087,
+        "centroid_longitude": 74.5115513,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "रामचंद्र कृष्णा वाघमोडे",
+          "मारुती भिवा वाघमोडे",
+          "कृष्णा भिवा वाघमोडे",
+          "बलभिम कृष्णा वाघमोडे",
+          "श्रीकांत  राजाभाऊ  वाघमोडे",
+          "प्रशांत  गोपीनाथ  वाघमोडे",
+          "अक्षय  नवनाथ  वाघमोडे"
+        ],
+        "khata_numbers": [
+          "7516",
+          "588",
+          "1145",
+          "7518",
+          "7517",
+          "1106",
+          "1426"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "500",
+            "holder_name": "रामचंद्र कृष्णा वाघमोडे",
+            "khata_no": "1106",
+            "recorded_area": 0.17,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "मारुती भिवा वाघमोडे",
+            "khata_no": "1145",
+            "recorded_area": 0.27,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "कृष्णा भिवा वाघमोडे",
+            "khata_no": "1426",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "बलभिम कृष्णा वाघमोडे",
+            "khata_no": "588",
+            "recorded_area": 0.17,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "श्रीकांत  राजाभाऊ  वाघमोडे",
+            "khata_no": "7516",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "प्रशांत  गोपीनाथ  वाघमोडे",
+            "khata_no": "7517",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "500",
+            "holder_name": "अक्षय  नवनाथ  वाघमोडे",
+            "khata_no": "7518",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

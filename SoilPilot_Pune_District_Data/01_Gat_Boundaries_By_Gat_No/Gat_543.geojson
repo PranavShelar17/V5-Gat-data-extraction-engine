@@ -1,0 +1,220 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_543_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_543",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5035732,
+              18.1262686
+            ],
+            [
+              74.5034326,
+              18.1255589
+            ],
+            [
+              74.5027706,
+              18.1256527
+            ],
+            [
+              74.5027138,
+              18.1256227
+            ],
+            [
+              74.5028414,
+              18.126264
+            ],
+            [
+              74.5028342,
+              18.1263942
+            ],
+            [
+              74.5035732,
+              18.1262686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "543",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6191.98,
+        "area_hectares": 0.6192,
+        "centroid_latitude": 18.1260042,
+        "centroid_longitude": 74.5031056,
+        "is_valid_geometry": true,
+        "total_farmers": 15,
+        "farmer_names": [
+          "आनंदीबाई शंकर डोंबाळे",
+          "भिमदेव धोंडीराम भुंजे",
+          "विश्वनाथ बाळकृष्ण भुंजे, सोमनाथ बाळकृष्ण भुंजे, मल्लीनाथ बाळकृष्ण भुंजे",
+          "ताराबाई नवनाथ भिलारे",
+          "जयश्री बबन भुंजे",
+          "रंजना  परबत  भिलारे, दत्तात्रय  परबत  भिलारे, राजेंद्र  परबत  भिलारे",
+          "जयश्री  बबनराव  भुंजे, अमर  बबनराव भुंजे",
+          "भिमदेव महादु भोसले",
+          "सचिन भिमदेव भोसले",
+          "शिवाजी भिमदेव भोसले",
+          "सुभद्रा भिमदेव भोसले",
+          "सुमन भोलेनाथ भुंजे, विदया कैलास हडदरे, वैशाली गजानन लुपणे, रुपाली अभय शिंदे, स्वाती राजेंद्र मधवे",
+          "ज्योती रामचंद्र धरणे",
+          "रेखा दिलीप बंडगर",
+          "कावेरी बाळासो बंडगर"
+        ],
+        "khata_numbers": [
+          "262",
+          "7819",
+          "1487",
+          "9174",
+          "11",
+          "547",
+          "7817",
+          "8202",
+          "575",
+          "8667",
+          "9175",
+          "1355",
+          "7818",
+          "317",
+          "7600"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "543",
+            "holder_name": "आनंदीबाई शंकर डोंबाळे",
+            "khata_no": "11",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "भिमदेव धोंडीराम भुंजे",
+            "khata_no": "1355",
+            "recorded_area": 1.37,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "विश्वनाथ बाळकृष्ण भुंजे, सोमनाथ बाळकृष्ण भुंजे, मल्लीनाथ बाळकृष्ण भुंजे",
+            "khata_no": "1487",
+            "recorded_area": 1.37,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "ताराबाई नवनाथ भिलारे",
+            "khata_no": "262",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "जयश्री बबन भुंजे",
+            "khata_no": "317",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "रंजना  परबत  भिलारे, दत्तात्रय  परबत  भिलारे, राजेंद्र  परबत  भिलारे",
+            "khata_no": "547",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "जयश्री  बबनराव  भुंजे, अमर  बबनराव भुंजे",
+            "khata_no": "575",
+            "recorded_area": 1.37,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "भिमदेव महादु भोसले",
+            "khata_no": "7600",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "सचिन भिमदेव भोसले",
+            "khata_no": "7817",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "शिवाजी भिमदेव भोसले",
+            "khata_no": "7818",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "सुभद्रा भिमदेव भोसले",
+            "khata_no": "7819",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "सुमन भोलेनाथ भुंजे, विदया कैलास हडदरे, वैशाली गजानन लुपणे, रुपाली अभय शिंदे, स्वाती राजेंद्र मधवे",
+            "khata_no": "8202",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "ज्योती रामचंद्र धरणे",
+            "khata_no": "8667",
+            "recorded_area": 0.82,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "रेखा दिलीप बंडगर",
+            "khata_no": "9174",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "543",
+            "holder_name": "कावेरी बाळासो बंडगर",
+            "khata_no": "9175",
+            "recorded_area": 0.18,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          }
+        ]
+      }
+    }
+  ]
+}

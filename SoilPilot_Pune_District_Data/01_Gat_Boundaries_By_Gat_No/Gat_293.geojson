@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_293_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_293",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5098804,
+              18.1110829
+            ],
+            [
+              74.5098322,
+              18.110913
+            ],
+            [
+              74.5094273,
+              18.1109927
+            ],
+            [
+              74.509485,
+              18.1111537
+            ],
+            [
+              74.5098804,
+              18.1110829
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "293",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 821.58,
+        "area_hectares": 0.0822,
+        "centroid_latitude": 18.111045,
+        "centroid_longitude": 74.5097011,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "जयंतराव आप्पासो जगताप"
+        ],
+        "khata_numbers": [
+          "334"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "293",
+            "holder_name": "जयंतराव आप्पासो जगताप",
+            "khata_no": "334",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_531_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_531",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5071342,
+              18.1239422
+            ],
+            [
+              74.5069669,
+              18.1240332
+            ],
+            [
+              74.50715,
+              18.1241221
+            ],
+            [
+              74.5072819,
+              18.1240732
+            ],
+            [
+              74.5071342,
+              18.1239422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "531",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 327.86,
+        "area_hectares": 0.0328,
+        "centroid_latitude": 18.1240226,
+        "centroid_longitude": 74.5071334,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "घनशाम बाबुराव लोखंडे, बाळु बाबुराव लोखंडे, मोहन बाबुराव लोखंडे, शंकुतला बबन लोखंडे",
+          "सरस्वतीबाई भ्र. कोंडीबा तावरे"
+        ],
+        "khata_numbers": [
+          "1447",
+          "1482"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "531",
+            "holder_name": "घनशाम बाबुराव लोखंडे, बाळु बाबुराव लोखंडे, मोहन बाबुराव लोखंडे, शंकुतला बबन लोखंडे",
+            "khata_no": "1447",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "531",
+            "holder_name": "सरस्वतीबाई भ्र. कोंडीबा तावरे",
+            "khata_no": "1482",
+            "recorded_area": 0.01,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

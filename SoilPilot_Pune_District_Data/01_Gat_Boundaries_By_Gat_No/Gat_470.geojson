@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_470_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_470",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5043524,
+              18.1151707
+            ],
+            [
+              74.5042253,
+              18.114856
+            ],
+            [
+              74.5034151,
+              18.114876
+            ],
+            [
+              74.503505,
+              18.1152541
+            ],
+            [
+              74.5043524,
+              18.1151707
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "470",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 3426.15,
+        "area_hectares": 0.3426,
+        "centroid_latitude": 18.1150655,
+        "centroid_longitude": 74.50397,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "वैभव रविंद्र तावरे"
+        ],
+        "khata_numbers": [
+          "8432"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "470",
+            "holder_name": "वैभव रविंद्र तावरे",
+            "khata_no": "8432",
+            "recorded_area": 0.29,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "सतीश पांडुरंग काटे_Gat_666",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सतीश पांडुरंग काटे_Gat_666",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5091426,
+              18.1420873
+            ],
+            [
+              74.5091177,
+              18.1420072
+            ],
+            [
+              74.5089017,
+              18.1415788
+            ],
+            [
+              74.5085082,
+              18.1417653
+            ],
+            [
+              74.5085139,
+              18.1417841
+            ],
+            [
+              74.5084861,
+              18.1419748
+            ],
+            [
+              74.5086619,
+              18.1423191
+            ],
+            [
+              74.5087932,
+              18.1422558
+            ],
+            [
+              74.5091227,
+              18.142097
+            ],
+            [
+              74.5091426,
+              18.1420873
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सतीश पांडुरंग काटे",
+        "gat_number": "666",
+        "khata_number": "6931",
+        "recorded_area_ha": 0.125,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 3489.46,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1419957,
+        "centroid_longitude": 74.5088391,
+        "all_co_holders_on_gat": [
+          "सतीश पांडुरंग काटे",
+          "हिराबाई नारायण काटे"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_375_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_375",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5020551,
+              18.0999602
+            ],
+            [
+              74.5027114,
+              18.0998104
+            ],
+            [
+              74.5027418,
+              18.0997852
+            ],
+            [
+              74.5027728,
+              18.0997596
+            ],
+            [
+              74.5034657,
+              18.0995013
+            ],
+            [
+              74.5031469,
+              18.098828
+            ],
+            [
+              74.5016924,
+              18.0992645
+            ],
+            [
+              74.5018492,
+              18.1000144
+            ],
+            [
+              74.5020551,
+              18.0999602
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "375",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 14631.06,
+        "area_hectares": 1.4631,
+        "centroid_latitude": 18.0996538,
+        "centroid_longitude": 74.5024989,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "रामचंद्र तुकाराम तावरे",
+          "अनिल  रामचंद्र  तावरे",
+          "सुजय  अनिल  तावरे"
+        ],
+        "khata_numbers": [
+          "8880",
+          "8687",
+          "8879"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "375",
+            "holder_name": "रामचंद्र तुकाराम तावरे",
+            "khata_no": "8687",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "375",
+            "holder_name": "अनिल  रामचंद्र  तावरे",
+            "khata_no": "8879",
+            "recorded_area": 0.69,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "375",
+            "holder_name": "सुजय  अनिल  तावरे",
+            "khata_no": "8880",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

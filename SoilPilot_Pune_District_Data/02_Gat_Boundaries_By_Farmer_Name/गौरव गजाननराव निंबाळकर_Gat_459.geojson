@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "name": "गौरव गजाननराव निंबाळकर_Gat_459",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "गौरव गजाननराव निंबाळकर_Gat_459",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5003311,
+              18.112225
+            ],
+            [
+              74.5000821,
+              18.1113307
+            ],
+            [
+              74.5000776,
+              18.1113146
+            ],
+            [
+              74.5000105,
+              18.1110727
+            ],
+            [
+              74.4985447,
+              18.1112184
+            ],
+            [
+              74.4985481,
+              18.1112311
+            ],
+            [
+              74.4988415,
+              18.1123228
+            ],
+            [
+              74.5003311,
+              18.112225
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "गौरव गजाननराव निंबाळकर",
+        "gat_number": "459",
+        "khata_number": "6501",
+        "recorded_area_ha": 0.1,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 19956.47,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1116175,
+        "centroid_longitude": 74.4995958,
+        "all_co_holders_on_gat": [
+          "गजानन मानसिंग निंबाळकर",
+          "गौरव गजाननराव निंबाळकर",
+          "दिनकर  मानसिंग  निंबाळकर"
+        ]
+      }
+    }
+  ]
+}

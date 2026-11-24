@@ -1,0 +1,3056 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>मराडे_वाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> v2dbKgjBQwaRHxDiyHxBsA<br/>
+        <b>Calculated Area:</b> 86208.29 Sq. Mtr. (8.6208 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ग्रामपंचायत सरंपच रुई (Khata: 17)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8515434,18.1998841,0 74.8514821,18.1991708,0 74.8513606,18.1988671,0 74.851681,18.1986588,0 74.8519035,18.1988971,0 74.85213,18.1989081,0 74.8522279,18.1990877,0 74.8522365,18.1992119,0 74.8532432,18.1990761,0 74.8534463,18.198864,0 74.8534602,18.1984929,0 74.8537589,18.1982913,0 74.8540064,18.1972079,0 74.8537389,18.1970821,0 74.8531108,18.1967426,0 74.8516953,18.1960137,0 74.8510723,18.1958522,0 74.8510597,18.1970815,0 74.8510582,18.1971117,0 74.8510083,18.1981444,0 74.8503757,18.1991155,0 74.8504262,18.1993651,0 74.8510738,18.199239,0 74.8512506,18.1992059,0 74.851455,18.1998995,0 74.8515434,18.1998841,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> BpRjfiP5Rd-eQX5lH1H9dw<br/>
+        <b>Calculated Area:</b> 135740.98 Sq. Mtr. (13.5741 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.885 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण महादेव  कानतोडे (Khata: 2454)<br/>• दादासो  महादेव  कानतोडे (Khata: 2455)<br/>• मल्हारी मंजाबा मराडे (Khata: 267)<br/>• सुभाष मंजाबा मराडे (Khata: 268)<br/>• गंगाराम मंजाबा मराडे (Khata: 269)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8469542,18.2000413,0 74.8485723,18.1994743,0 74.8491532,18.1993009,0 74.8503757,18.1991155,0 74.8510083,18.1981444,0 74.8510582,18.1971117,0 74.8484252,18.1972316,0 74.8475466,18.1972717,0 74.8461186,18.1973372,0 74.8457563,18.1973539,0 74.8456358,18.1974098,0 74.8461083,18.199472,0 74.8462729,18.2001916,0 74.8469542,18.2000413,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> WxOZb3nKRYi3YAl7_64OMQ<br/>
+        <b>Calculated Area:</b> 50213.45 Sq. Mtr. (5.0213 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सर्जेराव रंगा मराडे (Khata: 147)<br/>• संभाजी बाबा मराडे (Khata: 2443)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• भानुदास दिनकर येडे, बाळु सर्जेराव येडे, सोमनाथ  जिजाबा  येडे (Khata: 719)<br/>• सारीका दत्तात्रय  नाळे, विमल बाबा मराडे, संभाजी बाबा मराडे (Khata: 81)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8510582,18.1971117,0 74.8510597,18.1970815,0 74.8510723,18.1958522,0 74.8509875,18.1958302,0 74.85093,18.1958153,0 74.8504432,18.195592,0 74.8503628,18.1955552,0 74.8499667,18.1954861,0 74.8496571,18.1954816,0 74.8484276,18.1954638,0 74.8484252,18.1972316,0 74.8510582,18.1971117,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> 8LadC26cSrCFyIg0tz0lrg<br/>
+        <b>Calculated Area:</b> 20022.84 Sq. Mtr. (2.0023 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र नारायण मराडे (Khata: 226)<br/>• ज्ञानेश्वर मोहन मराडे (Khata: 398)<br/>• विष्णु नारायण मराडे (Khata: 433)<br/>• सखाराम नारायण मराडे (Khata: 436)<br/>• कांताबाई अंकुश मराडे (Khata: 468)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8484252,18.1972316,0 74.8484276,18.1954638,0 74.8474006,18.1954489,0 74.8475466,18.1972717,0 74.8484252,18.1972316,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> 4rUSGuLZQ8aGE4LrxhDaig<br/>
+        <b>Calculated Area:</b> 36454.07 Sq. Mtr. (3.6454 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.29 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गुलाब रामा मराडे (Khata: 23)<br/>• मनोहर सखाराम मराडे (Khata: 282)<br/>• विजया भरत गलांडे (Khata: 326)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8475466,18.1972717,0 74.8474006,18.1954489,0 74.8465281,18.1954362,0 74.8459184,18.1953737,0 74.8458472,18.1953897,0 74.8455735,18.1954511,0 74.8450561,18.1962288,0 74.8464068,18.1963939,0 74.8461186,18.1973372,0 74.8475466,18.1972717,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> oV8g-M8VSwmNeBGccifTgw<br/>
+        <b>Calculated Area:</b> 19754.53 Sq. Mtr. (1.9755 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.1 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• द्रोपदाबाई सखाराम मराडे (Khata: 222)<br/>• कांताबाई अंकुश मराडे, नितीन अंकुश मराडे अपाक आई कांताबाई, सचिन अंकुश मराडे अपाक आई कांताबाई (Khata: 224)<br/>• विष्णू नारायण मराडे (Khata: 225)<br/>• रामचंद्र नारायण मराडे (Khata: 226)<br/>• मनोहर सखाराम मराडे (Khata: 282)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8457563,18.1973539,0 74.8461186,18.1973372,0 74.8464068,18.1963939,0 74.8450561,18.1962288,0 74.8450444,18.1962463,0 74.8448527,18.1965344,0 74.8446932,18.1968722,0 74.8445681,18.1971374,0 74.8445454,18.1971772,0 74.8444152,18.1974063,0 74.8443458,18.1974554,0 74.8457563,18.1973539,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> p2g6pmhfRWKMJ3rZZrSOGg<br/>
+        <b>Calculated Area:</b> 15553.28 Sq. Mtr. (1.5553 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संदिप  बापु  हारुळे (Khata: 566)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8456358,18.1974098,0 74.8457563,18.1973539,0 74.8443458,18.1974554,0 74.8441972,18.1975609,0 74.8438088,18.197697,0 74.8433361,18.1977604,0 74.842599,18.1977124,0 74.8431917,18.1985473,0 74.8456358,18.1974098,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> 9mUkonR6QgK-XzDhEzN3Hw<br/>
+        <b>Calculated Area:</b> 84943.3 Sq. Mtr. (8.4943 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• फुलाबाई बाबा मराडे (Khata: 75)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8461083,18.199472,0 74.8456358,18.1974098,0 74.8431917,18.1985473,0 74.8417524,18.1992062,0 74.842028,18.199758,0 74.8419008,18.2001134,0 74.8420573,18.2005521,0 74.8461083,18.199472,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> 7SD3tNR0R3K-Au2bio9tfg<br/>
+        <b>Calculated Area:</b> 107311.3 Sq. Mtr. (10.7311 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन जगन्नाथ खारतोडे (Khata: 211)<br/>• विलास जगन्नाथ खारतोडे (Khata: 212)<br/>• सोमीनाथ तुकाराम खारतोडे, रमेश तुकाराम खारतोडे (Khata: 228)<br/>• अजिनाथ नामदेव खारतोडे, रणजित नामदेव खारतोडे (Khata: 229)<br/>• आप्पा मल्हारी खारतोडे (Khata: 311)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8375438,18.2011442,0 74.8409342,18.199633,0 74.8411161,18.1992239,0 74.8417524,18.1992062,0 74.8431917,18.1985473,0 74.842599,18.1977124,0 74.8424357,18.1977018,0 74.8418912,18.1975556,0 74.8419042,18.197752,0 74.8419362,18.1982364,0 74.8395779,18.1989727,0 74.8365037,18.199745,0 74.8354942,18.2000251,0 74.8366009,18.201429,0 74.8375438,18.2011442,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> AG622SVmT422aG4K9rehsw<br/>
+        <b>Calculated Area:</b> 10604.54 Sq. Mtr. (1.0605 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट बाबु सांळुके (Khata: 65)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8419362,18.1982364,0 74.8395403,18.1982157,0 74.8395779,18.1989727,0 74.8419362,18.1982364,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> HXy6RjRFRda2HPa58IJRYQ<br/>
+        <b>Calculated Area:</b> 12573.43 Sq. Mtr. (1.2573 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पाटलु शंकर गावडे (Khata: 70)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8419362,18.1982364,0 74.8419042,18.197752,0 74.8395244,18.1978002,0 74.8395403,18.1982157,0 74.8419362,18.1982364,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> VTvkbGu2RK6Qo9kSCVCPWQ<br/>
+        <b>Calculated Area:</b> 19138.15 Sq. Mtr. (1.9138 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लाला बाबु साळुंके (Khata: 126)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8419042,18.197752,0 74.8418912,18.1975556,0 74.8417237,18.1975106,0 74.8415432,18.1974434,0 74.840668,18.197102,0 74.839618,18.1966543,0 74.8396857,18.1965784,0 74.8394626,18.1965305,0 74.8395244,18.1978002,0 74.8419042,18.197752,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> nsXYs05tSIG18lfFLzbJ3Q<br/>
+        <b>Calculated Area:</b> 106680.4 Sq. Mtr. (10.6680 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिंधुबाई नवनाथ खारतोडे (Khata: 373)<br/>• सुमन साहेबराव खारतोडे (Khata: 374)<br/>• मनिषा सर्जेराव खारतोडे (Khata: 375)<br/>• हरिश्चंद्र श्रीरंग माने (Khata: 377)<br/>• महेंद्र संपत आवाळे (Khata: 492)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8395779,18.1989727,0 74.8395403,18.1982157,0 74.8395244,18.1978002,0 74.8394626,18.1965305,0 74.8387127,18.1963692,0 74.8381606,18.1963843,0 74.83753,18.19649,0 74.8371951,18.196616,0 74.8371395,18.1966404,0 74.836156,18.197072,0 74.8363062,18.1984553,0 74.8365037,18.199745,0 74.8395779,18.1989727,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> t5wknLfDTPyvEdS5Ryx-Ug<br/>
+        <b>Calculated Area:</b> 83310.12 Sq. Mtr. (8.3310 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश विठ्ठल काळे, छाया संपत येडे, बबन विठ्ठल काळे, बाळू धनाजी मराडे, भिवा विठ्ठल काळे, शालन सदाशिव विरकर, हरीभाऊ धनाजी मराडे, द्रोपदा दादा गावडे (Khata: 131)<br/>• बबन विठोबा काळे (Khata: 272)<br/>• विशेष भूमि संपादन अधिकारी क्रं.2 पुणे (Khata: 366)<br/>• लंकाबाई सावळा येडे (Khata: 378)<br/>• छाया संपत येडे (Khata: 379)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8363062,18.1984553,0 74.836156,18.197072,0 74.8360264,18.1971288,0 74.8339191,18.1978148,0 74.8334923,18.1978317,0 74.8335007,18.1980072,0 74.8327114,18.1980162,0 74.8308997,18.1979971,0 74.830847,18.1978319,0 74.8308524,18.1980034,0 74.830857,18.1981484,0 74.8308602,18.1982493,0 74.8308786,18.1988322,0 74.830936,18.1991308,0 74.8310382,18.1996663,0 74.8363062,18.1984553,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> SqMNztXHRGys2mc66Py9Gg<br/>
+        <b>Calculated Area:</b> 90721.29 Sq. Mtr. (9.0721 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय बबन आटोळे (Khata: 270)<br/>• बबन रामु आटोळे (Khata: 87)<br/>• बापु रामु आटोळे (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8354942,18.2000251,0 74.8365037,18.199745,0 74.8363062,18.1984553,0 74.8310382,18.1996663,0 74.8310863,18.1999175,0 74.8313429,18.2009894,0 74.8313744,18.2011088,0 74.8345174,18.200413,0 74.8354942,18.2000251,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> uQjdaBDpSgSSv7ICEpf4ng<br/>
+        <b>Calculated Area:</b> 97103.64 Sq. Mtr. (9.7104 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनंता दिनकर काळे (Khata: 681)<br/>• ज्ञानदेव दिनकर काळे (Khata: 682)<br/>• प्रमोद नाना काळे (Khata: 683)<br/>• जयश्री बाळासो आटोळे (Khata: 716)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8366009,18.201429,0 74.8354942,18.2000251,0 74.8345174,18.200413,0 74.8313744,18.2011088,0 74.8315923,18.2019347,0 74.8318577,18.203054,0 74.8323259,18.2029293,0 74.8366009,18.201429,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> 6PznaXRRQFi72nYoWXqC8A<br/>
+        <b>Calculated Area:</b> 113699.55 Sq. Mtr. (11.3700 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.13 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत मारुती मराडे (Khata: 110)<br/>• विक्रम महादेव काळे (Khata: 220)<br/>• देविदास तात्या खर्चे (Khata: 221)<br/>• उज्वला परशुराम खर्चे (Khata: 227)<br/>• मोहन तात्या खर्चे, हनुमंत तात्या खर्चे (Khata: 247)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8329279,18.2049733,0 74.833457,18.2046024,0 74.8339301,18.2042843,0 74.8344028,18.2039836,0 74.8351621,18.203515,0 74.8354599,18.2034059,0 74.8370874,18.2028369,0 74.8377039,18.202513,0 74.8376297,18.2020264,0 74.8376186,18.2016551,0 74.8375438,18.2011442,0 74.8366009,18.201429,0 74.8323259,18.2029293,0 74.8318577,18.203054,0 74.8319572,18.2034738,0 74.8320489,18.2037477,0 74.8321441,18.204032,0 74.8324881,18.2047843,0 74.8326375,18.2051111,0 74.8329279,18.2049733,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> JulTcfKESBy7jDxSfFg_ng<br/>
+        <b>Calculated Area:</b> 36433.09 Sq. Mtr. (3.6433 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजना मारुती खारतोडे (Khata: 654)<br/>• महेश मारुती खारतोडे (Khata: 655)<br/>• हरिश्चंद्र राघु खारतोडे (Khata: 657)<br/>• उज्वला हरिश्चंद्र खारतोडे (Khata: 658)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.842028,18.199758,0 74.8417524,18.1992062,0 74.8411161,18.1992239,0 74.8409342,18.199633,0 74.8375438,18.2011442,0 74.8376186,18.2016551,0 74.8414754,18.200261,0 74.8414181,18.1998799,0 74.842028,18.199758,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> LZCy2IWBTjS1Qahz37PtnQ<br/>
+        <b>Calculated Area:</b> 32477.53 Sq. Mtr. (3.2478 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विकास नवनाथ खारतोडे (Khata: 383)<br/>• विजय सर्जेराव  खारतोडे (Khata: 702)<br/>• विशाल  साहेबराव  खारतोडे (Khata: 729)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8417265,18.2009874,0 74.8416891,18.2008468,0 74.8420573,18.2005521,0 74.8419008,18.2001134,0 74.842028,18.199758,0 74.8414181,18.1998799,0 74.8414754,18.200261,0 74.8376186,18.2016551,0 74.8376297,18.2020264,0 74.8417265,18.2009874,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> ama8PThbTIONjAtAR-Vpag<br/>
+        <b>Calculated Area:</b> 34802.4 Sq. Mtr. (3.4802 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मच्छिंद्र सखाराम खारतोडे (Khata: 109)<br/>• बबई मच्छिंद्र खारतोडे (Khata: 386)<br/>• दादासो सखाराम खारतोडे (Khata: 387)<br/>• वैजयंता दादासो खारतोडे (Khata: 388)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8415806,18.2019064,0 74.8419268,18.2018331,0 74.8417265,18.2009874,0 74.8376297,18.2020264,0 74.8377039,18.202513,0 74.8410306,18.2020176,0 74.8415806,18.2019064,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> S4BWgHkmQU2-Xln1JJfYLg<br/>
+        <b>Calculated Area:</b> 124472.22 Sq. Mtr. (12.4472 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मथुरा जगन्नाथ खारतोडे (Khata: 210)<br/>• सोमीनाथ तुकाराम खारतोडे, रमेश तुकाराम खारतोडे (Khata: 228)<br/>• रणजित नामदेव खारतोडे, अजिनाथ नामदेव खारतोडे (Khata: 229)<br/>• सोमनाथ जिजाबा येडे (Khata: 280)<br/>• आप्पा मल्हारी खारतोडे (Khata: 311)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8395822,18.2045627,0 74.8404106,18.2045216,0 74.8410834,18.2044858,0 74.8422813,18.2043048,0 74.8419548,18.2031725,0 74.8415806,18.2019064,0 74.8410306,18.2020176,0 74.8377039,18.202513,0 74.8370874,18.2028369,0 74.8374822,18.2040437,0 74.8377173,18.2046937,0 74.8395822,18.2045627,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> NZwdghJuTLy1d79_jmA4vg<br/>
+        <b>Calculated Area:</b> 23329.83 Sq. Mtr. (2.3330 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मच्छिंद्र सखाराम खारतोडे (Khata: 109)<br/>• बबई मच्छिंद्र खारतोडे (Khata: 386)<br/>• दादासो सखाराम खारतोडे (Khata: 387)<br/>• वैजयंता दादासो खारतोडे (Khata: 388)<br/>• नवनाथ बाबा खारतोडे (Khata: 389)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8374822,18.2040437,0 74.8370874,18.2028369,0 74.8354599,18.2034059,0 74.8360044,18.2044675,0 74.8374822,18.2040437,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> Z_xt9rh-ToyR8oZmhn1amg<br/>
+        <b>Calculated Area:</b> 12850.8 Sq. Mtr. (1.2851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.61 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रविंद्र बाळासो गाडेकर, सचिन बाळासो गाडेकर (Khata: 513)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8377173,18.2046937,0 74.8374822,18.2040437,0 74.8360044,18.2044675,0 74.8363973,18.2051831,0 74.8377173,18.2046937,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> vC8-REeFTq6uoC8JpWdD1A<br/>
+        <b>Calculated Area:</b> 27162.37 Sq. Mtr. (2.7162 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.87 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सदाशिव दादु मोहीते (Khata: 159)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8363973,18.2051831,0 74.8360044,18.2044675,0 74.8354599,18.2034059,0 74.8351621,18.203515,0 74.8344028,18.2039836,0 74.8352933,18.2056193,0 74.8363973,18.2051831,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> aqRB6_vdSm6QHlEDodpxXA<br/>
+        <b>Calculated Area:</b> 12586.34 Sq. Mtr. (1.2586 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तु जगन्नाथ खारतोडे (Khata: 46)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8352933,18.2056193,0 74.8344028,18.2039836,0 74.8339301,18.2042843,0 74.8348063,18.205957,0 74.8352933,18.2056193,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> HHxQ5qrcSV2QqEo6wDuwRQ<br/>
+        <b>Calculated Area:</b> 12484.73 Sq. Mtr. (1.2485 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विलास जगन्नाथ खारतोडे (Khata: 212)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8348063,18.205957,0 74.8339301,18.2042843,0 74.833457,18.2046024,0 74.8343359,18.2062737,0 74.8348063,18.205957,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> mOtREgKSSdCh474Vmzbz3w<br/>
+        <b>Calculated Area:</b> 13698.12 Sq. Mtr. (1.3698 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.24 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जिजाबा तुकाराम गावडे, भाऊसो  तुकाराम  गावडे (Khata: 36)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8343359,18.2062737,0 74.833457,18.2046024,0 74.8329279,18.2049733,0 74.8338087,18.2065833,0 74.8338546,18.2065748,0 74.8343359,18.2062737,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> v0RU90yQTaypeqz35rl74w<br/>
+        <b>Calculated Area:</b> 7716.33 Sq. Mtr. (0.7716 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता  विलास  खारतोडे, रावसाहेब  दत्‍तात्रय  खारतोडे (Khata: 527)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8338087,18.2065833,0 74.8329279,18.2049733,0 74.8326375,18.2051111,0 74.8328099,18.2054884,0 74.8328636,18.2056052,0 74.833389,18.2066614,0 74.8338087,18.2065833,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> pjC_DZvtTbqEPQ6BSBnKLg<br/>
+        <b>Calculated Area:</b> 92666.13 Sq. Mtr. (9.2666 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.56 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव आबा काळे (Khata: 100)<br/>• अमरसिंह मारुती काळे (Khata: 363)<br/>• छगन महादेव काळे (Khata: 394)<br/>• सिमा नितीन काळे (Khata: 431)<br/>• नंदाबाई अंकुश काळे (Khata: 452)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8377086,18.2070038,0 74.8377173,18.2046937,0 74.8363973,18.2051831,0 74.8352933,18.2056193,0 74.8348063,18.205957,0 74.8343359,18.2062737,0 74.8338546,18.2065748,0 74.8338087,18.2065833,0 74.833389,18.2066614,0 74.8334486,18.2067812,0 74.8335745,18.2070344,0 74.8336656,18.2072173,0 74.8338546,18.2076505,0 74.8339855,18.207951,0 74.8367374,18.2072701,0 74.8377086,18.2070038,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> A4kseeXaR16CZee65-EDzA<br/>
+        <b>Calculated Area:</b> 51975.49 Sq. Mtr. (5.1975 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.11 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विक्रम महादेव काळे (Khata: 220)<br/>• दादाराम महादेव काळे (Khata: 391)<br/>• सदाशिव महादेव क़ाळे (Khata: 392)<br/>• छगन महादेव काळे (Khata: 394)<br/>• कांतीलाल महादेव काळे (Khata: 395)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.839935,18.206644,0 74.8395822,18.2045627,0 74.8377173,18.2046937,0 74.8377086,18.2070038,0 74.8382104,18.2068663,0 74.8396166,18.2066523,0 74.839935,18.206644,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> DY-DJYGmT6ufNd9xk83GGg<br/>
+        <b>Calculated Area:</b> 19794.09 Sq. Mtr. (1.9794 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमरसिंह मारुती काळे, मारुती भगवान काळे (Khata: 213)<br/>• संगिता महादेव काळे (Khata: 214)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8407147,18.206624,0 74.8404106,18.2045216,0 74.8395822,18.2045627,0 74.839935,18.206644,0 74.8407147,18.206624,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> fwbVtUquSdSUjUFgH03OAQ<br/>
+        <b>Calculated Area:</b> 15895.19 Sq. Mtr. (1.5895 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहुल अंकुश काळे (Khata: 2444)<br/>• प्रकाश अंकुश काळे (Khata: 2445)<br/>• अमोल अंकुश काळे (Khata: 2446)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8413217,18.2066084,0 74.8410834,18.2044858,0 74.8404106,18.2045216,0 74.8407147,18.206624,0 74.8413217,18.2066084,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> oaLEtAxMRIKXXKAPLYbZ9Q<br/>
+        <b>Calculated Area:</b> 72669.4 Sq. Mtr. (7.2669 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेखा संपत मराडे (Khata: 367)<br/>• कांताबाई वसंतराव चव्हाण (Khata: 396)<br/>• बापु श्रीरंग मराडे (Khata: 447)<br/>• श्रीरंग नारायण मराडे (Khata: 462)<br/>• महेंद्र अशोक मराडे (Khata: 478)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8424997,18.2065782,0 74.8424621,18.2056988,0 74.8451801,18.2054705,0 74.8450673,18.2043117,0 74.8443233,18.2043117,0 74.8438654,18.2043118,0 74.8434887,18.2043119,0 74.8428859,18.2043088,0 74.8422813,18.2043048,0 74.8410834,18.2044858,0 74.8413217,18.2066084,0 74.8424997,18.2065782,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> do24_eiqSCevR9zbF0eLrQ<br/>
+        <b>Calculated Area:</b> 29532.99 Sq. Mtr. (2.9533 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रमोद वसंत चव्हाण (Khata: 342)<br/>• सारीका प्रदिप चव्हाण (Khata: 343)<br/>• मंदाबाई योगिराज काळे (Khata: 445)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8425585,18.2065766,0 74.8434089,18.2065294,0 74.8445345,18.2064666,0 74.845271,18.2064019,0 74.8451801,18.2054705,0 74.8424621,18.2056988,0 74.8424997,18.2065782,0 74.8425585,18.2065766,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> g0PnWf2_Q-G1-Yqn1d2HVg<br/>
+        <b>Calculated Area:</b> 94056.95 Sq. Mtr. (9.4057 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.51 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल बाजी मराडे (Khata: 128)<br/>• गौतम बाजी मराडे (Khata: 185)<br/>• उत्तम बाजी मराडे (Khata: 187)<br/>• अविनाश शिवाजी मराडे, कांताबाई शिवाजी मराडे, सुनिल शिवाजी मराडे (Khata: 575)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8479055,18.2062491,0 74.8485854,18.2062695,0 74.8493255,18.2046702,0 74.8482647,18.2042734,0 74.8466351,18.2042204,0 74.8462939,18.2037517,0 74.8453832,18.2041676,0 74.8450673,18.2043117,0 74.8451801,18.2054705,0 74.845271,18.2064019,0 74.8465488,18.2062897,0 74.8478282,18.2062514,0 74.8479055,18.2062491,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> jSd8197XRka_1iaNmpVsmg<br/>
+        <b>Calculated Area:</b> 74354.37 Sq. Mtr. (7.4354 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.725 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गंगाधर नारायण हिंगमिरे (Khata: 18)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• सिमा  संतोष  हिंगमिरे, संतोष  गंगाधर  हिंगमिरे (Khata: 703)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8498299,18.2025261,0 74.8501498,18.2012823,0 74.8501778,18.2011728,0 74.8489504,18.2018183,0 74.8485402,18.2020077,0 74.8483092,18.2023801,0 74.8476985,18.2026185,0 74.846967,18.2032086,0 74.8462939,18.2037517,0 74.8466351,18.2042204,0 74.8482647,18.2042734,0 74.8493255,18.2046702,0 74.8498299,18.2025261,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> bf-mjwmxRbOTdo-Cxuf0cg<br/>
+        <b>Calculated Area:</b> 9698.39 Sq. Mtr. (0.9698 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.345 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वर मोहन मराडे (Khata: 398)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• मनोहर शिवाजी  बिबे (Khata: 667)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8462939,18.2037517,0 74.846967,18.2032086,0 74.8453921,18.2034176,0 74.8453764,18.2036816,0 74.8451608,18.2036521,0 74.8451511,18.2034329,0 74.8448969,18.2034634,0 74.8453832,18.2041676,0 74.8462939,18.2037517,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> ilSuC2jpSsWGy6b6h0vv2A<br/>
+        <b>Calculated Area:</b> 34978.43 Sq. Mtr. (3.4978 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गंगाराम मंजाबा मराडे (Khata: 269)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• बापु शिवराम वायसे (Khata: 698)<br/>• अजिनाथ शिवराम वायसे (Khata: 699)<br/>• रुक्मिणी  रामहरी  पवार, रोशनी  आबासाहेब  कोकणे अ.पा.क. आई वैशाली, रोहन  आबासाहेब  कोकणे अ.पा.क. आई वैशाली, वैशाली  आबासाहेब  कोकणे, सचिन  सुभाष  कोकणे, सोमनाथ  सुभाष  कोकणे, तुकाराम  रामचंद्र  कोकणे, अश्विनी  गंगाराम  मराडे, दत्तात्रय  रामचंद्र  कोकणे, महादेव  रामचंद्र  कोकणे, राधाबाई  सोमनाथ  खोमणे (Khata: 718)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8450673,18.2043117,0 74.8453832,18.2041676,0 74.8448969,18.2034634,0 74.8451511,18.2034329,0 74.8451608,18.2036521,0 74.8453764,18.2036816,0 74.8453921,18.2034176,0 74.846967,18.2032086,0 74.8468713,18.2026755,0 74.8456689,18.2023792,0 74.8449346,18.202729,0 74.8440386,18.2028704,0 74.8442424,18.203445,0 74.8441065,18.2037232,0 74.8443233,18.2043117,0 74.8450673,18.2043117,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> YauMaDioRx20bQsmsDKfHw<br/>
+        <b>Calculated Area:</b> 6676.75 Sq. Mtr. (0.6677 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोमनाथ जिजाबा येडे (Khata: 280)<br/>• बाळु सर्जेराव येडे (Khata: 286)<br/>• भानुदास दिनकर येडे (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8443233,18.2043117,0 74.8441065,18.2037232,0 74.8442424,18.203445,0 74.8440386,18.2028704,0 74.8436723,18.202928,0 74.8438373,18.2034945,0 74.8437347,18.2037962,0 74.8438654,18.2043118,0 74.8443233,18.2043117,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> meRhnby1QNWyMEtHSH263w<br/>
+        <b>Calculated Area:</b> 7320.28 Sq. Mtr. (0.7320 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आदित्य सोमनाथ येडे (Khata: 2450)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8438654,18.2043118,0 74.8437347,18.2037962,0 74.8438373,18.2034945,0 74.8436723,18.202928,0 74.8431541,18.2030017,0 74.8434887,18.2043119,0 74.8438654,18.2043118,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> xjITABvPSd-C2Lx_aajpyw<br/>
+        <b>Calculated Area:</b> 9230.86 Sq. Mtr. (0.9231 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोहर सखाराम मराडे (Khata: 282)<br/>• शरद सखाराम मराडे (Khata: 574)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8434887,18.2043119,0 74.8431541,18.2030017,0 74.8425324,18.2030889,0 74.8428859,18.2043088,0 74.8434887,18.2043119,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> _r6BvJ76SlyYRYob6U-jPA<br/>
+        <b>Calculated Area:</b> 8291.03 Sq. Mtr. (0.8291 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोमनाथ जिजाबा येडे (Khata: 280)<br/>• महेंद्र बाळु येडे (Khata: 669)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8428859,18.2043088,0 74.8425324,18.2030889,0 74.8419548,18.2031725,0 74.8422813,18.2043048,0 74.8428859,18.2043088,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> N3FtyaPbT42AUjuYIzPrtA<br/>
+        <b>Calculated Area:</b> 19695.09 Sq. Mtr. (1.9695 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट  बाबा मराडे, बापु बाबा मराडे, अंजना बाळु गावडे (Khata: 670)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8425324,18.2030889,0 74.8431541,18.2030017,0 74.8428099,18.2016214,0 74.8419268,18.2018331,0 74.8415806,18.2019064,0 74.8419548,18.2031725,0 74.8425324,18.2030889,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> Xn5Nl8amSaGDxTuN2Xkv7g<br/>
+        <b>Calculated Area:</b> 63622.08 Sq. Mtr. (6.3622 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अर्जुन मराडे (Khata: 401)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• बापु महादेव मराडे, धनाजी अर्जुन मराडे (Khata: 662)<br/>• बापु महादेव मराडे (Khata: 664)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8436723,18.202928,0 74.843231,18.2014528,0 74.8445936,18.2008932,0 74.8460512,18.2002843,0 74.8462729,18.2001916,0 74.8461083,18.199472,0 74.8420573,18.2005521,0 74.8416891,18.2008468,0 74.8417265,18.2009874,0 74.8419268,18.2018331,0 74.8428099,18.2016214,0 74.8431541,18.2030017,0 74.8436723,18.202928,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> T7RsKymfQj2HTa9zWkEjug<br/>
+        <b>Calculated Area:</b> 16266.41 Sq. Mtr. (1.6266 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सदाशिव सुभाष मराडे, भाऊ सुभाष मराडे, सुभाष बाळु मराडे (Khata: 287)<br/>• अशोक नारायण मराडे, धनाजी अर्जुन मराडे, श्रीरंग नारायण मराडे, संपत गणपत मराडे, बापु महादेव मराडे (Khata: 532)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• पोपट  बाबा मराडे, अंजना बाळु गावडे, बापु बाबा मराडे (Khata: 670)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8460512,18.2002843,0 74.8445936,18.2008932,0 74.8451791,18.2016596,0 74.8466239,18.2008801,0 74.8460512,18.2002843,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> 5Klst2HzSi2L4aW9YdCLAg<br/>
+        <b>Calculated Area:</b> 61943.78 Sq. Mtr. (6.1944 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• मनोज  भाऊ   मराडे (Khata: 686)<br/>• अनिल  भाऊ  मराडे (Khata: 687)<br/>• सोनाली  सदाशिव  मराडे (Khata: 688)<br/>• सिंधू  भाऊ  मराडे (Khata: 689)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8440386,18.2028704,0 74.8449346,18.202729,0 74.8456689,18.2023792,0 74.8474079,18.2012477,0 74.8469542,18.2000413,0 74.8462729,18.2001916,0 74.8460512,18.2002843,0 74.8466239,18.2008801,0 74.8451791,18.2016596,0 74.8445936,18.2008932,0 74.843231,18.2014528,0 74.8436723,18.202928,0 74.8440386,18.2028704,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> T6keU4MdRce3bhLsAzqyeA<br/>
+        <b>Calculated Area:</b> 39804.99 Sq. Mtr. (3.9805 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.22 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव आबाजी गावडे (Khata: 108)<br/>• भारत मारुती मराडे (Khata: 110)<br/>• आण्णा मारुती मराडे (Khata: 327)<br/>• गणपत शंकर मराडे (Khata: 328)<br/>• दादा शंकर मराडे (Khata: 329)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8489504,18.2018183,0 74.8483144,18.2007389,0 74.8474079,18.2012477,0 74.8456689,18.2023792,0 74.8468713,18.2026755,0 74.846967,18.2032086,0 74.8476985,18.2026185,0 74.8483092,18.2023801,0 74.8485402,18.2020077,0 74.8489504,18.2018183,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> Hi-7FRaGQdK-IelgSNpFdg<br/>
+        <b>Calculated Area:</b> 21437.54 Sq. Mtr. (2.1438 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• फुलाबाई बाबा मराडे (Khata: 75)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8483144,18.2007389,0 74.8487145,18.2004832,0 74.8485723,18.1994743,0 74.8469542,18.2000413,0 74.8474079,18.2012477,0 74.8483144,18.2007389,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> qju0hluNS7WU9ZHDtcRbDw<br/>
+        <b>Calculated Area:</b> 7133.62 Sq. Mtr. (0.7134 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भानुदास दिनकर येडे, सोमनाथ  जिजाबा  येडे, बाळु सर्जेराव येडे (Khata: 719)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.84929,18.20032,0 74.8491532,18.1993009,0 74.8485723,18.1994743,0 74.8487145,18.2004832,0 74.84929,18.20032,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> dmps1KW9SGK6dyZZmr5qPQ<br/>
+        <b>Calculated Area:</b> 20093.05 Sq. Mtr. (2.0093 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अर्जुन मराडे (Khata: 401)<br/>• बापु महादेव मराडे (Khata: 664)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8503835,18.2002045,0 74.8507199,18.2001481,0 74.8506723,18.2000429,0 74.8509049,18.1999993,0 74.8511993,18.1999458,0 74.8510738,18.199239,0 74.8504262,18.1993651,0 74.8503757,18.1991155,0 74.8491532,18.1993009,0 74.84929,18.20032,0 74.85036,18.2000159,0 74.8503835,18.2002045,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> nmIBgJRfT6GmgZTdb9M50w<br/>
+        <b>Calculated Area:</b> 1848.42 Sq. Mtr. (0.1848 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.075 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत मारुती मराडे (Khata: 110)<br/>• आण्णा मारुती मराडे (Khata: 327)<br/>• गणपत शंकर मराडे (Khata: 328)<br/>• दादा शंकर मराडे (Khata: 329)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.851455,18.1998995,0 74.8512506,18.1992059,0 74.8510738,18.199239,0 74.8511993,18.1999458,0 74.851455,18.1998995,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> A_vhjKt9QrCkDaiPukOGXg<br/>
+        <b>Calculated Area:</b> 4780.48 Sq. Mtr. (0.4780 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट  बाबा मराडे, बापु बाबा मराडे, अंजना बाळु गावडे (Khata: 670)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8507906,18.2011796,0 74.8506483,18.2006262,0 74.8508976,18.2005421,0 74.8507199,18.2001481,0 74.8503835,18.2002045,0 74.8504605,18.2008198,0 74.8501778,18.2011728,0 74.8501498,18.2012823,0 74.8507906,18.2011796,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> vx-AOAohQc2rp9frIMWEow<br/>
+        <b>Calculated Area:</b> 8177.3 Sq. Mtr. (0.8177 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश शिवाजी मराडे, उत्तम बाजी मराडे, कांताबाई शिवाजी मराडे, गौतम बाजी मराडे, चंद्रभागा बाजी मराडे, भामाबाई भगवान पवार, विठ्ठल बाजी मराडे, विमल ज्ञानदेव गावडे, सुनिल शिवाजी मराडे, सुंदर रखमाजी येडे (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8516986,18.2009201,0 74.8515829,18.2003475,0 74.8511204,18.2004263,0 74.8509049,18.1999993,0 74.8506723,18.2000429,0 74.8507199,18.2001481,0 74.8508976,18.2005421,0 74.8506483,18.2006262,0 74.8507906,18.2011796,0 74.8516986,18.2009201,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> ln2nnJK8R0-7seSk0fvB4g<br/>
+        <b>Calculated Area:</b> 3014.03 Sq. Mtr. (0.3014 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष बाळू मराडे (Khata: 154)<br/>• भाऊ सुभाष मराडे (Khata: 155)<br/>• सदाशिव सुभाष मराडे (Khata: 90)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8515829,18.2003475,0 74.8515434,18.1998841,0 74.851455,18.1998995,0 74.8511993,18.1999458,0 74.8509049,18.1999993,0 74.8511204,18.2004263,0 74.8515829,18.2003475,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> fHyVcl8ZQQmunTAwXYZDhQ<br/>
+        <b>Calculated Area:</b> 9461.46 Sq. Mtr. (0.9461 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजना बाळु गावडे, अविनाश शिवाजी मराडे, अशोक नारायण मराडे, उत्तम बाजी मराडे, कांताबाई शिवाजी मराडे, गौतम बाजी मराडे, चंद्रभागा बाजी मराडे, धनाजी अर्जुन मराडे, पोपट  बाबा मराडे, बापु बाबा मराडे, बापु महादेव मराडे, भाऊ सुभाष मराडे, भामाबाई भगवान पवार, विठ्ठल बाजी मराडे, विमल ज्ञानदेव गावडे, श्रीरंग नारायण मराडे, सदाशिव सुभाष मराडे, संपत गणपत मराडे, सुंदर रखमाजी येडे, सुनिल शिवाजी मराडे, सुभाष बाळु मराडे (Khata: 601)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8520485,18.2008207,0 74.8519222,18.1999564,0 74.8518031,18.199144,0 74.8519035,18.1988971,0 74.851681,18.1986588,0 74.8513606,18.1988671,0 74.8514821,18.1991708,0 74.8515434,18.1998841,0 74.8515829,18.2003475,0 74.8516986,18.2009201,0 74.8520485,18.2008207,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> DCmourpTSk6Aqh91g0K80A<br/>
+        <b>Calculated Area:</b> 3238.22 Sq. Mtr. (0.3238 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश शिवाजी मराडे, उत्तम बाजी मराडे, कांताबाई शिवाजी मराडे, गौतम बाजी मराडे, चंद्रभागा बाजी मराडे, भामाबाई भगवान पवार, विमल ज्ञानदेव गावडे, सुंदर रखमाजी येडे, सुनिल शिवाजी मराडे, विठ्ठल बाजी मराडे (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8520587,18.1995962,0 74.8520293,18.1994179,0 74.8522424,18.1993036,0 74.8522365,18.1992119,0 74.8522279,18.1990877,0 74.85213,18.1989081,0 74.8519035,18.1988971,0 74.8518031,18.199144,0 74.8519222,18.1999564,0 74.8520765,18.1999297,0 74.8520587,18.1995962,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> tykCMawJQemgdPGPgFh2yg<br/>
+        <b>Calculated Area:</b> 11403.49 Sq. Mtr. (1.1403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट  बाबा मराडे, बापु बाबा मराडे, अंजना बाळु गावडे (Khata: 670)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8523607,18.2007315,0 74.8523024,18.2004758,0 74.8520935,18.2004826,0 74.8520457,18.2002064,0 74.8522277,18.2001481,0 74.8524381,18.2001097,0 74.8526111,18.200078,0 74.8528248,18.2006898,0 74.8531296,18.2002675,0 74.853407,18.1995934,0 74.8520587,18.1995962,0 74.8520765,18.1999297,0 74.8519222,18.1999564,0 74.8520485,18.2008207,0 74.8523607,18.2007315,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> WAzpcCB9TnWmA1QtuXZKcg<br/>
+        <b>Calculated Area:</b> 13545.13 Sq. Mtr. (1.3545 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष बाळू मराडे (Khata: 154)<br/>• भाऊ सुभाष मराडे (Khata: 155)<br/>• सदाशिव सुभाष मराडे (Khata: 90)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8534787,18.2006383,0 74.8537775,18.1993611,0 74.8532432,18.1990761,0 74.8522365,18.1992119,0 74.8522424,18.1993036,0 74.8520293,18.1994179,0 74.8520587,18.1995962,0 74.853407,18.1995934,0 74.8531296,18.2002675,0 74.8528248,18.2006898,0 74.8534787,18.2006383,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> WaDWKj40TdKTlt39Dr-Q5g<br/>
+        <b>Calculated Area:</b> 7848.91 Sq. Mtr. (0.7849 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.24 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• फुलाबाई बाबा मराडे (Khata: 75)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8532558,18.2015928,0 74.8534787,18.2006383,0 74.8528248,18.2006898,0 74.8526111,18.200078,0 74.8524381,18.2001097,0 74.8529132,18.2016042,0 74.8532558,18.2015928,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> x3FCffE1R36E7MFerQlbVQ<br/>
+        <b>Calculated Area:</b> 4920.09 Sq. Mtr. (0.4920 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष बाळू मराडे (Khata: 154)<br/>• भाऊ सुभाष मराडे (Khata: 155)<br/>• सदाशिव सुभाष मराडे (Khata: 90)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8529132,18.2016042,0 74.8524381,18.2001097,0 74.8522277,18.2001481,0 74.8523024,18.2004758,0 74.8523607,18.2007315,0 74.8525745,18.2016159,0 74.8529132,18.2016042,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> HWP5HZzKT3GdHXM-PlEpdg<br/>
+        <b>Calculated Area:</b> 36494.64 Sq. Mtr. (3.6495 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.43 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष बाळु मराडे, सदाशिव सुभाष मराडे, भाऊ सुभाष मराडे (Khata: 287)<br/>• धनाजी अर्जुन मराडे (Khata: 401)<br/>• संपत गणपत मराडे, श्रीरंग नारायण मराडे, अशोक नारायण मराडे (Khata: 605)<br/>• बापु महादेव मराडे (Khata: 664)<br/>• अंजना बाळु गावडे, पोपट  बाबा मराडे, बापु बाबा मराडे (Khata: 670)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8516855,18.2020971,0 74.8523907,18.2023825,0 74.8528883,18.2023281,0 74.8530381,18.2025244,0 74.853185,18.2018925,0 74.8532558,18.2015928,0 74.8529132,18.2016042,0 74.8525745,18.2016159,0 74.8523607,18.2007315,0 74.8520485,18.2008207,0 74.8516986,18.2009201,0 74.8507906,18.2011796,0 74.8501498,18.2012823,0 74.8498299,18.2025261,0 74.8504949,18.2027191,0 74.8502827,18.2023369,0 74.8504148,18.2021131,0 74.8507898,18.2020161,0 74.8507865,18.2017311,0 74.8512538,18.2016264,0 74.8517304,18.201872,0 74.8516855,18.2020971,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> rJnoWH6vSSGk3xiuskMpOg<br/>
+        <b>Calculated Area:</b> 14887.62 Sq. Mtr. (1.4888 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.16 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अर्जुन मराडे (Khata: 401)<br/>• धनाजी अर्जुन मराडे, बापु महादेव मराडे (Khata: 662)<br/>• बापु महादेव मराडे (Khata: 664)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8530381,18.2025244,0 74.8528883,18.2023281,0 74.8523907,18.2023825,0 74.8516855,18.2020971,0 74.8515678,18.2021755,0 74.8515591,18.2031425,0 74.8528725,18.2032311,0 74.8530381,18.2025244,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> BLnvbdNRSb-u5kytl2_ywQ<br/>
+        <b>Calculated Area:</b> 18860.49 Sq. Mtr. (1.8860 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नंदा  बापू  मराडे (Khata: 696)<br/>• पोपट बाबा मराडे (Khata: 71)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8511718,18.2031995,0 74.8515591,18.2031425,0 74.8515678,18.2021755,0 74.8516855,18.2020971,0 74.8517304,18.201872,0 74.8512538,18.2016264,0 74.8507865,18.2017311,0 74.8507898,18.2020161,0 74.8504148,18.2021131,0 74.8502827,18.2023369,0 74.8504949,18.2027191,0 74.8509087,18.2034881,0 74.8511718,18.2031995,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> kpsBDqmNQgilEULJp6L8JQ<br/>
+        <b>Calculated Area:</b> 64528.87 Sq. Mtr. (6.4529 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.36 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊ सुभाष मराडे (Khata: 155)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• मनोज  भाऊ   मराडे (Khata: 686)<br/>• अनिल  भाऊ  मराडे (Khata: 687)<br/>• सोनाली  सदाशिव  मराडे (Khata: 688)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8562139,18.2042617,0 74.8559999,18.2033443,0 74.8537469,18.20304,0 74.8536999,18.2020969,0 74.853185,18.2018925,0 74.8530381,18.2025244,0 74.8528725,18.2032311,0 74.8515591,18.2031425,0 74.8511718,18.2031995,0 74.8512031,18.2036796,0 74.8535272,18.2038749,0 74.8544127,18.2047967,0 74.8562139,18.2042617,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> sUTqae6XTVyd4HqDDbXKjA<br/>
+        <b>Calculated Area:</b> 7284.51 Sq. Mtr. (0.7285 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संपत गणपत मराडे (Khata: 336)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• बापु महादेव मराडे (Khata: 664)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8512031,18.2036796,0 74.8511718,18.2031995,0 74.8509087,18.2034881,0 74.8503578,18.2041329,0 74.8493255,18.2046702,0 74.8504756,18.2045047,0 74.8512031,18.2036796,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> DyGG0ifiTIC4lgRtrPF2aw<br/>
+        <b>Calculated Area:</b> 216028.51 Sq. Mtr. (21.6029 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शकुंतला  वसंत  चांदगुडे, रविंद्र  वसंत  चांदगुडे (Khata: 240)<br/>• नामदेव जयवंत चांदगुडे (Khata: 242)<br/>• विलास जयवंत चांदगुडे (Khata: 243)<br/>• भारत जयवंत चांदगुडे (Khata: 244)<br/>• सुनिल भागवत चांदगुडे (Khata: 402)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8572199,18.2068249,0 74.8565924,18.2041956,0 74.8562139,18.2042617,0 74.8544127,18.2047967,0 74.8535272,18.2038749,0 74.8512031,18.2036796,0 74.8504756,18.2045047,0 74.8493255,18.2046702,0 74.8485854,18.2062695,0 74.8486209,18.2062705,0 74.8492849,18.2062903,0 74.8497938,18.2061171,0 74.8498767,18.2060888,0 74.8500146,18.206102,0 74.8520079,18.2062916,0 74.852043,18.2062984,0 74.8531895,18.2065177,0 74.8540584,18.2071142,0 74.8555548,18.2068689,0 74.8572199,18.2068249,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> 7ysD17wySmWW5VzmrvpquQ<br/>
+        <b>Calculated Area:</b> 174855.3 Sq. Mtr. (17.4855 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निता नितिन काळे (Khata: 133)<br/>• शरद पांडूरंग काळे (Khata: 196)<br/>• सायबु व्यंकु वाघमोडे (Khata: 197)<br/>• बापु शिवराम वायसे (Khata: 698)<br/>• संचिका सचिन  वायसे अ.पा.क.काजल सचिन वायसे (Khata: 727)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8596066,18.2065994,0 74.860183,18.2064691,0 74.8611453,18.2063031,0 74.8631695,18.2060529,0 74.8631186,18.2057417,0 74.8627884,18.205525,0 74.8627307,18.2052764,0 74.8622283,18.2049917,0 74.8615405,18.2048306,0 74.8613949,18.2043771,0 74.8608517,18.2041527,0 74.8600238,18.2042311,0 74.859936,18.2036356,0 74.8593025,18.2036442,0 74.8593043,18.2030179,0 74.8592351,18.2029704,0 74.8565924,18.2041956,0 74.8572199,18.2068249,0 74.8573538,18.2068214,0 74.8580358,18.2069881,0 74.8587148,18.2068012,0 74.8590402,18.2067275,0 74.8596066,18.2065994,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> 9d1AntDySkS2qtATNHZR0Q<br/>
+        <b>Calculated Area:</b> 123596.54 Sq. Mtr. (12.3597 Ha)<br/>
+        <b>Pot Kharaba:</b> 11.61 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ग्रामपंचायत सरंपच रुई (Khata: 17)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8565924,18.2041956,0 74.8592351,18.2029704,0 74.8586215,18.2025495,0 74.8578889,18.201892,0 74.8577187,18.2012574,0 74.8575412,18.2008829,0 74.8575143,18.2008236,0 74.8550367,18.1992226,0 74.8548168,18.1991432,0 74.8542825,18.1992409,0 74.8538273,18.1991601,0 74.8534463,18.198864,0 74.8532432,18.1990761,0 74.8537775,18.1993611,0 74.8540051,18.1995313,0 74.8546904,18.1993937,0 74.8551064,18.2003871,0 74.8553594,18.2021776,0 74.8556258,18.2021741,0 74.8559999,18.2033443,0 74.8562139,18.2042617,0 74.8565924,18.2041956,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> ornD_0sVQ42PXLbejwbuTg<br/>
+        <b>Calculated Area:</b> 76880.42 Sq. Mtr. (7.6880 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापु  बाबा  मराडे (Khata: 2456)<br/>• अंकुश भानुदास गावडे (Khata: 495)<br/>• दत्तात्रय भानुदास गावडे (Khata: 496)<br/>• सचिन  बापू  मराडे (Khata: 694)<br/>• सुरेश  बापू  मराडे (Khata: 695)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8537775,18.1993611,0 74.8534787,18.2006383,0 74.8532558,18.2015928,0 74.853185,18.2018925,0 74.8536999,18.2020969,0 74.8537469,18.20304,0 74.8559999,18.2033443,0 74.8556258,18.2021741,0 74.8553594,18.2021776,0 74.8551064,18.2003871,0 74.8546904,18.1993937,0 74.8540051,18.1995313,0 74.8537775,18.1993611,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> 7r6_w25TSX6N07uD4b7LGQ<br/>
+        <b>Calculated Area:</b> 28766.83 Sq. Mtr. (2.8767 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेंद्र  भगवान  मराडे (Khata: 704)<br/>• रविंद्र  भगवान  मराडे (Khata: 706)<br/>• आप्पा  दिनकर  मराडे (Khata: 707)<br/>• शिवाजी  आप्पा  मराडे (Khata: 708)<br/>• बापुराव  दिनकर  मराडे (Khata: 709)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8550367,18.1992226,0 74.8551876,18.1977206,0 74.8544567,18.1974199,0 74.8540064,18.1972079,0 74.8537589,18.1982913,0 74.8534602,18.1984929,0 74.8534463,18.198864,0 74.8538273,18.1991601,0 74.8542825,18.1992409,0 74.8548168,18.1991432,0 74.8550367,18.1992226,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> nY5j5-YlRhK3pJ7_yEEwRQ<br/>
+        <b>Calculated Area:</b> 38992.45 Sq. Mtr. (3.8992 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.135 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लालासो शंकर मराडे (Khata: 119)<br/>• दत्तू धोंडीबा मराडे (Khata: 274)<br/>• बाळु शंकर मराडे (Khata: 360)<br/>• अभिजीत अनंतराव मराडे (Khata: 741)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8551938,18.1976589,0 74.8551876,18.1977206,0 74.8550367,18.1992226,0 74.8575143,18.2008236,0 74.8574103,18.2005931,0 74.8571878,18.1996689,0 74.8570325,18.1991365,0 74.8558429,18.198083,0 74.8555015,18.1978612,0 74.8553405,18.1977205,0 74.8551938,18.1976589,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> Qj9DMQUfRDurAkoJW-Zbeg<br/>
+        <b>Calculated Area:</b> 11115.39 Sq. Mtr. (1.1115 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊसाहेब शिवाजी मराडे (Khata: 2459)<br/>• जगन्नाथ पांडुरंग मराडे (Khata: 477)<br/>• कांतीलाल पांडुरंग मराडे (Khata: 564)<br/>• तानाजी नामदेव मराडे, निकिता राजेंद्र गावडे, मंगल किसन मराडे, वृषाली राजेंद्र गावडे, सिंधु सोपान मराडे, स्नेहा राजेंद्र गावडे, मारुती नामदेव मराडे, प्रदीप किसन मराडे, चंद्रशेखर राजेंद्र गावडे अ . पा . क .  स्नेहा राजेंद्र गावडे, छाया संजय  गावडे (Khata: 62)<br/>• भाऊसाहेब शिवाजी मराडे (Khata: 2461)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8583847,18.1982626,0 74.8570339,18.1979572,0 74.8570583,18.198056,0 74.8570321,18.1981552,0 74.8569486,18.1981786,0 74.8570546,18.1982583,0 74.857355,18.198317,0 74.8580246,18.1984448,0 74.8578935,18.1987386,0 74.8580488,18.1988869,0 74.8576575,18.199904,0 74.8577086,18.2002601,0 74.8577287,18.2005628,0 74.8579483,18.1999597,0 74.8580594,18.1996073,0 74.8582489,18.1992904,0 74.8583612,18.1987107,0 74.8583847,18.1982626,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> DcpGzSwWQAWBuLgfab3Iww<br/>
+        <b>Calculated Area:</b> 9802.84 Sq. Mtr. (0.9803 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन  बापुराव  मराडे (Khata: 710)<br/>• अरुणा  शिवाजी  आटोळे (Khata: 711)<br/>• रूपाली  बापुराव  गावडे (Khata: 712)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.857355,18.198317,0 74.8571579,18.1991825,0 74.8574387,18.1994773,0 74.8576575,18.199904,0 74.8580488,18.1988869,0 74.8578935,18.1987386,0 74.8580246,18.1984448,0 74.857355,18.198317,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> Q2zi5L3zSOeSl-WqCjw6-A<br/>
+        <b>Calculated Area:</b> 9719.47 Sq. Mtr. (0.9719 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव निवृत्ती मराडे (Khata: 498)<br/>• बबन निवृत्ती मराडे (Khata: 499)<br/>• बापुराव निवृत्ती मराडे (Khata: 514)<br/>• सुहास भारत मराडे, अनिता भारत मराडे (Khata: 594)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.857355,18.198317,0 74.8570546,18.1982583,0 74.8569486,18.1981786,0 74.8566854,18.1980725,0 74.8566696,18.1979702,0 74.8564106,18.1977748,0 74.8560938,18.197674,0 74.8553794,18.1973727,0 74.8553552,18.1975096,0 74.8561852,18.1980984,0 74.8566919,18.1984649,0 74.8569927,18.1988721,0 74.8571472,18.1991713,0 74.8571579,18.1991825,0 74.857355,18.198317,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> lTJT0F9TTseU-i-Wo8xRYA<br/>
+        <b>Calculated Area:</b> 5325.98 Sq. Mtr. (0.5326 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिता भारत मराडे, आप्‍पा दिनकर मराडे, इंदुबाई तुकाराम मराडे, एकुमॅ  लालासो शंकर मराडे, कांतीलाल पांडुरंग मराडे, चंद्रशेखर राजेंद्र गावडे अ . पा . क .  स्नेहा राजेंद्र गावडे, छाया संजय  गावडे, जगन्‍नाथ पांडुरंग मराडे, ज्ञानदेव निवृत्‍ती मराडे, ताई शिवाजी शिंगाडे, तानाजी नामदेव मराडे, दिपाली मारुती खामकर, निकिता राजेंद्र गावडे, प्रदीप किसन मराडे, बबन निवृत्‍ती मराडे, बापुराव दिनकर मराडे, बापुराव निवृत्‍ती मराडे, मंगल किसन मराडे, महेंद्र भगवान मराडे, मारुती नामदेव मराडे, रविंद्र भगवान मराडे अपाक आई लता, रुपाली बापुराव गावडे, लता भगवान मराडे, वृषाली राजेंद्र गावडे, शिवाजी पांडुरंग मराडे, सिंधु सोपान मराडे, सुहास भारत मराडे, स्नेहा राजेंद्र गावडे, दत्‍तु अनंता धोंडी मराडे (Khata: 589)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8570339,18.1979572,0 74.8569707,18.1978902,0 74.8569892,18.1977576,0 74.8570106,18.1977241,0 74.856978,18.1976351,0 74.8569391,18.1976268,0 74.8569701,18.1977351,0 74.8569037,18.1978862,0 74.8568594,18.1978778,0 74.8568268,18.1979275,0 74.8560974,18.1975816,0 74.8561845,18.197406,0 74.8560021,18.1974052,0 74.8557539,18.1971663,0 74.8558003,18.1968975,0 74.8554776,18.1968126,0 74.8553794,18.1973727,0 74.8560938,18.197674,0 74.8564106,18.1977748,0 74.8566696,18.1979702,0 74.8566854,18.1980725,0 74.8569486,18.1981786,0 74.8570321,18.1981552,0 74.8570583,18.198056,0 74.8570339,18.1979572,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> L0RpBL4KShKDLT1SoMY0NA<br/>
+        <b>Calculated Area:</b> 11226.0 Sq. Mtr. (1.1226 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.065 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊसाहेब शिवाजी मराडे (Khata: 2463)<br/>• जगन्नाथ पांडुरंग मराडे (Khata: 477)<br/>• छाया संजय  गावडे, तानाजी नामदेव मराडे, निकिता राजेंद्र गावडे, मंगल किसन मराडे, वृषाली राजेंद्र गावडे, सिंधु सोपान मराडे, स्नेहा राजेंद्र गावडे, मारुती नामदेव मराडे, प्रदीप किसन मराडे, चंद्रशेखर राजेंद्र गावडे अ . पा . क .  स्नेहा राजेंद्र गावडे (Khata: 62)<br/>• भाऊसाहेब शिवाजी मराडे (Khata: 2465)<br/>• जगन्नाथ पांडुरंग मराडे (Khata: 477)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.856978,18.1976351,0 74.8572229,18.1974758,0 74.8571829,18.1969512,0 74.8568918,18.1970036,0 74.8567606,18.1970001,0 74.8558003,18.1968975,0 74.8557539,18.1971663,0 74.8560021,18.1974052,0 74.8561845,18.197406,0 74.8560974,18.1975816,0 74.8568268,18.1979275,0 74.8568594,18.1978778,0 74.8569037,18.1978862,0 74.8569701,18.1977351,0 74.8569391,18.1976268,0 74.856978,18.1976351,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> 3pInN4zkSIq-hUC8B3dA2A<br/>
+        <b>Calculated Area:</b> 9683.86 Sq. Mtr. (0.9684 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लालासो शंकर मराडे (Khata: 119)<br/>• दत्तू धोंडीबा मराडे (Khata: 274)<br/>• बाळु शंकर मराडे (Khata: 360)<br/>• अभिजीत अनंतराव मराडे (Khata: 741)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8584518,18.1977282,0 74.8577325,18.1974362,0 74.8572229,18.1974758,0 74.856978,18.1976351,0 74.8570106,18.1977241,0 74.8569892,18.1977576,0 74.8569707,18.1978902,0 74.8570339,18.1979572,0 74.8583847,18.1982626,0 74.8583947,18.1980833,0 74.8584536,18.1978159,0 74.8584518,18.1977282,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> jpAc6vj3ShCgpBrxtpb3wg<br/>
+        <b>Calculated Area:</b> 17184.58 Sq. Mtr. (1.7185 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेंद्र  भगवान  मराडे (Khata: 704)<br/>• लता  भगवान  मराडे (Khata: 705)<br/>• रविंद्र  भगवान  मराडे (Khata: 706)<br/>• आप्पा  दिनकर  मराडे (Khata: 707)<br/>• शिवाजी  आप्पा  मराडे (Khata: 708)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8584299,18.1966926,0 74.8568011,18.1967239,0 74.8555081,18.1966371,0 74.8554776,18.1968126,0 74.8558003,18.1968975,0 74.8567606,18.1970001,0 74.8568918,18.1970036,0 74.8571829,18.1969512,0 74.8572229,18.1974758,0 74.8577325,18.1974362,0 74.8584518,18.1977282,0 74.8584491,18.1975329,0 74.8584845,18.1971543,0 74.8584299,18.1966926,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> g4sU76s4S8iCRKuj3YnbBw<br/>
+        <b>Calculated Area:</b> 21383.05 Sq. Mtr. (2.1383 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रशेखर राजेंद्र गावडे अ . पा . क .  स्नेहा राजेंद्र गावडे, छाया संजय  गावडे, तानाजी नामदेव मराडे, निकिता राजेंद्र गावडे, प्रदीप किसन मराडे, मंगल किसन मराडे, वृषाली राजेंद्र गावडे, सिंधु सोपान मराडे, स्नेहा राजेंद्र गावडे, मारुती नामदेव मराडे (Khata: 62)<br/>• भाऊसाहेब शिवाजी मराडे (Khata: 2467)<br/>• जगन्नाथ पांडुरंग मराडे (Khata: 477)<br/>• कांतीलाल पांडुरंग मराडे (Khata: 564)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8584299,18.1966926,0 74.8584008,18.1964406,0 74.8583142,18.1959515,0 74.8581467,18.1955173,0 74.8578516,18.1951661,0 74.8577034,18.1949275,0 74.8574234,18.195007,0 74.8577249,18.1956909,0 74.8576659,18.1956876,0 74.8576772,18.1957146,0 74.856756,18.1958959,0 74.8567203,18.1964082,0 74.8568011,18.1967239,0 74.8584299,18.1966926,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> LgZZiZ6xQpGiDtCJCW0dLA<br/>
+        <b>Calculated Area:</b> 28647.68 Sq. Mtr. (2.8648 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन जगन्नाथ मराडे (Khata: 291)<br/>• कांतीलाल बाळू नाझरकर  अपाक आई मंगल, संतोष बाळू नाझरकर अपाक आई मंगल, मंगल बाळु नाझरकर (Khata: 330)<br/>• सुभाष शिवराम नाझरकर (Khata: 331)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8577034,18.1949275,0 74.8576606,18.1948592,0 74.8574665,18.1943936,0 74.8571374,18.193892,0 74.8566994,18.1941011,0 74.8565928,18.193773,0 74.8565307,18.1935452,0 74.8557891,18.1937353,0 74.8562466,18.1948241,0 74.8567332,18.1955766,0 74.856756,18.1958959,0 74.8576772,18.1957146,0 74.8576659,18.1956876,0 74.8577249,18.1956909,0 74.8574234,18.195007,0 74.8577034,18.1949275,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> i2H6QoYXTtCltYilLU5LXg<br/>
+        <b>Calculated Area:</b> 46965.87 Sq. Mtr. (4.6966 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव निवृत्ती मराडे (Khata: 498)<br/>• बबन निवृत्ती मराडे (Khata: 499)<br/>• बापूराव निवृत्ती मराडे (Khata: 592)<br/>• सुहास भारत मराडे, अनिता भारत मराडे (Khata: 594)<br/>• अनिता भारत मराडे, बबन निवृत्ती मराडे, बापुराव निवृत्ती मराडे, रुपाली बापुराव गावडे, सुहास भारत मराडे, ज्ञानदेव निवृत्ती मराडे (Khata: 661)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.856756,18.1958959,0 74.8567332,18.1955766,0 74.8562466,18.1948241,0 74.8557891,18.1937353,0 74.8565307,18.1935452,0 74.8565928,18.193773,0 74.8566994,18.1941011,0 74.8571374,18.193892,0 74.857031,18.193729,0 74.8568718,18.1932481,0 74.8548463,18.1934908,0 74.8548701,18.1938965,0 74.8554692,18.1952023,0 74.8555669,18.1963038,0 74.8555081,18.1966371,0 74.8568011,18.1967239,0 74.8567203,18.1964082,0 74.856756,18.1958959,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> 8ADoClPiS_O4cT0ygK_XXg<br/>
+        <b>Calculated Area:</b> 47759.96 Sq. Mtr. (4.7760 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय दत्तु लावंड, जनाबाई दत्तु लावंड, कालिदास दत्तु लावंड (Khata: 408)<br/>• बयाजी धोंडीबा लावंड, कमल तुकाराम ढवळे, कालिदास दत्‍तु लावंड, पोपट धोंडीबा लावंड, जनाबाई दत्‍तु लावंड, विजय दत्‍तु लावंड (Khata: 409)<br/>• कमल तुकाराम ढवळे (Khata: 480)<br/>• रुपाली गोपाळ सुर्वे, हर्षद पोपट लावंड, दिपाली नाना सुर्वे, बायडाबाई पोपट लावंड (Khata: 481)<br/>• बयाजी धोंडीबा लावंड (Khata: 49)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8589652,18.1925812,0 74.8572227,18.1934592,0 74.8576412,18.1942925,0 74.8583984,18.1953715,0 74.8594067,18.1952411,0 74.8596728,18.1949257,0 74.8593658,18.1940882,0 74.8592003,18.1930639,0 74.8589652,18.1925812,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> hnSrHA54TnClYZ8b4dZpTQ<br/>
+        <b>Calculated Area:</b> 14301.51 Sq. Mtr. (1.4302 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.16 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनायक संभाजी लावंड (Khata: 127)<br/>• संपत संभाजी लावंड (Khata: 151)<br/>• मंदा भारत लावंड (Khata: 2438)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8589236,18.1969356,0 74.8598856,18.1951408,0 74.8594242,18.1953783,0 74.8584818,18.1954904,0 74.8587328,18.1972929,0 74.8589236,18.1969356,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> rKdigqIFSNOrzx_Jb9H20Q<br/>
+        <b>Calculated Area:</b> 17293.35 Sq. Mtr. (1.7293 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनायक संभाजी लावंड (Khata: 127)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8607489,18.1966032,0 74.8598856,18.1951408,0 74.8589236,18.1969356,0 74.8607489,18.1966032,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> yb1Z0DJqQ6yZFtN2BIGrBw<br/>
+        <b>Calculated Area:</b> 36978.81 Sq. Mtr. (3.6979 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.125 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संपत संभाजी लावंड (Khata: 151)<br/>• हनुमंत भारत लावंड (Khata: 2439)<br/>• शरद भारत लावंड (Khata: 2440)<br/>• संदीप विनायक लावंड (Khata: 292)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8613643,18.1978458,0 74.8610628,18.1971299,0 74.8607489,18.1966032,0 74.8589236,18.1969356,0 74.8587328,18.1972929,0 74.858751,18.1974218,0 74.8586054,18.1983197,0 74.8613643,18.1978458,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> _hkpCq8AT125u7bnpACvhw<br/>
+        <b>Calculated Area:</b> 56628.02 Sq. Mtr. (5.6628 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.33 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनायक संभाजी लावंड (Khata: 127)<br/>• शुभांगी संतोष काळे (Khata: 426)<br/>• ज्ञानदेव मच्छिंद्र चव्हाण (Khata: 166)<br/>• वसंत साहेबराव नायकवडी (Khata: 339)<br/>• अंकुश अनंता काळे (Khata: 606)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8619006,18.1991038,0 74.8613643,18.1978458,0 74.8586054,18.1983197,0 74.8585725,18.1989463,0 74.8580434,18.1999147,0 74.8590464,18.1998486,0 74.8619006,18.1991038,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> o_iJcI4XRZmgUKxe2gF5Ig<br/>
+        <b>Calculated Area:</b> 108599.69 Sq. Mtr. (10.8600 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.5 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय केशव बिडवे, अंबादास केशव बिडवे (Khata: 12)<br/>• सुरेखा दत्तात्रय माळशिकारे, अलका बापुराव खोमणे, जाईबाई किसन वायसे, संजय  किसन  वायसे (Khata: 14)<br/>• रंगनाथ लक्ष्मण कुचेकर (Khata: 235)<br/>• अंबादास जगन्नाथ मराडे (Khata: 245)<br/>• आशा वसंत गावडे (Khata: 248)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8628646,18.2026543,0 74.8624602,18.2009998,0 74.8623897,18.1997991,0 74.8619006,18.1991038,0 74.8590464,18.1998486,0 74.8580434,18.1999147,0 74.8579666,18.2008008,0 74.8580331,18.2011773,0 74.858101,18.2013043,0 74.8591343,18.2012175,0 74.8618623,18.2019348,0 74.8620989,18.2023452,0 74.8624327,18.202405,0 74.8624783,18.2026667,0 74.8628646,18.2026543,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> x_p6ib9iSBiyFmgfU5tj-g<br/>
+        <b>Calculated Area:</b> 20166.3 Sq. Mtr. (2.0166 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश एकनाथ काळे (Khata: 298)<br/>• संगिता बापु काळे (Khata: 299)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8620989,18.2023452,0 74.8618623,18.2019348,0 74.8591343,18.2012175,0 74.859584,18.2020103,0 74.8601507,18.2019531,0 74.8604659,18.2024109,0 74.8610074,18.2022785,0 74.8621143,18.2027128,0 74.8620989,18.2023452,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> 1S2lE86_TyWJzg0et80Z-Q<br/>
+        <b>Calculated Area:</b> 1738.01 Sq. Mtr. (0.1738 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत मारुती मराडे (Khata: 110)<br/>• आण्णा मारुती मराडे (Khata: 327)<br/>• गणपत शंकर मराडे (Khata: 328)<br/>• दादा शंकर मराडे (Khata: 329)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8624783,18.2026667,0 74.8624327,18.202405,0 74.8620989,18.2023452,0 74.8621143,18.2027128,0 74.8625289,18.2028745,0 74.8624783,18.2026667,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> Sy9-DeZcQcWW9a3M7hD4kw<br/>
+        <b>Calculated Area:</b> 121126.71 Sq. Mtr. (12.1127 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गुलाब रामा मराडे (Khata: 23)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8663837,18.2056076,0 74.8662524,18.2052333,0 74.8659132,18.2051293,0 74.865717,18.2048757,0 74.8645189,18.203337,0 74.8644563,18.2023222,0 74.8633322,18.2025083,0 74.8631401,18.2026293,0 74.8628841,18.2027321,0 74.8625289,18.2028745,0 74.8621143,18.2027128,0 74.8610074,18.2022785,0 74.8604659,18.2024109,0 74.8601507,18.2019531,0 74.859584,18.2020103,0 74.8591343,18.2012175,0 74.858101,18.2013043,0 74.858284,18.2016439,0 74.8586751,18.2020264,0 74.8591733,18.2023614,0 74.8604955,18.2034178,0 74.8610638,18.2038258,0 74.8618423,18.2042234,0 74.8625467,18.2044162,0 74.8634561,18.204538,0 74.8642485,18.2046297,0 74.8646387,18.2047269,0 74.8650392,18.2049129,0 74.866006,18.2056414,0 74.8663837,18.2056076,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> anfSG7cvTUK1SjpdMINhAQ<br/>
+        <b>Calculated Area:</b> 59329.85 Sq. Mtr. (5.9330 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन एकनाथ काळे (Khata: 149)<br/>• ज्ञानदेव शंकर हास्पे (Khata: 164)<br/>• पुष्पा जगन्नाथ काळे (Khata: 172)<br/>• महानंदा गोरख काळे, पंकज गोरख काळे, सोनाली गोरख काळे अपाक आई महानंदा, स्वाती राजेंद्र चौधरी (Khata: 22)<br/>• निलेश एकनाथ काळे (Khata: 298)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8644563,18.2023222,0 74.8652351,18.2021873,0 74.8652687,18.2017631,0 74.8654045,18.2001687,0 74.8637942,18.200115,0 74.8637688,18.2005116,0 74.8626409,18.2007062,0 74.8631401,18.2026293,0 74.8633322,18.2025083,0 74.8644563,18.2023222,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> MFiWwk2mRP-0VYh68PpY-A<br/>
+        <b>Calculated Area:</b> 14876.99 Sq. Mtr. (1.4877 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.13 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक पांडुरंग चव्हाण (Khata: 5)<br/>• मंगल  युवराज चव्‍हाण (Khata: 598)<br/>• किसन  पांडुरंग चव्हाण (Khata: 652)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8652351,18.2021873,0 74.8644563,18.2023222,0 74.8645189,18.203337,0 74.865717,18.2048757,0 74.8652752,18.2039358,0 74.8652351,18.2021873,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> HCFH2YVqRv2SYCJDjakJFg<br/>
+        <b>Calculated Area:</b> 86812.31 Sq. Mtr. (8.6812 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनंदा तुकाराम कोयले (Khata: 494)<br/>• छाया अर्जुन करे (Khata: 510)<br/>• अंकुश भिमराव जाधव (Khata: 6)<br/>• अभिमन्यु अर्जुन करे (Khata: 600)<br/>• नितीन वसंत गावडे (Khata: 625)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8671049,18.2055431,0 74.8670422,18.204175,0 74.8672479,18.2035696,0 74.8672485,18.2035312,0 74.8678193,18.2018721,0 74.8679613,18.2014502,0 74.8652687,18.2017631,0 74.8652351,18.2021873,0 74.8652752,18.2039358,0 74.865717,18.2048757,0 74.8659132,18.2051293,0 74.8662524,18.2052333,0 74.8663837,18.2056076,0 74.8671049,18.2055431,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> BhcypA8ySh-OHXXDEzxRRw<br/>
+        <b>Calculated Area:</b> 36878.84 Sq. Mtr. (3.6879 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.24 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापु साधु काळे (Khata: 198)<br/>• रुमाबाई  कैलास  बांडे (Khata: 561)<br/>• आण्णा संजय येडे (Khata: 622)<br/>• सचिन  एकनाथ  काळे (Khata: 648)<br/>• अक्षय  रामदास  जाधव (Khata: 677)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8679613,18.2014502,0 74.8679753,18.2014086,0 74.867978,18.2014004,0 74.8680512,18.2009806,0 74.868101,18.2007184,0 74.8654045,18.2001687,0 74.8652687,18.2017631,0 74.8679613,18.2014502,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> n2cTI9Q5RayXkpK1x4uXog<br/>
+        <b>Calculated Area:</b> 35975.52 Sq. Mtr. (3.5976 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शंकर  दत्तात्रय चव्हाण (Khata: 144)<br/>• विशाल विलास येडे अपाक आई सुवर्णा, सोनाली विलास येडे अपाक आई सुवर्णा, सुवर्णा विलास येडे (Khata: 194)<br/>• मारुती माऱ्याप्पा वाघमोडे (Khata: 475)<br/>• आण्णा संजय येडे (Khata: 622)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8683449,18.1994339,0 74.8654228,18.199296,0 74.8654045,18.2001687,0 74.868101,18.2007184,0 74.8683449,18.1994339,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> v14jKWqzQGy5UgxQ8kq4Vw<br/>
+        <b>Calculated Area:</b> 27724.77 Sq. Mtr. (2.7725 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलिप अंबादास वाघमोडे (Khata: 117)<br/>• रामदास म-याप्पा वाघमोडे (Khata: 246)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8684767,18.1987459,0 74.8654418,18.1984046,0 74.8654228,18.199296,0 74.8683449,18.1994339,0 74.8684462,18.1989004,0 74.8684767,18.1987459,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> _3EwKD9MRqe9cLKopAO-Ng<br/>
+        <b>Calculated Area:</b> 33245.03 Sq. Mtr. (3.3245 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.49 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मुकुंद एकनाथ फासे (Khata: 11)<br/>• रुक्मीणी मच्छिंद्र भोसले (Khata: 163)<br/>• आण्णा संजय येडे (Khata: 622)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8685778,18.1982349,0 74.8686104,18.197856,0 74.8670454,18.1976694,0 74.8662428,18.1975741,0 74.8654623,18.1974817,0 74.8654418,18.1984046,0 74.8684767,18.1987459,0 74.8685778,18.1982349,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> CEJebI3URgWGi3p351XRsA<br/>
+        <b>Calculated Area:</b> 1187.72 Sq. Mtr. (0.1188 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव शंकर हास्पे (Khata: 164)<br/>• राणुबाई अशोक हास्पे (Khata: 182)<br/>• ताई ज्ञानदेव हास्पे (Khata: 183)<br/>• अशोक शंकर हास्पे (Khata: 208)<br/>• ताई ज्ञानदेव हास्पे (Khata: 233)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8650563,18.1995204,0 74.865029,18.1992712,0 74.8646273,18.1993217,0 74.8646547,18.1995713,0 74.8650563,18.1995204,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> pay8P6XSR46OSdANaVsrig<br/>
+        <b>Calculated Area:</b> 53522.98 Sq. Mtr. (5.3523 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शंकर लक्ष्मण हास्पे (Khata: 143)<br/>• अशोक शंकर हास्पे (Khata: 208)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8654228,18.199296,0 74.8654418,18.1984046,0 74.8654623,18.1974817,0 74.8650383,18.1974368,0 74.8639481,18.1973209,0 74.8635405,18.1974241,0 74.863848,18.1992916,0 74.8637942,18.200115,0 74.8654045,18.2001687,0 74.8654228,18.199296,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> nS2PKN7KRYCE8pLBvLWh9A<br/>
+        <b>Calculated Area:</b> 37518.57 Sq. Mtr. (3.7519 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा सदाशिव माने (Khata: 203)<br/>• चंद्रशेखर पोपट जगताप (Khata: 2442)<br/>• कांतिलाल सदाशिव जगताप (Khata: 345)<br/>• सुरेश सदाशिव जगताप (Khata: 346)<br/>• प्रदिप विठ्ठल  जगताप (Khata: 630)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8637942,18.200115,0 74.863848,18.1992916,0 74.8635405,18.1974241,0 74.8631266,18.1975293,0 74.8628453,18.197601,0 74.8629534,18.1983513,0 74.8628207,18.1989788,0 74.8622688,18.1991729,0 74.8626134,18.1997762,0 74.8626409,18.2007062,0 74.8637688,18.2005116,0 74.8637942,18.200115,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> YLA-4Kg5TQ2ppLuC--qyXA<br/>
+        <b>Calculated Area:</b> 16118.62 Sq. Mtr. (1.6119 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्याणी चंद्रशेखर जगताप (Khata: 2447)<br/>• योगेश  पोपट  जगताप, कविता  आनंदा  कांबळे, कल्याणी  चंद्रशेखर जगताप, सुरेशकुमार  लवा   साबळे (Khata: 2448)<br/>• योगेश पोपट जगताप (Khata: 752)<br/>• विद्या  संदिपान  लावंड (Khata: 754)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8628453,18.197601,0 74.862107,18.1977879,0 74.8615603,18.1979263,0 74.8622688,18.1991729,0 74.8628207,18.1989788,0 74.8629534,18.1983513,0 74.8628453,18.197601,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> m-tK1BwHSoK-QLZlpsSMtg<br/>
+        <b>Calculated Area:</b> 10584.44 Sq. Mtr. (1.0584 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्‍पना  सुरेश  जगताप (Khata: 553)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.862107,18.1977879,0 74.8618737,18.1963518,0 74.8611265,18.1969411,0 74.8615603,18.1979263,0 74.862107,18.1977879,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> nQxCCjGJTBChy8AUtIdYQw<br/>
+        <b>Calculated Area:</b> 16901.65 Sq. Mtr. (1.6902 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोदावरी दगडू टुले, पद्मिनी बापू कारंडे, पूजा बाळासो देवगुंडे, महानंदा बाळासो देवगुंडे, रंजना सदाशिव मासाळ, रुपाली बाळासो देवगुंडे, विमल प्रल्हाद नरुटे, विमल महादेव करगळ, सचिन बाळासो देवगुंडे, सारिका बाळासो देवगुंडे, भानुदास नारायण देवगुंडे (Khata: 446)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8618737,18.1963518,0 74.861723,18.1954168,0 74.8603093,18.1955061,0 74.8611265,18.1969411,0 74.8618737,18.1963518,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> 7a4C_qnrTcCsNsck19bBiA<br/>
+        <b>Calculated Area:</b> 41239.38 Sq. Mtr. (4.1239 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी दत्तात्रय चव्हाण (Khata: 146)<br/>• विजया शंकर चव्हाण (Khata: 4)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8628453,18.197601,0 74.8631266,18.1975293,0 74.862737,18.1968117,0 74.8638446,18.1968339,0 74.8635175,18.1952843,0 74.861723,18.1954168,0 74.8618737,18.1963518,0 74.862107,18.1977879,0 74.8628453,18.197601,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> MtUoq85IR3S17GGHUET9dQ<br/>
+        <b>Calculated Area:</b> 7066.21 Sq. Mtr. (0.7066 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• पद्मीनी बापु कारंडे (Khata: 68)<br/>• बापु विठ्ठल कारंडे (Khata: 84)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8635405,18.1974241,0 74.8639481,18.1973209,0 74.8638446,18.1968339,0 74.862737,18.1968117,0 74.8631266,18.1975293,0 74.8635405,18.1974241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> 4GAxonU2RjmTzd7MKPxnaA<br/>
+        <b>Calculated Area:</b> 28479.42 Sq. Mtr. (2.8479 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• प्रमोद बाबासो घारे, सुहास बाबासो घारे, प्रभाकर बाबासो घारे (Khata: 79)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8648509,18.1954012,0 74.8635376,18.1952827,0 74.8635175,18.1952843,0 74.8638446,18.1968339,0 74.8639481,18.1973209,0 74.8650383,18.1974368,0 74.8648509,18.1954012,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> TePSXtEmQnaXQfB9MWOdAg<br/>
+        <b>Calculated Area:</b> 30936.55 Sq. Mtr. (3.0937 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष पंढरिनाथ कांबळे, सुरेश पंढरिनाथ कांबळे, हरुबाई पंढरिनाथ कांबळे, अलका ज्ञानदेव जगताप, विलास पंढरिनाथ कांबळे (Khata: 304)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)<br/>• अमेय अशोक कांबळे (Khata: 668)<br/>• मधुकर बाबु कांबळे (Khata: 306)<br/>• आबा लक्ष्‍मण कांबळे, नंदा भाऊसाहेब गायकवाड, नयना बलभिम चव्‍हाण, बायसा नारायण भागवत, बाळु लक्ष्‍मण कांबळे, कलावती लक्ष्‍मण कांबळे, बायडाबाई रामचंद्र भोसले (Khata: 580)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8662505,18.1955269,0 74.8657057,18.1954777,0 74.8648509,18.1954012,0 74.8650383,18.1974368,0 74.8654623,18.1974817,0 74.8662428,18.1975741,0 74.8662505,18.1955269,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> sdXedhFuTJKv-tJUchKkCQ<br/>
+        <b>Calculated Area:</b> 18662.05 Sq. Mtr. (1.8662 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव तुकाराम चव्हाण (Khata: 171)<br/>• ताई ज्ञानदेव हास्पे (Khata: 233)<br/>• राणुबाई उर्फ राणी अशोक हास्पे (Khata: 234)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8669972,18.1955941,0 74.8662505,18.1955269,0 74.8662428,18.1975741,0 74.8670454,18.1976694,0 74.8669972,18.1955941,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> WOGP6azZRzG4Gl5X6JlM1w<br/>
+        <b>Calculated Area:</b> 41127.01 Sq. Mtr. (4.1127 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रखमाबाई अंबादास वाघमोडे (Khata: 200)<br/>• रामा मरीआप्पा वाघमोडे (Khata: 201)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8687903,18.1957577,0 74.8669972,18.1955941,0 74.8670454,18.1976694,0 74.8686104,18.197856,0 74.86879,18.1957606,0 74.8687903,18.1957577,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> N_1BniMgRtqgG_I9jq_H0A<br/>
+        <b>Calculated Area:</b> 137401.73 Sq. Mtr. (13.7402 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरिभाऊ  निवृत्ती रणसिंग (Khata: 162)<br/>• ज्ञानदेव  निवृत्ती  रणसिंग (Khata: 167)<br/>• सोपान निवृत्ती लोहार (Khata: 168)<br/>• प्रकाश एकनाथ रणशिंग (Khata: 170)<br/>• बाळासाहेब नामदेव रणशिंग (Khata: 2452)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8688648,18.1949494,0 74.8688958,18.1946077,0 74.8689434,18.1940829,0 74.8689662,18.1938162,0 74.8689676,18.193793,0 74.8689758,18.1936413,0 74.8689785,18.1935946,0 74.869264,18.1926652,0 74.8692857,18.1915756,0 74.8680736,18.1919698,0 74.8669652,18.192139,0 74.8656602,18.19234,0 74.8658421,18.1942645,0 74.8657057,18.1954777,0 74.8662505,18.1955269,0 74.8669972,18.1955941,0 74.8687903,18.1957577,0 74.8688648,18.1949494,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> xcnQuYkAQWeatmvNeRSfrw<br/>
+        <b>Calculated Area:</b> 83642.36 Sq. Mtr. (8.3642 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालनबाई एकनाथ गावडे (Khata: 104)<br/>• नवनाथ लक्ष्मण नाझीरकर (Khata: 124)<br/>• गजश्री  हनुमंत नाझीरकर, मयुरी  गोपाळकृष्ण आचार्य, स्वप्नील हनुमंत नाझीरकर (Khata: 132)<br/>• आप्पा लक्ष्मण नाझीरकर (Khata: 178)<br/>• दादा लक्ष्मण नाझीरकर (Khata: 180)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8656602,18.19234,0 74.8632896,18.192488,0 74.8632698,18.1926939,0 74.8633777,18.194086,0 74.8632644,18.1940773,0 74.8635175,18.1952843,0 74.8635376,18.1952827,0 74.8648509,18.1954012,0 74.8657057,18.1954777,0 74.8658421,18.1942645,0 74.8656602,18.19234,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> GOL58K-oQe2IYE_R_nHNiw<br/>
+        <b>Calculated Area:</b> 56060.56 Sq. Mtr. (5.6061 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा सदाशिव माने (Khata: 203)<br/>• भागुबाई दादा माने, तुकाराम दादा माने (Khata: 261)<br/>• दत्तात्रय बापु कारंडे (Khata: 340)<br/>• लक्ष्मण बापु कारंडे (Khata: 726)<br/>• बापु विठ्ठल कारंडे (Khata: 84)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.861723,18.1954168,0 74.8635175,18.1952843,0 74.8632644,18.1940773,0 74.8615263,18.1939865,0 74.8595717,18.194113,0 74.8596213,18.194288,0 74.8603093,18.1955061,0 74.861723,18.1954168,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> avpd4nlTR7ikamxuIaS88A<br/>
+        <b>Calculated Area:</b> 71020.06 Sq. Mtr. (7.1020 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरज जालिदंर काळे (Khata: 619)<br/>• हिराबाई  बळीराम  जगदाळे (Khata: 646)<br/>• पोपट  सदाशिव  जगताप (Khata: 647)<br/>• भजनदास रंगनाथ देवकर, भाऊसाहेब रंगनाथ देवकर, रमेश बलभिम देवकर, बबन रंगनाथ देवकर, सावित्रा शिवराम देवकर, नंदकुमार बलभिम देवकर, रामदास रंगनाथ देवकर, बाळु शिवराम देवकर, बिभिषण शिवराम देवकर (Khata: 86)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8632644,18.1940773,0 74.8633777,18.194086,0 74.8632698,18.1926939,0 74.8596707,18.1921711,0 74.8596531,18.1930356,0 74.8592732,18.1930504,0 74.8595717,18.194113,0 74.8615263,18.1939865,0 74.8632644,18.1940773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> Idk9zpB8RUi8l-qDeo2d0g<br/>
+        <b>Calculated Area:</b> 729.56 Sq. Mtr. (0.0730 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रंगनाथ हरी देवकर (Khata: 476)<br/>• सुरज जालिदंर काळे (Khata: 619)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8628793,18.1931528,0 74.8628827,18.1929507,0 74.8625738,18.1929577,0 74.8625705,18.1931597,0 74.8628793,18.1931528,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> ZIBaptxeS62NsTovRBX4YQ<br/>
+        <b>Calculated Area:</b> 35691.91 Sq. Mtr. (3.5692 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश एकनाथ काळे (Khata: 298)<br/>• गणपत रावसो काळे (Khata: 354)<br/>• यशोदा गणपत काळे (Khata: 416)<br/>• संतोष गणपत काळे (Khata: 562)<br/>• संदीप एकनाथ काळे (Khata: 626)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8656602,18.19234,0 74.8655964,18.190826,0 74.8647357,18.1909538,0 74.8647307,18.1911357,0 74.8634066,18.1912525,0 74.8632896,18.192488,0 74.8656602,18.19234,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> -dDTV5fjT7uAbDZjlAmYsw<br/>
+        <b>Calculated Area:</b> 44034.47 Sq. Mtr. (4.4034 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गिरजाबाई संभाजी इजगुडे (Khata: 16)<br/>• लखन महादेव इजगुडे (Khata: 417)<br/>• नवीन मुठा उजवा कालवा संपादीत क्षेत्र (Khata: 578)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8692857,18.1915756,0 74.8692857,18.1915748,0 74.8693119,18.1902618,0 74.869318,18.1900805,0 74.8668205,18.1906304,0 74.8669652,18.192139,0 74.8680736,18.1919698,0 74.8692857,18.1915756,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> F4fis5X_Sa-CovbLQPcxLg<br/>
+        <b>Calculated Area:</b> 143075.99 Sq. Mtr. (14.3076 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रभागा विठ्ठल जगताप (Khata: 207)<br/>• अशोक शंकर हास्पे (Khata: 208)<br/>• पुष्पा नानासो देवगुंडे (Khata: 359)<br/>• वैजयंता हनुमंत देवगुंडे (Khata: 361)<br/>• छाया गणपत देवगुंडे (Khata: 362)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8669652,18.192139,0 74.8668205,18.1906304,0 74.869318,18.1900805,0 74.8693412,18.1893867,0 74.8692936,18.1888006,0 74.8663384,18.1892483,0 74.8662226,18.1892605,0 74.8655777,18.1893289,0 74.8654621,18.1893411,0 74.8647962,18.1894114,0 74.86475,18.1894163,0 74.8646928,18.1894148,0 74.8640296,18.1893976,0 74.8639215,18.1893946,0 74.8636656,18.1893875,0 74.8635584,18.1893843,0 74.863386,18.1893794,0 74.8632782,18.1893762,0 74.8627102,18.1893594,0 74.8626923,18.1893589,0 74.8626851,18.1894782,0 74.862584,18.1911682,0 74.8629387,18.191107,0 74.8634066,18.1912525,0 74.8647307,18.1911357,0 74.8647357,18.1909538,0 74.8655964,18.190826,0 74.8656602,18.19234,0 74.8669652,18.192139,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> AfEB9k9HQjS-MUpFKH5Ugw<br/>
+        <b>Calculated Area:</b> 47172.54 Sq. Mtr. (4.7173 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.18 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शालन पांडूरंग नायकुडे (Khata: 173)<br/>• जनाबाई पांडूरंग काळे (Khata: 202)<br/>• दादा सदाशिव माने (Khata: 203)<br/>• मारुती सदाशिव माने (Khata: 206)<br/>• सावित्रा मारुती माने (Khata: 420)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8632896,18.192488,0 74.8634066,18.1912525,0 74.8629387,18.191107,0 74.862584,18.1911682,0 74.8625651,18.191484,0 74.8614945,18.1913231,0 74.8614365,18.1913229,0 74.8613328,18.191322,0 74.8603954,18.1913138,0 74.8603482,18.1913257,0 74.8602647,18.1913464,0 74.8599183,18.1914322,0 74.8599693,18.1916705,0 74.8599069,18.1918063,0 74.8596935,18.1918055,0 74.8595513,18.1920665,0 74.8590353,18.1920625,0 74.8590381,18.1920782,0 74.8596707,18.1921711,0 74.8632698,18.1926939,0 74.8632896,18.192488,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> y0DrtxGtQFapjkJgOcQr9Q<br/>
+        <b>Calculated Area:</b> 5535.43 Sq. Mtr. (0.5535 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल शिवाजी हास्पे, रत्‍नमाला तानाजी देवकर, सिंधुबाई शिवाजी हास्पे, युवराज शिवाजी हास्पे (Khata: 302)<br/>• शंकर लक्ष्‍मण हास्‍पे (Khata: 583)<br/>• अर्जुन लक्ष्‍मण हास्‍पे (Khata: 584)<br/>• हिराबाई  बळीराम  जगदाळे (Khata: 646)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8596707,18.1921711,0 74.8590381,18.1920782,0 74.8590986,18.1924343,0 74.8592732,18.1930504,0 74.8596531,18.1930356,0 74.8596707,18.1921711,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>124</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 124<br/>
+        <b>Plot ID:</b> PXxX_YD_RQWWgyQzkD2GgQ<br/>
+        <b>Calculated Area:</b> 44626.44 Sq. Mtr. (4.4626 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अलका निर्वाधात थुल, कौशल्या उत्तम लोंढे, रेखा विजय साबळे, रेखा सुरेश रेवाळे, शंकर लक्ष्मण कांबळे, राजु लक्ष्मण कांबळे (Khata: 123)<br/>• रेखा साहेबराव लावंड (Khata: 204)<br/>• बकुळाबाई सुखदेव भगत (Khata: 238)<br/>• सुरेशकुमार  लवा साबळे, सुनिता   विनायक  चव्हाण, सिमा महेश  मेश्राम, कविता  आनंदा कांबळे, गंगा अजित भोसले, निखिल विनायक चव्हाण, रमेश  लवा साबळे, मनिषा विनायक चव्हाण (Khata: 2449)<br/>• महादेव अर्जुन हास्पे (Khata: 249)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8589652,18.1925812,0 74.858838,18.1920447,0 74.8581925,18.1909949,0 74.856588,18.1918024,0 74.8561622,18.1919554,0 74.8572227,18.1934592,0 74.8589652,18.1925812,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>125</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 125<br/>
+        <b>Plot ID:</b> QC0CNVx2SqaNgHXqxdvifw<br/>
+        <b>Calculated Area:</b> 24096.12 Sq. Mtr. (2.4096 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशरबाई कांतीलाल मराडे (Khata: 165)<br/>• मारुती माणिक गावडे (Khata: 258)<br/>• आबासो तुळशिराम लावड (Khata: 448)<br/>• रामा धोंडिबा गावडे (Khata: 507)<br/>• राजकुमार तुळशिराम लावंड (Khata: 623)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8568718,18.1932481,0 74.8560762,18.1919865,0 74.8547856,18.1924507,0 74.8548463,18.1934908,0 74.8568718,18.1932481,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>126</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 126<br/>
+        <b>Plot ID:</b> f4uzM-apTr-V3xffWPwQbw<br/>
+        <b>Calculated Area:</b> 27921.12 Sq. Mtr. (2.7921 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.26 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीकृष्ण लक्ष्मण सोनवले (Khata: 125)<br/>• दत्तात्रय लक्ष्मण सोनवले (Khata: 569)<br/>• रविंद्र लक्ष्मण सोनवले (Khata: 570)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8553794,18.1973727,0 74.8554776,18.1968126,0 74.8555081,18.1966371,0 74.8555669,18.1963038,0 74.8554692,18.1952023,0 74.8548701,18.1938965,0 74.8548463,18.1934908,0 74.8547856,18.1924507,0 74.8546267,18.1925077,0 74.8546033,18.1925112,0 74.8545805,18.1938586,0 74.8548886,18.1954724,0 74.8547448,18.1971845,0 74.8552345,18.1974238,0 74.8553552,18.1975096,0 74.8553794,18.1973727,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>127</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 127<br/>
+        <b>Plot ID:</b> ekAimcvnS76BHLFwZfhNng<br/>
+        <b>Calculated Area:</b> 23110.64 Sq. Mtr. (2.3111 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.55 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अ.पा.क सुजाता चंद्रकांत सोनवले, अमोल चंद्रकांत सोनवले, आप्पा दादा सोनवले, गोवर्धन चंद्रकांत सोनवले, नवनाथ गजानन सोनवले, बापु महादेव सोनवले, रामदास दादा सोनवले, सिंधु अजिनाथ लावंड, हिराबाई गजानन सोनवले, गोरख गजानन सोनवले (Khata: 47)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8546033,18.1925112,0 74.8545278,18.1925222,0 74.8542442,18.194244,0 74.8543142,18.1952994,0 74.8540752,18.1968448,0 74.8547448,18.1971845,0 74.8548886,18.1954724,0 74.8545805,18.1938586,0 74.8546033,18.1925112,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>128</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 128<br/>
+        <b>Plot ID:</b> 3kwbHcpPQLaTBZZz9Bs56A<br/>
+        <b>Calculated Area:</b> 1760.46 Sq. Mtr. (0.1760 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल चंद्रकांत सोनवले, अर्जुन रामा सोनवले, आप्पा दादा सोनवले, गोरख गजानन सोनवले, गोवर्धन चंद्रकांत सोनवले अपाक सुजाता चंद्रकांत सोनवले, जनाबाई लक्ष्मण सोनवले, दत्तात्रय लक्ष्मण सोनवले, दत्तु नारायण सोनवले, नवनाथ गजानन सोनवले, नामदेव नारायण सोनवले, बापु महादेव सोनवले, रविंद्र लक्ष्मण सोनवले, रामदास दादा सोनवले, विठ्ठल नारायण सोनवले, शेंवताबाई लक्ष्मण सोनवले, श्रीकृष्ण लक्ष्मण सोनवले, सारिका लक्ष्मण सोनवले, सिंधु अजिनाथ लावंड, हिराबाई गजानन सोनवले, शंकर रामा सोनवले (Khata: 613)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8543142,18.1952994,0 74.8538946,18.1967537,0 74.8540752,18.1968448,0 74.8543142,18.1952994,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>129</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 129<br/>
+        <b>Plot ID:</b> tQZNI0kLQKeq1wUuKh2B5A<br/>
+        <b>Calculated Area:</b> 32078.3 Sq. Mtr. (3.2078 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्विनी योगेश सोनवले (Khata: 2458)<br/>• नामदेव नारायण सोनवले (Khata: 423)<br/>• दत्तु नारायण सोनवले (Khata: 424)<br/>• विठ्ठल नारायण सोनवले (Khata: 60)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8543142,18.1952994,0 74.8542442,18.194244,0 74.8545278,18.1925222,0 74.8535837,18.1926609,0 74.8536187,18.1954629,0 74.8535182,18.1964375,0 74.853776,18.1966937,0 74.8538946,18.1967537,0 74.8543142,18.1952994,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>130</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> मराडे वाडी (मराडे_वाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 130<br/>
+        <b>Plot ID:</b> pz4NOSuVTRy6uKce83x5bw<br/>
+        <b>Calculated Area:</b> 45665.89 Sq. Mtr. (4.5666 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.1 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोहर सदाशिव अडागळे (Khata: 205)<br/>• नामदेव नारायण सोनवले (Khata: 423)<br/>• दत्तु नारायण सोनवले (Khata: 424)<br/>• नानासाहेब बाळासाहेब पवार (Khata: 551)<br/>• स्वाती कैलास मराडे (Khata: 552)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8535837,18.1926609,0 74.8527676,18.1927809,0 74.8524299,18.1946741,0 74.8521592,18.1959304,0 74.853335,18.1963077,0 74.8535182,18.1964375,0 74.8536187,18.1954629,0 74.8535837,18.1926609,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

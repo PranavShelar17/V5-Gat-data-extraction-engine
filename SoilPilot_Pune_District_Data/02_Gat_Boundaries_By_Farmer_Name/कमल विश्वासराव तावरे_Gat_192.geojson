@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "name": "कमल विश्वासराव तावरे_Gat_192",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "कमल विश्वासराव तावरे_Gat_192",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5262117,
+              18.1214924
+            ],
+            [
+              74.5261366,
+              18.1212895
+            ],
+            [
+              74.5260685,
+              18.1212715
+            ],
+            [
+              74.5260202,
+              18.1211065
+            ],
+            [
+              74.5259614,
+              18.1211203
+            ],
+            [
+              74.5258605,
+              18.1207041
+            ],
+            [
+              74.5256763,
+              18.1207579
+            ],
+            [
+              74.5258032,
+              18.1212451
+            ],
+            [
+              74.5256804,
+              18.1212811
+            ],
+            [
+              74.525778,
+              18.1216486
+            ],
+            [
+              74.5262117,
+              18.1214924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "कमल विश्वासराव तावरे",
+        "gat_number": "192",
+        "khata_number": "7505",
+        "recorded_area_ha": 0.28,
+        "pot_kharaba_ha": 0.02,
+        "total_gat_area_sqm": 2982.76,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.121219,
+        "centroid_longitude": 74.5259462,
+        "all_co_holders_on_gat": [
+          "कमल विश्वासराव तावरे"
+        ]
+      }
+    }
+  ]
+}

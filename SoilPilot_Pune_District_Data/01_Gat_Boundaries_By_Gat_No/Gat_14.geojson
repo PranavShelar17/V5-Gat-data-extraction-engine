@@ -1,0 +1,128 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_14_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_14",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5183662,
+              18.1328536
+            ],
+            [
+              74.5174009,
+              18.1327327
+            ],
+            [
+              74.5169645,
+              18.132696
+            ],
+            [
+              74.5169421,
+              18.1326898
+            ],
+            [
+              74.5169022,
+              18.1342304
+            ],
+            [
+              74.5173492,
+              18.1344067
+            ],
+            [
+              74.5174175,
+              18.1343401
+            ],
+            [
+              74.5183599,
+              18.1328649
+            ],
+            [
+              74.5183662,
+              18.1328536
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "14",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 18293.0,
+        "area_hectares": 1.8293,
+        "centroid_latitude": 18.1332964,
+        "centroid_longitude": 74.5175632,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "कोमल  हितेश  पटेल, मोहन  खिमजी  पटेल, वसंत  खिमजी  पटेल, वसंता  खिमजी  पटेल",
+          "धनजी नानजी पटेल",
+          "भिमजी मुलजी पटेल",
+          "रतनजी मुलजी पटेल",
+          "लालजी मुलजी पटेल"
+        ],
+        "khata_numbers": [
+          "391",
+          "196",
+          "851",
+          "779",
+          "661"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "14",
+            "holder_name": "कोमल  हितेश  पटेल, मोहन  खिमजी  पटेल, वसंत  खिमजी  पटेल, वसंता  खिमजी  पटेल",
+            "khata_no": "196",
+            "recorded_area": 0.4453,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "14",
+            "holder_name": "धनजी नानजी पटेल",
+            "khata_no": "391",
+            "recorded_area": 0.457,
+            "pot_kharaba": 0.03,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "14",
+            "holder_name": "भिमजी मुलजी पटेल",
+            "khata_no": "661",
+            "recorded_area": 0.4453,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "14",
+            "holder_name": "रतनजी मुलजी पटेल",
+            "khata_no": "779",
+            "recorded_area": 0.457,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "14",
+            "holder_name": "लालजी मुलजी पटेल",
+            "khata_no": "851",
+            "recorded_area": 0.4454,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "उज्वला संतोष निंबाळकर_Gat_590",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "उज्वला संतोष निंबाळकर_Gat_590",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4896483,
+              18.1530351
+            ],
+            [
+              74.4896641,
+              18.1528101
+            ],
+            [
+              74.4873035,
+              18.1530101
+            ],
+            [
+              74.4872585,
+              18.1532613
+            ],
+            [
+              74.4896483,
+              18.1530351
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "उज्वला संतोष निंबाळकर",
+        "gat_number": "590",
+        "khata_number": "7261",
+        "recorded_area_ha": 0.72,
+        "pot_kharaba_ha": 0.09,
+        "total_gat_area_sqm": 6542.83,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1530303,
+        "centroid_longitude": 74.4887045,
+        "all_co_holders_on_gat": [
+          "उज्वला संतोष निंबाळकर, तानाजी साहेबराव जगताप, रविंद्र पांडुरंग जगताप, रामचंद्र साहेबराव जगताप, लक्ष्मण साहेबराव जगताप, वंदना पोपट साळुंखे, शिवाजी साहेबराव जगताप, ताराबाई पांडुरंग जगताप"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "name": "स्वाती उदयसिंह भोसले_Gat_48",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "स्वाती उदयसिंह भोसले_Gat_48",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5178101,
+              18.1277379
+            ],
+            [
+              74.5181927,
+              18.1276804
+            ],
+            [
+              74.5178933,
+              18.1269513
+            ],
+            [
+              74.517837,
+              18.1268141
+            ],
+            [
+              74.5178107,
+              18.1268231
+            ],
+            [
+              74.517373,
+              18.1269711
+            ],
+            [
+              74.5174159,
+              18.1272067
+            ],
+            [
+              74.5175205,
+              18.1277815
+            ],
+            [
+              74.5178101,
+              18.1277379
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "स्वाती उदयसिंह भोसले",
+        "gat_number": "48",
+        "khata_number": "8787",
+        "recorded_area_ha": 0.1,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 5954.04,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1273004,
+        "centroid_longitude": 74.5177404,
+        "all_co_holders_on_gat": [
+          "संतोषकुमार भालचंद्र गायकवाड",
+          "भालचंद्र दादासो गायकवाड",
+          "स्वाती उदयसिंह भोसले"
+        ]
+      }
+    }
+  ]
+}

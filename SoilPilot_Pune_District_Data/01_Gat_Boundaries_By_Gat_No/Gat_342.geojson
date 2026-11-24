@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_342_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_342",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5104616,
+              18.1012539
+            ],
+            [
+              74.5103461,
+              18.1002389
+            ],
+            [
+              74.5100161,
+              18.1002224
+            ],
+            [
+              74.5100109,
+              18.1003263
+            ],
+            [
+              74.5087561,
+              18.1002911
+            ],
+            [
+              74.5087962,
+              18.1005439
+            ],
+            [
+              74.5088445,
+              18.1008488
+            ],
+            [
+              74.5089029,
+              18.1012174
+            ],
+            [
+              74.5089062,
+              18.1012387
+            ],
+            [
+              74.5104616,
+              18.1012539
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "342",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 17584.34,
+        "area_hectares": 1.7584,
+        "centroid_latitude": 18.1007435,
+        "centroid_longitude": 74.5095502,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "निलम प्रमोद जाधव",
+          "उत्कर्ष  प्रमोद  जाधव",
+          "यश  प्रमोद  जाधव",
+          "प्रमोद मानसिंग जाधव"
+        ],
+        "khata_numbers": [
+          "985",
+          "7791",
+          "7792",
+          "3283"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "342",
+            "holder_name": "निलम प्रमोद जाधव",
+            "khata_no": "3283",
+            "recorded_area": 0.46,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "342",
+            "holder_name": "उत्कर्ष  प्रमोद  जाधव",
+            "khata_no": "7791",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "342",
+            "holder_name": "यश  प्रमोद  जाधव",
+            "khata_no": "7792",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "342",
+            "holder_name": "प्रमोद मानसिंग जाधव",
+            "khata_no": "985",
+            "recorded_area": 0.46,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

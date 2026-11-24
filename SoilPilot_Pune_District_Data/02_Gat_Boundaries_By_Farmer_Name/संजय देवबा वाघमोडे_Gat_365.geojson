@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "संजय देवबा वाघमोडे_Gat_365",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "संजय देवबा वाघमोडे_Gat_365",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5064745,
+              18.0989812
+            ],
+            [
+              74.5064702,
+              18.0989696
+            ],
+            [
+              74.506364,
+              18.0986615
+            ],
+            [
+              74.5062428,
+              18.0983096
+            ],
+            [
+              74.5056022,
+              18.0984427
+            ],
+            [
+              74.5054281,
+              18.0984918
+            ],
+            [
+              74.5055886,
+              18.0991905
+            ],
+            [
+              74.5064745,
+              18.0989812
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "संजय देवबा वाघमोडे",
+        "gat_number": "365",
+        "khata_number": "700",
+        "recorded_area_ha": 0.1,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 7317.07,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.0987535,
+        "centroid_longitude": 74.5060806,
+        "all_co_holders_on_gat": [
+          "सुधीर श्रीपाद चावरे",
+          "संजय देवबा वाघमोडे"
+        ]
+      }
+    }
+  ]
+}

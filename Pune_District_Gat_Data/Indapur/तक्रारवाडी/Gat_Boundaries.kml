@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>तक्रारवाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> HtprJ7nRQU-2NMAPFpz8lw<br/>
+        <b>Calculated Area:</b> 34312.09 Sq. Mtr. (3.4312 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.97 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7811667,18.2887248,0 74.7809023,18.2886481,0 74.7789417,18.2889004,0 74.7788718,18.2891266,0 74.7788677,18.2892613,0 74.7788857,18.289414,0 74.7789512,18.2896398,0 74.7789762,18.2897861,0 74.7789762,18.2899794,0 74.7789689,18.2903462,0 74.7789698,18.2903527,0 74.7789727,18.2903725,0 74.7790416,18.2903726,0 74.7802138,18.2903751,0 74.7803929,18.2901267,0 74.780484,18.290002,0 74.7807527,18.2897638,0 74.781049,18.2889769,0 74.7811667,18.2887248,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> AJTwJsdAR9uGnLYB6PrgwQ<br/>
+        <b>Calculated Area:</b> 23092.1 Sq. Mtr. (2.3092 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7817613,18.2940785,0 74.7817319,18.2940099,0 74.7811385,18.2926202,0 74.7811174,18.2925709,0 74.7811026,18.2925361,0 74.7810296,18.2923653,0 74.7808195,18.291873,0 74.7807495,18.2917094,0 74.7806156,18.2913957,0 74.7805894,18.2913343,0 74.7805844,18.2913202,0 74.7805574,18.2912434,0 74.7804879,18.2910458,0 74.7804346,18.2908942,0 74.7803683,18.2907055,0 74.7802148,18.29093,0 74.7798036,18.2912777,0 74.7816795,18.294618,0 74.7819422,18.2945022,0 74.7817613,18.2940785,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> Luy0mFQ3TniwzsKSZPSimw<br/>
+        <b>Calculated Area:</b> 35981.88 Sq. Mtr. (3.5982 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• यशोमती बाळासो आटोळे (Khata: 196)<br/>• माधुरी बाळासो आटोळे (Khata: 26)<br/>• जगजीवन बाळासो आटोळे (Khata: 43)<br/>• माधुरी बाळासो आटोळे (Khata: 26)<br/>• महाराष्ट्र शासन  रस्ता  रुंदीकरण क्षेत्र (Khata: 371)<br/>...and 15 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7846457,18.3015077,0 74.7846214,18.3014139,0 74.7836451,18.30146,0 74.7839372,18.303219,0 74.784045,18.3044275,0 74.7839961,18.3048216,0 74.784944,18.3044,0 74.7849311,18.3041568,0 74.78488,18.3030596,0 74.7848709,18.3029724,0 74.7848462,18.3027381,0 74.7848173,18.3023104,0 74.7848167,18.3023007,0 74.7847932,18.302008,0 74.784733,18.3018365,0 74.7846457,18.3015077,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> wLVWu6hVRr2kIH1czL7qkA<br/>
+        <b>Calculated Area:</b> 20227.55 Sq. Mtr. (2.0228 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7835878,18.2881404,0 74.7838289,18.2861502,0 74.7837098,18.2861885,0 74.7835926,18.2862805,0 74.782504,18.2877446,0 74.7819379,18.288495,0 74.7821505,18.2884317,0 74.7823407,18.2883727,0 74.7826466,18.2883274,0 74.783119,18.2882367,0 74.7835878,18.2881404,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> pmgi6bSpRbqtjS6NRl3pVA<br/>
+        <b>Calculated Area:</b> 81330.47 Sq. Mtr. (8.1330 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7864164,18.2876086,0 74.7869211,18.2844226,0 74.7867873,18.2845892,0 74.7865739,18.2847908,0 74.7862905,18.2849282,0 74.7842617,18.285939,0 74.7841127,18.2860099,0 74.7838289,18.2861502,0 74.7835878,18.2881404,0 74.7838187,18.2880928,0 74.7843206,18.2879994,0 74.7846215,18.2879466,0 74.7851418,18.287846,0 74.7855168,18.2877624,0 74.7859251,18.2876963,0 74.7864164,18.2876086,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> NidOqE4tSTuKv0vpoGvDjg<br/>
+        <b>Calculated Area:</b> 104314.53 Sq. Mtr. (10.4315 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.790239,18.2869283,0 74.7888801,18.2849047,0 74.7887993,18.2847821,0 74.7886267,18.2847844,0 74.7883068,18.2843611,0 74.7882467,18.2838463,0 74.7870663,18.2833435,0 74.7870662,18.2833544,0 74.7870947,18.2834982,0 74.7870657,18.2836645,0 74.7870867,18.2838158,0 74.7870902,18.2839079,0 74.7870522,18.2840763,0 74.7869805,18.2843208,0 74.7869211,18.2844226,0 74.7864164,18.2876086,0 74.787021,18.2875059,0 74.7875933,18.2873891,0 74.7881478,18.2873067,0 74.7884938,18.2872364,0 74.788647,18.2872242,0 74.7893777,18.2870825,0 74.7895993,18.2870531,0 74.7899269,18.2869848,0 74.790239,18.2869283,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> _szqvV1OTTa6EXn3CsTsMw<br/>
+        <b>Calculated Area:</b> 57141.11 Sq. Mtr. (5.7141 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7937269,18.2860501,0 74.7936994,18.2855908,0 74.7936977,18.285498,0 74.7921901,18.2855519,0 74.7914911,18.2856722,0 74.7908503,18.2854889,0 74.790345,18.2853815,0 74.7894255,18.2848605,0 74.7890169,18.2848098,0 74.7887993,18.2847821,0 74.7888801,18.2849047,0 74.790239,18.2869283,0 74.7910806,18.2867759,0 74.7914106,18.2867075,0 74.7920547,18.2865761,0 74.7926329,18.2864518,0 74.7928708,18.286388,0 74.7933645,18.286287,0 74.7937269,18.2860501,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> eoTyHamvSuWstcySzG3qtg<br/>
+        <b>Calculated Area:</b> 136258.16 Sq. Mtr. (13.6258 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 19 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7936977,18.285498,0 74.7936885,18.2850111,0 74.7935752,18.2846397,0 74.7934073,18.2845781,0 74.7929434,18.2843739,0 74.7925799,18.2841788,0 74.7924583,18.2841085,0 74.792377,18.2840615,0 74.7922046,18.2839208,0 74.7919415,18.283643,0 74.7916196,18.2834108,0 74.7913928,18.2832809,0 74.7911066,18.2832036,0 74.7909262,18.2831696,0 74.7907054,18.2831337,0 74.7905444,18.2830907,0 74.7900583,18.2829934,0 74.7895816,18.2828779,0 74.7893331,18.2828393,0 74.788976,18.2827039,0 74.7887897,18.2826107,0 74.7885862,18.2825535,0 74.7884605,18.2825544,0 74.7882882,18.2825009,0 74.7880576,18.2824154,0 74.7880058,18.2824037,0 74.7879352,18.2824316,0 74.7876041,18.2823878,0 74.7875366,18.2823789,0 74.7873202,18.2824,0 74.7871729,18.2824319,0 74.7871658,18.2824333,0 74.7870806,18.2824517,0 74.7870663,18.2833435,0 74.7882467,18.2838463,0 74.7883068,18.2843611,0 74.7886267,18.2847844,0 74.7887993,18.2847821,0 74.7890169,18.2848098,0 74.7894255,18.2848605,0 74.790345,18.2853815,0 74.7908503,18.2854889,0 74.7914911,18.2856722,0 74.7921901,18.2855519,0 74.7936977,18.285498,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> dlhFwmjrR1GRi3N8CMiUwg<br/>
+        <b>Calculated Area:</b> 3637.7 Sq. Mtr. (0.3638 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7867693,18.2834276,0 74.7861265,18.2835418,0 74.7856354,18.2841099,0 74.7866126,18.283798,0 74.7867693,18.2834276,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> uK9QjwxQSXyJDc-k71XVkQ<br/>
+        <b>Calculated Area:</b> 13529.51 Sq. Mtr. (1.3530 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.19 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7859795,18.2834579,0 74.7842868,18.2837239,0 74.7840754,18.2853262,0 74.7849711,18.2842676,0 74.7859795,18.2834579,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> PtzqOajvSIaryjq1LzW2Sg<br/>
+        <b>Calculated Area:</b> 79206.81 Sq. Mtr. (7.9207 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7835875,18.2860278,0 74.7840754,18.2853262,0 74.7842868,18.2837239,0 74.7826177,18.2827369,0 74.7820929,18.2826339,0 74.7819465,18.2852912,0 74.7824134,18.2853378,0 74.7824013,18.2867203,0 74.7823941,18.2875315,0 74.7834226,18.2862023,0 74.7835875,18.2860278,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17-A</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17-A<br/>
+        <b>Plot ID:</b> vIGOp2UsRCW-6_lcVJ1uYQ<br/>
+        <b>Calculated Area:</b> 116000.56 Sq. Mtr. (11.6001 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7812396,18.2885683,0 74.7824013,18.2867203,0 74.7824134,18.2853378,0 74.7819465,18.2852912,0 74.7820929,18.2826339,0 74.7826177,18.2827369,0 74.7842868,18.2837239,0 74.7859795,18.2834579,0 74.7861265,18.2835418,0 74.7867693,18.2834276,0 74.786763,18.2833203,0 74.7866798,18.2825259,0 74.7865778,18.2825366,0 74.7863179,18.2825577,0 74.7861839,18.2825886,0 74.7860754,18.2826446,0 74.7857438,18.2828105,0 74.7856655,18.2828497,0 74.7853632,18.2829996,0 74.785191,18.283048,0 74.7850026,18.2830579,0 74.7846633,18.2830288,0 74.7844784,18.2830329,0 74.7843256,18.283074,0 74.7843201,18.2830754,0 74.7839213,18.2830049,0 74.7835265,18.2829127,0 74.7832094,18.2828385,0 74.7829005,18.2827654,0 74.7825169,18.2825829,0 74.7821814,18.2823552,0 74.7820719,18.2822476,0 74.7818952,18.2821624,0 74.7815916,18.2820479,0 74.781584,18.2820452,0 74.7810773,18.2819283,0 74.7810351,18.2819321,0 74.780837,18.2819502,0 74.7809458,18.2827588,0 74.7809646,18.2837012,0 74.780932,18.2846638,0 74.7808674,18.2865264,0 74.7809023,18.2886481,0 74.7811667,18.2887248,0 74.7812396,18.2885683,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17-B</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17-B<br/>
+        <b>Plot ID:</b> rfccFi8CR7-9XXs9aiZCvg<br/>
+        <b>Calculated Area:</b> 7496.38 Sq. Mtr. (0.7496 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7816152,18.288538,0 74.7823941,18.2875315,0 74.7824013,18.2867203,0 74.7812396,18.2885683,0 74.7813451,18.2885562,0 74.7816152,18.288538,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> OmlIWoMpStKWPKKJT3xN_g<br/>
+        <b>Calculated Area:</b> 122624.14 Sq. Mtr. (12.2624 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.19 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7809023,18.2886481,0 74.7808674,18.2865264,0 74.780932,18.2846638,0 74.7809646,18.2837012,0 74.7809458,18.2827588,0 74.780837,18.2819502,0 74.7805182,18.2819732,0 74.7803067,18.2819884,0 74.7800617,18.2820662,0 74.7800387,18.2820864,0 74.7799283,18.2821841,0 74.7798363,18.282289,0 74.7798293,18.2823601,0 74.7798151,18.2825232,0 74.7798824,18.2827235,0 74.7798827,18.2827245,0 74.7799173,18.28286,0 74.7794428,18.2830684,0 74.7794408,18.2830662,0 74.7794964,18.2833774,0 74.7796015,18.2837052,0 74.7797399,18.2840169,0 74.7798072,18.2842332,0 74.7798532,18.2844497,0 74.7798519,18.2847108,0 74.7797867,18.2849578,0 74.7796687,18.2853443,0 74.7796165,18.285575,0 74.779571,18.2858967,0 74.7795123,18.2862305,0 74.7794584,18.2864443,0 74.7794021,18.2865383,0 74.7792724,18.2866783,0 74.7789267,18.2869284,0 74.7788292,18.2870265,0 74.7787256,18.287236,0 74.778628,18.2874439,0 74.7785278,18.2877849,0 74.7784898,18.288029,0 74.7784986,18.2882406,0 74.7785491,18.2884528,0 74.7787698,18.2889783,0 74.7788718,18.2891266,0 74.7789417,18.2889004,0 74.7809023,18.2886481,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> ZzbOeghEQN-t8qcSoOM5hw<br/>
+        <b>Calculated Area:</b> 156551.7 Sq. Mtr. (15.6552 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 37 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.77902,18.2828922,0 74.7788112,18.2828656,0 74.7784741,18.2827682,0 74.7782256,18.2827294,0 74.7780317,18.2827463,0 74.7778091,18.2827849,0 74.7774727,18.2828807,0 74.7772584,18.2829417,0 74.7770234,18.2830128,0 74.7766654,18.2830318,0 74.7764865,18.2830144,0 74.7761822,18.2830852,0 74.7759269,18.2832047,0 74.7756128,18.2832362,0 74.7756615,18.283579,0 74.7763847,18.2858257,0 74.7768402,18.2875787,0 74.7778797,18.2876353,0 74.7779722,18.2875473,0 74.7783323,18.2870403,0 74.7784279,18.2869169,0 74.778606,18.2866891,0 74.7788683,18.2864382,0 74.7791575,18.2861809,0 74.7792534,18.2860603,0 74.7793358,18.2858529,0 74.7793927,18.285584,0 74.7794559,18.285314,0 74.7794448,18.2849968,0 74.7794259,18.2845784,0 74.7793731,18.2843616,0 74.7793238,18.2840142,0 74.779281,18.2837548,0 74.7792284,18.2835424,0 74.77902,18.2828922,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> 5q67HewUQ5SXMjTfwy9ikA<br/>
+        <b>Calculated Area:</b> 146544.37 Sq. Mtr. (14.6544 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.38 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7763847,18.2858257,0 74.7756615,18.283579,0 74.7756128,18.2832362,0 74.7753906,18.2832189,0 74.7752089,18.2831825,0 74.7750053,18.2831354,0 74.7748254,18.2831118,0 74.7746472,18.2830135,0 74.7744464,18.2828699,0 74.7744343,18.2828612,0 74.7742007,18.2824978,0 74.7741186,18.2822708,0 74.7740384,18.2816792,0 74.7739828,18.2814385,0 74.7738222,18.2810348,0 74.77375,18.280847,0 74.7737383,18.2808259,0 74.7736617,18.2806871,0 74.7735694,18.2805678,0 74.7734573,18.2804562,0 74.773275,18.2805261,0 74.7729084,18.2807413,0 74.7729675,18.2816841,0 74.7728918,18.2820758,0 74.7727672,18.2834248,0 74.7728781,18.2839598,0 74.7732773,18.2867153,0 74.7763847,18.2858257,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> 06gx6ZRvTCmJHu6rahXzIA<br/>
+        <b>Calculated Area:</b> 102954.38 Sq. Mtr. (10.2954 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7728781,18.2839598,0 74.7727672,18.2834248,0 74.7728918,18.2820758,0 74.7729675,18.2816841,0 74.7729084,18.2807413,0 74.7724049,18.2808457,0 74.7721225,18.2809126,0 74.7720994,18.2809181,0 74.7720497,18.280924,0 74.7718693,18.280945,0 74.7716507,18.2808998,0 74.77149,18.2807895,0 74.7714412,18.2807595,0 74.7713036,18.2807326,0 74.771218,18.2806746,0 74.7711169,18.2805985,0 74.7710646,18.2805359,0 74.7709393,18.2803664,0 74.7708405,18.280233,0 74.7706537,18.2800468,0 74.7705899,18.2798399,0 74.770587,18.2798307,0 74.7704989,18.279655,0 74.7704102,18.2795602,0 74.7703917,18.2795538,0 74.7703268,18.2795313,0 74.7702374,18.2795229,0 74.7701789,18.279558,0 74.770176,18.2795651,0 74.7700931,18.2797698,0 74.7700217,18.279891,0 74.769948,18.2800162,0 74.769769,18.2803297,0 74.7697216,18.2804535,0 74.7696766,18.2805296,0 74.7696718,18.2807134,0 74.7697383,18.2809371,0 74.769831,18.2811344,0 74.7700346,18.2814478,0 74.7701502,18.2816294,0 74.7701536,18.2818258,0 74.7700535,18.2820111,0 74.7699663,18.282206,0 74.7702094,18.2822113,0 74.7706053,18.2828253,0 74.7713188,18.2831717,0 74.7715861,18.2836489,0 74.7711265,18.2836341,0 74.7715498,18.2842905,0 74.7728781,18.2839598,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> r21gkZdiTXi4WiiJFCSmvw<br/>
+        <b>Calculated Area:</b> 116105.98 Sq. Mtr. (11.6106 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.91 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7715498,18.2842905,0 74.7711265,18.2836341,0 74.7706053,18.2828253,0 74.7702094,18.2822113,0 74.7699663,18.282206,0 74.7698037,18.282333,0 74.7696171,18.282493,0 74.7693223,18.2825473,0 74.7686656,18.2826685,0 74.7681283,18.2827061,0 74.7675048,18.282699,0 74.7668579,18.28264,0 74.7667363,18.2826008,0 74.7667034,18.2825902,0 74.766633,18.2825675,0 74.7666443,18.2828085,0 74.766651,18.2829548,0 74.7667062,18.2832045,0 74.7667515,18.2833425,0 74.7667904,18.2834604,0 74.7669057,18.2837449,0 74.7669597,18.2839174,0 74.7670103,18.2840791,0 74.7670148,18.2841077,0 74.7670584,18.2843819,0 74.7670772,18.2848627,0 74.7671238,18.2852849,0 74.7671738,18.2854984,0 74.7715498,18.2842905,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> UZf_-5lYRvKfZdEBlERRpQ<br/>
+        <b>Calculated Area:</b> 108672.78 Sq. Mtr. (10.8673 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• बाळासाहेब साहेबराव निंबाळकर, शशिकांत साहेबराव निंबाळकर (Khata: 332)<br/>• नर्मदा  साहेबराव  निंबाळकर, बाळासाहेब  साहेबराव  निंबाळकर, अलका  प्रकाश  माने, शशिकांत  साहेबराव  निंबाळकर (Khata: 8)<br/>• दिगांबर सखाराम वाघ (Khata: 10)<br/>• चेतन लक्ष्मण काळंगे (Khata: 361)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.773581,18.2883001,0 74.7732773,18.2867153,0 74.7716167,18.2870174,0 74.7676283,18.2875182,0 74.767761,18.2880654,0 74.767796,18.2882949,0 74.7679231,18.288585,0 74.7681384,18.2892112,0 74.773581,18.2883001,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> u2kH5tWBQDS_nw19lQHMhw<br/>
+        <b>Calculated Area:</b> 185322.78 Sq. Mtr. (18.5323 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संभाजी विठोबा वाघ (Khata: 42)<br/>• बाळासो साहेबराव निंबाळकर (Khata: 321)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• गुलाब जोतीबा वाघ (Khata: 334)<br/>• कुंडलीक जोतीबा वाघ (Khata: 4)<br/>...and 41 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7746599,18.2916286,0 74.7744402,18.2908407,0 74.7742479,18.290205,0 74.7737512,18.2888642,0 74.773581,18.2883001,0 74.7681384,18.2892112,0 74.7682105,18.2894214,0 74.7683484,18.2902807,0 74.7685003,18.2903746,0 74.7696099,18.2910577,0 74.7696316,18.2910709,0 74.7708652,18.2918418,0 74.7716313,18.2917421,0 74.7722444,18.291671,0 74.7725402,18.2916468,0 74.7734777,18.2916387,0 74.7746061,18.2916291,0 74.7746599,18.2916286,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> 0aDfPJXgTKuCCP9HN75XiA<br/>
+        <b>Calculated Area:</b> 100505.0 Sq. Mtr. (10.0505 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7771433,18.2887449,0 74.7768402,18.2875787,0 74.7763847,18.2858257,0 74.7732773,18.2867153,0 74.773581,18.2883001,0 74.7737512,18.2888642,0 74.7771433,18.2887449,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> YU8sI8SFTOib2RAKtv4y7w<br/>
+        <b>Calculated Area:</b> 97446.59 Sq. Mtr. (9.7447 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>...and 45 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7763035,18.2913677,0 74.7766683,18.2912281,0 74.7767341,18.2912029,0 74.776834,18.2911355,0 74.7769143,18.2910114,0 74.7769938,18.2908181,0 74.7770979,18.2905648,0 74.7779461,18.2903703,0 74.7781149,18.290329,0 74.7774114,18.2898738,0 74.7773861,18.2897442,0 74.7773028,18.2887392,0 74.777145,18.2887448,0 74.7771433,18.2887449,0 74.7737512,18.2888642,0 74.7742479,18.290205,0 74.7744402,18.2908407,0 74.7746599,18.2916286,0 74.7756409,18.2916203,0 74.7763035,18.2913677,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> तक्रारवाडी (तक्रारवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> EQ9sKQS2RzOsZWu3dL_dxg<br/>
+        <b>Calculated Area:</b> 27736.26 Sq. Mtr. (2.7736 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)<br/>• मा.कार्यकारी अभियंता उजनी प्रकल्प, भिमानगर (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7867693,18.2834276,0 74.7866126,18.283798,0 74.7856354,18.2841099,0 74.7861265,18.2835418,0 74.7859795,18.2834579,0 74.7849711,18.2842676,0 74.7840754,18.2853262,0 74.7835875,18.2860278,0 74.7837647,18.2858956,0 74.7843092,18.2855993,0 74.7863516,18.2846198,0 74.7864282,18.2845768,0 74.7864867,18.2845233,0 74.7865471,18.2844316,0 74.7866204,18.2842038,0 74.7867377,18.283646,0 74.7867693,18.2834276,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

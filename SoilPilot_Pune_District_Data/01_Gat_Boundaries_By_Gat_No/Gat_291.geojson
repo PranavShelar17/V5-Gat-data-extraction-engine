@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_291_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_291",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5095958,
+              18.1113889
+            ],
+            [
+              74.5095333,
+              18.1112387
+            ],
+            [
+              74.5091933,
+              18.1113056
+            ],
+            [
+              74.5092465,
+              18.11146
+            ],
+            [
+              74.5095958,
+              18.1113889
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "291",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 661.13,
+        "area_hectares": 0.0661,
+        "centroid_latitude": 18.1113564,
+        "centroid_longitude": 74.5094329,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "दिनकर  मानसिंग निंबाळकर, मोरेश्वर  मानसिंग निंबाळकर, गजानन मानसिंग  निंबाळकर"
+        ],
+        "khata_numbers": [
+          "7439"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "291",
+            "holder_name": "दिनकर  मानसिंग निंबाळकर, मोरेश्वर  मानसिंग निंबाळकर, गजानन मानसिंग  निंबाळकर",
+            "khata_no": "7439",
+            "recorded_area": 0.0622,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

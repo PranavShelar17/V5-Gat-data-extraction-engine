@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "कमल तुकाराम कदम_Gat_486",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "कमल तुकाराम कदम_Gat_486",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5051403,
+              18.1185149
+            ],
+            [
+              74.5051289,
+              18.1185025
+            ],
+            [
+              74.5045305,
+              18.1178832
+            ],
+            [
+              74.5040126,
+              18.1173139
+            ],
+            [
+              74.5039495,
+              18.1172816
+            ],
+            [
+              74.5042323,
+              18.1186221
+            ],
+            [
+              74.5051403,
+              18.1185149
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "कमल तुकाराम कदम",
+        "gat_number": "486",
+        "khata_number": "1425",
+        "recorded_area_ha": 0.02,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 7416.57,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1180904,
+        "centroid_longitude": 74.5045906,
+        "all_co_holders_on_gat": [
+          "कमल तुकाराम कदम",
+          "सुजाता संपतराव कदम"
+        ]
+      }
+    }
+  ]
+}

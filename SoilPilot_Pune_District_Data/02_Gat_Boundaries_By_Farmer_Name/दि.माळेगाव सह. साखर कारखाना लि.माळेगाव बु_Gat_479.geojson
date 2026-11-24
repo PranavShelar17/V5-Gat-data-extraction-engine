@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "name": "दि.माळेगाव सह. साखर कारखाना लि.माळेगाव बु_Gat_479",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "दि.माळेगाव सह. साखर कारखाना लि.माळेगाव बु_Gat_479",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5131818,
+              18.1162576
+            ],
+            [
+              74.5131851,
+              18.1162443
+            ],
+            [
+              74.5131876,
+              18.1156151
+            ],
+            [
+              74.5115822,
+              18.1156523
+            ],
+            [
+              74.5117034,
+              18.1162655
+            ],
+            [
+              74.5131818,
+              18.1162576
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "दि.माळेगाव सह. साखर कारखाना लि.माळेगाव बु.",
+        "gat_number": "479",
+        "khata_number": "714",
+        "recorded_area_ha": 1.06,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 11359.65,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1160487,
+        "centroid_longitude": 74.5126703,
+        "all_co_holders_on_gat": [
+          "दि.माळेगाव सह. साखर कारखाना लि.माळेगाव बु."
+        ]
+      }
+    }
+  ]
+}

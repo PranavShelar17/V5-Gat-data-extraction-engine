@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_121_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_121",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5395298,
+              18.1225666
+            ],
+            [
+              74.5394876,
+              18.1220719
+            ],
+            [
+              74.5394882,
+              18.1220415
+            ],
+            [
+              74.5382639,
+              18.1220975
+            ],
+            [
+              74.5369899,
+              18.1221481
+            ],
+            [
+              74.5369005,
+              18.12214
+            ],
+            [
+              74.5369545,
+              18.1225797
+            ],
+            [
+              74.5395298,
+              18.1225666
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "121",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 14370.3,
+        "area_hectares": 1.437,
+        "centroid_latitude": 18.1222765,
+        "centroid_longitude": 74.538393,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "संगिता बाळासाहेब सातव"
+        ],
+        "khata_numbers": [
+          "6372"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "121",
+            "holder_name": "संगिता बाळासाहेब सातव",
+            "khata_no": "6372",
+            "recorded_area": 1.44,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

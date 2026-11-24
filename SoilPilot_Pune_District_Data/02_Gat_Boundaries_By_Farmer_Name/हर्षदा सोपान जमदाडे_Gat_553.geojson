@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "हर्षदा सोपान जमदाडे_Gat_553",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "हर्षदा सोपान जमदाडे_Gat_553",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4974796,
+              18.1372416
+            ],
+            [
+              74.4974884,
+              18.1372253
+            ],
+            [
+              74.4977305,
+              18.1365792
+            ],
+            [
+              74.4975617,
+              18.1365902
+            ],
+            [
+              74.4959565,
+              18.1365728
+            ],
+            [
+              74.4955602,
+              18.1373668
+            ],
+            [
+              74.4956898,
+              18.1373768
+            ],
+            [
+              74.4974796,
+              18.1372416
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "हर्षदा सोपान जमदाडे",
+        "gat_number": "553",
+        "khata_number": "1503",
+        "recorded_area_ha": 0.24,
+        "pot_kharaba_ha": 0.41,
+        "total_gat_area_sqm": 15611.22,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1370243,
+        "centroid_longitude": 74.4968683,
+        "all_co_holders_on_gat": [
+          "विद्या सोपान जमदाडे",
+          "प्रियांका सोपान जमदाडे, सुशांका सोपान जमदाडे, हर्षदा सोपान जमदाडे, विद्या सोपान जमदाडे"
+        ]
+      }
+    }
+  ]
+}

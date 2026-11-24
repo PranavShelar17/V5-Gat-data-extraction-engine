@@ -1,0 +1,104 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_571_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_571",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4975017,
+              18.1441867
+            ],
+            [
+              74.4968054,
+              18.1435487
+            ],
+            [
+              74.4960701,
+              18.1428583
+            ],
+            [
+              74.4948734,
+              18.1417556
+            ],
+            [
+              74.4948375,
+              18.1417056
+            ],
+            [
+              74.4948396,
+              18.1421059
+            ],
+            [
+              74.4948272,
+              18.1431135
+            ],
+            [
+              74.4948421,
+              18.1432095
+            ],
+            [
+              74.4948486,
+              18.143593
+            ],
+            [
+              74.4946838,
+              18.1445167
+            ],
+            [
+              74.4945875,
+              18.144906
+            ],
+            [
+              74.4962284,
+              18.1455226
+            ],
+            [
+              74.4975017,
+              18.1441867
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "571",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 67705.69,
+        "area_hectares": 6.7706,
+        "centroid_latitude": 18.1434776,
+        "centroid_longitude": 74.4955729,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "शशिकला विजयसिंह पाठणकर"
+        ],
+        "khata_numbers": [
+          "1466"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "571",
+            "holder_name": "शशिकला विजयसिंह पाठणकर",
+            "khata_no": "1466",
+            "recorded_area": 2.02,
+            "pot_kharaba": 0.29,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

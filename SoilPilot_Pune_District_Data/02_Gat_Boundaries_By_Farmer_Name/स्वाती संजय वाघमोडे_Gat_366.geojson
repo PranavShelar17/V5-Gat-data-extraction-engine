@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "स्वाती संजय वाघमोडे_Gat_366",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "स्वाती संजय वाघमोडे_Gat_366",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5062428,
+              18.0983096
+            ],
+            [
+              74.5060039,
+              18.097616
+            ],
+            [
+              74.5054269,
+              18.0977193
+            ],
+            [
+              74.5056022,
+              18.0984427
+            ],
+            [
+              74.5062428,
+              18.0983096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "स्वाती संजय वाघमोडे",
+        "gat_number": "366",
+        "khata_number": "7860",
+        "recorded_area_ha": 0.2,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 5335.38,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.0980794,
+        "centroid_longitude": 74.5059037,
+        "all_co_holders_on_gat": [
+          "संजय देवबा वाघमोडे",
+          "स्वाती संजय वाघमोडे"
+        ]
+      }
+    }
+  ]
+}

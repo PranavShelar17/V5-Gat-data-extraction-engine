@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_350_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_350",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5148319,
+              18.0991291
+            ],
+            [
+              74.5147859,
+              18.0991236
+            ],
+            [
+              74.5142001,
+              18.0990197
+            ],
+            [
+              74.5140351,
+              18.0990018
+            ],
+            [
+              74.5139182,
+              18.0998888
+            ],
+            [
+              74.5140208,
+              18.0999009
+            ],
+            [
+              74.5144443,
+              18.0998732
+            ],
+            [
+              74.5148319,
+              18.0991291
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "350",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6557.11,
+        "area_hectares": 0.6557,
+        "centroid_latitude": 18.0993833,
+        "centroid_longitude": 74.5143835,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "शिवाजी शंकरराव बुरुंगले"
+        ],
+        "khata_numbers": [
+          "7130"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "350",
+            "holder_name": "शिवाजी शंकरराव बुरुंगले",
+            "khata_no": "7130",
+            "recorded_area": 0.65,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

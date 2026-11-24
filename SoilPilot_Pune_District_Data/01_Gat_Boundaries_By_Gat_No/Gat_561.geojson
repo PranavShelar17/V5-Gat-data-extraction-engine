@@ -1,0 +1,154 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_561_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_561",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4897179,
+              18.1378741
+            ],
+            [
+              74.4892336,
+              18.1373711
+            ],
+            [
+              74.4881747,
+              18.1375473
+            ],
+            [
+              74.4869082,
+              18.1377466
+            ],
+            [
+              74.4868455,
+              18.1377565
+            ],
+            [
+              74.4867392,
+              18.1377555
+            ],
+            [
+              74.4867529,
+              18.1379834
+            ],
+            [
+              74.4867631,
+              18.1381542
+            ],
+            [
+              74.4867639,
+              18.138166
+            ],
+            [
+              74.4869235,
+              18.13815
+            ],
+            [
+              74.4884128,
+              18.138
+            ],
+            [
+              74.489558,
+              18.1379052
+            ],
+            [
+              74.4897179,
+              18.1378741
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "561",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 15309.88,
+        "area_hectares": 1.531,
+        "centroid_latitude": 18.137868,
+        "centroid_longitude": 74.4878855,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "विजया जर्नादन जमदाडे",
+          "शिवाजी आकोबा धायगुडे, महादेव मारुती धायगुडे",
+          "कल्पना पराग जमदाडे",
+          "कार्तिकी नितीन जमदाडे",
+          "धनराज नितीन जमदाडे अ.पा.क. तर्फे आई कार्तिकी नितीन जमदाडे",
+          "तेजस  पराग  जमदाडे"
+        ],
+        "khata_numbers": [
+          "1462",
+          "9026",
+          "7908",
+          "7905",
+          "7907",
+          "1401"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "561",
+            "holder_name": "विजया जर्नादन जमदाडे",
+            "khata_no": "1401",
+            "recorded_area": 1.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "561",
+            "holder_name": "शिवाजी आकोबा धायगुडे, महादेव मारुती धायगुडे",
+            "khata_no": "1462",
+            "recorded_area": 0.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "561",
+            "holder_name": "कल्पना पराग जमदाडे",
+            "khata_no": "7905",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.035,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "561",
+            "holder_name": "कार्तिकी नितीन जमदाडे",
+            "khata_no": "7907",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.035,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "561",
+            "holder_name": "धनराज नितीन जमदाडे अ.पा.क. तर्फे आई कार्तिकी नितीन जमदाडे",
+            "khata_no": "7908",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "561",
+            "holder_name": "तेजस  पराग  जमदाडे",
+            "khata_no": "9026",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

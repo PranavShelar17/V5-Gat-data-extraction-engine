@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_223_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_223",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5214722,
+              18.1204377
+            ],
+            [
+              74.522745,
+              18.1201301
+            ],
+            [
+              74.5234878,
+              18.1199307
+            ],
+            [
+              74.5235036,
+              18.1199273
+            ],
+            [
+              74.5244712,
+              18.1197205
+            ],
+            [
+              74.5244669,
+              18.1197053
+            ],
+            [
+              74.5243946,
+              18.1194581
+            ],
+            [
+              74.524344,
+              18.1193006
+            ],
+            [
+              74.5231554,
+              18.1195994
+            ],
+            [
+              74.5215651,
+              18.1200341
+            ],
+            [
+              74.5205534,
+              18.1203027
+            ],
+            [
+              74.5205462,
+              18.1205611
+            ],
+            [
+              74.520544,
+              18.1206445
+            ],
+            [
+              74.5214722,
+              18.1204377
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "223",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 18117.65,
+        "area_hectares": 1.8118,
+        "centroid_latitude": 18.1200136,
+        "centroid_longitude": 74.522623,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "सुषमा सुभाष तावरे",
+          "हर्षवर्धन सुभाष तावरे"
+        ],
+        "khata_numbers": [
+          "1234",
+          "3253"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "223",
+            "holder_name": "सुषमा सुभाष तावरे",
+            "khata_no": "1234",
+            "recorded_area": 0.99,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "223",
+            "holder_name": "हर्षवर्धन सुभाष तावरे",
+            "khata_no": "3253",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

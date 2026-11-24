@@ -1,0 +1,25 @@
+# Large Database files (exceeds GitHub 100MB limit)
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+*.sqlite-wal
+*.sqlite-shm
+
+# Extraction & runtime logs
+*.log
+SoilPilot_Pune_District_Data/09_Extraction_Logs/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.cpython-*.pyc
+
+# Temporary editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

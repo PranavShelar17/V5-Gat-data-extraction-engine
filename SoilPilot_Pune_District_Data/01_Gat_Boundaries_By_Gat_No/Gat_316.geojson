@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_316_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_316",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5099505,
+              18.1088751
+            ],
+            [
+              74.5096045,
+              18.1077899
+            ],
+            [
+              74.5094139,
+              18.1078256
+            ],
+            [
+              74.5095306,
+              18.1082146
+            ],
+            [
+              74.5095356,
+              18.1082315
+            ],
+            [
+              74.5097586,
+              18.1089158
+            ],
+            [
+              74.5099505,
+              18.1088751
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "316",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2631.01,
+        "area_hectares": 0.2631,
+        "centroid_latitude": 18.1083897,
+        "centroid_longitude": 74.5096777,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "विक्रम  विट्ठल  मुळीक, संतोष विट्ठल मुळीक, चित्रा राजेंद्र सस्ते",
+          "राणी भानुदास पवार, रुपाली उमेश फडतरे, सोनाली सुरेश घोरपडे, सुवर्णा राहुल धापटे, छाया बापु सत्रे, कमल  शंकर  मुळीक, मंगल बाळासाहेब भामे"
+        ],
+        "khata_numbers": [
+          "1236",
+          "987"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "316",
+            "holder_name": "विक्रम  विट्ठल  मुळीक, संतोष विट्ठल मुळीक, चित्रा राजेंद्र सस्ते",
+            "khata_no": "1236",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "316",
+            "holder_name": "राणी भानुदास पवार, रुपाली उमेश फडतरे, सोनाली सुरेश घोरपडे, सुवर्णा राहुल धापटे, छाया बापु सत्रे, कमल  शंकर  मुळीक, मंगल बाळासाहेब भामे",
+            "khata_no": "987",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

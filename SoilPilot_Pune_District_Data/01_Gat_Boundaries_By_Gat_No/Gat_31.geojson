@@ -1,0 +1,98 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_31_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_31",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5211335,
+              18.1295945
+            ],
+            [
+              74.5212335,
+              18.1294365
+            ],
+            [
+              74.521071,
+              18.1293197
+            ],
+            [
+              74.5207497,
+              18.1291338
+            ],
+            [
+              74.5206342,
+              18.1292929
+            ],
+            [
+              74.5204644,
+              18.1296152
+            ],
+            [
+              74.5210057,
+              18.1297709
+            ],
+            [
+              74.5210125,
+              18.1297566
+            ],
+            [
+              74.5211335,
+              18.1295945
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "31",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 3249.28,
+        "area_hectares": 0.3249,
+        "centroid_latitude": 18.1295016,
+        "centroid_longitude": 74.5209376,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "योगेश हरिश्चंद्र गायकवाड",
+          "दत्तात्रय हरिश्चंद्र गायकवाड"
+        ],
+        "khata_numbers": [
+          "8671",
+          "3138"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "31",
+            "holder_name": "योगेश हरिश्चंद्र गायकवाड",
+            "khata_no": "3138",
+            "recorded_area": 0.49,
+            "pot_kharaba": 0.015,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "31",
+            "holder_name": "दत्तात्रय हरिश्चंद्र गायकवाड",
+            "khata_no": "8671",
+            "recorded_area": 0.49,
+            "pot_kharaba": 0.015,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

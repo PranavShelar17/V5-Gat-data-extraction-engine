@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_573_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_573",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4872701,
+              18.1576651
+            ],
+            [
+              74.4893609,
+              18.1573426
+            ],
+            [
+              74.489369,
+              18.1571868
+            ],
+            [
+              74.4865113,
+              18.1573969
+            ],
+            [
+              74.4864427,
+              18.1577805
+            ],
+            [
+              74.4872523,
+              18.1576678
+            ],
+            [
+              74.4872701,
+              18.1576651
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "573",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 9119.83,
+        "area_hectares": 0.912,
+        "centroid_latitude": 18.1575293,
+        "centroid_longitude": 74.4876395,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "प्रमोद तुकाराम मगर"
+        ],
+        "khata_numbers": [
+          "8022"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "573",
+            "holder_name": "प्रमोद तुकाराम मगर",
+            "khata_no": "8022",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.09,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

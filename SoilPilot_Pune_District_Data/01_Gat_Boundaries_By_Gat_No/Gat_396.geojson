@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_396_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_396",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5067276,
+              18.1066235
+            ],
+            [
+              74.5067186,
+              18.1066082
+            ],
+            [
+              74.5063467,
+              18.1058949
+            ],
+            [
+              74.5059641,
+              18.1050347
+            ],
+            [
+              74.5052076,
+              18.1033492
+            ],
+            [
+              74.5045329,
+              18.1038825
+            ],
+            [
+              74.5045592,
+              18.1039739
+            ],
+            [
+              74.5049503,
+              18.1047187
+            ],
+            [
+              74.5058762,
+              18.1064884
+            ],
+            [
+              74.5060473,
+              18.1068513
+            ],
+            [
+              74.5061918,
+              18.1067629
+            ],
+            [
+              74.5063424,
+              18.1069514
+            ],
+            [
+              74.5067276,
+              18.1066235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "396",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 31342.65,
+        "area_hectares": 3.1343,
+        "centroid_latitude": 18.1056741,
+        "centroid_longitude": 74.505861,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "अजित शिवाजीराव निबांळकर",
+          "प्रभाकर शिवाजीराव निंबाळकर",
+          "अभिजित  अजितराव  निंबाळकर",
+          "संग्राम  प्रभाकर  निंबाळकर"
+        ],
+        "khata_numbers": [
+          "8058",
+          "49",
+          "7210",
+          "8059"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "396",
+            "holder_name": "अजित शिवाजीराव निबांळकर",
+            "khata_no": "49",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "396",
+            "holder_name": "प्रभाकर शिवाजीराव निंबाळकर",
+            "khata_no": "7210",
+            "recorded_area": 1.19,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "396",
+            "holder_name": "अभिजित  अजितराव  निंबाळकर",
+            "khata_no": "8058",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "396",
+            "holder_name": "संग्राम  प्रभाकर  निंबाळकर",
+            "khata_no": "8059",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

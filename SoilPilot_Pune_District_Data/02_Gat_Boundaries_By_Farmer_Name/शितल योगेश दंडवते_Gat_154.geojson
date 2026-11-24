@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "name": "शितल योगेश दंडवते_Gat_154",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "शितल योगेश दंडवते_Gat_154",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5314333,
+              18.1200604
+            ],
+            [
+              74.5298035,
+              18.1199988
+            ],
+            [
+              74.5297544,
+              18.120777
+            ],
+            [
+              74.5314369,
+              18.1208105
+            ],
+            [
+              74.5314446,
+              18.1208107
+            ],
+            [
+              74.5314333,
+              18.1200604
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "शितल योगेश दंडवते",
+        "gat_number": "154",
+        "khata_number": "6382",
+        "recorded_area_ha": 1.8,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 14859.55,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1204196,
+        "centroid_longitude": 74.5308843,
+        "all_co_holders_on_gat": [
+          "शितल योगेश दंडवते",
+          "योगेश हरिभाऊ दंडवते"
+        ]
+      }
+    }
+  ]
+}

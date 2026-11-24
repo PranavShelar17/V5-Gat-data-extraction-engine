@@ -1,0 +1,200 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_395_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_395",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5052076,
+              18.1033492
+            ],
+            [
+              74.5052048,
+              18.1032937
+            ],
+            [
+              74.5049469,
+              18.1027281
+            ],
+            [
+              74.5041995,
+              18.1010951
+            ],
+            [
+              74.503472,
+              18.0995146
+            ],
+            [
+              74.5034657,
+              18.0995013
+            ],
+            [
+              74.5027728,
+              18.0997596
+            ],
+            [
+              74.5027418,
+              18.0997852
+            ],
+            [
+              74.5036385,
+              18.1018218
+            ],
+            [
+              74.504525,
+              18.1038552
+            ],
+            [
+              74.5045329,
+              18.1038825
+            ],
+            [
+              74.5052076,
+              18.1033492
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "395",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 41404.84,
+        "area_hectares": 4.1405,
+        "centroid_latitude": 18.1018279,
+        "centroid_longitude": 74.5041596,
+        "is_valid_geometry": true,
+        "total_farmers": 11,
+        "farmer_names": [
+          "रिया राहुल निकम, कल्याणी उदयसिंह देशमुख, विक्रांत धनंजय निंबाळकर, अमृता धनंजय निंबाळकर",
+          "बबन शिवाजीराव निबांळकर",
+          "सतिषचंद्र  संपतराव  देशमुख",
+          "जनार्दन  मारुती  काटे",
+          "प्रफुल्लकुमार  महेंद्रकुमार  दुगड",
+          "अजय बबनराव निंबाळकर",
+          "ज्योती रामदास वाघमोडे, रोहिदास हरी दडस, तात्या रामा पवार",
+          "जयदीप रामदास तावरे",
+          "विक्रांत धनंजय निंबाळकर",
+          "शांता  शंकर  गव्हाणे",
+          "रस्ता  रुंदीकरण  ."
+        ],
+        "khata_numbers": [
+          "398",
+          "7480",
+          "8541",
+          "8804",
+          "7939",
+          "7503",
+          "7504",
+          "8768",
+          "7774",
+          "585",
+          "9172"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "रिया राहुल निकम, कल्याणी उदयसिंह देशमुख, विक्रांत धनंजय निंबाळकर, अमृता धनंजय निंबाळकर",
+            "khata_no": "398",
+            "recorded_area": 1.24,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "बबन शिवाजीराव निबांळकर",
+            "khata_no": "585",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "सतिषचंद्र  संपतराव  देशमुख",
+            "khata_no": "7480",
+            "recorded_area": 0.025,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "जनार्दन  मारुती  काटे",
+            "khata_no": "7503",
+            "recorded_area": 0.425,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "प्रफुल्लकुमार  महेंद्रकुमार  दुगड",
+            "khata_no": "7774",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "अजय बबनराव निंबाळकर",
+            "khata_no": "7939",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "ज्योती रामदास वाघमोडे, रोहिदास हरी दडस, तात्या रामा पवार",
+            "khata_no": "8541",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "जयदीप रामदास तावरे",
+            "khata_no": "8768",
+            "recorded_area": 0.31,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "395/1",
+            "holder_name": "विक्रांत धनंजय निंबाळकर",
+            "khata_no": "9172",
+            "recorded_area": 1.51,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "395/2/प्लॉट 1",
+            "holder_name": "शांता  शंकर  गव्हाणे",
+            "khata_no": "7504",
+            "recorded_area": 0.258512,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "395/2/प्लॉट 2",
+            "holder_name": "रस्ता  रुंदीकरण  .",
+            "khata_no": "8804",
+            "recorded_area": 0.021488,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          }
+        ]
+      }
+    }
+  ]
+}

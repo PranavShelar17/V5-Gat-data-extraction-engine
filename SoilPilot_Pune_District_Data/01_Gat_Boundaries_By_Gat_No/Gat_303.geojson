@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_303_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_303",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5095505,
+              18.1098385
+            ],
+            [
+              74.5095192,
+              18.1097307
+            ],
+            [
+              74.5092541,
+              18.1097776
+            ],
+            [
+              74.5092956,
+              18.109909
+            ],
+            [
+              74.5095505,
+              18.1098385
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "303",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 389.02,
+        "area_hectares": 0.0389,
+        "centroid_latitude": 18.1098189,
+        "centroid_longitude": 74.509434,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "रामदास  जगन्नाथ  नरुटे, सत्यविजय  जगन्नाथ  नरुटे, बाळकृष्ण  जगन्नाथ  नरुटे",
+          "बबन शिवराम कोकरे",
+          "हरिभाऊ भिकू दडस  ए.कु.मॅ",
+          "निसार  मौलाअल्ली  सय्यद, अकील  हुसेन  सय्यद",
+          "इसाक  अल्लाउद्दीन पठाण",
+          "दत्तात्रय दगडू नरुटे"
+        ],
+        "khata_numbers": [
+          "6673",
+          "8927",
+          "338",
+          "7997",
+          "9180",
+          "6719"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "रामदास  जगन्नाथ  नरुटे, सत्यविजय  जगन्नाथ  नरुटे, बाळकृष्ण  जगन्नाथ  नरुटे",
+            "khata_no": "338",
+            "recorded_area": 0.0875,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "बबन शिवराम कोकरे",
+            "khata_no": "6673",
+            "recorded_area": 0.025,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "हरिभाऊ भिकू दडस  ए.कु.मॅ",
+            "khata_no": "6719",
+            "recorded_area": 0.025,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "निसार  मौलाअल्ली  सय्यद, अकील  हुसेन  सय्यद",
+            "khata_no": "7997",
+            "recorded_area": 0.035,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "इसाक  अल्लाउद्दीन पठाण",
+            "khata_no": "8927",
+            "recorded_area": 0.0175,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "303/304",
+            "holder_name": "दत्तात्रय दगडू नरुटे",
+            "khata_no": "9180",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

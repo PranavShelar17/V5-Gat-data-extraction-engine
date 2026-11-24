@@ -1,0 +1,140 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_148_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_148",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5440935,
+              18.119553
+            ],
+            [
+              74.5441199,
+              18.119275
+            ],
+            [
+              74.5441328,
+              18.11914
+            ],
+            [
+              74.5441494,
+              18.1189653
+            ],
+            [
+              74.5441654,
+              18.1187964
+            ],
+            [
+              74.5441642,
+              18.1187964
+            ],
+            [
+              74.5441188,
+              18.1187961
+            ],
+            [
+              74.5438181,
+              18.1187939
+            ],
+            [
+              74.5417592,
+              18.1187787
+            ],
+            [
+              74.541177,
+              18.1187825
+            ],
+            [
+              74.5394673,
+              18.1187071
+            ],
+            [
+              74.5394584,
+              18.1187455
+            ],
+            [
+              74.5394489,
+              18.1187864
+            ],
+            [
+              74.5394148,
+              18.1192887
+            ],
+            [
+              74.5393955,
+              18.1195728
+            ],
+            [
+              74.5413901,
+              18.1195557
+            ],
+            [
+              74.5440935,
+              18.119553
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "148",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 43388.63,
+        "area_hectares": 4.3389,
+        "centroid_latitude": 18.1190522,
+        "centroid_longitude": 74.5422569,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "विजया रंजनकुमार तावरे",
+          "जयदिप विलास तावरे",
+          "गणपत शंकरराव तावरे"
+        ],
+        "khata_numbers": [
+          "6756",
+          "8245",
+          "6381"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "148",
+            "holder_name": "विजया रंजनकुमार तावरे",
+            "khata_no": "6381",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "148",
+            "holder_name": "जयदिप विलास तावरे",
+            "khata_no": "6756",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "148",
+            "holder_name": "गणपत शंकरराव तावरे",
+            "khata_no": "8245",
+            "recorded_area": 2.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

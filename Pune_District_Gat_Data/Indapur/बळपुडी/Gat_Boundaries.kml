@@ -1,0 +1,2600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>बळपुडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1/A</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1/A<br/>
+        <b>Plot ID:</b> Tfe3568bTEKWBYTYsJ9uhw<br/>
+        <b>Calculated Area:</b> 1897.72 Sq. Mtr. (0.1898 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)<br/>• सुशिला राजाराम गाढवे (Khata: 831)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9336967,18.1760826,0 74.9333239,18.1760281,0 74.9334233,18.1764758,0 74.9337505,18.1766007,0 74.9336967,18.1760826,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>1/B</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1/B<br/>
+        <b>Plot ID:</b> lV5QSIELR7CWIOazK6UBEw<br/>
+        <b>Calculated Area:</b> 2358.21 Sq. Mtr. (0.2358 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)<br/>• सुशिला राजाराम गाढवे (Khata: 831)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9340924,18.1761406,0 74.9336967,18.1760826,0 74.9337505,18.1766007,0 74.9340733,18.1767239,0 74.9340913,18.1767304,0 74.9340924,18.1761406,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> 63_9d8UMRTm9qPu4uZCLCg<br/>
+        <b>Calculated Area:</b> 1352.2 Sq. Mtr. (0.1352 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक बाबुराव गाढवे, राजाराम लक्ष्मण गाढवे (Khata: 636)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9343285,18.1764293,0 74.9342802,18.1764155,0 74.9342807,18.1763756,0 74.9343188,18.1763912,0 74.9342628,18.176165,0 74.9340924,18.1761406,0 74.9340913,18.1767304,0 74.9342184,18.1767773,0 74.9343308,18.1764402,0 74.9343285,18.1764293,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> oSgBN6WZQz-Anq_NuA9cOw<br/>
+        <b>Calculated Area:</b> 18.88 Sq. Mtr. (0.0019 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक बाबुराव गाढवे, राजाराम लक्ष्मण गाढवे, नामदेव गणपत गाढवे (Khata: 657)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9343188,18.1763912,0 74.9342807,18.1763756,0 74.9342802,18.1764155,0 74.9343285,18.1764293,0 74.9343188,18.1763912,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> NmzgCasWTQ2qW-Uhq3D-5Q<br/>
+        <b>Calculated Area:</b> 25743.84 Sq. Mtr. (2.5744 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.08 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मयुर अशोक गाढवे (Khata: 623)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9357413,18.1757797,0 74.9357442,18.1753756,0 74.9352115,18.1744425,0 74.9353162,18.1737819,0 74.9346111,18.1737576,0 74.9344786,18.1744134,0 74.9344125,18.1748467,0 74.9346163,18.1748709,0 74.9346229,18.1756498,0 74.9345111,18.1756804,0 74.9345203,18.1760369,0 74.9342628,18.176165,0 74.9343188,18.1763912,0 74.9343285,18.1764293,0 74.9343308,18.1764402,0 74.9342184,18.1767773,0 74.9347227,18.1769627,0 74.9347714,18.1766568,0 74.9347407,18.1765568,0 74.9346438,18.176523,0 74.9348195,18.1756453,0 74.9357408,18.1758213,0 74.9357413,18.1757797,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> ks-kSys9RvexNnlcAYHt8A<br/>
+        <b>Calculated Area:</b> 22929.84 Sq. Mtr. (2.2930 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम लक्ष्मण गाढवे (Khata: 33)<br/>• सुशिला राजाराम गाढवे (Khata: 831)<br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9360025,18.1768164,0 74.9360731,18.1761187,0 74.9373187,18.1764049,0 74.9373372,18.1760261,0 74.9360004,18.1757094,0 74.9357413,18.1757797,0 74.9357408,18.1758213,0 74.9348195,18.1756453,0 74.9346438,18.176523,0 74.9347407,18.1765568,0 74.9347714,18.1766568,0 74.9347227,18.1769627,0 74.9348754,18.1769546,0 74.9355109,18.1768042,0 74.9356218,18.1767564,0 74.9360025,18.1768164,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> aoI1aZN7TgCjSdQymmzYnA<br/>
+        <b>Calculated Area:</b> 2132.11 Sq. Mtr. (0.2132 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजाराम लक्ष्मण गाढवे (Khata: 658)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9344125,18.1748467,0 74.9343383,18.1753313,0 74.9345111,18.1756804,0 74.9346229,18.1756498,0 74.9346163,18.1748709,0 74.9344125,18.1748467,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> l-pVQimGSqeqN0K0gBAsIw<br/>
+        <b>Calculated Area:</b> 81434.61 Sq. Mtr. (8.1435 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.275 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बारीकराव केरबा गाढवे (Khata: 205)<br/>• लव्हु बारीकराव गाढवे (Khata: 207)<br/>• संतोष नामदेव गाढवे (Khata: 382)<br/>• बबन नामदेव गाढवे, स्वाती शरद हगारे, संतोष नामदेव गाढवे (Khata: 662)<br/>• ग्रामपंचायत बळपुडी (Khata: 663)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9343383,18.1753313,0 74.9344125,18.1748467,0 74.9344786,18.1744134,0 74.9346111,18.1737576,0 74.9346894,18.1731792,0 74.9335962,18.1731815,0 74.9333924,18.1725491,0 74.9317782,18.1727588,0 74.9307808,18.1732773,0 74.9312113,18.173631,0 74.9318176,18.1742505,0 74.9329901,18.1754036,0 74.9329991,18.1754708,0 74.9343383,18.1753313,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8/A</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8/A<br/>
+        <b>Plot ID:</b> V4bu5O6iTMyVftc9FlCY6g<br/>
+        <b>Calculated Area:</b> 4892.49 Sq. Mtr. (0.4892 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.11 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा अनंता गाढवे (Khata: 394)<br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)<br/>• चि सार्थक पप्पुलाल गाढवे अपाक आई मनिषा पप्पुलाल गाढवे (Khata: 797)<br/>• श्रेयश सुभाष गाढवे अपाक आई निता सुभाष गाढवे (Khata: 798)<br/>• दादा अनंता गाढवे (Khata: 394)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9354098,18.1731914,0 74.9346894,18.1731792,0 74.9346111,18.1737576,0 74.9353162,18.1737819,0 74.9354098,18.1731914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8/B</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8/B<br/>
+        <b>Plot ID:</b> b1tcO21fSJ6bVrUL1HaECg<br/>
+        <b>Calculated Area:</b> 1811.55 Sq. Mtr. (0.1812 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.11 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा अनंता गाढवे (Khata: 394)<br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)<br/>• चि सार्थक पप्पुलाल गाढवे अपाक आई मनिषा पप्पुलाल गाढवे (Khata: 797)<br/>• श्रेयश सुभाष गाढवे अपाक आई निता सुभाष गाढवे (Khata: 798)<br/>• दादा अनंता गाढवे (Khata: 394)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9356066,18.173792,0 74.9360261,18.1738066,0 74.9359804,18.1734062,0 74.9357698,18.173274,0 74.9356609,18.1735485,0 74.9356066,18.173792,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8/C</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8/C<br/>
+        <b>Plot ID:</b> k9jPAwNNQtyR9xTp2ZIx7A<br/>
+        <b>Calculated Area:</b> 35278.08 Sq. Mtr. (3.5278 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.11 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा अनंता गाढवे (Khata: 394)<br/>• धनाजी अनंता गाढवे, दादा अनंता गाढवे (Khata: 587)<br/>• चि सार्थक पप्पुलाल गाढवे अपाक आई मनिषा पप्पुलाल गाढवे (Khata: 797)<br/>• श्रेयश सुभाष गाढवे अपाक आई निता सुभाष गाढवे (Khata: 798)<br/>• दादा अनंता गाढवे (Khata: 394)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9346894,18.1731792,0 74.9354098,18.1731914,0 74.9371419,18.1731728,0 74.9369182,18.1723239,0 74.9333958,18.1723484,0 74.9333924,18.1725491,0 74.9335962,18.1731815,0 74.9346894,18.1731792,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> fRW1Rca3Q4WAtVTTLSMaew<br/>
+        <b>Calculated Area:</b> 31577.91 Sq. Mtr. (3.1578 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.98 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक बाबुराव गाढवे (Khata: 660)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9369182,18.1723239,0 74.9367892,18.1719093,0 74.9366425,18.1713033,0 74.9333673,18.1717992,0 74.9333958,18.1723484,0 74.9369182,18.1723239,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> 3tIWJlJPRrylwzZ54y7ShQ<br/>
+        <b>Calculated Area:</b> 33151.0 Sq. Mtr. (3.3151 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.44 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहुल बाळु तरंगे (Khata: 336)<br/>• हरिश्चंद्र चिमाजी तरंगे (Khata: 628)<br/>• हरिश्चंद्र चिमाजी तरंगे, राहुल  बाळू  तरंगे (Khata: 634)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9366425,18.1713033,0 74.9365331,18.170884,0 74.9364735,18.1707666,0 74.936264,18.1703543,0 74.9333202,18.1710234,0 74.9333673,18.1717992,0 74.9366425,18.1713033,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> t76PhUYnRXiTSvhDjDGgZw<br/>
+        <b>Calculated Area:</b> 133411.45 Sq. Mtr. (13.3411 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वाती शरद हगारे (Khata: 398)<br/>• पुष्पा विजय कारंडे (Khata: 439)<br/>• लाडाबाई प्रकाश कारंडे (Khata: 460)<br/>• लता  महादेव  आटोळे, सचिन  महादेव  आटोळे, रुपाली  संदीप  शिंगाडे, दत्तात्रय  महादेव  आटोळे (Khata: 591)<br/>• शेषाबाई कालिदास कारंडे (Khata: 196)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9333924,18.1725491,0 74.9333958,18.1723484,0 74.9333673,18.1717992,0 74.9333202,18.1710234,0 74.9333204,18.1705579,0 74.9332713,18.1698883,0 74.9331912,18.1684962,0 74.9296142,18.1682753,0 74.9299565,18.1696485,0 74.9315773,18.171943,0 74.9317782,18.1727588,0 74.9333924,18.1725491,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> HwjRZfWRRGSHyDnZaC-7UA<br/>
+        <b>Calculated Area:</b> 20393.36 Sq. Mtr. (2.0393 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन विठ्ठल गाढवे (Khata: 253)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9332713,18.1698883,0 74.9333204,18.1705579,0 74.933673,18.1704959,0 74.9349634,18.1701656,0 74.9361564,18.1698892,0 74.9360225,18.1693691,0 74.9346742,18.1696122,0 74.9332713,18.1698883,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> fXSpl2M7QKqGanJRArw5kQ<br/>
+        <b>Calculated Area:</b> 195769.13 Sq. Mtr. (19.5769 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजू नामदेव गाढवे (Khata: 112)<br/>• प्रताप नामदेव गाढवे (Khata: 62)<br/>• सुनील रमेश गाढवे, सोनाली लक्ष्मण शिंगाडे, संगीता रमेश गाढवे, सुभाष रमेश गाढवे (Khata: 865)<br/>• सुभाष रमेश गाढवे (Khata: 855)<br/>• संगिता रमेश गाढवे (Khata: 856)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9364735,18.1707666,0 74.9387352,18.1704234,0 74.940033,18.1697144,0 74.9387207,18.166579,0 74.9375783,18.1671815,0 74.9374857,18.167218,0 74.9369471,18.1674062,0 74.9364634,18.1675666,0 74.9358852,18.1679706,0 74.9354488,18.1680455,0 74.9331912,18.1684962,0 74.9332713,18.1698883,0 74.9346742,18.1696122,0 74.9360225,18.1693691,0 74.9361564,18.1698892,0 74.9349634,18.1701656,0 74.933673,18.1704959,0 74.9333204,18.1705579,0 74.9333202,18.1710234,0 74.936264,18.1703543,0 74.9364735,18.1707666,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> nBB6G_HUQUSRmFXb0RjOZA<br/>
+        <b>Calculated Area:</b> 725977.55 Sq. Mtr. (72.5978 Ha)<br/>
+        <b>Pot Kharaba:</b> 68.89 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र शासन  वन विभाग  राखीव वन (Khata: 910)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9454308,18.1791183,0 74.9438332,18.1769325,0 74.9425865,18.1751872,0 74.9431788,18.1733327,0 74.9438982,18.1710621,0 74.9428498,18.1689295,0 74.94203,18.1671831,0 74.942238,18.1663639,0 74.9411375,18.1691117,0 74.940033,18.1697144,0 74.9387352,18.1704234,0 74.9364735,18.1707666,0 74.9365331,18.170884,0 74.9366425,18.1713033,0 74.9367892,18.1719093,0 74.9369182,18.1723239,0 74.9371419,18.1731728,0 74.938114,18.1778682,0 74.9398802,18.1785951,0 74.9413668,18.1796807,0 74.9420275,18.1800072,0 74.9425885,18.1802484,0 74.9436311,18.1807164,0 74.9451228,18.1793333,0 74.9452685,18.1791982,0 74.9454308,18.1791183,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> P9l0LgR1QC2eYL2QuSIB7A<br/>
+        <b>Calculated Area:</b> 121880.86 Sq. Mtr. (12.1881 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.74 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रंगनाथ सदाशिव कारंडे (Khata: 332)<br/>• महाराष्ट्र शासन राखीव वन (Khata: 351)<br/>• संजय माणिक कारंडे (Khata: 375)<br/>• प्रकाश सदाशिव कारंडे (Khata: 539)<br/>• विजय मारुती कारंडे (Khata: 582)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.942238,18.1663639,0 74.9424468,18.165542,0 74.9419093,18.164455,0 74.9394136,18.1662128,0 74.9387207,18.166579,0 74.940033,18.1697144,0 74.9411375,18.1691117,0 74.942238,18.1663639,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> VXyXzF2DSle3dNLhQYLJng<br/>
+        <b>Calculated Area:</b> 273422.28 Sq. Mtr. (27.3422 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.152 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राणबा लक्ष्मण काळेल (Khata: 100)<br/>• संदिपान गेना काळेल (Khata: 216)<br/>• भागवत शंकर काळेल (Khata: 299)<br/>• रामचंद्र जयवंत काळेल (Khata: 555)<br/>• सोमनाथ गेना काळेल (Khata: 556)<br/>...and 19 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9419093,18.164455,0 74.9412577,18.1631376,0 74.9404183,18.1613216,0 74.9404304,18.1613241,0 74.9398185,18.1610747,0 74.9397901,18.1610139,0 74.9393835,18.1610379,0 74.9386725,18.1610797,0 74.9385097,18.1610893,0 74.9378097,18.1613719,0 74.9370248,18.1615147,0 74.9366131,18.1615751,0 74.9360929,18.1617639,0 74.9339948,18.1625256,0 74.9339779,18.162531,0 74.9350993,18.1639539,0 74.935763,18.1648237,0 74.9366989,18.1647951,0 74.9373795,18.1647681,0 74.9378612,18.164866,0 74.9390349,18.1649966,0 74.9394136,18.1662128,0 74.9419093,18.164455,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> sC-0dmhKSrCK3JNymg8AOg<br/>
+        <b>Calculated Area:</b> 20323.15 Sq. Mtr. (2.0323 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.37 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुदाम मुरलीधर काळेल (Khata: 522)<br/>• मधुकर  मुरलीधर  काळेल (Khata: 561)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9387207,18.166579,0 74.9394136,18.1662128,0 74.9390349,18.1649966,0 74.9380542,18.1661038,0 74.9373857,18.1668946,0 74.9375783,18.1671815,0 74.9387207,18.166579,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> 6_Mjl-B4S52xzgB9537rww<br/>
+        <b>Calculated Area:</b> 18078.34 Sq. Mtr. (1.8078 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.58 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दैवत महादेव काळेल (Khata: 217)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9390349,18.1649966,0 74.9378612,18.164866,0 74.9371364,18.1665235,0 74.9373857,18.1668946,0 74.9380542,18.1661038,0 74.9390349,18.1649966,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> vR_90CfSTh-mRhoyNvy6DQ<br/>
+        <b>Calculated Area:</b> 18575.63 Sq. Mtr. (1.8576 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रताप महादेव काळेल (Khata: 208)<br/>• वसंत बाबा काळेल (Khata: 594)<br/>• गणेश  केशव  काळेल (Khata: 756)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9378612,18.164866,0 74.9373795,18.1647681,0 74.9366989,18.1647951,0 74.9364199,18.166246,0 74.9371364,18.1665235,0 74.9378612,18.164866,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> 9pu5XLutRi-raem1L6sbWQ<br/>
+        <b>Calculated Area:</b> 10647.79 Sq. Mtr. (1.0648 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.32 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट मुरलीधर काळेल (Khata: 671)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9366989,18.1647951,0 74.935763,18.1648237,0 74.9360258,18.165168,0 74.9357688,18.1654527,0 74.9358057,18.1656314,0 74.9360849,18.165762,0 74.9360905,18.1659028,0 74.9358604,18.1658986,0 74.9359072,18.1661257,0 74.9364199,18.166246,0 74.9366989,18.1647951,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> 1z3Be1HbRBm_77BfKU6SCw<br/>
+        <b>Calculated Area:</b> 584.27 Sq. Mtr. (0.0584 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशव बाबा काळेल (Khata: 593)<br/>• वसंत बाबा काळेल (Khata: 594)<br/>• पोपट मुरलीधर काळेल, प्रताप महादेव काळेल, बाळूबाई ज्ञानदेव राणे, लंका जगन्नाथ करचे, वसंत बाबा काळेल, दैवत महादेव काळेल, मारुती महादेव काळेल, द्वारकाबाई महादेव काळेल (Khata: 626)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9358057,18.1656314,0 74.9358604,18.1658986,0 74.9360905,18.1659028,0 74.9360849,18.165762,0 74.9358057,18.1656314,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> hfIDYAVgTZWF6wxTWbfStw<br/>
+        <b>Calculated Area:</b> 2574.16 Sq. Mtr. (0.2574 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• केशव बाबा काळेल (Khata: 593)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9359072,18.1661257,0 74.9358604,18.1658986,0 74.9358057,18.1656314,0 74.9357688,18.1654527,0 74.9354366,18.1655161,0 74.9355628,18.1661209,0 74.9359072,18.1661257,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> OHe-Cl_-QdWjrJt742B9PQ<br/>
+        <b>Calculated Area:</b> 41411.64 Sq. Mtr. (4.1412 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.6 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र जयवंत काळेल (Khata: 555)<br/>• मच्छिंद्र जयवंत काळेल (Khata: 590)<br/>• अंकुश कोंडीबा काळेल (Khata: 780)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9375783,18.1671815,0 74.9373857,18.1668946,0 74.9371364,18.1665235,0 74.9364199,18.166246,0 74.9359072,18.1661257,0 74.9355628,18.1661209,0 74.9354366,18.1655161,0 74.9357688,18.1654527,0 74.9360258,18.165168,0 74.935763,18.1648237,0 74.9350993,18.1639539,0 74.9342951,18.1643212,0 74.934909,18.1653697,0 74.9351565,18.1651767,0 74.9351837,18.1655092,0 74.9349751,18.1657374,0 74.9349953,18.1662188,0 74.9344994,18.1663045,0 74.9348954,18.1667048,0 74.9353557,18.166885,0 74.9364672,18.1669325,0 74.9374857,18.167218,0 74.9375783,18.1671815,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> rEIaMygLTN2iqQI4yo6yxQ<br/>
+        <b>Calculated Area:</b> 1192.47 Sq. Mtr. (0.1192 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्पना अंकुश नरळे, कुसुम मुरलीधर काळेल, केशव बाबा काळेल, कोंडीबा जयवंत काळेल, जगन्नाथ बाबा काळेल, जमनाबाई बाबा काळेल, दादा  मारुती  काळेल, द्वारकाबाई मुरलीधर काळेल, नाथा बाबा काळेल, भागवत शंकर काळेल, मच्छिंद्र जयवंत काळेल, मधुकर मुरलीधर काळेल, महादु तुकाराम काळेल, राणबा लक्ष्मण काळेल, रामचंद्र जयवंत काळेल, लता नवनाथ रानगट, वसंत बाबा काळेल, वैशाली सोमनाथ निमगिरे, श्रीमंत बाबा काळेल, सुदाम मुरलीधर काळेल, पोपट मुरलीधर काळेल (Khata: 688)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.934909,18.1653697,0 74.9348556,18.1654434,0 74.9349751,18.1657374,0 74.9351837,18.1655092,0 74.9351565,18.1651767,0 74.934909,18.1653697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> s6f04fAuQM6HQVRSllizbA<br/>
+        <b>Calculated Area:</b> 48402.98 Sq. Mtr. (4.8403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.17 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भोजलिंग यशवंत काळेल (Khata: 186)<br/>• तानाजी  निवृत्ती  काळेल, अशोक  निवृत्ती  काळेल, सुभाष  निवृत्ती  काळेल (Khata: 187)<br/>• विठ्ठल  यशवंत  काळेल (Khata: 653)<br/>• दिलीप पांडुरंग काळेल, संजय  पांडुरंग  काळेल (Khata: 788)<br/>• सिध्दनाथ हनुमंत काळेल, भरत सोपान काळेल, जालिंदर सोपान काळेल (Khata: 862)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9342951,18.1643212,0 74.9350993,18.1639539,0 74.9339779,18.162531,0 74.9315218,18.1632667,0 74.9323258,18.1643246,0 74.9342951,18.1643212,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> _SjTPnfBSpWyWl0QGyOX6g<br/>
+        <b>Calculated Area:</b> 25655.14 Sq. Mtr. (2.5655 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.66 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भागवत शंकर काळेल (Khata: 299)<br/>• छाया गणेश काळेल (Khata: 795)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9348556,18.1654434,0 74.934909,18.1653697,0 74.9342951,18.1643212,0 74.9323258,18.1643246,0 74.9332632,18.1655581,0 74.9348556,18.1654434,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> xLrRV9adTxKO0QAnmMvnzw<br/>
+        <b>Calculated Area:</b> 40121.4 Sq. Mtr. (4.0121 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.335 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राणबा लक्ष्मण काळेल (Khata: 100)<br/>• दादा मारुती काळेल (Khata: 906)<br/>• दत्तु मारुती काळेल (Khata: 907)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9374857,18.167218,0 74.9364672,18.1669325,0 74.9353557,18.166885,0 74.9348954,18.1667048,0 74.9344994,18.1663045,0 74.9349953,18.1662188,0 74.9349751,18.1657374,0 74.9348556,18.1654434,0 74.9332632,18.1655581,0 74.9346499,18.1671804,0 74.9354488,18.1680455,0 74.9358852,18.1679706,0 74.9364634,18.1675666,0 74.9369471,18.1674062,0 74.9374857,18.167218,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> 9MKrvYL9TVGXXUYHW0PvvQ<br/>
+        <b>Calculated Area:</b> 134485.71 Sq. Mtr. (13.4486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबन नामदेव गाढवे (Khata: 364)<br/>• संतोष नामदेव गाढवे (Khata: 382)<br/>• शरद एकनाथ हगारे (Khata: 581)<br/>• प्रल्हाद आबाजी गाढवे (Khata: 64)<br/>• सौरभ संतोष  गाढवे (Khata: 719)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9354488,18.1680455,0 74.9346499,18.1671804,0 74.9332632,18.1655581,0 74.9307814,18.1663946,0 74.9292622,18.1668869,0 74.9292946,18.1669691,0 74.9296142,18.1682753,0 74.9331912,18.1684962,0 74.9354488,18.1680455,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> nS3B9o1nQkq4zvsOLdUITw<br/>
+        <b>Calculated Area:</b> 124149.15 Sq. Mtr. (12.4149 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संदिपान गेना काळेल (Khata: 216)<br/>• महादेव कृष्णा शिंदे, सजन कृष्णा शिंदे, अनुसया नाथा काळेल, मधुकर कृष्णा शिंदे (Khata: 377)<br/>• सोमनाथ गेना काळेल (Khata: 556)<br/>• पोपट संभाजी  नरळे (Khata: 632)<br/>• भोजराज सोमनाथ काळेल (Khata: 760)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9332632,18.1655581,0 74.9323258,18.1643246,0 74.9315218,18.1632667,0 74.9283102,18.1641821,0 74.928263,18.1641956,0 74.9282979,18.164289,0 74.9288172,18.1656777,0 74.9292622,18.1668869,0 74.9307814,18.1663946,0 74.9332632,18.1655581,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> JPYZo6E6Qt-Ng7CyAxAgxA<br/>
+        <b>Calculated Area:</b> 59227.75 Sq. Mtr. (5.9228 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामहरी नामदेव तरंगे (Khata: 219)<br/>• ज्ञानदेव राऊ तरंगे (Khata: 170)<br/>• दिपक ज्ञानदेव तरंगे (Khata: 606)<br/>• बाळु चिमाजी तरंगे (Khata: 69)<br/>• सौरभ  बाळु तरंगे (Khata: 731)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9275869,18.1697029,0 74.9274317,18.1686543,0 74.9272861,18.1676538,0 74.9277926,18.1669724,0 74.9281131,18.1665673,0 74.9288172,18.1656777,0 74.9282979,18.164289,0 74.928263,18.1641956,0 74.9281893,18.1642167,0 74.9260373,18.1692653,0 74.9271356,18.1700203,0 74.9275869,18.1697029,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> BiGj48Z2STm_KVB6R-iR5w<br/>
+        <b>Calculated Area:</b> 29663.01 Sq. Mtr. (2.9663 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.13 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माणिक पाटलू चोरमले (Khata: 97)<br/>• जयवंत पाटलू चोरमले (Khata: 648)<br/>• महादेव प्रल्हाद चोरमले (Khata: 535)<br/>• धनाजी पाटलू चोरमले (Khata: 41)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9292946,18.1669691,0 74.9292622,18.1668869,0 74.9288172,18.1656777,0 74.9281131,18.1665673,0 74.9277926,18.1669724,0 74.9272861,18.1676538,0 74.9274317,18.1686543,0 74.9281894,18.167969,0 74.9292946,18.1669691,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> hHwQ38FxSjmPJW2uR1nNfg<br/>
+        <b>Calculated Area:</b> 233748.11 Sq. Mtr. (23.3748 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष नामदेव गाढवे, बबन नामदेव गाढवे (Khata: 449)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• वैशाली  तानाजी  गाढवे, संदीपान  प्रल्हाद  गाढवे (Khata: 704)<br/>• सौदागर  अरुण  शिंदे (Khata: 717)<br/>• विठ्ठल  मोहन  गुणवरे (Khata: 718)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9317782,18.1727588,0 74.9315773,18.171943,0 74.9299565,18.1696485,0 74.9296142,18.1682753,0 74.9282712,18.169221,0 74.9275869,18.1697029,0 74.9271356,18.1700203,0 74.9260373,18.1692653,0 74.9246685,18.1698198,0 74.9242676,18.1699821,0 74.9245394,18.1722286,0 74.9246117,18.172827,0 74.9279275,18.1720625,0 74.9289442,18.171828,0 74.9289964,18.171816,0 74.9295114,18.1722335,0 74.9297853,18.1724588,0 74.9307808,18.1732773,0 74.9317782,18.1727588,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> f0kgWRi9TkmyJ1rveDnYDg<br/>
+        <b>Calculated Area:</b> 222886.44 Sq. Mtr. (22.2886 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.61 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ऋषीकेश राजू गाढवे (Khata: 512)<br/>• प्रताप नामदेव गाढवे (Khata: 62)<br/>• तन्मय प्रताप  गाढवे (Khata: 738)<br/>• सिंधू राजू गाढवे (Khata: 380)<br/>• ऋषीकेश राजू गाढवे (Khata: 512)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9242676,18.1699821,0 74.9246685,18.1698198,0 74.9260373,18.1692653,0 74.9281893,18.1642167,0 74.9279945,18.1643334,0 74.9267481,18.165081,0 74.9265383,18.1651285,0 74.925892,18.1652747,0 74.9256032,18.1653431,0 74.9249191,18.1655052,0 74.9245812,18.1655852,0 74.9242459,18.1656646,0 74.922769,18.1660144,0 74.922136,18.1661643,0 74.9216756,18.1662735,0 74.9215163,18.1663113,0 74.9214741,18.1663224,0 74.923648,18.170233,0 74.9242676,18.1699821,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> XESzaGX2Tr2FYTh9OvkHUw<br/>
+        <b>Calculated Area:</b> 129586.83 Sq. Mtr. (12.9587 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.22 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गुणवंत साहेबराव मारकड (Khata: 263)<br/>• सतिश बयाजी शिंदे (Khata: 321)<br/>• चंद्रकला दत्तु मारकड, सुनिल दत्तु मारकड (Khata: 322)<br/>• लोचनाबाई नवनाथ मारकड, रोहीदास नवनाथ मारकड अ.पा.क.आई लोचनाबाई, समीर नवनाथ मारकड अ.पा.क.आई लोचनाबाई (Khata: 344)<br/>• नवनाथ ज्ञानदेव मारकड (Khata: 442)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.923648,18.170233,0 74.9214741,18.1663224,0 74.9199615,18.1667195,0 74.9204423,18.1706097,0 74.9204576,18.171456,0 74.923648,18.170233,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> dvFbN_VLQCykDGChZ4Xmqw<br/>
+        <b>Calculated Area:</b> 93602.42 Sq. Mtr. (9.3602 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.66 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादा शंकर भंडलकर (Khata: 224)<br/>• हनुमंत शंकर भंडलकर (Khata: 266)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9204423,18.1706097,0 74.9199615,18.1667195,0 74.9193139,18.1669189,0 74.9175818,18.1674524,0 74.9178535,18.1688937,0 74.9182107,18.1695604,0 74.9184005,18.1705998,0 74.9204423,18.1706097,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> Nf-5p_MqQi2jc7xpE6itsA<br/>
+        <b>Calculated Area:</b> 640.27 Sq. Mtr. (0.0640 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भानुदास माधव भंडलकर, महादु दाजी भंडलकर, संभा दाजी भंडलकर, शंकर तुकाराम भंडलकर (Khata: 255)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9191797,18.169218,0 74.9191608,18.1690451,0 74.918858,18.1690508,0 74.9188781,18.1692382,0 74.9191797,18.169218,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> CI9oMqf_Q86eaFZy9dyhow<br/>
+        <b>Calculated Area:</b> 96381.8 Sq. Mtr. (9.6382 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किशोर  सुभाष  भंडलकर, ज्ञानदेव  सुभाष  भंडलकर, दादा शंकर भंडलकर, प्रकाश  शंकर  भंडलकर, भानुदास माधव भंडलकर, महादु दाजी भंडलकर, हनुमंत शंकर भंडलकर, संभा दाजी भंडलकर (Khata: 256)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9204576,18.171456,0 74.9204423,18.1706097,0 74.9184005,18.1705998,0 74.917003,18.170578,0 74.9168591,18.1697825,0 74.9160449,18.1699725,0 74.9155463,18.1685364,0 74.9148742,18.1686925,0 74.9154657,18.1709407,0 74.9163551,18.1708991,0 74.916599,18.1716254,0 74.9168663,18.1726353,0 74.9204576,18.171456,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> i3aXxs1fSFGA6IzqE_YMRA<br/>
+        <b>Calculated Area:</b> 111714.08 Sq. Mtr. (11.1714 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हौसराव विठ्ठल खांडेकर (Khata: 229)<br/>• मामा विठ्ठल खांडेकर (Khata: 230)<br/>• गुणवंत साहेबराव मारकड (Khata: 263)<br/>• विठ्ठल बंडु खांडेकर (Khata: 267)<br/>• सुभद्रा महादु भंडलकर (Khata: 576)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9154657,18.1709407,0 74.9148742,18.1686925,0 74.9155463,18.1685364,0 74.9160449,18.1699725,0 74.9168591,18.1697825,0 74.917003,18.170578,0 74.9184005,18.1705998,0 74.9182107,18.1695604,0 74.9178535,18.1688937,0 74.9175818,18.1674524,0 74.9171795,18.1675756,0 74.915508,18.1680877,0 74.9154232,18.1681039,0 74.9149662,18.1681913,0 74.9134088,18.1684462,0 74.9135158,18.1688023,0 74.9141774,18.1710044,0 74.9154657,18.1709407,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> VcPAFP5LQXKsNew1Sjvv1g<br/>
+        <b>Calculated Area:</b> 127619.54 Sq. Mtr. (12.7620 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.66 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव  सुभाष  भंडलकर, किशोर  सुभाष  भंडलकर (Khata: 225)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• प्रकाश  शंकर  भंडलकर (Khata: 742)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9141774,18.1710044,0 74.9135158,18.1688023,0 74.9134088,18.1684462,0 74.9102542,18.1689442,0 74.9099912,18.1689857,0 74.9085668,18.1701257,0 74.908804,18.1703978,0 74.9089174,18.171016,0 74.9121021,18.171092,0 74.9141774,18.1710044,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> 2utu994WQWCDiOkh61l88Q<br/>
+        <b>Calculated Area:</b> 92128.69 Sq. Mtr. (9.2129 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सगाजी मारुती खांडेकर (Khata: 101)<br/>• लक्ष्मण मारुती खांडेकर (Khata: 686)<br/>• श्रीरंग मारुती खांडेकर (Khata: 687)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.916599,18.1716254,0 74.9163551,18.1708991,0 74.9154657,18.1709407,0 74.9141774,18.1710044,0 74.9121021,18.171092,0 74.9089174,18.171016,0 74.9091362,18.1722091,0 74.9091848,18.1725062,0 74.916599,18.1716254,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> fi-DNDA4SJqkv1nrWu8iqw<br/>
+        <b>Calculated Area:</b> 109379.32 Sq. Mtr. (10.9379 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• कुणाल बाळु देवकाते अ.पा.क. वडील बाळु भगवान देवकाते (Khata: 776)<br/>• बापुराव भगवान देवकाते (Khata: 777)<br/>• मधुकर  तुकाराम  देवकाते, सोपान  तुकाराम  देवकाते (Khata: 778)<br/>...and 12 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9109226,18.1736805,0 74.9168663,18.1726353,0 74.916599,18.1716254,0 74.9091848,18.1725062,0 74.9093522,18.1735321,0 74.90948,18.1739205,0 74.9109226,18.1736805,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> s5d6031kSf63S72YlNwsiA<br/>
+        <b>Calculated Area:</b> 112223.48 Sq. Mtr. (11.2223 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.76 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.910785,18.1784177,0 74.9114205,18.1783512,0 74.9116227,18.1783394,0 74.913329,18.1782391,0 74.9133538,18.1782379,0 74.9132982,18.1781344,0 74.9116742,18.1751166,0 74.9109226,18.1736805,0 74.90948,18.1739205,0 74.9096236,18.1743568,0 74.9101031,18.1760325,0 74.91019,18.1763363,0 74.9103164,18.1770583,0 74.910415,18.1776219,0 74.9105374,18.1781214,0 74.9106055,18.1783991,0 74.9106128,18.1784288,0 74.910785,18.1784177,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> tcRQzOFDTg2qGJSxJfhVIg<br/>
+        <b>Calculated Area:</b> 153189.96 Sq. Mtr. (15.3190 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.91 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9164031,18.1780697,0 74.9163658,18.1780061,0 74.9166604,18.1771766,0 74.9168129,18.1755635,0 74.9168202,18.1749613,0 74.9141877,18.1750415,0 74.9116742,18.1751166,0 74.9132982,18.1781344,0 74.9133538,18.1782379,0 74.9133979,18.1782354,0 74.9164031,18.1780697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> lLAwRMBTRI67MIPABi7u-g<br/>
+        <b>Calculated Area:</b> 124681.63 Sq. Mtr. (12.4682 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• सर्जेराव मारुती चोरमले (Khata: 152)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9168202,18.1749613,0 74.9168469,18.1741368,0 74.9168663,18.1726353,0 74.9109226,18.1736805,0 74.9116742,18.1751166,0 74.9141877,18.1750415,0 74.9168202,18.1749613,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> M3cG7H_zR0Gc4qMbA_gzdw<br/>
+        <b>Calculated Area:</b> 203303.22 Sq. Mtr. (20.3303 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.25 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम बाबुराव गाढवे (Khata: 11)<br/>• संजय सखाराम गाढवे (Khata: 502)<br/>• सखाराम बाबुराव गाढवे (Khata: 618)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• संजय सखाराम गाढवे (Khata: 502)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9205073,18.1738502,0 74.9243141,18.1729013,0 74.9246117,18.172827,0 74.9245394,18.1722286,0 74.9242676,18.1699821,0 74.923648,18.170233,0 74.9204576,18.171456,0 74.9168663,18.1726353,0 74.9168469,18.1741368,0 74.9202574,18.1737115,0 74.9205073,18.1738502,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> 9MBLiXP8SUKA9eruHuBj0A<br/>
+        <b>Calculated Area:</b> 220052.96 Sq. Mtr. (22.0053 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी अनंता गाढवे (Khata: 42)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• जयपाल धनाजी गाढवे (Khata: 716)<br/>• सुभाष धनाजी गाढवे (Khata: 801)<br/>• रुक्मीणी धनाजी गाढवे (Khata: 802)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9213529,18.1757048,0 74.921946,18.1757148,0 74.9233616,18.175235,0 74.9236714,18.1747859,0 74.924006,18.1746954,0 74.9241793,18.1746483,0 74.9246688,18.1745031,0 74.9254793,18.1743835,0 74.9263719,18.1742685,0 74.9272589,18.1741502,0 74.9276335,18.1741002,0 74.928939,18.1739262,0 74.9300618,18.1737804,0 74.9312113,18.173631,0 74.9307808,18.1732773,0 74.9297853,18.1724588,0 74.9295114,18.1722335,0 74.9289964,18.171816,0 74.9289442,18.171828,0 74.9279275,18.1720625,0 74.9246117,18.172827,0 74.9243141,18.1729013,0 74.9205073,18.1738502,0 74.9203976,18.1742857,0 74.9205433,18.1747988,0 74.9207219,18.1753399,0 74.9204305,18.1758659,0 74.9213529,18.1757048,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> jguzfn2CQzu4kkT_yTVQAQ<br/>
+        <b>Calculated Area:</b> 54102.35 Sq. Mtr. (5.4102 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नानासो नामदेव देवकाते (Khata: 285)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• हरि मार्तंड देवकाते (Khata: 695)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9205433,18.1747988,0 74.9203976,18.1742857,0 74.9205073,18.1738502,0 74.9202574,18.1737115,0 74.9168469,18.1741368,0 74.9168202,18.1749613,0 74.9168129,18.1755635,0 74.9205433,18.1747988,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> sEJ1DdxDRJWfNtdVlj9Csg<br/>
+        <b>Calculated Area:</b> 68476.94 Sq. Mtr. (6.8477 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.9 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव शंकर देवकाते, सदाशिव शंकर देवकाते (Khata: 605)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9193555,18.1770376,0 74.9190629,18.1761177,0 74.9204305,18.1758659,0 74.9207219,18.1753399,0 74.9205433,18.1747988,0 74.9168129,18.1755635,0 74.9166604,18.1771766,0 74.9193555,18.1770376,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> aV4Ie-1ZQ42N20TfAoZSYg<br/>
+        <b>Calculated Area:</b> 56783.05 Sq. Mtr. (5.6783 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9174809,18.1787852,0 74.919801,18.1784369,0 74.9196066,18.1778257,0 74.9193555,18.1770376,0 74.9166604,18.1771766,0 74.9163658,18.1780061,0 74.9164031,18.1780697,0 74.9169831,18.1790654,0 74.9174809,18.1787852,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> mJwC12p7QzOoLGPXot8_mQ<br/>
+        <b>Calculated Area:</b> 92361.52 Sq. Mtr. (9.2362 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.59 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9174809,18.1787852,0 74.9169831,18.1790654,0 74.9164031,18.1780697,0 74.9133979,18.1782354,0 74.9133538,18.1782379,0 74.9137171,18.178633,0 74.9145198,18.1795062,0 74.9152633,18.1803277,0 74.9155917,18.1806907,0 74.9161002,18.1814347,0 74.9162728,18.1816873,0 74.9163901,18.181859,0 74.9164047,18.1818803,0 74.9165258,18.1822873,0 74.916537,18.1823249,0 74.9167226,18.1818763,0 74.9171727,18.180421,0 74.9174809,18.1787852,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> hZR2jf4HQqOmK_BJnKks4A<br/>
+        <b>Calculated Area:</b> 235133.88 Sq. Mtr. (23.5134 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.72 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आश्विनी शशिकांत शिंदे, उज्वला  लक्ष्मण  नवले, कमलबाई भाऊसो देशमुख, कुणाल  विलास  देवकर, कुमुदिनी  जयप्रकाश  जाधव, कैलास शहाजी देवकर, चंदन  शशिकांत  साखरे, प्रफुल्ला  शहाजी  काळे, भामाबाई विनायकराव देवकर, मंदाकिनी  तुकाराम  मुळे, मालन  जयसिंग  सपकळ, मेघा शरद मळेकर, रजनी  नेताजी  मगर, रमेश  दिनकरराव  देवकर, रागिणी महादेव काजळे, राधाबाई रावसो देवकर, रुपाली सुनिल शिंदे, रेखा धैर्यसिंह लावंड, लिलाबाई प्रभाकर देशमुख, विजया मधुकर देशमुख, विश्वास माधवराव देवकर, वैजयंता किसन बाबर, शशिकांत शहाजी देवकर, शिला संपत बागल, शिवमाला  जालिंदर  गलांडे, श्रीकांत  खिवराज  देवकर, संगिता  सुरेश  घाटगे, सरला  लक्ष्मण  काळे, सविता शिवाजी बारवकर, सारिका दिलीप काकडे, सुमन साहेबराव ढुरे, सुरेखा  विलास  देवकर, सुलोचना दत्तात्रय रणसिंग, सुहास पांडुरंग देवकर, सोजरबाई विठ्ठलराव शिंदे, धैर्यसिंह  दिनकरराव  देवकर (Khata: 137)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9231285,18.181378,0 74.9231998,18.1795989,0 74.923227,18.1783423,0 74.9214147,18.1783634,0 74.919801,18.1784369,0 74.9174809,18.1787852,0 74.9171727,18.180421,0 74.9167226,18.1818763,0 74.916537,18.1823249,0 74.9166047,18.1824646,0 74.9177923,18.1821787,0 74.9187411,18.1819553,0 74.9207146,18.1816465,0 74.9219314,18.1815109,0 74.9231285,18.181378,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> nUlR2EIMQpmPPSQTqDZuTA<br/>
+        <b>Calculated Area:</b> 204598.63 Sq. Mtr. (20.4599 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजू नामदेव गाढवे (Khata: 112)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• प्रताप नामदेव गाढवे (Khata: 62)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• सिंधू राजू गाढवे (Khata: 380)<br/>...and 15 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9253824,18.1812181,0 74.9255094,18.1811924,0 74.9254451,18.1781175,0 74.9254028,18.17675,0 74.9240457,18.1767586,0 74.9236327,18.1768379,0 74.9214363,18.1772586,0 74.9214335,18.1772151,0 74.9213529,18.1757048,0 74.9204305,18.1758659,0 74.9190629,18.1761177,0 74.9193555,18.1770376,0 74.9196066,18.1778257,0 74.919801,18.1784369,0 74.9214147,18.1783634,0 74.923227,18.1783423,0 74.9231998,18.1795989,0 74.9231285,18.181378,0 74.9231484,18.1813757,0 74.9234076,18.1813469,0 74.9253824,18.1812181,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> ZRzDyJSpTB6asdAEO9NDMA<br/>
+        <b>Calculated Area:</b> 52729.91 Sq. Mtr. (5.2730 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नंदाबाई ज्ञानदेव तरंगे (Khata: 841)<br/>• लक्ष्मी बाळु तरंगे (Khata: 842)<br/>• सदाशिव शंकर देवकाते, महादेव शंकर देवकाते (Khata: 605)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9240457,18.1767586,0 74.9241793,18.1746483,0 74.924006,18.1746954,0 74.9236714,18.1747859,0 74.9233616,18.175235,0 74.921946,18.1757148,0 74.9213529,18.1757048,0 74.9214335,18.1772151,0 74.9214363,18.1772586,0 74.9236327,18.1768379,0 74.9240457,18.1767586,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> m2Rnq-xFQ5KOTFStLHa6xw<br/>
+        <b>Calculated Area:</b> 47280.32 Sq. Mtr. (4.7280 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शेषाबाई कालिदास कारंडे (Khata: 196)<br/>• प्रमोद  आप्पासो  खताळ (Khata: 751)<br/>• प्रशांत  आप्पासो  खताळ अ पा क आई सुषमा आप्पासो खताळ (Khata: 752)<br/>• नाना किसन  करे (Khata: 887)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9254028,18.17675,0 74.9263719,18.1742685,0 74.9254793,18.1743835,0 74.9246688,18.1745031,0 74.9241793,18.1746483,0 74.9240457,18.1767586,0 74.9254028,18.17675,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> X0jO_9h7T7WI2b0V3PSJXA<br/>
+        <b>Calculated Area:</b> 31413.6 Sq. Mtr. (3.1414 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लव्हु बारीकराव गाढवे, तानाजी बारीकराव गाढवे (Khata: 238)<br/>• सदाशिव कृष्णा चोरमले (Khata: 17)<br/>• लक्ष्मण माधव खताळ (Khata: 177)<br/>• तानाजी बारीकराव गाढवे (Khata: 242)<br/>• आशा रविंद्र करे (Khata: 734)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9267021,18.1766988,0 74.9272589,18.1741502,0 74.9263719,18.1742685,0 74.9254028,18.17675,0 74.9267021,18.1766988,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> D5PdsS4dQQ2mlkr0CYwNDA<br/>
+        <b>Calculated Area:</b> 14617.57 Sq. Mtr. (1.4618 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सदाशिव कृष्णा चोरमले (Khata: 17)<br/>• सदाशिव कृष्णा चोरमले (Khata: 17)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9276335,18.1741002,0 74.9272589,18.1741502,0 74.9267021,18.1766988,0 74.9272997,18.1767188,0 74.9276335,18.1741002,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> TjHHcyOxTia2I5RlOnH3MA<br/>
+        <b>Calculated Area:</b> 53003.13 Sq. Mtr. (5.3003 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• प्रमोद  आप्पासो  खताळ (Khata: 751)<br/>• प्रशांत  आप्पासो  खताळ अ पा क आई सुषमा आप्पासो खताळ (Khata: 752)<br/>• जगन्नाथ बाजी खताळ (Khata: 27)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9293414,18.1765587,0 74.928939,18.1739262,0 74.9276335,18.1741002,0 74.9272997,18.1767188,0 74.9283461,18.1767539,0 74.9290617,18.1766347,0 74.9293414,18.1765587,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> Rb785VaoQa6F3OAqvpftVQ<br/>
+        <b>Calculated Area:</b> 88726.95 Sq. Mtr. (8.8727 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहुल नामदेवराव पिंगळे, अतुल नामदेवराव पिंगळे (Khata: 645)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9330077,18.1755345,0 74.9329991,18.1754708,0 74.9329901,18.1754036,0 74.9318176,18.1742505,0 74.9312113,18.173631,0 74.9300618,18.1737804,0 74.928939,18.1739262,0 74.9293414,18.1765587,0 74.9297326,18.1764527,0 74.9315755,18.1759542,0 74.9330077,18.1755345,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61/A</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61/A<br/>
+        <b>Plot ID:</b> xiU2BTefR_Guj4Ahtv1PnQ<br/>
+        <b>Calculated Area:</b> 116475.88 Sq. Mtr. (11.6476 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.36 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम लक्ष्मण गाढवे (Khata: 33)<br/>• प्रकाश लक्ष्मण गाढवे (Khata: 65)<br/>• राजाराम लक्ष्मण गाढवे (Khata: 658)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• अव्दीक बबलु गाढवे अपाक आई अल्पना बबलु गाढवे (Khata: 830)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9285513,18.1808553,0 74.9292919,18.1799956,0 74.9287124,18.1780344,0 74.9268704,18.1780676,0 74.9254451,18.1781175,0 74.9255094,18.1811924,0 74.9253824,18.1812181,0 74.9254953,18.1814816,0 74.9255911,18.181672,0 74.926752,18.1807856,0 74.9285085,18.180553,0 74.9285513,18.1808553,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61/B</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61/B<br/>
+        <b>Plot ID:</b> EPg3piVRQbazqp-moihLMA<br/>
+        <b>Calculated Area:</b> 103651.67 Sq. Mtr. (10.3652 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.36 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम लक्ष्मण गाढवे (Khata: 33)<br/>• प्रकाश लक्ष्मण गाढवे (Khata: 65)<br/>• राजाराम लक्ष्मण गाढवे (Khata: 658)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• अव्दीक बबलु गाढवे अपाक आई अल्पना बबलु गाढवे (Khata: 830)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9297541,18.1799831,0 74.9297145,18.1798433,0 74.930199,18.1789388,0 74.9312628,18.1778079,0 74.9319298,18.1770513,0 74.9326023,18.1764811,0 74.933068,18.1760963,0 74.9330077,18.1755345,0 74.9315755,18.1759542,0 74.9297326,18.1764527,0 74.9293414,18.1765587,0 74.9290617,18.1766347,0 74.9283461,18.1767539,0 74.9287124,18.1780344,0 74.9292919,18.1799956,0 74.9297541,18.1799831,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61/C</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61/C<br/>
+        <b>Plot ID:</b> iidyhTc1QtO5RdR-zCPdPA<br/>
+        <b>Calculated Area:</b> 21870.12 Sq. Mtr. (2.1870 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.36 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम लक्ष्मण गाढवे (Khata: 33)<br/>• प्रकाश लक्ष्मण गाढवे (Khata: 65)<br/>• राजाराम लक्ष्मण गाढवे (Khata: 658)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• अव्दीक बबलु गाढवे अपाक आई अल्पना बबलु गाढवे (Khata: 830)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9268704,18.1780676,0 74.9267021,18.1766988,0 74.9254028,18.17675,0 74.9254451,18.1781175,0 74.9268704,18.1780676,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> a8gT6m0YS2ycd_1gVB_UNA<br/>
+        <b>Calculated Area:</b> 69735.87 Sq. Mtr. (6.9736 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.62 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आप्पाजी रामचंद्र दडस (Khata: 10)<br/>• सोपान राजाराम बोराटे, नारायण राजाराम बोराटे (Khata: 102)<br/>• विठ्ठल बंडु खांडेकर, बाबा बंडु खांडेकर (Khata: 134)<br/>• कौशल्या दादा दडस (Khata: 233)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9253247,18.1818752,0 74.9255911,18.181672,0 74.9254953,18.1814816,0 74.9234879,18.1821783,0 74.9229535,18.1823592,0 74.9213268,18.1829103,0 74.919816,18.1834493,0 74.9201149,18.1845335,0 74.9211082,18.1843962,0 74.9228069,18.1836625,0 74.9230391,18.1835621,0 74.9241292,18.1828358,0 74.9253247,18.1818752,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> ZhCFri6gQA-S18ePqfTltg<br/>
+        <b>Calculated Area:</b> 121774.66 Sq. Mtr. (12.1775 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• सविता राजेंद्र चोरमले (Khata: 847)<br/>• विष्णू राजेंद्र चोरमले (Khata: 848)<br/>• विजयसिंह राजेंद्र चोरमले (Khata: 849)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.919816,18.1834493,0 74.9213268,18.1829103,0 74.9229535,18.1823592,0 74.9234879,18.1821783,0 74.9254953,18.1814816,0 74.9253824,18.1812181,0 74.9234076,18.1813469,0 74.9231484,18.1813757,0 74.9231285,18.181378,0 74.9219314,18.1815109,0 74.9207146,18.1816465,0 74.9187411,18.1819553,0 74.9177923,18.1821787,0 74.9166047,18.1824646,0 74.917288,18.1838724,0 74.919816,18.1834493,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> 16lNyuXuRjicBxYXNuPpgw<br/>
+        <b>Calculated Area:</b> 30925.78 Sq. Mtr. (3.0926 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र राज्य सह. कृषी व ग्रा. विकास बँक शाखा इंदापुर, म.औ. वि. महामंडळ संपादित (Khata: 107)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9201149,18.1845335,0 74.919816,18.1834493,0 74.917288,18.1838724,0 74.9178148,18.1848512,0 74.9201149,18.1845335,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> jPSzBni3QguTY4AzFFS6ew<br/>
+        <b>Calculated Area:</b> 129631.61 Sq. Mtr. (12.9632 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रविंद्र नाथसो होळकर (Khata: 578)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• गोकुळ शरद होळकर (Khata: 706)<br/>• सागर अरुण होळकर (Khata: 709)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9254358,18.1836702,0 74.9253247,18.1818752,0 74.9241292,18.1828358,0 74.9230391,18.1835621,0 74.9228069,18.1836625,0 74.9211082,18.1843962,0 74.9201149,18.1845335,0 74.9178148,18.1848512,0 74.9182278,18.185302,0 74.9192548,18.186423,0 74.9195053,18.1866962,0 74.9215765,18.1856553,0 74.9226483,18.1851186,0 74.9236727,18.1846059,0 74.9254358,18.1836702,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> _Hf00JffSPCNKBB_bjvCPA<br/>
+        <b>Calculated Area:</b> 61756.4 Sq. Mtr. (6.1756 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.115 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडूरंग शिवाजी ठवरे (Khata: 232)<br/>• कौशल्या दादा दडस (Khata: 233)<br/>• लक्ष्मीबाई रामदास सलगर (Khata: 234)<br/>• रामहरी शिवाजी ठवरे (Khata: 243)<br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.927577,18.1819864,0 74.9285513,18.1808553,0 74.9285085,18.180553,0 74.926752,18.1807856,0 74.9255911,18.181672,0 74.9253247,18.1818752,0 74.9254358,18.1836702,0 74.9255552,18.1839804,0 74.925621,18.1841152,0 74.927577,18.1819864,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> 7QKSW3sPQme3YVmoOLRuIw<br/>
+        <b>Calculated Area:</b> 56941.32 Sq. Mtr. (5.6941 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• भगवान रामचंद्र दडस (Khata: 80)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9255552,18.1839804,0 74.9254358,18.1836702,0 74.9236727,18.1846059,0 74.9226483,18.1851186,0 74.9215765,18.1856553,0 74.9195053,18.1866962,0 74.920296,18.1873883,0 74.922156,18.1863547,0 74.9226032,18.1861211,0 74.9227949,18.1860213,0 74.9246342,18.1847038,0 74.9255552,18.1839804,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> yG2mwJp2QU2XP_hkpySx8A<br/>
+        <b>Calculated Area:</b> 37845.7 Sq. Mtr. (3.7846 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• सुदर्शन  दत्तात्रय  दडस अ.पा.क.वडील दत्तात्रय पांडुरंग दडस (Khata: 699)<br/>• रुपेश  राजाराम  दडस अ.पा.क.आई रुपाली राजाराम दडस (Khata: 700)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9239656,18.1858786,0 74.9255409,18.1842026,0 74.925621,18.1841152,0 74.9255552,18.1839804,0 74.9246342,18.1847038,0 74.9227949,18.1860213,0 74.9226032,18.1861211,0 74.922156,18.1863547,0 74.920296,18.1873883,0 74.9208493,18.1878728,0 74.9226622,18.1867979,0 74.9232449,18.1864522,0 74.9239656,18.1858786,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> w-T97pHeQ_OjkIJC6oJbNA<br/>
+        <b>Calculated Area:</b> 76403.84 Sq. Mtr. (7.6404 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9251172,18.1879454,0 74.9239656,18.1858786,0 74.9232449,18.1864522,0 74.9226622,18.1867979,0 74.9208493,18.1878728,0 74.9216821,18.1885371,0 74.9220411,18.1888235,0 74.9222192,18.1889656,0 74.9223372,18.1890597,0 74.9235656,18.1884652,0 74.9251172,18.1879454,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> HE1BoTuCSOmNGtflS-9sNA<br/>
+        <b>Calculated Area:</b> 72427.17 Sq. Mtr. (7.2427 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरिचंद्र खाशाबा चव्हाण (Khata: 678)<br/>• सुनिता शहाजी चव्हाण (Khata: 212)<br/>• अनिता मनोहर चव्हाण (Khata: 213)<br/>• जयश्री लक्ष्मण चव्हाण (Khata: 214)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9260262,18.1892606,0 74.9273186,18.1884994,0 74.9267168,18.1877635,0 74.9263949,18.1881821,0 74.9260595,18.1876299,0 74.9251172,18.1879454,0 74.9235656,18.1884652,0 74.9223372,18.1890597,0 74.9227854,18.1894053,0 74.9237742,18.1901678,0 74.9241134,18.1904293,0 74.9241171,18.1904262,0 74.9248935,18.189746,0 74.9259168,18.1888074,0 74.9260262,18.1892606,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> mEIqKiXrRtG_V82Hc-fE_g<br/>
+        <b>Calculated Area:</b> 83336.22 Sq. Mtr. (8.3336 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजाराम पांडुरंग दडस (Khata: 249)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• भाऊसो भगवान गायकवाड (Khata: 739)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9267168,18.1877635,0 74.9285754,18.1851312,0 74.9239656,18.1858786,0 74.9251172,18.1879454,0 74.9260595,18.1876299,0 74.9263949,18.1881821,0 74.9267168,18.1877635,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> kGTogMlZTpeeUrxCclX22w<br/>
+        <b>Calculated Area:</b> 38181.54 Sq. Mtr. (3.8182 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• भाऊसाहेब भगवान गायकवाड (Khata: 86)<br/>• सुरेश भगवान गायकवाड (Khata: 666)<br/>• शहाजी खाशाबा चव्हाण (Khata: 138)<br/>• संताजी शहाजी चव्हाण (Khata: 919)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9285754,18.1851312,0 74.9272012,18.1847178,0 74.9255409,18.1842026,0 74.9239656,18.1858786,0 74.9285754,18.1851312,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> DXHvakMTSsWPjPAUSQdZ1g<br/>
+        <b>Calculated Area:</b> 74502.36 Sq. Mtr. (7.4502 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन नामदेव देशमुख (Khata: 159)<br/>• शोभा भोजलिंग काळेल (Khata: 204)<br/>• जयश्री  रमेश  शिंदे, युवराज अंकुश पोळ, संतोष अंकुश पोळ, जयश्री अंकुश पोळ (Khata: 28)<br/>• विलास भगवान दडस (Khata: 447)<br/>• सतिश भगवान दडस (Khata: 465)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9294944,18.1839222,0 74.927577,18.1819864,0 74.925621,18.1841152,0 74.9255409,18.1842026,0 74.9272012,18.1847178,0 74.9285754,18.1851312,0 74.9294944,18.1839222,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> RSRrdtMpTd6ByekMqUwCiA<br/>
+        <b>Calculated Area:</b> 74566.23 Sq. Mtr. (7.4566 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबन आनंता साळवे (Khata: 193)<br/>• कानीनाथ आनंता साळवे (Khata: 6)<br/>• रुक्मीणी भगवान टकले अ.पा.क.व ए.कु.मॅ. (Khata: 677)<br/>• रणजित भानुदास साळवे, शामराव भानुदास साळवे (Khata: 81)<br/>• हरिचंद्र  आबाजी  गाढवे (Khata: 843)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9305483,18.1825359,0 74.9297541,18.1799831,0 74.9292919,18.1799956,0 74.9285513,18.1808553,0 74.927577,18.1819864,0 74.9294944,18.1839222,0 74.9305483,18.1825359,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> LEqD_kOpQR26Mf2jWPsAWA<br/>
+        <b>Calculated Area:</b> 215456.81 Sq. Mtr. (21.5457 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.52 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भोजलिंग यशवंत काळेल (Khata: 186)<br/>• तानाजी  निवृत्ती  काळेल, अशोक  निवृत्ती  काळेल, सुभाष  निवृत्ती  काळेल (Khata: 187)<br/>• विठ्ठल  यशवंत  काळेल (Khata: 653)<br/>• सिध्दनाथ हनुमंत काळेल, जालिंदर सोपान काळेल, भरत सोपान काळेल (Khata: 655)<br/>• संजय  पांडुरंग  काळेल, दिलीप पांडुरंग काळेल (Khata: 788)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9331177,18.1834461,0 74.9331141,18.1827466,0 74.93311,18.1820016,0 74.9331144,18.1802788,0 74.9331055,18.1797852,0 74.9330946,18.1791855,0 74.9330906,18.1788506,0 74.9332276,18.1779081,0 74.9333273,18.1772211,0 74.9333828,18.1767509,0 74.933068,18.1760963,0 74.9326023,18.1764811,0 74.9319298,18.1770513,0 74.9312628,18.1778079,0 74.930199,18.1789388,0 74.9297145,18.1798433,0 74.9297541,18.1799831,0 74.9305483,18.1825359,0 74.9306683,18.1828751,0 74.9307697,18.1838955,0 74.9317781,18.1837027,0 74.9331177,18.1834461,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> flNgn8wMQhyqzdCiMVAV0Q<br/>
+        <b>Calculated Area:</b> 84710.42 Sq. Mtr. (8.4710 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.56 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळू  पांडुरंग  टकले, दादा  पांडुरंग  टकले (Khata: 701)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9295355,18.1875978,0 74.9300664,18.187071,0 74.9309825,18.1861607,0 74.930904,18.1853237,0 74.9308147,18.1843691,0 74.9307697,18.1838955,0 74.9306683,18.1828751,0 74.9278978,18.1872676,0 74.9282759,18.1880474,0 74.9295355,18.1875978,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> x81N5OHNQ8CDLpyT1Ro1gw<br/>
+        <b>Calculated Area:</b> 59494.0 Sq. Mtr. (5.9494 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अर्जुन  नामदेव  दोलतोडे, मारुती  नामदेव  दोलतोडे, लक्ष्मी  धनाजी  चोरमले, लक्ष्मी  पिराजी  दडस, वालुबाई  विनायक  खामगळ, तानाजी  नामदेव  दोलतोडे (Khata: 114)<br/>• भागीरथी अर्जुन बनकर (Khata: 452)<br/>• अर्जुन हरी बनकर (Khata: 584)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9295355,18.1875978,0 74.9282759,18.1880474,0 74.9278978,18.1872676,0 74.9306683,18.1828751,0 74.9305483,18.1825359,0 74.9294944,18.1839222,0 74.9285754,18.1851312,0 74.9267168,18.1877635,0 74.9273186,18.1884994,0 74.9278269,18.1891203,0 74.9295355,18.1875978,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> 3dLD35XwSeW6brIk1a9vpw<br/>
+        <b>Calculated Area:</b> 34398.77 Sq. Mtr. (3.4399 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आबा गणपत  देवकाते (Khata: 557)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• निवृत्ती बुवाजी देवकाते, पुष्पाबाई सोमनाथ शिंगाडे, बाबा बुवाजी देवकाते, बायडाबाई धोंडीबा देवकाते, रामचंद्र बुवाजी देवकाते, संगीता लाला करे, शिवाजी धोंडीबा देवकाते, सुंदराबाई रामा कोळेकर, हौसराव बुवाजी देवकाते, इंद्राबाई बाबु चितळकर, शहाजी धोंडीबा देवकाते, चेतन नामदेव राऊत (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9278269,18.1891203,0 74.9273186,18.1884994,0 74.9260262,18.1892606,0 74.9263464,18.1905184,0 74.9276047,18.1909383,0 74.9278269,18.1891203,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> z7JGu8PpScWuPPMgXnRJWw<br/>
+        <b>Calculated Area:</b> 36214.96 Sq. Mtr. (3.6215 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9263464,18.1905184,0 74.9260262,18.1892606,0 74.9259168,18.1888074,0 74.9248935,18.189746,0 74.9241171,18.1904262,0 74.9241134,18.1904293,0 74.9255088,18.1915815,0 74.9255392,18.1915429,0 74.9263464,18.1905184,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> tVCq75mtSHGPjk3X4qaX_Q<br/>
+        <b>Calculated Area:</b> 36746.31 Sq. Mtr. (3.6746 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9276047,18.1909383,0 74.9263464,18.1905184,0 74.9255392,18.1915429,0 74.9255088,18.1915815,0 74.9263935,18.1923547,0 74.9267277,18.1926151,0 74.9270149,18.1928388,0 74.9272128,18.192993,0 74.9274117,18.1931479,0 74.9274141,18.1931204,0 74.9276047,18.1909383,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> 1KkAwhsdQ9KUvxgIB47Keg<br/>
+        <b>Calculated Area:</b> 168011.08 Sq. Mtr. (16.8011 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• खडकवासला नविन मुठा कालवा संपादित (Khata: 693)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• सुनिता गोविंद बंडगर, ठकुबाई हनुमंत करे, प्रियंका शंकर मलगुंडे, भामाबाई बिरू दडस, अनिल  दादा  दडस, सुमन चंद्रकांत मासाळ, सतीश बिरू दडस, वंदना तानाजी टकले (Khata: 854)<br/>• पिराजी  भिमराव  दडस, द्रोपदा भिमराव  दडस, महेंद्र  भिमराव  दडस, महादेव  भिमराव  दडस (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9308958,18.1921488,0 74.930865,18.1920458,0 74.9299548,18.1889999,0 74.9295355,18.1875978,0 74.9278269,18.1891203,0 74.9276047,18.1909383,0 74.9274141,18.1931204,0 74.9274117,18.1931479,0 74.928192,18.1937348,0 74.92873,18.1939061,0 74.9289005,18.1939603,0 74.9290703,18.1940143,0 74.9290706,18.1940144,0 74.9291277,18.1940326,0 74.9307215,18.1923351,0 74.9308958,18.1921488,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> 13iR7YmiQHKKkVJkP6w3Nw<br/>
+        <b>Calculated Area:</b> 80514.14 Sq. Mtr. (8.0514 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• अरुण अर्जुन भुजबळ (Khata: 873)<br/>• मंगल प्रभाकर गुणवरे (Khata: 365)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• भिमराव देविदास गुणवरे (Khata: 366)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9309053,18.1921399,0 74.9318041,18.191287,0 74.9317869,18.1911841,0 74.9311662,18.1874767,0 74.9309825,18.1861607,0 74.9300664,18.187071,0 74.9295355,18.1875978,0 74.9299548,18.1889999,0 74.930865,18.1920458,0 74.9308958,18.1921488,0 74.9309053,18.1921399,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> 3z5jYjquSRGs0iuNGq51pw<br/>
+        <b>Calculated Area:</b> 40593.92 Sq. Mtr. (4.0594 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मीबाई सुखदेव भुजबळ (Khata: 125)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• लक्ष्मीबाई सुखदेव भुजबळ (Khata: 125)<br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9324615,18.1906077,0 74.9324579,18.1905714,0 74.9323344,18.189326,0 74.9326076,18.1880932,0 74.9327196,18.1875907,0 74.9311662,18.1874767,0 74.9317869,18.1911841,0 74.9318041,18.191287,0 74.9324615,18.1906077,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> cIR44903SPWlJr7GtJuPeg<br/>
+        <b>Calculated Area:</b> 32069.8 Sq. Mtr. (3.2070 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.औ.वि. महामंडळ संपादीत (Khata: 694)<br/>• बाबा बुवाजी देवकाते, बायडाबाई धोंडीबा देवकाते, रामचंद्र बुवाजी देवकाते, शहाजी धोंडीबा देवकाते, शिवाजी धोंडीबा देवकाते, सुंदराबाई रामा कोळेकर, हौसराव बुवाजी देवकाते, सावित्रा अजिनाथ देवकाते, पुष्पाबाई सोमनाथ शिंगाडे, निवृत्ती बुवाजी देवकाते, चेतन नामदेव राऊत, इंद्राबाई बाबु चितळकर (Khata: 853)<br/>• देवदत्त ज्ञानेश्वर फुले, ज्ञानेश्वर मारुती फ़ुले, हेमंत ज्ञानेश्वर फुले, नीलम आनंद सावंत (Khata: 176)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9328238,18.1901917,0 74.9335473,18.189361,0 74.9340531,18.1888747,0 74.9340508,18.1888302,0 74.934401,18.1885268,0 74.9344075,18.1882104,0 74.9326076,18.1880932,0 74.9323344,18.189326,0 74.9324579,18.1905714,0 74.9324615,18.1906077,0 74.932625,18.19042,0 74.9328238,18.1901917,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> -vmbylSRTn-ODY4XSBforA<br/>
+        <b>Calculated Area:</b> 10983.22 Sq. Mtr. (1.0983 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल हौसराव देवकाते (Khata: 779)<br/>• नाना किसन  करे (Khata: 887)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9345336,18.187688,0 74.9327196,18.1875907,0 74.9326076,18.1880932,0 74.9344075,18.1882104,0 74.9345336,18.187688,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> uv1LkhEQQlGc_Ul87QYbnA<br/>
+        <b>Calculated Area:</b> 85285.99 Sq. Mtr. (8.5286 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.27 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्विनी  विजय  करे, प्रियंका  वालचंद  करे, बिरुदेव  विठ्ठल  करे, मनिषा  प्रदिप  करे, मारुती  बापू  करे, संभाजी  बाळा  करे, सिमा  बबन  करे, हरीश्चंद्र  विठ्ठल  करे, कृष्णाबाई  बापू  करे (Khata: 861)<br/>• रणजित  बिरुदेव  करे (Khata: 891)<br/>• सिमा  बबन  करे (Khata: 892)<br/>• अश्विनी  विजय  करे (Khata: 893)<br/>• प्रियंका  वालचंद करे (Khata: 894)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9336292,18.1841286,0 74.9315488,18.1843063,0 74.9308147,18.1843691,0 74.930904,18.1853237,0 74.9309825,18.1861607,0 74.9311662,18.1874767,0 74.9327196,18.1875907,0 74.9336178,18.1843448,0 74.9336292,18.1841286,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> 0WTPlWI2S3azvXw3i4yYhA<br/>
+        <b>Calculated Area:</b> 20734.31 Sq. Mtr. (2.0734 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीरंग किसन नलवडे (Khata: 453)<br/>• वनिता निवृत्ती नलवडे (Khata: 614)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9336292,18.1841286,0 74.9336272,18.183405,0 74.9331177,18.1834461,0 74.9317781,18.1837027,0 74.9307697,18.1838955,0 74.9308147,18.1843691,0 74.9315488,18.1843063,0 74.9336292,18.1841286,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> Ik6hJHZcRUmTK_dPPSEszw<br/>
+        <b>Calculated Area:</b> 82066.95 Sq. Mtr. (8.2067 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.83 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अश्विनीकुमार संभाजी घाडगे (Khata: 761)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9349047,18.1859218,0 74.9351265,18.1832436,0 74.9336272,18.183405,0 74.9336292,18.1841286,0 74.9336178,18.1843448,0 74.9327196,18.1875907,0 74.9345336,18.187688,0 74.9349047,18.1859218,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> dRFp7-cqRJqsRS3_AuZvBg<br/>
+        <b>Calculated Area:</b> 91365.01 Sq. Mtr. (9.1365 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत शांतीलाल दाभोडा, डॉ.श्रेणिक शरद शहा (Khata: 491)<br/>• नामदेव नारायण तरंगे (Khata: 617)<br/>• लक्ष्मीबाई बाळू तरंगे (Khata: 369)<br/>• भारत  शांतीलाल  दोभाडा, शिरीन  उत्तमचंद  दोशी (Khata: 647)<br/>• बाळु  चिमाजी  तरंगे, हरीश्चंद्र  चिमाजी  तरंगे, ताई  पोपट  मारकड (Khata: 763)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9344587,18.1884769,0 74.9353113,18.1877396,0 74.9361989,18.1869554,0 74.9370843,18.1862018,0 74.9373782,18.1859209,0 74.938034,18.1852732,0 74.9380693,18.1852373,0 74.9381136,18.1851923,0 74.9383014,18.185003,0 74.9384114,18.1848922,0 74.9386749,18.1846515,0 74.9395529,18.183922,0 74.9386345,18.1828168,0 74.9382286,18.1830651,0 74.9379389,18.1832819,0 74.937677,18.1835164,0 74.9375057,18.1837452,0 74.9373875,18.1839777,0 74.9372944,18.1841163,0 74.9372136,18.1843337,0 74.9370966,18.1846625,0 74.9369721,18.1849789,0 74.936896,18.1852476,0 74.9365432,18.1854938,0 74.936144,18.1856525,0 74.9358797,18.1857773,0 74.9356835,18.185776,0 74.935436,18.185868,0 74.9351972,18.1859077,0 74.9349047,18.1859218,0 74.9345336,18.187688,0 74.9344075,18.1882104,0 74.934401,18.1885268,0 74.9344587,18.1884769,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> SyrHumtEQYObQOys3nOLRQ<br/>
+        <b>Calculated Area:</b> 84659.78 Sq. Mtr. (8.4660 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.57 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिताराम कोंडीबा काळे (Khata: 163)<br/>• महादेव प्रल्हाद चोरमले (Khata: 535)<br/>• मिराबाई आप्पासो काळे, आकाश  आप्पासो  काळे, अजिंक्य  आप्पासो  काळे (Khata: 583)<br/>• प्रविण  गोरख  काळे अ.पा.क.वडील गोरख सिताराम काळे (Khata: 702)<br/>• सुरेश प्रकाश काळे (Khata: 703)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9386345,18.1828168,0 74.937887,18.1819173,0 74.9363615,18.1830205,0 74.9351265,18.1832436,0 74.9349047,18.1859218,0 74.9351972,18.1859077,0 74.935436,18.185868,0 74.9356835,18.185776,0 74.9358797,18.1857773,0 74.936144,18.1856525,0 74.9365432,18.1854938,0 74.936896,18.1852476,0 74.9369721,18.1849789,0 74.9370966,18.1846625,0 74.9372136,18.1843337,0 74.9372944,18.1841163,0 74.9373875,18.1839777,0 74.9375057,18.1837452,0 74.937677,18.1835164,0 74.9379389,18.1832819,0 74.9382286,18.1830651,0 74.9386345,18.1828168,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> i0ujMGoQS3mXy-WeIK7QBQ<br/>
+        <b>Calculated Area:</b> 27260.98 Sq. Mtr. (2.7261 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संदीपान व्यंकट भुजबळ (Khata: 157)<br/>• राजेंद्र व्यंकट भुजबळ (Khata: 117)<br/>• बाळासो व्यंकट भुजबळ (Khata: 71)<br/>• राजेंद्र  व्यंकट  भुजबळ, सिंधुबाई  व्यंकट  भुजबळ, सुशिला  मधुकर  घाडगे, बाळासो  व्यंकट  भुजबळ, मंगल  बाबा  आसबे, शोभा  सुरेश  शिंदे, संदीपान  व्यंकट  भुजबळ (Khata: 106)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9336272,18.183405,0 74.9351265,18.1832436,0 74.9349419,18.1817191,0 74.9336616,18.1820253,0 74.9336541,18.182657,0 74.9331141,18.1827466,0 74.9331177,18.1834461,0 74.9336272,18.183405,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> iDAdPPVwRvGGNfvmRPNPqg<br/>
+        <b>Calculated Area:</b> 925.19 Sq. Mtr. (0.0925 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो  व्यंकट  भुजबळ, मंगल  बाबा  आसबे, संदीपान  व्यंकट  भुजबळ, सिंधुबाई  व्यंकट  भुजबळ, सुशिला  मधुकर  घाडगे, राजेंद्र  व्यंकट  भुजबळ, शोभा  सुरेश  शिंदे (Khata: 106)<br/>• संदिपान व्यंकटराव भुजबळ अ.पा.क.आई सिंधु, राजेंद्र व्यंकटराव भुजबळ अ.पा.क.आई सिंधु, बाळासो व्यंकटराव भुजबळ अ.पा.क.आई सिंधु (Khata: 273)<br/>• नामदेव माधव भुजबळ (Khata: 43)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9345415,18.1826021,0 74.9344096,18.1823847,0 74.9341102,18.1825081,0 74.9342343,18.1827132,0 74.9345415,18.1826021,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> vXwuNg93TdSJcmaKTU8UiQ<br/>
+        <b>Calculated Area:</b> 28381.05 Sq. Mtr. (2.8381 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष नामदेव भुजबळ (Khata: 235)<br/>• विनोद नामदेव भुजबळ (Khata: 236)<br/>• नंदकुमार सुखदेव भुजबळ (Khata: 538)<br/>• रोहीदास सुखदेव भुजबळ (Khata: 681)<br/>• दिपक शहाजी भुजबळ (Khata: 809)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9349419,18.1817191,0 74.9347618,18.1803466,0 74.9335712,18.1802972,0 74.9335796,18.1818206,0 74.93311,18.1820016,0 74.9331141,18.1827466,0 74.9336541,18.182657,0 74.9336616,18.1820253,0 74.9349419,18.1817191,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> iNpWbi6ySiOhrqzRBHUvtw<br/>
+        <b>Calculated Area:</b> 8797.73 Sq. Mtr. (0.8798 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.035 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र  व्यंकट  भुजबळ, मंगल  बाबा  आसबे, शोभा  सुरेश  शिंदे, संदीपान  व्यंकट  भुजबळ, सिंधुबाई  व्यंकट  भुजबळ, सुशिला  मधुकर  घाडगे, बाळासो  व्यंकट  भुजबळ (Khata: 106)<br/>• सुखदेव माधव भुजबळ (Khata: 161)<br/>• संतोष नामदेव भुजबळ, विनोद नामदेव भुजबळ (Khata: 794)<br/>• दिपक शहाजी भुजबळ (Khata: 809)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9335712,18.1802972,0 74.9331144,18.1802788,0 74.93311,18.1820016,0 74.9335796,18.1818206,0 74.9335712,18.1802972,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> t-51LyRQTsmqInJxfb6nUA<br/>
+        <b>Calculated Area:</b> 21011.93 Sq. Mtr. (2.1012 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र भाऊ कारंडे (Khata: 304)<br/>• राहुल रामचंद्र कारंडे (Khata: 755)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9347271,18.1792471,0 74.9333584,18.1791955,0 74.9330946,18.1791855,0 74.9331055,18.1797852,0 74.9331144,18.1802788,0 74.9335712,18.1802972,0 74.9347618,18.1803466,0 74.9347271,18.1792471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> MoyZjwbFRG2sfBlVpL9fXw<br/>
+        <b>Calculated Area:</b> 22393.03 Sq. Mtr. (2.2393 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुलकुमार  मारुती  खताळ, आशा  मारुती  खताळ, राहुल  मारुती  खताळ (Khata: 180)<br/>• राहुल बाळु तरंगे (Khata: 336)<br/>• हनुमंत नारायण शिंदे, पार्वती नारायण शिंदे, वंदना ज्ञानदेव कोकरे (Khata: 726)<br/>• गणेश  हरिश्चंद्र  तरंगे (Khata: 758)<br/>• अविनाश  हरिश्चंद्र  तरंगे (Khata: 759)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9346619,18.1780653,0 74.933635,18.177953,0 74.9332276,18.1779081,0 74.9330906,18.1788506,0 74.9330946,18.1791855,0 74.9333584,18.1791955,0 74.9347271,18.1792471,0 74.9346619,18.1780653,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> gBIYp2oySCGlv1665C4A6g<br/>
+        <b>Calculated Area:</b> 10834.37 Sq. Mtr. (1.0834 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव राऊ तरंगे (Khata: 170)<br/>• लक्ष्मीबाई बाळू तरंगे (Khata: 369)<br/>• हरीश्चंद्र  चिमाजी  तरंगे, बाळु  चिमाजी  तरंगे, ताई  पोपट  मारकड (Khata: 763)<br/>• रामहरी नामदेव तरंगे (Khata: 219)<br/>• ज्ञानदेव राऊ तरंगे (Khata: 170)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9346106,18.1773897,0 74.9341608,18.1773368,0 74.9337442,18.1772789,0 74.9333273,18.1772211,0 74.9332276,18.1779081,0 74.933635,18.177953,0 74.9346619,18.1780653,0 74.9346106,18.1773897,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> RGtWQz6AQR-cpxyPPPj2vw<br/>
+        <b>Calculated Area:</b> 6814.46 Sq. Mtr. (0.6814 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सर्जेराव मारुती चोरमले (Khata: 152)<br/>• संस्कार संदिपान चोरमले अ.पा.क आई सुप्रिया संदिपान चोरमले (Khata: 469)<br/>• नितीन  दिलीप  चोरमले (Khata: 728)<br/>• वैभव  प्रकाश  चोरमले (Khata: 846)<br/>• प्रतिक  दादा  चोरमले (Khata: 888)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9333828,18.1767509,0 74.9333273,18.1772211,0 74.9337442,18.1772789,0 74.9341608,18.1773368,0 74.9346106,18.1773897,0 74.9345839,18.1770383,0 74.9340018,18.1767911,0 74.9338113,18.1767784,0 74.9333828,18.1767509,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> G45Nxy0FRMOsqELse2SEdg<br/>
+        <b>Calculated Area:</b> 96446.58 Sq. Mtr. (9.6447 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिता दत्तात्रय बंडगर (Khata: 223)<br/>• रुक्मिणी  नवनाथ  दडस, नागर  बळी  खताळ (Khata: 67)<br/>• लक्ष्मण माधव खताळ (Khata: 177)<br/>• विठ्ठल  माधव  खताळ (Khata: 744)<br/>• राहुल  मारुती  खताळ, आशा  मारुती  खताळ, अतुलकुमार  मारुती  खताळ (Khata: 748)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.937887,18.1819173,0 74.9357886,18.1793916,0 74.9346619,18.1780653,0 74.9347271,18.1792471,0 74.9347618,18.1803466,0 74.9349419,18.1817191,0 74.9351265,18.1832436,0 74.9363615,18.1830205,0 74.937887,18.1819173,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> vR4gwa_9Q0e2wOZsrV-HJg<br/>
+        <b>Calculated Area:</b> 145098.38 Sq. Mtr. (14.5098 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.26 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उषा गोरख चोरमले (Khata: 115)<br/>• सुनिल तुकाराम झांबरे (Khata: 680)<br/>• राजवर्धन  हर्षवर्धन  पाटील, हर्षवर्धन  शहाजीराव  पाटील (Khata: 725)<br/>• जयवंत पाटलू चोरमले (Khata: 648)<br/>• बबन  माणिक  चोरमले (Khata: 764)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9419582,18.1819236,0 74.9430209,18.1810681,0 74.9431452,18.181167,0 74.9436311,18.1807164,0 74.9425885,18.1802484,0 74.9420275,18.1800072,0 74.9413668,18.1796807,0 74.9373662,18.1810226,0 74.938702,18.1826222,0 74.9397079,18.1837932,0 74.9419582,18.1819236,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> p6bnPOSVSsaoNIz1Ddfghw<br/>
+        <b>Calculated Area:</b> 136768.95 Sq. Mtr. (13.6769 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.1 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोरख  रामचंद्र  चोरमले, कुसुम  अंकुश  चोरमले, निकीता  नरेश  शिंदे, भीवा  रामचंद्र  चोरमले, मताबाई  भगवान  यमगर, रंजना  महादेव  करे, रेखा  राजेंद्र  ढेकळे, लंका  नवनाथ  यमगर, वर्षा  वैभव  रेडके, प्रविण  अंकुश  चोरमले, कल्पना  दादा  सरगल (Khata: 672)<br/>• धनाजी पाटलू चोरमले (Khata: 41)<br/>• जयवंत पाटलू चोरमले (Khata: 648)<br/>• बबन  माणिक  चोरमले (Khata: 764)<br/>• भारत  माणिक  चोरमले (Khata: 767)<br/>...and 21 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9413668,18.1796807,0 74.9398802,18.1785951,0 74.938114,18.1778682,0 74.9371501,18.177507,0 74.9368489,18.1773754,0 74.9362787,18.177036,0 74.9365519,18.1778776,0 74.9350959,18.1782853,0 74.9363475,18.1797693,0 74.9373662,18.1810226,0 74.9413668,18.1796807,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> ScVm0k2DSq2rGroFKC_AoQ<br/>
+        <b>Calculated Area:</b> 21746.52 Sq. Mtr. (2.1747 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रणव  विजय  चोरमले अ.पा.क.आई पुष्पा विजय चोरमले (Khata: 772)<br/>• प्रज्योत  विजय  चोरमले (Khata: 890)<br/>• सर्जेराव मारुती चोरमले (Khata: 152)<br/>• दादा सर्जेराव चोरमले (Khata: 570)<br/>• दिलीप सर्जेराव चोरमले (Khata: 571)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9362787,18.177036,0 74.9361439,18.1769395,0 74.9360006,18.1769195,0 74.935675,18.1768975,0 74.9355156,18.1768653,0 74.9351998,18.1770899,0 74.9346862,18.1770686,0 74.9348096,18.1779463,0 74.9350959,18.1782853,0 74.9365519,18.1778776,0 74.9362787,18.177036,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> -XSIv5QZQOG6bku633hG2Q<br/>
+        <b>Calculated Area:</b> 72630.83 Sq. Mtr. (7.2631 Ha)<br/>
+        <b>Pot Kharaba:</b> 10.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ग्रुप ग्रामपंचायत लोणी (Khata: 674)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9371419,18.1731728,0 74.9354098,18.1731914,0 74.9353162,18.1737819,0 74.9356066,18.173792,0 74.9356609,18.1735485,0 74.9357698,18.173274,0 74.9359804,18.1734062,0 74.9360261,18.1738066,0 74.936203,18.1752401,0 74.9359922,18.1754577,0 74.9360004,18.1757094,0 74.9373372,18.1760261,0 74.9373187,18.1764049,0 74.9360731,18.1761187,0 74.9360025,18.1768164,0 74.9360006,18.1769195,0 74.9361439,18.1769395,0 74.9362787,18.177036,0 74.9368489,18.1773754,0 74.9371501,18.177507,0 74.938114,18.1778682,0 74.9371419,18.1731728,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> बळपुडी (बळपुडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> B_Z7o3wPRS-kK1OXTfjY4w<br/>
+        <b>Calculated Area:</b> 408.35 Sq. Mtr. (0.0408 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मालन विठ्ठल गाढवे (Khata: 253)<br/>• संगीता रमेश गाढवे, सुनील रमेश गाढवे, सोनाली लक्ष्मण शिंगाडे, सुभाष रमेश गाढवे (Khata: 865)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.9354585,18.1690796,0 74.9353573,18.1690035,0 74.9351506,18.1691613,0 74.9352457,18.1692599,0 74.9354585,18.1690796,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

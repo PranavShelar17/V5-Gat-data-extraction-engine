@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "name": "लता मधुकर मुळीक_Gat_257",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "लता मधुकर मुळीक_Gat_257",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5276383,
+              18.1156522
+            ],
+            [
+              74.5281699,
+              18.115532
+            ],
+            [
+              74.528165,
+              18.1155019
+            ],
+            [
+              74.5281321,
+              18.1153327
+            ],
+            [
+              74.5279892,
+              18.1153689
+            ],
+            [
+              74.5270821,
+              18.1156789
+            ],
+            [
+              74.5265537,
+              18.1158609
+            ],
+            [
+              74.5265726,
+              18.1159594
+            ],
+            [
+              74.5271551,
+              18.1157765
+            ],
+            [
+              74.5276383,
+              18.1156522
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "लता मधुकर मुळीक",
+        "gat_number": "257",
+        "khata_number": "1016",
+        "recorded_area_ha": 0.35,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2741.98,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1156316,
+        "centroid_longitude": 74.5275096,
+        "all_co_holders_on_gat": [
+          "केशव शंकर तावरे, लता मधुकर मुळीक, कौशल्या शंकर तावरे"
+        ]
+      }
+    }
+  ]
+}

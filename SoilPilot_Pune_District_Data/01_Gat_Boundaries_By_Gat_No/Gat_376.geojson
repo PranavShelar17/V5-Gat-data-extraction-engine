@@ -1,0 +1,108 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_376_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_376",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5011381,
+              18.1002017
+            ],
+            [
+              74.5018492,
+              18.1000144
+            ],
+            [
+              74.5016924,
+              18.0992645
+            ],
+            [
+              74.5003589,
+              18.0997695
+            ],
+            [
+              74.5002416,
+              18.0997889
+            ],
+            [
+              74.5002262,
+              18.0999377
+            ],
+            [
+              74.5002462,
+              18.1005243
+            ],
+            [
+              74.5011136,
+              18.1002082
+            ],
+            [
+              74.5011381,
+              18.1002017
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "376",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 13261.37,
+        "area_hectares": 1.3261,
+        "centroid_latitude": 18.0999901,
+        "centroid_longitude": 74.5008894,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "व्यंकटराव मुगुटराव तावरे",
+          "वंदना किशोर तावरे",
+          "किशोर व्यंकटराव तावरे"
+        ],
+        "khata_numbers": [
+          "8601",
+          "8604",
+          "1113"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "376",
+            "holder_name": "व्यंकटराव मुगुटराव तावरे",
+            "khata_no": "1113",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "376",
+            "holder_name": "वंदना किशोर तावरे",
+            "khata_no": "8601",
+            "recorded_area": 0.62,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "376",
+            "holder_name": "किशोर व्यंकटराव तावरे",
+            "khata_no": "8604",
+            "recorded_area": 0.62,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

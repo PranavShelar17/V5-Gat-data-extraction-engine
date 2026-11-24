@@ -1,0 +1,174 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_103_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_103",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5291053,
+              18.1280346
+            ],
+            [
+              74.5291097,
+              18.1280188
+            ],
+            [
+              74.5292631,
+              18.1274947
+            ],
+            [
+              74.5292723,
+              18.1274635
+            ],
+            [
+              74.529374,
+              18.1270596
+            ],
+            [
+              74.5286443,
+              18.1270195
+            ],
+            [
+              74.526782,
+              18.12691
+            ],
+            [
+              74.5267984,
+              18.1274894
+            ],
+            [
+              74.5267988,
+              18.1275034
+            ],
+            [
+              74.5268515,
+              18.1282927
+            ],
+            [
+              74.5284931,
+              18.1284543
+            ],
+            [
+              74.5289805,
+              18.1284883
+            ],
+            [
+              74.5291053,
+              18.1280346
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "103",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 39426.37,
+        "area_hectares": 3.9426,
+        "centroid_latitude": 18.1277126,
+        "centroid_longitude": 74.5283522,
+        "is_valid_geometry": true,
+        "total_farmers": 8,
+        "farmer_names": [
+          "भारत सर्जेराव खोमणे",
+          "प्रकाश हनुमंतराव  जगताप",
+          "विठाबाई अनंत खटाटे",
+          "किशोर  संजय  जगताप",
+          "अभिजीत गणपत खटाटे",
+          "दिपाली प्रफुल पवार",
+          "देवयानी प्रमोद जगताप, रुपाली प्रमोद जगताप, यश प्रमोद जगताप",
+          "विठ्ठल सर्जेराव खोमणे"
+        ],
+        "khata_numbers": [
+          "7009",
+          "915",
+          "474",
+          "8588",
+          "2358",
+          "7086",
+          "7835",
+          "8633"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "103",
+            "holder_name": "भारत सर्जेराव खोमणे",
+            "khata_no": "2358",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "प्रकाश हनुमंतराव  जगताप",
+            "khata_no": "474",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "विठाबाई अनंत खटाटे",
+            "khata_no": "7009",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "किशोर  संजय  जगताप",
+            "khata_no": "7086",
+            "recorded_area": 1.38,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "अभिजीत गणपत खटाटे",
+            "khata_no": "7835",
+            "recorded_area": 0.78,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "दिपाली प्रफुल पवार",
+            "khata_no": "8588",
+            "recorded_area": 0.4,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "देवयानी प्रमोद जगताप, रुपाली प्रमोद जगताप, यश प्रमोद जगताप",
+            "khata_no": "8633",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "103",
+            "holder_name": "विठ्ठल सर्जेराव खोमणे",
+            "khata_no": "915",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_145_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_145",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5393949,
+              18.119586
+            ],
+            [
+              74.5388229,
+              18.1195874
+            ],
+            [
+              74.5388565,
+              18.1198215
+            ],
+            [
+              74.5393833,
+              18.1198461
+            ],
+            [
+              74.5393949,
+              18.119586
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "145",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 1587.6,
+        "area_hectares": 0.1588,
+        "centroid_latitude": 18.1196854,
+        "centroid_longitude": 74.5391705,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "गौरव सुरेश सस्ते"
+        ],
+        "khata_numbers": [
+          "8249"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "145",
+            "holder_name": "गौरव सुरेश सस्ते",
+            "khata_no": "8249",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

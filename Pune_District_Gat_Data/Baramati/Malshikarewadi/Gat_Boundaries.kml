@@ -1,0 +1,2960 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Malshikarewadi Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> hvOZ8stQRF-mug4mKvIHUw<br/>
+        <b>Calculated Area:</b> 5380.38 Sq. Mtr. (0.5380 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास आत्माराम घोडे (Khata: 136)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3987241,18.0976086,0 74.3987179,18.0975451,0 74.398666,18.0969384,0 74.3987142,18.0968753,0 74.3987454,18.0967325,0 74.3986406,18.0967475,0 74.3986191,18.0967506,0 74.3981201,18.0967334,0 74.3978282,18.0967234,0 74.3984592,18.0974968,0 74.3987466,18.0978425,0 74.3987241,18.0976086,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> w7SOpryMTB2pYzt_H3oLLw<br/>
+        <b>Calculated Area:</b> 37527.9 Sq. Mtr. (3.7528 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शामराव सोपानराव सुर्यवंशी (Khata: 168)<br/>• शुभांगी शामराव सुर्यवंशी (Khata: 174)<br/>• काशिनाथ तुकाराम माळशिकारे (Khata: 19)<br/>• सुनिल तुकाराम सुर्यवंशी (Khata: 297)<br/>• उज्वला  कल्याण  नाळे, शरद  आप्पासो  माळशिकारे, शंकर  आप्पासो  माळशिकारे, गंगुबाई  आप्पासो  माळशिकारे (Khata: 9)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3988847,18.0992358,0 74.3988654,18.0990492,0 74.3988273,18.0986807,0 74.3988108,18.0985092,0 74.3987642,18.0980255,0 74.3987466,18.0978425,0 74.3984592,18.0974968,0 74.3978282,18.0967234,0 74.3978229,18.0967233,0 74.397278,18.0967045,0 74.3973844,18.098626,0 74.3974255,18.0993749,0 74.3974498,18.0993726,0 74.3980605,18.0993248,0 74.3988847,18.0992358,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> ZJ2Hrq1wR-SynrtAfbQt6w<br/>
+        <b>Calculated Area:</b> 35080.0 Sq. Mtr. (3.5080 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शारदाबाई दत्तात्रय ताकवले (Khata: 161)<br/>• आनंदा  बबन  महांगडे (Khata: 1767)<br/>• हनुमंत रखमाजी खोमणे (Khata: 198)<br/>• प्रविण  हनुमंत  माळशिकारे (Khata: 341)<br/>• आप्पा रखमाजी खोमणे (Khata: 6)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3974255,18.0993749,0 74.3973844,18.098626,0 74.397278,18.0967045,0 74.3969255,18.0966924,0 74.3962307,18.0966685,0 74.3961195,18.0966647,0 74.3960576,18.0975627,0 74.3963969,18.0976323,0 74.3963285,18.0988345,0 74.3962952,18.0994814,0 74.3974255,18.0993749,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> Qxau0tAtSIib71bqSSV93g<br/>
+        <b>Calculated Area:</b> 49451.96 Sq. Mtr. (4.9452 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भामाबाई मनोहर म्हांगडे (Khata: 122)<br/>• पुरुषोत्तम शंकरराव पेशवे, रामदास शंकरराव पेशवे, प्रभाकर शंकरराव पेशवे, कालिंदी श्रीकृष्ण पराडकर, गोविंद शंकरराव पेशवे, विश्वास शंकरराव पेशवे, भावना प्रभाकर उंडे (Khata: 166)<br/>• प्रविण  हनुमंत  माळशिकारे, प्रशांत  हनुमंत  माळशिकारे, संगिता  हनुमंत  माळशिकारे (Khata: 201)<br/>• आप्पा रखमाजी खोमणे (Khata: 6)<br/>• राजेंद्र  दादाराम  महांगडे, दत्तात्रय  दादाराम  महांगडे, संगीता  रामदास  पवार (Khata: 65)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3962952,18.0994814,0 74.3963285,18.0988345,0 74.3963969,18.0976323,0 74.3960576,18.0975627,0 74.3961195,18.0966647,0 74.394541,18.0966104,0 74.3945092,18.0966093,0 74.3944976,18.0973729,0 74.3944875,18.0981598,0 74.3944853,18.0982756,0 74.3953083,18.0983409,0 74.3952292,18.0987592,0 74.3951341,18.0995819,0 74.3958033,18.0995278,0 74.3962952,18.0994814,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> BOK-pHyCT2yT1XMc0naciw<br/>
+        <b>Calculated Area:</b> 11263.59 Sq. Mtr. (1.1264 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम गंगाराम शिंदे (Khata: 12)<br/>• वामन गंगाराम शिंदे (Khata: 148)<br/>• पोपट  पंढरीनाथ  शिंदे (Khata: 1784)<br/>• दशरथ  पंढरीनाथ  शिंदे (Khata: 1785)<br/>• दादासाहेब सोपान शिंदे, कांतीलाल सोपान शिंदे (Khata: 309)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3951341,18.0995819,0 74.3952292,18.0987592,0 74.3953083,18.0983409,0 74.3944853,18.0982756,0 74.3944609,18.0996465,0 74.3946906,18.0996178,0 74.3951341,18.0995819,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> ToE23as8TOe8LjQl2PcCWQ<br/>
+        <b>Calculated Area:</b> 11739.07 Sq. Mtr. (1.1739 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नामदेव कृष्णा माळशिकारे, विजय ज्ञानदेव माळशिकारे, अशोक ज्ञानदेव माळशिकारे (Khata: 229)<br/>• लालासो   धनंजय  माळशिकारे (Khata: 340)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3943176,18.0996643,0 74.3944609,18.0996465,0 74.3944853,18.0982756,0 74.3944875,18.0981598,0 74.3944976,18.0973729,0 74.3945092,18.0966093,0 74.3943551,18.096604,0 74.3937736,18.0965839,0 74.3938203,18.0975559,0 74.3943666,18.0976474,0 74.3943318,18.098697,0 74.3943187,18.0991409,0 74.3943032,18.0996655,0 74.3943176,18.0996643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> B7ZCg4o0SMOLjwOZ-6GHpQ<br/>
+        <b>Calculated Area:</b> 26984.72 Sq. Mtr. (2.6985 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबन बापुराव म्हांगडे (Khata: 117)<br/>• मच्छिंद्र साहेबराव म्हांगडे, भाऊसो साहेबराव म्हांगडे (Khata: 128)<br/>• मनोहर बापुराव म्हांगडे (Khata: 130)<br/>• दत्तात्रय  दादाराम  महांगडे, संगीता  रामदास  पवार, राजेंद्र  दादाराम  महांगडे (Khata: 65)<br/>• पांडुरंग बापुराव म्हांगडे (Khata: 96)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3936145,18.0992015,0 74.3943187,18.0991409,0 74.3943318,18.098697,0 74.3943666,18.0976474,0 74.3938203,18.0975559,0 74.3937736,18.0965839,0 74.3933972,18.0965711,0 74.3933364,18.0965689,0 74.3933451,18.0975433,0 74.3933465,18.0977097,0 74.3931247,18.0977772,0 74.3931486,18.0981538,0 74.3931694,18.0984815,0 74.3931786,18.0986254,0 74.3932125,18.0991881,0 74.3932133,18.0991902,0 74.3932141,18.0991922,0 74.3932151,18.0991942,0 74.3932161,18.0991961,0 74.3932172,18.0991981,0 74.3932184,18.0992,0 74.3932195,18.0992018,0 74.3932208,18.0992036,0 74.3932222,18.0992054,0 74.3932237,18.0992071,0 74.3932252,18.0992087,0 74.3932268,18.0992103,0 74.3932283,18.099212,0 74.39323,18.0992135,0 74.3932318,18.0992149,0 74.3932336,18.0992163,0 74.3932355,18.0992177,0 74.3932374,18.0992189,0 74.3932393,18.0992202,0 74.3932412,18.0992214,0 74.3932433,18.0992225,0 74.3932454,18.0992235,0 74.3932475,18.0992244,0 74.3932497,18.0992253,0 74.3932519,18.0992262,0 74.3932541,18.0992269,0 74.3932564,18.0992276,0 74.3932586,18.0992282,0 74.393261,18.0992287,0 74.3932633,18.0992293,0 74.3932656,18.0992296,0 74.393268,18.0992299,0 74.3932703,18.0992302,0 74.3932727,18.0992304,0 74.3932751,18.0992305,0 74.3932775,18.0992305,0 74.3932798,18.0992304,0 74.3932822,18.0992302,0 74.3932846,18.0992301,0 74.3932871,18.0992298,0 74.3936145,18.0992015,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> odbRLLneTX6ruePmkv-Viw<br/>
+        <b>Calculated Area:</b> 4127.62 Sq. Mtr. (0.4128 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक  ज्ञानदेव माळशिकारे, उज्वला  कल्याण  नाळे, कलाबाई चांगदेव माळशिकारे, कलावती गणपत वायसे, काशिनाथ तुकाराम माळशिकारे, गंगुबाई  आप्पासो  माळशिकारे, जनाबाई बबन नाळे, दत्तात्रय गंगाराम माळशिकारे, निता लक्ष्मण गावडे, बनुबाई झुंबर गावडे, यमुनाबाई तुकाराम माळशिकारे, लक्ष्मण कृष्णा माळशिकारे ., विजय  ज्ञानदेव माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे, शहाजी चांगदेव माळशिकारे, सत्यवान गंगाराम माळशिकारे, सोनाबाई बयाजी गौंड, लिलाबाई ज्ञानदेव माळशिकारे (Khata: 311)<br/>• बाळू आबुराव माळशिकारे, कंकुबाई आबुराव माळशिकारे, संभाजी नानासाहेब माळशिकारे, खासुबाई नानासाहेब माळशिकारे, सिताबाई ज्ञानदेव गाडवे, सुलाबाई छगन धवडे, तानाजी आबुराव माळशिकारे, गोपाळ  मल्हारी  माळशिकारे, पांडुरंग आबुराव माळशिकारे, बाबुराव रामभाऊ माळशिकारे (Khata: 312)<br/>• तानाजी  बाळासो  माळशिकारे, संभाजी  बाळासो  माळशिकारे, काकासाहेब  विठ्ठल  माळशिकारे, लिलाबाई बाळासो माळशिकारे, कमल  भगवान  गावडे, दत्तात्रय विठ्ठल माळशिकारे, हरिभाऊ  विठ्ठल माळशिकारे, भगवान  विठ्ठल माळशिकारे (Khata: 313)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3943032,18.0996655,0 74.3943187,18.0991409,0 74.3936145,18.0992015,0 74.3936544,18.099712,0 74.393683,18.0997156,0 74.3943032,18.0996655,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> oZj755luTAeOWya2LRDgvg<br/>
+        <b>Calculated Area:</b> 7224.24 Sq. Mtr. (0.7224 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लिलाबाई बापुराव किंगरे, संजय बापुराव किंगरे, अशोक बापुराव किंगरे (Khata: 111)<br/>• शिवाजी  निवृत्ती  किंगरे (Khata: 1652)<br/>• पुष्पा दत्तात्रय खोमणे (Khata: 1810)<br/>• राजेंद्र  दत्तात्रय  खोमणे, हनुमंत  रखमाजी  खोमणे, हनुमंत  रखमाजी  खोमणे., दत्तात्रय  किसन  खोमणे, राजेंद्र  सदाशिव  खोमणे, राजेंद्र  दत्तात्रय  खोमणे . (Khata: 1821)<br/>• ए.कु.मॅ.आबाजी तात्याबा किंगरे (Khata: 273)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3936145,18.0992015,0 74.3932871,18.0992298,0 74.3932846,18.0992301,0 74.3932822,18.0992302,0 74.3932798,18.0992304,0 74.3932775,18.0992305,0 74.3932751,18.0992305,0 74.3932727,18.0992304,0 74.3932703,18.0992302,0 74.393268,18.0992299,0 74.3932656,18.0992296,0 74.3932633,18.0992293,0 74.393261,18.0992287,0 74.3932586,18.0992282,0 74.3932564,18.0992276,0 74.3932541,18.0992269,0 74.3932519,18.0992262,0 74.3932497,18.0992253,0 74.3932475,18.0992244,0 74.3932454,18.0992235,0 74.3932433,18.0992225,0 74.3932412,18.0992214,0 74.3932393,18.0992202,0 74.3932374,18.0992189,0 74.3932355,18.0992177,0 74.3932336,18.0992163,0 74.3932318,18.0992149,0 74.39323,18.0992135,0 74.3932283,18.099212,0 74.3932268,18.0992103,0 74.3932252,18.0992087,0 74.3932237,18.0992071,0 74.3932222,18.0992054,0 74.3932208,18.0992036,0 74.3932195,18.0992018,0 74.3932184,18.0992,0 74.3932172,18.0991981,0 74.3932161,18.0991961,0 74.3932151,18.0991942,0 74.3932141,18.0991922,0 74.3932133,18.0991902,0 74.3932125,18.0991881,0 74.3931786,18.0986254,0 74.3931694,18.0984815,0 74.3930717,18.0984619,0 74.3927116,18.098456,0 74.3927405,18.0992059,0 74.3930705,18.0992808,0 74.3930779,18.0996404,0 74.3936544,18.099712,0 74.3936145,18.0992015,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> gXvVJfvjSlOX-tgKMS0CLA<br/>
+        <b>Calculated Area:</b> 12122.04 Sq. Mtr. (1.2122 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी  बाळासो  माळशिकारे, सुनिल  बाळासो  माळशिकारे, वैजंता  बाळासो  माळशिकारे (Khata: 1769)<br/>• हनुमंत भगवान ताकवले (Khata: 200)<br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रामसेवक कोंऱ्हाळे बु. (Khata: 223)<br/>• दत्तात्रय  गंगाराम  माळशिकारे, सत्यवान  गंगाराम  माळशिकारे (Khata: 32)<br/>• दिनकर कृष्णा चव्हाण (Khata: 331)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3931694,18.0984815,0 74.3931486,18.0981538,0 74.3920822,18.0981793,0 74.3922593,18.0995387,0 74.3930779,18.0996404,0 74.3930705,18.0992808,0 74.3927405,18.0992059,0 74.3927116,18.098456,0 74.3930717,18.0984619,0 74.3931694,18.0984815,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> OAxifqyXSNO5KsSX7Z8HBg<br/>
+        <b>Calculated Area:</b> 9376.11 Sq. Mtr. (0.9376 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजिंक्य शांताराम ढोपरे, सुनिता शांताराम ढोपरे, कोमल विनोद गवंड (Khata: 1642)<br/>• दादासो  बबन  ढोपरे (Khata: 1643)<br/>• शिवाजी दामोदर ढोपरे (Khata: 172)<br/>• रामभाऊ  नामदेव  ढोपरे (Khata: 338)<br/>• नानासाहेब  नामदेव  ढोपरे (Khata: 339)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3920822,18.0981793,0 74.3931486,18.0981538,0 74.3931247,18.0977772,0 74.3933465,18.0977097,0 74.3933451,18.0975433,0 74.3927886,18.0975779,0 74.3917819,18.0976406,0 74.3918326,18.0981852,0 74.3920822,18.0981793,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> VLq9vGpyRDik9OOn8_IL9Q<br/>
+        <b>Calculated Area:</b> 7294.97 Sq. Mtr. (0.7295 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजित  दिलीप  ढोपरे  अ.पा.क.आई लक्ष्मीबाई (Khata: 1644)<br/>• शिवाजी दामोदर ढोपरे (Khata: 172)<br/>• नानासाहेब  नामदेव  ढोपरे (Khata: 339)<br/>• चांगुनाबाई सोमनाथ भगत (Khata: 41)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3933451,18.0975433,0 74.3933364,18.0965689,0 74.3926679,18.0965459,0 74.392682,18.0968047,0 74.3927886,18.0975779,0 74.3933451,18.0975433,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> NV7U7MtbTL6q61flAXLNFg<br/>
+        <b>Calculated Area:</b> 12557.41 Sq. Mtr. (1.2557 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शारदाबाई दत्तात्रय ताकवले (Khata: 161)<br/>• नंदाबाई रमेश कडाळे, निर्मला दत्तात्रय भोसले, पोपट नामदेव कांबळे, बाळासो नामदेव कांबळे, दत्तात्रय नामदेव कांबळे, शशिकांत नामदेव कांबळे, वेणूबाई नामदेव कांबळे, विजय नामदेव कांबळे (Khata: 81)<br/>• नंदा पांडुरंग म्हांगडे (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3927886,18.0975779,0 74.392682,18.0968047,0 74.3926679,18.0965459,0 74.3916767,18.0965118,0 74.3917819,18.0976406,0 74.3927886,18.0975779,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> gmMjGMWFQ3i97EWzzYPH3Q<br/>
+        <b>Calculated Area:</b> 15435.27 Sq. Mtr. (1.5435 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय  किसन  खोमणे (Khata: 1645)<br/>• पुष्पा दत्तात्रय खोमणे (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3918326,18.0981852,0 74.3917819,18.0976406,0 74.3916767,18.0965118,0 74.3915188,18.0965064,0 74.3914187,18.0965029,0 74.3910197,18.0964892,0 74.3909583,18.0977435,0 74.3909329,18.0982082,0 74.391655,18.0981894,0 74.3918326,18.0981852,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> UpFOxB3gQ8e7pVjKC-6akA<br/>
+        <b>Calculated Area:</b> 18602.29 Sq. Mtr. (1.8602 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बजाबा गंगाराम माळशिकारे, वेणुबाई बापुराव खोमणे, नानासो गंगाराम माळशिकारे, कलावती लक्ष्मण हगारे, गिताबाई बाबुराव सोरटे (Khata: 100)<br/>• लक्ष्मीबाई विट्ठल माळशिकारे (Khata: 141)<br/>• अनुसया जर्नादन आटोळे, आनंदराव बजीराव माळशिकारे, किसाबाई आप्पासो भगत, नंदाबाई शिवाजी धापटे, लक्ष्मीबाई बाजीराव माळशिकारे, ज्ञानदेव रामचंद्र माळशिकारे (Khata: 203)<br/>• रोहिणी  सोनबा  रांधवण, बाळासो  बबनराव  माळशिकारे, विठ्ठलराव  सुभेदार  माळशिकारे, तात्याबा  बापुराव  माळशिकारे, शिवाजी  बबनराव  माळशिकारे, संतोष  नामदेव  माळशिकारे, कालिदास  बापुराव  माळशिकारे, गिरजाबाई  बापुराव  माळशिकारे, दत्तात्रय  नामदेव  माळशिकारे, मंदाकिनी  नामदेव  माळशिकारे (Khata: 323)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3920822,18.0981793,0 74.3918326,18.0981852,0 74.391655,18.0981894,0 74.3909329,18.0982082,0 74.3909013,18.0988971,0 74.3908806,18.0993512,0 74.3908798,18.099369,0 74.3918638,18.0994897,0 74.3922593,18.0995387,0 74.3920822,18.0981793,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16/A</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16/A<br/>
+        <b>Plot ID:</b> _A1i-6_KSdebxk8ok55Q5g<br/>
+        <b>Calculated Area:</b> 38740.13 Sq. Mtr. (3.8740 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल  सुभेदार  माळशिकारे  . (Khata: 1649)<br/>• मंदोदरी  विठ्ठल  माळशिकारे  . (Khata: 1654)<br/>• कालिदास बापुराव माळशिकारे (Khata: 25)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3919592,18.1016767,0 74.3919285,18.1008063,0 74.3923337,18.1007628,0 74.3928028,18.1007117,0 74.3927591,18.1004675,0 74.3930555,18.1004011,0 74.3930782,18.1006818,0 74.3932411,18.100664,0 74.393243,18.1006627,0 74.3932447,18.1006615,0 74.3932463,18.10066,0 74.3932477,18.1006584,0 74.3932489,18.1006567,0 74.3932499,18.1006549,0 74.3932508,18.100653,0 74.3932516,18.1006511,0 74.3932522,18.1006491,0 74.3932525,18.1006471,0 74.3932526,18.1006451,0 74.3932526,18.1006431,0 74.3932524,18.1006411,0 74.393252,18.1006391,0 74.3932513,18.1006371,0 74.3932505,18.1006353,0 74.3932097,18.100552,0 74.3931719,18.1004783,0 74.3931325,18.1004052,0 74.3930917,18.1003329,0 74.3930166,18.1002441,0 74.3929599,18.1001799,0 74.392902,18.1001167,0 74.3928428,18.1000543,0 74.3927825,18.099993,0 74.392721,18.0999325,0 74.3926584,18.0998731,0 74.3925946,18.0998148,0 74.3925297,18.0997575,0 74.3924637,18.0997012,0 74.3923966,18.099646,0 74.3923285,18.0995919,0 74.3922593,18.0995387,0 74.3918638,18.0994897,0 74.3908798,18.099369,0 74.3909281,18.1005883,0 74.3909854,18.1016759,0 74.3910078,18.1016747,0 74.3914855,18.1016757,0 74.3919592,18.1016767,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17/B</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17/B<br/>
+        <b>Plot ID:</b> g6QtXSSnQp6S9QOIeenQRw<br/>
+        <b>Calculated Area:</b> 897.02 Sq. Mtr. (0.0897 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कालिदास बापुराव माळशिकारे (Khata: 25)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3930782,18.1006818,0 74.3930555,18.1004011,0 74.3927591,18.1004675,0 74.3928028,18.1007117,0 74.3930782,18.1006818,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> 5W-VLet9R-GOxI9Vsd1Fxw<br/>
+        <b>Calculated Area:</b> 18433.56 Sq. Mtr. (1.8434 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष लक्ष्मण नाझिरकर (Khata: 178)<br/>• निर्मला  कालिदास  भरणे, प्रशांत  कालिदास भरणे, गणेश हरीभाऊ भरणे (Khata: 51)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3932431,18.1016794,0 74.3932647,18.1016795,0 74.3942247,18.1016673,0 74.3942341,18.101591,0 74.3933003,18.1011044,0 74.3932411,18.100664,0 74.3930782,18.1006818,0 74.3928028,18.1007117,0 74.3923337,18.1007628,0 74.3919285,18.1008063,0 74.3919592,18.1016767,0 74.3932431,18.1016794,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> kws-KFVYQ8O4wKiaAbPJTw<br/>
+        <b>Calculated Area:</b> 45579.91 Sq. Mtr. (4.5580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कनैया  नानासो  माळशिकारे (Khata: 1653)<br/>• संगिता नानासो माळशिकारे (Khata: 175)<br/>• नानासो आप्पा माळशिकारे (Khata: 73)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.393356,18.1029262,0 74.3935231,18.1029178,0 74.3947734,18.1028524,0 74.3945833,18.1024384,0 74.3944508,18.1021535,0 74.3932527,18.1021994,0 74.3932431,18.1016794,0 74.3919592,18.1016767,0 74.3914855,18.1016757,0 74.3910078,18.1016747,0 74.3909854,18.1016759,0 74.3910457,18.1026574,0 74.3910712,18.1027787,0 74.3910784,18.1030557,0 74.3913959,18.1030239,0 74.393356,18.1029262,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> nOh8fJ--T46RSoQgcWg42w<br/>
+        <b>Calculated Area:</b> 6457.07 Sq. Mtr. (0.6457 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनंजय सोमनाथ माळशिकारे (Khata: 213)<br/>• अक्षय विश्वास माळशिकारे, अजय विश्वास माळशिकारे, अलका विश्वास माळशिकारे (Khata: 285)<br/>• नानासो आप्पा माळशिकारे (Khata: 73)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3944508,18.1021535,0 74.3942677,18.1017595,0 74.3942247,18.1016673,0 74.3932647,18.1016795,0 74.3932431,18.1016794,0 74.3932527,18.1021994,0 74.3944508,18.1021535,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> 3A4UPep6QBCQaqMdGe3j0A<br/>
+        <b>Calculated Area:</b> 25560.37 Sq. Mtr. (2.5560 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण नामदेव नाझिरकर, आनंदराव बजीराव माळशिकारे, कलावती लक्ष्मण हगारे, कालिदास  बापुराव  माळशिकारे, किसाबाई आप्पासो भगत, गिताबाई बाबुराव सोरटे, गिरजाबाई  बापुराव  माळशिकारे, जिल्हा परिषद पुणे तर्फे, ज्ञानदेव रामचंद्र माळशिकारे, तात्याबा  बापुराव  माळशिकारे, दत्तात्रय  नामदेव  माळशिकारे, नंदाबाई शिवाजी धापटे, नानासो गंगाराम माळशिकारे, बजाबा गंगाराम माळशिकारे, बाळासो  बबनराव  माळशिकारे, मंदाकिनी  नामदेव  माळशिकारे, रामभाऊ गणु माळशिकारे, रोहिणी  सोनबा  रांधवण, लक्ष्मीबाई बाजीराव माळशिकारे, विठ्ठलराव सुभेदार माळशिकारे, वेणुबाई बापुराव खोमणे, शिवाजी  बबनराव  माळशिकारे, संतोष  नामदेव  माळशिकारे, अनुसया जर्नादन आटोळे (Khata: 101)<br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रामसेवक कोंऱ्हाळे बु. (Khata: 223)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3942824,18.1012007,0 74.3943849,18.1003033,0 74.3943971,18.1001631,0 74.3943938,18.1001421,0 74.3943176,18.0996643,0 74.3943032,18.0996655,0 74.393683,18.0997156,0 74.3936544,18.099712,0 74.3930779,18.0996404,0 74.3922593,18.0995387,0 74.3923285,18.0995919,0 74.3923966,18.099646,0 74.3924637,18.0997012,0 74.3925297,18.0997575,0 74.3925946,18.0998148,0 74.3926584,18.0998731,0 74.392721,18.0999325,0 74.3927825,18.099993,0 74.3928428,18.1000543,0 74.392902,18.1001167,0 74.3929599,18.1001799,0 74.3930166,18.1002441,0 74.3930917,18.1003329,0 74.3931325,18.1004052,0 74.3931719,18.1004783,0 74.3932097,18.100552,0 74.3932505,18.1006353,0 74.3932513,18.1006371,0 74.393252,18.1006391,0 74.3932524,18.1006411,0 74.3932526,18.1006431,0 74.3932526,18.1006451,0 74.3932525,18.1006471,0 74.3932522,18.1006491,0 74.3932516,18.1006511,0 74.3932508,18.100653,0 74.3932499,18.1006549,0 74.3932489,18.1006567,0 74.3932477,18.1006584,0 74.3932463,18.10066,0 74.3932447,18.1006615,0 74.393243,18.1006627,0 74.3932411,18.100664,0 74.3933003,18.1011044,0 74.3942341,18.101591,0 74.3942824,18.1012007,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> tT5oXuGuSX2hZ4Ny7LjYXA<br/>
+        <b>Calculated Area:</b> 39038.14 Sq. Mtr. (3.9038 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उज्वला  सतीश  माळशिकारे (Khata: 1776)<br/>• सौरभ  सतीश  माळशिकारे (Khata: 1777)<br/>• चंद्रभागा सयाजी माळशिकारे (Khata: 245)<br/>• रोहिणी  संपत  माळशिकारे (Khata: 344)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3989512,18.0998887,0 74.398941,18.0997819,0 74.3989169,18.0995484,0 74.3988847,18.0992358,0 74.3980605,18.0993248,0 74.3974498,18.0993726,0 74.3974255,18.0993749,0 74.3962952,18.0994814,0 74.3958033,18.0995278,0 74.3951341,18.0995819,0 74.3946906,18.0996178,0 74.3944609,18.0996465,0 74.3943176,18.0996643,0 74.3943938,18.1001421,0 74.3952141,18.1001028,0 74.3953076,18.1004762,0 74.3964425,18.1002934,0 74.3973437,18.1001577,0 74.3982428,18.1000104,0 74.3989512,18.0998887,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> HbVDU2qXQtSMp3Pmfl33Tw<br/>
+        <b>Calculated Area:</b> 11420.1 Sq. Mtr. (1.1420 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष लक्ष्मण नाझिरकर (Khata: 178)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3954386,18.1010136,0 74.3953076,18.1004762,0 74.3952141,18.1001028,0 74.3943938,18.1001421,0 74.3943971,18.1001631,0 74.3943849,18.1003033,0 74.3942824,18.1012007,0 74.3954386,18.1010136,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> iljAnCDKR3Krn32MwqMhpg<br/>
+        <b>Calculated Area:</b> 23458.24 Sq. Mtr. (2.3458 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक सुभेदार गावडे (Khata: 1822)<br/>• निर्मला  दिलीप  माळशिकारे (Khata: 1828)<br/>• विश्वनाथ विठ्ठल माळशिकारे (Khata: 325)<br/>• सुलोचना  पुंजाराम  माळशिकारे (Khata: 334)<br/>• दिलीप शिवराम माळशिकारे (Khata: 61)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3990061,18.100448,0 74.3989707,18.1000768,0 74.3989602,18.0999677,0 74.3989555,18.0999219,0 74.3989541,18.0999191,0 74.3989512,18.0998887,0 74.3982428,18.1000104,0 74.3973437,18.1001577,0 74.3964425,18.1002934,0 74.3953076,18.1004762,0 74.3954386,18.1010136,0 74.3974999,18.10068,0 74.3990061,18.100448,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> GYjDCdqHSxK-7vN64lCxVQ<br/>
+        <b>Calculated Area:</b> 36417.84 Sq. Mtr. (3.6418 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बजाबा गंगाराम माळशिकारे (Khata: 106)<br/>• महेंद्र  नानासो  माळशिकारे, प्रथमेश  राजेंद्र  माळशिकारे (Khata: 1661)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3956404,18.1015822,0 74.3964902,18.1014757,0 74.3971098,18.1014085,0 74.3977979,18.1013371,0 74.3990788,18.1011982,0 74.3990672,18.1010798,0 74.3990348,18.1007479,0 74.3990073,18.1004608,0 74.3990061,18.100448,0 74.3974999,18.10068,0 74.3954386,18.1010136,0 74.3942824,18.1012007,0 74.3942341,18.101591,0 74.3942247,18.1016673,0 74.3942677,18.1017595,0 74.3956404,18.1015822,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> zhSA19qPR7egTPvdwX8MdQ<br/>
+        <b>Calculated Area:</b> 24728.2 Sq. Mtr. (2.4728 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उज्वलराव लक्ष्मण नाझिरकर (Khata: 13)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3966824,18.1021091,0 74.39669,18.1021081,0 74.3971785,18.1020469,0 74.3973136,18.10203,0 74.3974228,18.1020168,0 74.39762,18.1019929,0 74.3976475,18.1019896,0 74.3978297,18.1019639,0 74.3978822,18.1019565,0 74.3981163,18.1019198,0 74.3983497,18.1018793,0 74.3985822,18.1018352,0 74.3986493,18.1018242,0 74.3991336,18.1017449,0 74.3991234,18.101655,0 74.3991136,18.1015545,0 74.3990788,18.1011982,0 74.3977979,18.1013371,0 74.3971098,18.1014085,0 74.3964902,18.1014757,0 74.3956404,18.1015822,0 74.3957898,18.1020355,0 74.395865,18.1022214,0 74.3959529,18.1022058,0 74.3960097,18.102197,0 74.3960668,18.102189,0 74.3966824,18.1021091,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> hNudAYBcSI6huCq4AHwvsQ<br/>
+        <b>Calculated Area:</b> 7516.45 Sq. Mtr. (0.7516 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शुभम सुभेदार सुर्यवंशी (Khata: 1827)<br/>• तानाजी आबुराव माळशिकारे, बाळु आबुराव माळशिकारे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3987337,18.1026893,0 74.3986577,18.1022549,0 74.398616,18.1020226,0 74.3985822,18.1018352,0 74.3983497,18.1018793,0 74.3981163,18.1019198,0 74.3978822,18.1019565,0 74.3978297,18.1019639,0 74.3979639,18.1027639,0 74.3987152,18.1026912,0 74.3987337,18.1026893,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> D-iqQHqNTMmOm9KGzv-g8w<br/>
+        <b>Calculated Area:</b> 2020.73 Sq. Mtr. (0.2021 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी आबुराव माळशिकारे, बाळु आबुराव माळशिकारे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3978745,18.1027725,0 74.3979639,18.1027639,0 74.3978297,18.1019639,0 74.3976475,18.1019896,0 74.39762,18.1019929,0 74.397748,18.1027847,0 74.3978745,18.1027725,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> qp6ArvasQ4a_2V7VzAFqRg<br/>
+        <b>Calculated Area:</b> 1822.28 Sq. Mtr. (0.1822 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी आबुराव माळशिकारे, बाळु आबुराव माळशिकारे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3976614,18.1027932,0 74.397748,18.1027847,0 74.39762,18.1019929,0 74.3974228,18.1020168,0 74.3975578,18.1028031,0 74.3976614,18.1027932,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> KX9GmIfuQem2_1ylBB4bcA<br/>
+        <b>Calculated Area:</b> 2249.56 Sq. Mtr. (0.2250 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी आबुराव माळशिकारे, बाळु आबुराव माळशिकारे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3975578,18.1028031,0 74.3974228,18.1020168,0 74.3973136,18.10203,0 74.3971785,18.1020469,0 74.3973238,18.1028413,0 74.3973384,18.1028244,0 74.3975578,18.1028031,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> bxptMUMIR5KNyPA4lZgxfA<br/>
+        <b>Calculated Area:</b> 4723.95 Sq. Mtr. (0.4724 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल  भगवान  गावडे, तानाजी  बाळासो  माळशिकारे, दत्तात्रय विठ्ठल माळशिकारे, भगवान  विठ्ठल माळशिकारे, लिलाबाई बाळासो माळशिकारे, संभाजी  बाळासो  माळशिकारे, हरिभाऊ  विठ्ठल माळशिकारे, काकासाहेब  विठ्ठल  माळशिकारे (Khata: 152)<br/>• तानाजी बाळासाहेब माळशिकरे (Khata: 247)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3973238,18.1028413,0 74.3971785,18.1020469,0 74.39669,18.1021081,0 74.3966824,18.1021091,0 74.3967507,18.1024205,0 74.396796,18.1026276,0 74.3968149,18.1027136,0 74.3968722,18.1029569,0 74.3969024,18.1029463,0 74.3969329,18.1029363,0 74.3969636,18.1029267,0 74.3969944,18.1029177,0 74.3970254,18.102909,0 74.3970566,18.102901,0 74.3970878,18.1028934,0 74.3971193,18.1028863,0 74.3971509,18.1028798,0 74.3971825,18.1028737,0 74.3972143,18.102868,0 74.3972462,18.102863,0 74.3972782,18.1028584,0 74.3973127,18.1028541,0 74.3973238,18.1028413,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> Njbj5g54QfOM8PPEsG_-ig<br/>
+        <b>Calculated Area:</b> 3022.71 Sq. Mtr. (0.3023 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय    गंगाराम  माळशिकारे, सत्यवान  गंगाराम  माळशिकारे (Khata: 335)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3967507,18.1024205,0 74.3966824,18.1021091,0 74.3960668,18.102189,0 74.3960097,18.102197,0 74.3959529,18.1022058,0 74.395865,18.1022214,0 74.3959914,18.102534,0 74.396375,18.1024744,0 74.3967507,18.1024205,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> 3Es2jiCmTnW8eTKjQ3UF3A<br/>
+        <b>Calculated Area:</b> 1841.49 Sq. Mtr. (0.1841 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण कृष्णा माळशिकारे . (Khata: 287)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.396796,18.1026276,0 74.3967507,18.1024205,0 74.396375,18.1024744,0 74.3959914,18.102534,0 74.3960167,18.1025964,0 74.3960772,18.1027305,0 74.396796,18.1026276,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> 7YXv0cltQEKDFkEuhftGyA<br/>
+        <b>Calculated Area:</b> 26481.2 Sq. Mtr. (2.6481 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता  आनंदराव  माळशिकारे (Khata: 1766)<br/>• ज्ञानदेव रामचंद्र माळशिकारे (Khata: 205)<br/>• प्रमोद ज्ञानदेव माळशिकारे (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3958754,18.1032805,0 74.3962962,18.1032164,0 74.3962432,18.1030987,0 74.3960772,18.1027305,0 74.3960167,18.1025964,0 74.3959914,18.102534,0 74.395865,18.1022214,0 74.3957898,18.1020355,0 74.3956404,18.1015822,0 74.3942677,18.1017595,0 74.3944508,18.1021535,0 74.3945833,18.1024384,0 74.3947734,18.1028524,0 74.3949869,18.1033175,0 74.395029,18.1034095,0 74.3958754,18.1032805,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> dY4imJGRQry5jttW3vUA-Q<br/>
+        <b>Calculated Area:</b> 2922.93 Sq. Mtr. (0.2923 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक  ज्ञानदेव माळशिकारे, उज्वला  कल्याण  नाळे, कलाबाई चांगदेव माळशिकारे, कलावती गणपत वायसे, काशिनाथ तुकाराम माळशिकारे, गंगुबाई  आप्पासो  माळशिकारे, जनाबाई बबन नाळे, निता लक्ष्मण गावडे, बनुबाई झुंबर गावडे, विजय  ज्ञानदेव माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे, शहाजी चांगदेव माळशिकारे, सोनाबाई बयाजी गौंड, लिलाबाई ज्ञानदेव माळशिकारे (Khata: 1826)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3968722,18.1029569,0 74.3968149,18.1027136,0 74.396796,18.1026276,0 74.3960772,18.1027305,0 74.3962432,18.1030987,0 74.3968722,18.1029569,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> PY9TAgQCRAmDTjDLsaosRg<br/>
+        <b>Calculated Area:</b> 3580.81 Sq. Mtr. (0.3581 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश  धन्यकुमार  माळशिकारे (Khata: 1780)<br/>• दिलीप  धन्यकुमार  माळशिकारे, प्रकाश  धन्यकुमार  माळशिकारे, बेबी  वाल्मिक  शोधक, गजराबाई  धन्यकुमार  माळशिकारे (Khata: 68)<br/>• दिलीप धन्यकुमार माळशिकारे (Khata: 69)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3979625,18.103171,0 74.3987713,18.1029966,0 74.3987872,18.1029931,0 74.3987733,18.1029157,0 74.3987337,18.1026893,0 74.3987152,18.1026912,0 74.3979639,18.1027639,0 74.3978745,18.1027725,0 74.3979576,18.1031721,0 74.3979625,18.103171,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> FphAAF9GSq6DZ43odHQrAg<br/>
+        <b>Calculated Area:</b> 4089.63 Sq. Mtr. (0.4090 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मण नागु माळशिकारे (Khata: 145)<br/>• दिलीप नागु माळशिकारे (Khata: 59)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3973037,18.10379,0 74.3972002,18.1033414,0 74.3964237,18.103499,0 74.3964738,18.1036102,0 74.3966086,18.1039091,0 74.3966235,18.1039463,0 74.397232,18.1038056,0 74.3973037,18.10379,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> z2KgBtBPR0mZTYzz1cQRRA<br/>
+        <b>Calculated Area:</b> 2586.39 Sq. Mtr. (0.2586 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश मारुती माळशिकारे (Khata: 3)<br/>• नामदेव मारुती माळशिकारे (Khata: 82)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3977479,18.1036886,0 74.3977103,18.1032411,0 74.3977027,18.1032427,0 74.3972002,18.1033414,0 74.3973037,18.10379,0 74.397314,18.1037878,0 74.3977479,18.1036886,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> muq8yAHST2qVJ2TzckE3zA<br/>
+        <b>Calculated Area:</b> 947.8 Sq. Mtr. (0.0948 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक  ज्ञानदेव माळशिकारे, आनंदराव नारायण माळशिकारे, उज्वला  कल्याण  नाळे, कंकुबाई आबुराव माळशिकारे, कमल  भगवान  गावडे, कलावती गणपत वायसे, काकासाहेब  विठ्ठल  माळशिकारे, काशीनाथ तुकाराम माळशिकारे, कुंदा (वैशाली ) दादासो  गावडे, गंगुबाई  आप्पासो  माळशिकारे, चांगदेव तुकाराम माळशिकारे, छाया  आनंदराव  गावडे, जनाबाई बबन नाळे, तानाजी आबुराव माळशिकारे, तानाजी  बाळासो  माळशिकारे, दत्तात्रय  गंगाराम  माळशिकारे, दत्तात्रय विठ्ठल माळशिकारे, दिलीप धन्यकुमार माळशिकारे, धर्मा बयाजी माळशिकारे, नागु बयाजी माळशिकारे, पांडुरंग आबुराव माळशिकारे, प्रकाश  धन्यकुमार  माळशिकारे, बनुबाई झुंबर गावडे, बाबु रामभाऊ माळशिकारे, बाळु आबुराव माळशिकारे, बेबी  वाल्मिक  शोधक, भगवान  विठ्ठल माळशिकारे, यमुनाबाई तुकाराम माळशिकारे, रामचंद्र नारायण माळशिकारे, लक्ष्मीबाई  गंगाराम  माळशिकारे, लता  महेंद्र  गावडे, लिलाबाई ज्ञानदेव माळशिकारे, लिलाबाई बाळासो माळशिकारे, वसंत नारायण माळशिकारे, विजय  ज्ञानदेव माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे, शुभम सुभेदार सुर्यवंशी, शुभांगी  शामराव  सूर्यवंशी, शोभा  दिलिप  आटोळे, सत्यवान  गंगाराम  माळशिकारे, संपतराव नारायण माळशिकारे, संभाजी  बाळासो  माळशिकारे, सिताबाई ज्ञानदेव गाढवे, सुमन युवराज गवंड, सुलाबाई छगन धवडे, सोनाबाई बयाजी गवंड, हरिभाऊ  विठ्ठल माळशिकारे, हौसाबाई मच्छिंद्र आटोळे, गजराबाई  धन्यकुमार  माळशिकारे (Khata: 105)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3980694,18.1036152,0 74.3979625,18.103171,0 74.3979576,18.1031721,0 74.3978203,18.1032191,0 74.3978628,18.1036624,0 74.3980694,18.1036152,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> xjneCnJFTOK1DcrbXlptLA<br/>
+        <b>Calculated Area:</b> 4409.74 Sq. Mtr. (0.4410 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप धन्यकुमार माळशिकारे (Khata: 69)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3988664,18.1034338,0 74.3988104,18.1031221,0 74.3987872,18.1029931,0 74.3987713,18.1029966,0 74.3979625,18.103171,0 74.3980694,18.1036152,0 74.3984686,18.1035274,0 74.3988664,18.1034338,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> h8A2UAZkTYeKuzpjHAZczQ<br/>
+        <b>Calculated Area:</b> 26004.0 Sq. Mtr. (2.6004 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विकास श्रीरंग खोमणे (Khata: 281)<br/>• संगीता धनंजय खोमणे (Khata: 282)<br/>• पांडुरंग जगन्नाथ खोमणे (Khata: 97)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3992575,18.1043752,0 74.3992064,18.1040143,0 74.3991121,18.1034897,0 74.3990917,18.1033756,0 74.3990914,18.1033739,0 74.3990576,18.1033829,0 74.3988664,18.1034338,0 74.3984686,18.1035274,0 74.3980694,18.1036152,0 74.3978628,18.1036624,0 74.3977479,18.1036886,0 74.397314,18.1037878,0 74.3973037,18.10379,0 74.397232,18.1038056,0 74.3966235,18.1039463,0 74.3971,18.1047836,0 74.3971173,18.1047339,0 74.3985419,18.1044885,0 74.39894,18.1044248,0 74.3992575,18.1043752,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> dURmWeizR0G3XY77xXrvoA<br/>
+        <b>Calculated Area:</b> 52907.66 Sq. Mtr. (5.2908 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव कृष्णा माळशिकारे (Khata: 124)<br/>• विजयकुमार श्रीरंगराव माळशिकारे (Khata: 156)<br/>• सतिष वसंत  माळशिकारे (Khata: 1650)<br/>• सविता आनंदराव माळशिकारे (Khata: 1771)<br/>• संदिप बापुराव माळशिकारे (Khata: 193)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3977849,18.1084334,0 74.3977916,18.1081503,0 74.3979341,18.1081622,0 74.3979661,18.1080665,0 74.3979354,18.1079753,0 74.3978976,18.1078626,0 74.3977747,18.1073964,0 74.3975726,18.1064491,0 74.3975591,18.1064015,0 74.3973554,18.1056849,0 74.3973494,18.1056606,0 74.3971,18.1047836,0 74.3966235,18.1039463,0 74.3966086,18.1039091,0 74.3964738,18.1036102,0 74.3960167,18.1037085,0 74.3961487,18.1041079,0 74.3961868,18.1042321,0 74.3963927,18.1048218,0 74.3964503,18.1050011,0 74.3958497,18.1051983,0 74.3959144,18.105341,0 74.3961606,18.105884,0 74.3962438,18.1060719,0 74.3963528,18.106318,0 74.3964995,18.1066492,0 74.3967977,18.1073224,0 74.397322,18.108478,0 74.3974025,18.1086552,0 74.3977685,18.10864,0 74.3978071,18.108543,0 74.3977849,18.1084334,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> pww1OHMAT3KlS6xitxMFLA<br/>
+        <b>Calculated Area:</b> 2262.87 Sq. Mtr. (0.2263 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्याण सुरेश माळशिकारे (Khata: 28)<br/>• संदिप बापुराव माळशिकारे (Khata: 298)<br/>• दिपक वसंतराव माळशिकारे (Khata: 299)<br/>• राजेंद्र श्रीरंग माळशिकारे, विजय श्रीरंग माळशिकारे, नंदकुमार श्रीरंग माळशिकारे (Khata: 301)<br/>• पार्वती  संजय  साठे (Khata: 1794)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3964738,18.1036102,0 74.3964237,18.103499,0 74.3963785,18.1033989,0 74.3963446,18.1033235,0 74.3962962,18.1032164,0 74.3958754,18.1032805,0 74.3960167,18.1037085,0 74.3964738,18.1036102,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> cL-bVpP3RXmPDBvCuA7gVg<br/>
+        <b>Calculated Area:</b> 6633.19 Sq. Mtr. (0.6633 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरूबाई भ्र  चंदर नलवडे ए.कु.मॅ. (Khata: 296)<br/>• उत्तम तुकाराम नलवडे, शांताबाई तुकाराम नलवडे, गोविंद तुकाराम नलवडे (Khata: 38)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3964503,18.1050011,0 74.3963927,18.1048218,0 74.3961868,18.1042321,0 74.3954889,18.1044034,0 74.3955023,18.1044323,0 74.3955735,18.1045894,0 74.3957302,18.1049351,0 74.3958497,18.1051983,0 74.3964503,18.1050011,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> Ju-2kVtETXKPzDOpVAZFYQ<br/>
+        <b>Calculated Area:</b> 9485.5 Sq. Mtr. (0.9486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष लक्ष्मण नाझिरकर (Khata: 178)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3961868,18.1042321,0 74.3961487,18.1041079,0 74.3960167,18.1037085,0 74.3958754,18.1032805,0 74.395029,18.1034095,0 74.3950457,18.1034458,0 74.3954557,18.1043316,0 74.3954889,18.1044034,0 74.3961868,18.1042321,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> Qn_jN8RISAO4VEPkBKPoLw<br/>
+        <b>Calculated Area:</b> 13003.92 Sq. Mtr. (1.3004 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मोहन  केशव  मतकर, लक्ष्मीबाई  बापुराव  चांदगुडे, शालन  बाळासो  काळभोर, संपत  केशव  मतकर, गणपत  केशव  मतकर, चंद्रभागा  दशरथ  बोंद्र, जनार्दन  केशव  मतकर, महादेव  केशव  मतकर, यशोदा  दिलीप  इंगळे (Khata: 24)<br/>• गणेश  नामदेव  जगदाळे, जिजाबाई  नामदेव  जगदाळे, भरत  नामदेव  जगदाळे (Khata: 275)<br/>• रविंद्र बाळासो जगदाळे (Khata: 276)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3954557,18.1043316,0 74.3950457,18.1034458,0 74.395029,18.1034095,0 74.3949869,18.1033175,0 74.3940125,18.1033926,0 74.3940674,18.1037184,0 74.3941946,18.1037568,0 74.3942473,18.1041462,0 74.3941763,18.1042456,0 74.3941856,18.104411,0 74.3954557,18.1043316,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> WWm8LnADT_mXngPo2YK6qg<br/>
+        <b>Calculated Area:</b> 8546.83 Sq. Mtr. (0.8547 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कालिदास बापुराव माळशिकारे (Khata: 25)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3940125,18.1033926,0 74.3949869,18.1033175,0 74.3947734,18.1028524,0 74.3935231,18.1029178,0 74.393356,18.1029262,0 74.3934514,18.1034222,0 74.3939538,18.1033971,0 74.3940125,18.1033926,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> B22zY4UhRIibHOqLYQDZFQ<br/>
+        <b>Calculated Area:</b> 42509.04 Sq. Mtr. (4.2509 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनंजय सोमनाथ माळशिकारे (Khata: 213)<br/>• प्रगती धनंजय माळशिकारे (Khata: 233)<br/>• अक्षय विश्वास माळशिकारे, अजय विश्वास माळशिकारे, अलका विश्वास माळशिकारे (Khata: 285)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3912628,18.1045699,0 74.3913994,18.1045654,0 74.3916257,18.1045579,0 74.3921102,18.104542,0 74.3933342,18.1044643,0 74.3941856,18.104411,0 74.3941763,18.1042456,0 74.3942473,18.1041462,0 74.3941946,18.1037568,0 74.3940674,18.1037184,0 74.3940125,18.1033926,0 74.3939538,18.1033971,0 74.3934514,18.1034222,0 74.393356,18.1029262,0 74.3913959,18.1030239,0 74.3910784,18.1030557,0 74.3910842,18.1032804,0 74.392,18.1032268,0 74.3920774,18.1039592,0 74.3911036,18.1040263,0 74.3911121,18.1043513,0 74.3911075,18.104575,0 74.3912628,18.1045699,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> 50vJTC2XRkaJdnf2lJ-G7w<br/>
+        <b>Calculated Area:</b> 8209.31 Sq. Mtr. (0.8209 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनंजय सोमनाथ माळशिकारे (Khata: 213)<br/>• प्रगती धनंजय माळशिकारे (Khata: 233)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3910842,18.1032804,0 74.3911036,18.1040263,0 74.3920774,18.1039592,0 74.392,18.1032268,0 74.3910842,18.1032804,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> _l6APhmZRLmgaNgP4CDF8g<br/>
+        <b>Calculated Area:</b> 2381.56 Sq. Mtr. (0.2382 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छबुबाई ज्ञानदेव आढागळे (Khata: 243)<br/>• दत्तात्रय किसन आडागळे (Khata: 54)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3912851,18.1060262,0 74.3912628,18.1045699,0 74.3911075,18.104575,0 74.3911611,18.1060287,0 74.3912851,18.1060262,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> 5SSvtqOXTQGFs5sfqJWgBQ<br/>
+        <b>Calculated Area:</b> 2167.25 Sq. Mtr. (0.2167 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छबुबाई ज्ञानदेव आडागळे, सुभद्राबाई विट्ठल घोडे (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3914068,18.1060238,0 74.391397,18.1049213,0 74.3913994,18.1045654,0 74.3912628,18.1045699,0 74.3912851,18.1060262,0 74.3914068,18.1060238,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> c8Hm3M1VTrerJw7Z7xN4Iw<br/>
+        <b>Calculated Area:</b> 4219.46 Sq. Mtr. (0.4219 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दादासो  रामचंद्र  अडागळे, अंकुश  रामचंद्र  अडागळे (Khata: 135)<br/>• बाळासाहेब लक्ष्मण  माळशिकारे (Khata: 332)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.39167,18.1060186,0 74.3916257,18.1045579,0 74.3913994,18.1045654,0 74.391397,18.1049213,0 74.3914068,18.1060238,0 74.39167,18.1060186,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> oz8qzZvGSSSToSdsWdeYXw<br/>
+        <b>Calculated Area:</b> 8575.11 Sq. Mtr. (0.8575 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासाहेब लक्ष्मण  माळशिकारे (Khata: 332)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3921854,18.1060085,0 74.392184,18.1059805,0 74.392159,18.1054947,0 74.3921363,18.1050532,0 74.3921102,18.104542,0 74.3916257,18.1045579,0 74.39167,18.1060186,0 74.3921854,18.1060085,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> 0ewcnjNWQx2M3akg0K8oFA<br/>
+        <b>Calculated Area:</b> 17994.66 Sq. Mtr. (1.7995 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी बबनराव माळशिकारे (Khata: 169)<br/>• सुरेश दिनकर जायपत्रे (Khata: 192)<br/>• शिवाजी बबनराव माळशिकारे (Khata: 169)<br/>• कालिदास बापुराव माळशिकारे (Khata: 25)<br/>• सुरेश  दिनकर  जायपत्रे (Khata: 347)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3955735,18.1045894,0 74.3955023,18.1044323,0 74.3954889,18.1044034,0 74.3954557,18.1043316,0 74.3941856,18.104411,0 74.3933342,18.1044643,0 74.3921102,18.104542,0 74.3921363,18.1050532,0 74.3934249,18.1049624,0 74.3942047,18.1048925,0 74.3942917,18.1048653,0 74.3955735,18.1045894,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> g829IOcST8uU4NHF8gWQRA<br/>
+        <b>Calculated Area:</b> 16673.75 Sq. Mtr. (1.6674 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोजकुमार  किसन  माळशिकारे (Khata: 1798)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3946351,18.1051641,0 74.3957302,18.1049351,0 74.3955735,18.1045894,0 74.3942917,18.1048653,0 74.3942047,18.1048925,0 74.3934249,18.1049624,0 74.3921363,18.1050532,0 74.392159,18.1054947,0 74.3931331,18.1054214,0 74.3931713,18.1054217,0 74.3932095,18.1054214,0 74.3932478,18.1054205,0 74.3932859,18.1054189,0 74.3933241,18.1054168,0 74.3933622,18.105414,0 74.3934003,18.1054107,0 74.3934382,18.1054067,0 74.3934761,18.1054023,0 74.393514,18.105397,0 74.3935518,18.1053912,0 74.3935893,18.105385,0 74.3936269,18.105378,0 74.3936642,18.1053705,0 74.3937014,18.1053623,0 74.3937385,18.1053535,0 74.3937806,18.1053429,0 74.3946351,18.1051641,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> sW2qzUh4SnODemIv_q0Pzw<br/>
+        <b>Calculated Area:</b> 14558.98 Sq. Mtr. (1.4559 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापुराव निवृत्ती घोडे (Khata: 108)<br/>• नामदेव बापुराव घोडे (Khata: 78)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3935444,18.1058677,0 74.3938684,18.1058408,0 74.3944445,18.1057057,0 74.3947789,18.1056227,0 74.3946351,18.1051641,0 74.3937806,18.1053429,0 74.3937385,18.1053535,0 74.3937014,18.1053623,0 74.3936642,18.1053705,0 74.3936269,18.105378,0 74.3935893,18.105385,0 74.3935518,18.1053912,0 74.393514,18.105397,0 74.3934761,18.1054023,0 74.3934382,18.1054067,0 74.3934003,18.1054107,0 74.3933622,18.105414,0 74.3933241,18.1054168,0 74.3932859,18.1054189,0 74.3932478,18.1054205,0 74.3932095,18.1054214,0 74.3931713,18.1054217,0 74.3931331,18.1054214,0 74.392159,18.1054947,0 74.392184,18.1059805,0 74.392583,18.1059476,0 74.3935444,18.1058677,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> 5umgue1cSuOuA8vpDGo5ig<br/>
+        <b>Calculated Area:</b> 6134.66 Sq. Mtr. (0.6135 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शालनबाई विट्ठल भगत (Khata: 164)<br/>• विठ्ठल  निवृत्ती  भगत (Khata: 1829)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3959144,18.105341,0 74.3958497,18.1051983,0 74.3957302,18.1049351,0 74.3946351,18.1051641,0 74.3947789,18.1056227,0 74.3959144,18.105341,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> 5q1Lkr_ORyKsMmuKT2X69A<br/>
+        <b>Calculated Area:</b> 16352.07 Sq. Mtr. (1.6352 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्याण सुरेश माळशिकारे (Khata: 1808)<br/>• नेहाल कल्याण माळशिकारे (Khata: 1809)<br/>• शर्मिला कल्याण माळशिकारे (Khata: 286)<br/>• दिपक वसंत माळशिकारे (Khata: 303)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3961606,18.105884,0 74.3959144,18.105341,0 74.3947789,18.1056227,0 74.3944445,18.1057057,0 74.3938684,18.1058408,0 74.3935444,18.1058677,0 74.3936816,18.1062991,0 74.3937326,18.1064594,0 74.3945387,18.1062953,0 74.3945513,18.1062308,0 74.3948894,18.1061484,0 74.3961606,18.105884,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> s2fZu754SuK06dVcSOsYOw<br/>
+        <b>Calculated Area:</b> 7306.97 Sq. Mtr. (0.7307 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विद्या संदिप माळशिकारे (Khata: 263)<br/>• नंदकुमार श्रीरंग माळशिकारे (Khata: 72)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3928508,18.1063643,0 74.3936816,18.1062991,0 74.3935444,18.1058677,0 74.392583,18.1059476,0 74.392184,18.1059805,0 74.3921854,18.1060085,0 74.3921977,18.1062489,0 74.3922113,18.1064258,0 74.3925328,18.1063892,0 74.3928508,18.1063643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> ZlQjBnRtQa-BpT5q35KIGw<br/>
+        <b>Calculated Area:</b> 3539.05 Sq. Mtr. (0.3539 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नेहाल कल्याण माळशिकारे (Khata: 1809)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3929073,18.1067972,0 74.3928508,18.1063643,0 74.3925328,18.1063892,0 74.3922113,18.1064258,0 74.3922482,18.1069063,0 74.3929073,18.1067972,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> 06jeo-5JQa684wIBe5AY5g<br/>
+        <b>Calculated Area:</b> 10893.85 Sq. Mtr. (1.0894 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतीश नामदेव घोडे (गावडे ) (Khata: 304)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3962438,18.1060719,0 74.3961606,18.105884,0 74.3948894,18.1061484,0 74.3945513,18.1062308,0 74.3945387,18.1062953,0 74.3937326,18.1064594,0 74.3936816,18.1062991,0 74.3928508,18.1063643,0 74.3929073,18.1067972,0 74.3929186,18.1067954,0 74.3931141,18.1067766,0 74.3932438,18.1067614,0 74.3933734,18.1067442,0 74.3935026,18.106725,0 74.3936314,18.1067036,0 74.3937599,18.1066804,0 74.3938878,18.1066549,0 74.3940153,18.1066276,0 74.3941422,18.1065981,0 74.3942686,18.1065667,0 74.3943944,18.1065332,0 74.3962438,18.1060719,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> I-m0a4eIRF-vd9WFRpvOZg<br/>
+        <b>Calculated Area:</b> 11536.1 Sq. Mtr. (1.1536 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय सोपानराव माळशिकारे (Khata: 189)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3963528,18.106318,0 74.3962438,18.1060719,0 74.3943944,18.1065332,0 74.3942686,18.1065667,0 74.3941422,18.1065981,0 74.3940153,18.1066276,0 74.3938878,18.1066549,0 74.3937599,18.1066804,0 74.3936314,18.1067036,0 74.3935026,18.106725,0 74.3933734,18.1067442,0 74.3932438,18.1067614,0 74.3931141,18.1067766,0 74.3929186,18.1067954,0 74.3929073,18.1067972,0 74.3922482,18.1069063,0 74.3922528,18.1069653,0 74.3922748,18.1070913,0 74.3922643,18.1071426,0 74.3934087,18.1069773,0 74.394608,18.106806,0 74.3946565,18.1066585,0 74.3952604,18.1065252,0 74.3963528,18.106318,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> EfSRp3uqTvqgBfG2egr0QQ<br/>
+        <b>Calculated Area:</b> 12437.25 Sq. Mtr. (1.2437 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव कृष्णा माळशिकारे (Khata: 124)<br/>• बाळासाहेब लक्ष्मण माळशिकारे, लक्ष्मी बाबासो पोंदकुले, आनंदराव लक्ष्मण माळशिकारे, सुशिला नामदेव गावडे, चंद्रभागा लक्ष्मण माळशिकारे, सुभाष लक्ष्मण माळशिकारे (Khata: 294)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3964995,18.1066492,0 74.3963528,18.106318,0 74.3952604,18.1065252,0 74.3946565,18.1066585,0 74.394608,18.106806,0 74.3934087,18.1069773,0 74.3922643,18.1071426,0 74.3922215,18.1073518,0 74.3934742,18.1071703,0 74.3948167,18.1069328,0 74.3964995,18.1066492,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> qjHjvlTmQoKSnoLYZrhfgg<br/>
+        <b>Calculated Area:</b> 74107.74 Sq. Mtr. (7.4108 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रविण जिजाबा माळशिकारे (Khata: 1787)<br/>• किसन  नरसिंह  माळशिकारे, शंतनु  संजय  माळशिकारे (Khata: 1792)<br/>• दिलीप  नरसिंह  माळशिकारे (Khata: 1793)<br/>• लता  किसन  माळशिकारे (Khata: 1799)<br/>• बन्सीलाल  बापुराव  माळशिकारे (Khata: 1804)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3964995,18.1066492,0 74.3948167,18.1069328,0 74.3934742,18.1071703,0 74.3922215,18.1073518,0 74.3921448,18.1078014,0 74.3922122,18.107826,0 74.3925575,18.1079524,0 74.3927134,18.10802,0 74.396394,18.1086148,0 74.3974025,18.1086552,0 74.397322,18.108478,0 74.3967977,18.1073224,0 74.3964995,18.1066492,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> D6s6TvMwRSqenBln_h5AXA<br/>
+        <b>Calculated Area:</b> 19594.59 Sq. Mtr. (1.9595 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश  रामचंद्र  अडागळे, दादासो  रामचंद्र  अडागळे (Khata: 135)<br/>• नामदेव  चंद्रकांत  आडागळे अ.पा.क.जयसिंग (Khata: 1638)<br/>• गिताबाई  पोपट  आडागळे (Khata: 1639)<br/>• संदिप  गंगाराम  आडागळे (Khata: 1640)<br/>• मंगल  गोविंद  आडागळे (Khata: 1641)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3922215,18.1073518,0 74.3922643,18.1071426,0 74.3922748,18.1070913,0 74.3922528,18.1069653,0 74.3922482,18.1069063,0 74.3922113,18.1064258,0 74.3921977,18.1062489,0 74.3921854,18.1060085,0 74.39167,18.1060186,0 74.3914068,18.1060238,0 74.3912851,18.1060262,0 74.3911611,18.1060287,0 74.3911823,18.1066167,0 74.3911981,18.1074549,0 74.3921448,18.1078014,0 74.3922215,18.1073518,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> SaYAuGfRS8WtFBo9DJ1Liw<br/>
+        <b>Calculated Area:</b> 75636.17 Sq. Mtr. (7.5636 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शरदराव नामदेवराव खोमणे (Khata: 162)<br/>• सुनंदा प्रकाश खोमणे (Khata: 1655)<br/>• प्रसाद प्रकाश खोमणे (Khata: 1656)<br/>• प्रतीक प्रकाश खोमणे (Khata: 1657)<br/>• अभिषेक  सतिश  खोमणे (Khata: 1825)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3911611,18.1060287,0 74.3911075,18.104575,0 74.3893375,18.1046474,0 74.3890391,18.1046595,0 74.3882747,18.1066505,0 74.38891,18.1069566,0 74.3891118,18.1070538,0 74.3893359,18.1070958,0 74.38958,18.1071417,0 74.3911621,18.1074417,0 74.3911981,18.1074549,0 74.3911823,18.1066167,0 74.3911611,18.1060287,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> neO1pcmWSGS8SEFcNbNmxQ<br/>
+        <b>Calculated Area:</b> 7178.53 Sq. Mtr. (0.7179 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• इरिगेशन चारी सरकारी (Khata: 126)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3890391,18.1046595,0 74.3886733,18.1046743,0 74.3880397,18.1065374,0 74.3882747,18.1066505,0 74.3890391,18.1046595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> zO7yUIAnTg-iDerVvixdLA<br/>
+        <b>Calculated Area:</b> 41715.89 Sq. Mtr. (4.1716 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैजयंता रामदास खोमणे (Khata: 157)<br/>• दिलीप वसंतराव खोमणे (Khata: 60)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3880397,18.1065374,0 74.3886733,18.1046743,0 74.3875999,18.1047178,0 74.3863654,18.1047675,0 74.3863897,18.1063554,0 74.3864707,18.1063767,0 74.3865826,18.1064075,0 74.3866938,18.10644,0 74.3868044,18.1064744,0 74.3868994,18.1065056,0 74.3869142,18.1065105,0 74.3870234,18.1065484,0 74.3871317,18.1065879,0 74.3872393,18.1066292,0 74.3874314,18.1066041,0 74.388019,18.1065274,0 74.3880397,18.1065374,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> nBvDIHYtSzqnVkRE5gKW8g<br/>
+        <b>Calculated Area:</b> 95767.45 Sq. Mtr. (9.5767 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.025 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल अशोक माळशिकारे, आश्विनी महेंद्र कानतोडे, निखिल अशोक माळशिकारे, रेखा अशोक माळशिकारे (Khata: 10)<br/>• सचिन  भगवान  माळशिकारे, किरण मधुकर माळवे, विराज मधुकर माळवे, भगवान  वामनराव  माळशिकारे (Khata: 129)<br/>• रेखा अशोक माळशिकारे (Khata: 138)<br/>• सौरभ  यशवंत  माळशिकारे (Khata: 1768)<br/>• मनिषा  बाळासो  माळशिकारे (Khata: 1781)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3886733,18.1046743,0 74.3890391,18.1046595,0 74.3893375,18.1046474,0 74.3911075,18.104575,0 74.3911121,18.1043513,0 74.3911036,18.1040263,0 74.3910842,18.1032804,0 74.3910784,18.1030557,0 74.3910712,18.1027787,0 74.3910457,18.1026574,0 74.3900018,18.1027912,0 74.3887197,18.1029453,0 74.3877585,18.1030562,0 74.3863738,18.1032106,0 74.3863654,18.1047675,0 74.3875999,18.1047178,0 74.3886733,18.1046743,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> a7uy7g5SSUSXxVnlelE90w<br/>
+        <b>Calculated Area:</b> 61517.45 Sq. Mtr. (6.1517 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतिष वसंत  माळशिकारे (Khata: 1650)<br/>• शुभांगी दिपक माळशिकारे (Khata: 264)<br/>• शर्मिला कल्याण माळशिकारे (Khata: 265)<br/>• कल्याण सुरेश माळशिकारे (Khata: 28)<br/>• दिपक वसंत माळशिकारे (Khata: 303)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3910457,18.1026574,0 74.3909854,18.1016759,0 74.3899609,18.1017329,0 74.3884167,18.1018398,0 74.3877069,18.1018861,0 74.386303,18.1019777,0 74.3863054,18.1020136,0 74.3863421,18.1025647,0 74.3863738,18.1032106,0 74.3877585,18.1030562,0 74.3887197,18.1029453,0 74.3900018,18.1027912,0 74.3910457,18.1026574,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> -7xdrCDMQi-psuu8e-DIEw<br/>
+        <b>Calculated Area:</b> 72259.86 Sq. Mtr. (7.2260 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी  बबनराव  माळशिकारे, बाळासो  बबनराव  माळशिकारे (Khata: 104)<br/>• अजित ज्ञानदेव माळशिकारे (Khata: 11)<br/>• किशोर  कालिदास  माळशिकारे (Khata: 1646)<br/>• आनंदराव बाजीराव माळशिकारे (Khata: 1764)<br/>• ज्ञानदेव रामचंद्र माळशिकारे (Khata: 205)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3909854,18.1016759,0 74.3909281,18.1005883,0 74.3908798,18.099369,0 74.3908806,18.0993512,0 74.3904225,18.099449,0 74.3901844,18.099494,0 74.3899455,18.0995353,0 74.3885191,18.0997976,0 74.3884511,18.1005761,0 74.387678,18.1010063,0 74.3877069,18.1018861,0 74.3884167,18.1018398,0 74.3899609,18.1017329,0 74.3909854,18.1016759,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> lUgIfJe9TlKDP-4I_IKvHQ<br/>
+        <b>Calculated Area:</b> 68223.32 Sq. Mtr. (6.8223 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोनम  भारत  खोमणे (Khata: 1648)<br/>• संदिप बापुराव माळशिकारे (Khata: 193)<br/>• स्वाती राजेंद्र माळशिकारे (Khata: 258)<br/>• शुभांगी दिपक माळशिकारे (Khata: 264)<br/>• सुमन बापुराव माळशिकारे (Khata: 267)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3877069,18.1018861,0 74.387678,18.1010063,0 74.3884511,18.1005761,0 74.3885191,18.0997976,0 74.3899455,18.0995353,0 74.3901844,18.099494,0 74.3904225,18.099449,0 74.3908806,18.0993512,0 74.3909013,18.0988971,0 74.3898767,18.0990683,0 74.3880608,18.0993739,0 74.3860999,18.0996878,0 74.3861579,18.1003267,0 74.3861898,18.1006768,0 74.386303,18.1019777,0 74.3877069,18.1018861,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> qU_5L_bwTOKf6lS1L_9oVg<br/>
+        <b>Calculated Area:</b> 63309.59 Sq. Mtr. (6.3310 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश नंदकुमार माळशिकारे (Khata: 259)<br/>• पुष्पा विजयकुमार माळशिकारे (Khata: 260)<br/>• सुमन बापुराव माळशिकारे (Khata: 267)<br/>• गणेश बापुराव माळशिकारे (Khata: 34)<br/>• नंदकुमार श्रीरंग माळशिकारे (Khata: 72)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3909013,18.0988971,0 74.3909329,18.0982082,0 74.3909583,18.0977435,0 74.3899817,18.0979296,0 74.3877253,18.0983268,0 74.3860052,18.0986208,0 74.3860763,18.0994278,0 74.3860999,18.0996878,0 74.3880608,18.0993739,0 74.3898767,18.0990683,0 74.3909013,18.0988971,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> JOgRwPEYTTqh_94_GokOtw<br/>
+        <b>Calculated Area:</b> 86001.26 Sq. Mtr. (8.6001 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मीबाई गंगाराम माळशिकारे (Khata: 140)<br/>• वनिताबाई संपतराव माळशिकारे (Khata: 146)<br/>• शालनबाई रामचंद्र माळशिकारे (Khata: 165)<br/>• गजराबाई आनंदराव माळशिकारे (Khata: 31)<br/>• अनुसयाबाई वसंतराव माळशिकारे (Khata: 4)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3909583,18.0977435,0 74.3910197,18.0964892,0 74.3909832,18.0964896,0 74.3908827,18.0964817,0 74.3908683,18.0964806,0 74.3907967,18.096475,0 74.3907163,18.0964687,0 74.3906236,18.0964614,0 74.3906149,18.0964607,0 74.3905957,18.0964592,0 74.3905893,18.0964587,0 74.3905769,18.0964593,0 74.3905226,18.0964621,0 74.3904685,18.0964643,0 74.3890974,18.0965189,0 74.3889779,18.0965236,0 74.3888635,18.096538,0 74.3885183,18.0965814,0 74.3882737,18.0966121,0 74.3881161,18.0966251,0 74.3874086,18.0968136,0 74.3865969,18.0972099,0 74.3865573,18.0972293,0 74.3859694,18.097539,0 74.3858984,18.0975763,0 74.3859697,18.0982628,0 74.3859965,18.0985224,0 74.3860052,18.0986208,0 74.3877253,18.0983268,0 74.3899817,18.0979296,0 74.3909583,18.0977435,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> N_H8LQL4TDKWS__04eh0Hg<br/>
+        <b>Calculated Area:</b> 5212.81 Sq. Mtr. (0.5213 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशिनाथ तुकाराम माळशिकारे (Khata: 19)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3860763,18.0994278,0 74.3860052,18.0986208,0 74.3859965,18.0985224,0 74.3859697,18.0982628,0 74.385524,18.0985815,0 74.3857465,18.0995267,0 74.3860763,18.0994278,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> J85ZfQEdQKq51eaYzN0NBw<br/>
+        <b>Calculated Area:</b> 26782.9 Sq. Mtr. (2.6783 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी दामोदर ढोपरे (Khata: 172)<br/>• बबन रामभाऊ ढोपरे (Khata: 118)<br/>• सुनिता शांताराम ढोपरे, अजिंक्य शांताराम ढोपरे, कोमल विनोद गवंड (Khata: 1642)<br/>• अभिजित  दिलीप  ढोपरे  अ.पा.क.आई लक्ष्मीबाई (Khata: 1644)<br/>• शिवाजी दामोदर ढोपरे (Khata: 172)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3857465,18.0995267,0 74.385524,18.0985815,0 74.3859697,18.0982628,0 74.3858984,18.0975763,0 74.3856881,18.097687,0 74.3856501,18.0977028,0 74.3852792,18.0978558,0 74.384519,18.0981377,0 74.384487,18.0986776,0 74.3844748,18.0999069,0 74.384805,18.0998093,0 74.3857465,18.0995267,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> TexNpLHVQjSKIT4-cjHcaw<br/>
+        <b>Calculated Area:</b> 5321.58 Sq. Mtr. (0.5322 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गजानन बाबुराव नलवडे (Khata: 37)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3843107,18.0999554,0 74.3844748,18.0999069,0 74.384487,18.0986776,0 74.384519,18.0981377,0 74.3844594,18.0981598,0 74.3842641,18.0982322,0 74.3842158,18.0993761,0 74.3841899,18.0999911,0 74.3843107,18.0999554,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> 11rqMDxxQuihpBjbLS9-hQ<br/>
+        <b>Calculated Area:</b> 2455.16 Sq. Mtr. (0.2455 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय ज्ञानदेव माळशिकारे, अशोक ज्ञानदेव माळशिकारे (Khata: 1789)<br/>• अशोक  ज्ञानदेव माळशिकारे, विजय  ज्ञानदेव माळशिकारे, लिलाबाई ज्ञानदेव माळशिकारे (Khata: 215)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3841899,18.0999911,0 74.3842158,18.0993761,0 74.3838766,18.0994439,0 74.3838577,18.1000894,0 74.3841899,18.0999911,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> -oGINHDXRgaamw0Z3Vy7lg<br/>
+        <b>Calculated Area:</b> 5787.63 Sq. Mtr. (0.5788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कांतिलाल सोपाना शिंदे, दादासाहेब सोपाना शिंदे (Khata: 63)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3838812,18.099288,0 74.3839081,18.0983699,0 74.3837422,18.0984363,0 74.383611,18.0984887,0 74.3832422,18.0986363,0 74.3832797,18.0988681,0 74.3834173,18.0993976,0 74.3838812,18.099288,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> 0VD6dnbkSbGNTuU9betgSQ<br/>
+        <b>Calculated Area:</b> 3475.52 Sq. Mtr. (0.3476 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कांतिलाल सोपाना शिंदे, दादासाहेब सोपाना शिंदे (Khata: 63)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3837365,18.1001247,0 74.3837455,18.1001225,0 74.3838577,18.1000894,0 74.3838766,18.0994439,0 74.3838812,18.099288,0 74.3834173,18.0993976,0 74.3834309,18.0995165,0 74.3835082,18.0998209,0 74.3835939,18.1001587,0 74.3837365,18.1001247,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> W8ADKr1NRSChEWE7ZVGBiA<br/>
+        <b>Calculated Area:</b> 3928.55 Sq. Mtr. (0.3929 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भगवान विठ्ठल माळशिकारे (Khata: 121)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3832596,18.0999051,0 74.3835082,18.0998209,0 74.3834309,18.0995165,0 74.3834173,18.0993976,0 74.3832797,18.0988681,0 74.3832422,18.0986363,0 74.3829707,18.0987449,0 74.3830932,18.0993431,0 74.3831556,18.0994695,0 74.3832522,18.0999076,0 74.3832596,18.0999051,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> xuwaT_s1Sz6zCquZbv7fTw<br/>
+        <b>Calculated Area:</b> 17251.13 Sq. Mtr. (1.7251 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजितकुमार  रघुनाथ  पवार (Khata: 1647)<br/>• रघुनाथ  गणपत  पवार (Khata: 1778)<br/>• रामचंद्र  गणपत  पवार (Khata: 1779)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3823476,18.1006497,0 74.3826726,18.1005528,0 74.3826735,18.1003779,0 74.3831137,18.100273,0 74.3833471,18.1002174,0 74.3832596,18.0999051,0 74.3832522,18.0999076,0 74.3831556,18.0994695,0 74.3830932,18.0993431,0 74.3829707,18.0987449,0 74.3827234,18.0988439,0 74.3826637,18.0988677,0 74.3822618,18.09909,0 74.3822433,18.0992512,0 74.3822391,18.0992873,0 74.382262,18.0998763,0 74.3822732,18.1001621,0 74.3821162,18.1002958,0 74.382159,18.1006931,0 74.3823476,18.1006497,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> QTE32fPGSmK07S6tSa046A<br/>
+        <b>Calculated Area:</b> 19758.96 Sq. Mtr. (1.9759 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वर्षा धनंजय अडागळे (Khata: 1759)<br/>• विश्वास बापुराव अडागळे (Khata: 1760)<br/>• प्रभाकर तात्याबा आडागळे, रेखा संदेश साठे, जनाबाई तात्याबा आडागळे, ज्ञानदेव तात्याबा आडागळे, नामदेव तात्याबा आडागळे (Khata: 49)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3812559,18.1022568,0 74.3815967,18.1021232,0 74.3827272,18.101729,0 74.3825079,18.1011056,0 74.3823476,18.1006497,0 74.382159,18.1006931,0 74.3822057,18.1011249,0 74.3805452,18.1016636,0 74.3805274,18.1017113,0 74.3805203,18.1017303,0 74.3804907,18.1018096,0 74.3807766,18.1023811,0 74.3810273,18.1023065,0 74.3811965,18.1022801,0 74.3812559,18.1022568,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> OAv9LduvQY6BwxqONqoXqQ<br/>
+        <b>Calculated Area:</b> 6081.6 Sq. Mtr. (0.6082 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कलाबाई चांगदेव माळशिकारे, लिलाबाई ज्ञानदेव माळशिकारे, बनुबाई झुंबर गावडे, उज्वला  कल्याण  नाळे, कलावती गणपत वायसे, काशिनाथ तुकाराम माळशिकारे, गंगुबाई  आप्पासो  माळशिकारे, जनाबाई बबन नाळे, निता लक्ष्मण गावडे, अशोक  ज्ञानदेव माळशिकारे, विजय  ज्ञानदेव माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे, शहाजी चांगदेव माळशिकारे, सोनाबाई बयाजी गौंड (Khata: 1826)<br/>• लक्ष्मण कृष्णा माळशिकारे . (Khata: 287)<br/>• दत्तात्रय    गंगाराम  माळशिकारे, सत्यवान  गंगाराम  माळशिकारे (Khata: 335)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3832187,18.1016064,0 74.3834677,18.1015418,0 74.383392,18.1012988,0 74.3832876,18.100914,0 74.3830635,18.1009533,0 74.3825079,18.1011056,0 74.3827272,18.101729,0 74.3827519,18.1017277,0 74.3832187,18.1016064,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> SG3V3lHqTGy20LkERQmmRw<br/>
+        <b>Calculated Area:</b> 5614.73 Sq. Mtr. (0.5615 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री राजेश भोसले (Khata: 1813)<br/>• संभाजी बाळासाहेब माळशिकारे (Khata: 248)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3832876,18.100914,0 74.3831137,18.100273,0 74.3826735,18.1003779,0 74.3826726,18.1005528,0 74.3823476,18.1006497,0 74.3825079,18.1011056,0 74.3830635,18.1009533,0 74.3832876,18.100914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> G3oW3zuSRIOGHSVxU9ju3A<br/>
+        <b>Calculated Area:</b> 9362.66 Sq. Mtr. (0.9363 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काकासाहेब  विठ्ठल  माळशिकारे  . (Khata: 1651)<br/>• दादासाहेब सोपान शिंदे, कांतीलाल सोपान शिंदे (Khata: 309)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3837515,18.1014693,0 74.3840215,18.1014004,0 74.3837365,18.1001247,0 74.3835939,18.1001587,0 74.3833471,18.1002174,0 74.3831137,18.100273,0 74.3832876,18.100914,0 74.383392,18.1012988,0 74.3834677,18.1015418,0 74.3837515,18.1014693,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> I_y3dGpWSsGXeH5ddRiDpg<br/>
+        <b>Calculated Area:</b> 8973.13 Sq. Mtr. (0.8973 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंदा  बबन  महांगडे (Khata: 1767)<br/>• संगीता  रामदास  पवार, राजेंद्र  दादाराम  महांगडे, दत्तात्रय  दादाराम  महांगडे (Khata: 65)<br/>• उज्वला  कल्याण  नाळे, गंगुबाई  आप्पासो  माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे (Khata: 9)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3842002,18.1013548,0 74.3845891,18.1012554,0 74.3845172,18.101012,0 74.3844716,18.1007786,0 74.3843107,18.0999554,0 74.3841899,18.0999911,0 74.3838577,18.1000894,0 74.3837455,18.1001225,0 74.3837365,18.1001247,0 74.3840215,18.1014004,0 74.3842002,18.1013548,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> H8V3oCzHTX6d4uQCwv62vw<br/>
+        <b>Calculated Area:</b> 18022.77 Sq. Mtr. (1.8023 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नेहाल कल्याण माळशिकारे (Khata: 1806)<br/>• सिंधुताई सुरेश माळशिकारे (Khata: 195)<br/>• शर्मिला कल्याण माळशिकारे (Khata: 265)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3847345,18.1007062,0 74.3854625,18.1005076,0 74.3854752,18.1005041,0 74.385581,18.1004774,0 74.3861579,18.1003267,0 74.3860999,18.0996878,0 74.3860763,18.0994278,0 74.3857465,18.0995267,0 74.384805,18.0998093,0 74.3844748,18.0999069,0 74.3843107,18.0999554,0 74.3844716,18.1007786,0 74.3847345,18.1007062,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> fjluTXdLQU6trS3XVeXUug<br/>
+        <b>Calculated Area:</b> 12933.22 Sq. Mtr. (1.2933 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कल्याण सुरेश माळशिकारे (Khata: 1807)<br/>• बाळासो चंदर आडागळे, ज्ञानदेव चंदर आडागळे (Khata: 40)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3863054,18.1020136,0 74.386303,18.1019777,0 74.3861898,18.1006768,0 74.3861579,18.1003267,0 74.385581,18.1004774,0 74.3854752,18.1005041,0 74.3854625,18.1005076,0 74.385636,18.1018477,0 74.3856524,18.102059,0 74.3862575,18.102017,0 74.3863054,18.1020136,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> dGacZDQNRSuaP84bfm7y-A<br/>
+        <b>Calculated Area:</b> 12097.32 Sq. Mtr. (1.2097 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती शंकर आडागळे (Khata: 131)<br/>• सिंधु  रामचंद्र  आडागळे (Khata: 1660)<br/>• रामचंद्र शंकर आडागळे (Khata: 218)<br/>• कल्याण सुरेश माळशिकारे (Khata: 28)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3856524,18.102059,0 74.385636,18.1018477,0 74.3854625,18.1005076,0 74.3847345,18.1007062,0 74.3849165,18.1015567,0 74.3849197,18.1015724,0 74.3850316,18.1021113,0 74.3856524,18.102059,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> AM1Hx6SPSIuiDz8BOICijg<br/>
+        <b>Calculated Area:</b> 4290.65 Sq. Mtr. (0.4291 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उज्वला  कल्याण  नाळे, गंगुबाई  आप्पासो  माळशिकारे, शंकर  आप्पासो  माळशिकारे, शरद  आप्पासो  माळशिकारे, काशिनाथ तुकाराम माळशिकारे (Khata: 20)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3849197,18.1015724,0 74.3849165,18.1015567,0 74.3847345,18.1007062,0 74.3844716,18.1007786,0 74.3845172,18.101012,0 74.3845891,18.1012554,0 74.3842002,18.1013548,0 74.3842588,18.1016637,0 74.3849197,18.1015724,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> IcrSht32RbmIZs75B7Ehhg<br/>
+        <b>Calculated Area:</b> 7567.28 Sq. Mtr. (0.7567 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काकासाहेब विठोबा माळशिखारे (Khata: 225)<br/>• संभाजी बाळासाहेब माळशिकारे (Khata: 248)<br/>• दत्तात्रय विट्ठल माळशिकारे (Khata: 62)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3844962,18.1028503,0 74.3843454,18.1021206,0 74.3842588,18.1016637,0 74.3842002,18.1013548,0 74.3840215,18.1014004,0 74.3837515,18.1014693,0 74.3840785,18.1028432,0 74.3840942,18.1029053,0 74.3844962,18.1028503,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> 6HiZB6JdRuWONPoOEcc0Hg<br/>
+        <b>Calculated Area:</b> 9142.31 Sq. Mtr. (0.9142 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वर्षा  सतिश  माळशिकारे (Khata: 1662)<br/>• दत्तात्रय विट्ठल माळशिकारे (Khata: 62)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3851559,18.1027103,0 74.3850316,18.1021113,0 74.3849197,18.1015724,0 74.3842588,18.1016637,0 74.3843454,18.1021206,0 74.3844962,18.1028503,0 74.3845897,18.1027797,0 74.3851559,18.1027103,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> p5t6nTgwQ92ltGN_FY8zIg<br/>
+        <b>Calculated Area:</b> 8429.26 Sq. Mtr. (0.8429 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सविता संभाजी दोडके (Khata: 196)<br/>• संभाजी दाजीराम दोडके (Khata: 197)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3863421,18.1025647,0 74.3863054,18.1020136,0 74.3862575,18.102017,0 74.3856524,18.102059,0 74.3850316,18.1021113,0 74.3851559,18.1027103,0 74.3863421,18.1025647,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> qld0YSDPTMmcuff4gTfaYg<br/>
+        <b>Calculated Area:</b> 19525.74 Sq. Mtr. (1.9526 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आर्यन  सतिश  माळशिकारे (Khata: 1797)<br/>• नेहाल कल्याण माळशिकारे (Khata: 1809)<br/>• सुरेश रामभाऊ माळशिकारे (Khata: 186)<br/>• सुनिता नंदकुमार माळशिकारे (Khata: 269)<br/>• अश्विनी गणेश माळशिकारे (Khata: 270)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3863738,18.1032106,0 74.3863421,18.1025647,0 74.3851559,18.1027103,0 74.3845897,18.1027797,0 74.3844962,18.1028503,0 74.3845391,18.1030579,0 74.3846979,18.1038614,0 74.3857396,18.1037514,0 74.3857478,18.1032922,0 74.3863738,18.1032106,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> kkrdazFoRaC0vaDh86PSuQ<br/>
+        <b>Calculated Area:</b> 45118.55 Sq. Mtr. (4.5119 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापुराव रामभाऊ माळशिकारे (Khata: 110)<br/>• शालन वसंतराव माळशिकारे (Khata: 173)<br/>• आर्यन  सतिश  माळशिकारे (Khata: 1797)<br/>• नेहाल कल्याण माळशिकारे (Khata: 1809)<br/>• मनिषा  संतोष  माळशिकारे (Khata: 1815)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3863654,18.1047675,0 74.3863738,18.1032106,0 74.3857478,18.1032922,0 74.3857396,18.1037514,0 74.3846979,18.1038614,0 74.3847142,18.1039437,0 74.3849986,18.1053599,0 74.3850843,18.1058659,0 74.3851417,18.1060955,0 74.3851273,18.1061307,0 74.3852281,18.1061414,0 74.3853518,18.1061565,0 74.3854752,18.1061735,0 74.3855982,18.1061924,0 74.3857208,18.1062133,0 74.385843,18.1062362,0 74.3859646,18.106261,0 74.3861319,18.106295,0 74.3862454,18.1063204,0 74.3863583,18.1063477,0 74.3863897,18.1063554,0 74.3863654,18.1047675,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96P<br/>
+        <b>Plot ID:</b> Zi5hEnI7SpqTZ3EZE66U1g<br/>
+        <b>Calculated Area:</b> 12359.34 Sq. Mtr. (1.2359 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3858409,18.1075022,0 74.3859274,18.1073942,0 74.3859983,18.1073073,0 74.3860109,18.107292,0 74.3862329,18.10715,0 74.3863955,18.1070956,0 74.3863952,18.1070947,0 74.3863944,18.1070929,0 74.3863936,18.1070911,0 74.3863926,18.1070893,0 74.3863917,18.1070875,0 74.3863824,18.1066355,0 74.3851468,18.1063221,0 74.3853076,18.1075935,0 74.3853596,18.1076441,0 74.3853619,18.1076386,0 74.3853645,18.1076332,0 74.385367,18.1076277,0 74.3853698,18.1076223,0 74.3853726,18.107617,0 74.3853755,18.1076118,0 74.3853786,18.1076065,0 74.3853816,18.1076013,0 74.3853849,18.1075961,0 74.3853881,18.1075911,0 74.3853916,18.107586,0 74.385395,18.107581,0 74.3853987,18.1075762,0 74.3854023,18.1075713,0 74.3854061,18.1075664,0 74.38541,18.1075617,0 74.3854139,18.107557,0 74.385418,18.1075524,0 74.3854221,18.1075479,0 74.3854263,18.1075433,0 74.3854306,18.1075389,0 74.385435,18.1075346,0 74.3854395,18.1075302,0 74.3854441,18.1075261,0 74.3854487,18.1075219,0 74.3854533,18.1075178,0 74.3854582,18.1075138,0 74.385463,18.1075099,0 74.385468,18.1075061,0 74.3858409,18.1075022,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> 1wNE52GMQ5GBJWaOgCfj7Q<br/>
+        <b>Calculated Area:</b> 12902.84 Sq. Mtr. (1.2903 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संभाजी बाळासाहेब माळशिकारे (Khata: 248)<br/>• गुन्याबा हरिभाऊ माळशिकारे (Khata: 39)<br/>• नानासो हरिभाऊ माळशिकारे (Khata: 76)<br/>• नारायण हरिभाऊ माळशिकारे (Khata: 86)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3846979,18.1038614,0 74.3845391,18.1030579,0 74.3844962,18.1028503,0 74.3840942,18.1029053,0 74.3843753,18.104013,0 74.3846598,18.1052277,0 74.3848116,18.105847,0 74.3848104,18.1059663,0 74.384822,18.1061062,0 74.3848555,18.1061081,0 74.3849799,18.1061172,0 74.3851041,18.1061283,0 74.3851273,18.1061307,0 74.3851417,18.1060955,0 74.3850843,18.1058659,0 74.3849986,18.1053599,0 74.3847142,18.1039437,0 74.3846979,18.1038614,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97P<br/>
+        <b>Plot ID:</b> k9vBNwp6RWqFwVLIGi1ZXw<br/>
+        <b>Calculated Area:</b> 5270.34 Sq. Mtr. (0.5270 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3853076,18.1075935,0 74.3851468,18.1063221,0 74.3850799,18.1063069,0 74.3848275,18.1062951,0 74.3848562,18.1065581,0 74.3849933,18.1077253,0 74.3849988,18.1077261,0 74.3850043,18.1077266,0 74.3850098,18.1077272,0 74.3850152,18.1077275,0 74.3850207,18.1077279,0 74.3850262,18.1077281,0 74.3850318,18.1077283,0 74.3850373,18.1077283,0 74.3850428,18.1077283,0 74.3850484,18.1077282,0 74.3850539,18.107728,0 74.3850594,18.1077277,0 74.385065,18.1077273,0 74.3850705,18.1077268,0 74.385076,18.1077263,0 74.3850815,18.1077256,0 74.385087,18.107725,0 74.3850924,18.1077241,0 74.3850978,18.1077232,0 74.3851033,18.1077222,0 74.3851087,18.1077212,0 74.385114,18.10772,0 74.3851194,18.1077187,0 74.3851248,18.1077174,0 74.3851301,18.1077159,0 74.3851354,18.1077145,0 74.3851407,18.1077129,0 74.3851459,18.1077113,0 74.3851511,18.1077095,0 74.3851562,18.1077077,0 74.3851614,18.1077057,0 74.3851665,18.1077038,0 74.3851715,18.1077017,0 74.3851765,18.1076996,0 74.3851816,18.1076973,0 74.3851865,18.107695,0 74.3851914,18.1076926,0 74.3851962,18.1076901,0 74.3852009,18.1076876,0 74.3852058,18.1076849,0 74.3852104,18.1076823,0 74.3852151,18.1076795,0 74.3852197,18.1076766,0 74.3852242,18.1076738,0 74.3852287,18.1076707,0 74.3852331,18.1076677,0 74.3852375,18.1076646,0 74.3852418,18.1076613,0 74.385246,18.1076581,0 74.3852503,18.1076548,0 74.3852543,18.1076514,0 74.3852584,18.1076479,0 74.3852624,18.1076444,0 74.3852663,18.1076409,0 74.3852701,18.1076372,0 74.385274,18.1076335,0 74.3852776,18.1076298,0 74.3852813,18.1076259,0 74.3852849,18.107622,0 74.3852883,18.1076181,0 74.3852918,18.1076141,0 74.3852951,18.10761,0 74.3852984,18.107606,0 74.3853016,18.1076018,0 74.3853076,18.1075935,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> BQfHlc79Q0KJif-3fQ0x_g<br/>
+        <b>Calculated Area:</b> 22621.77 Sq. Mtr. (2.2622 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सविता  बाळासो  माळशिकारे, हौसाबाई  बाळासो  माळशिकारे, प्रविण बाळासो  माळशिकारे (Khata: 1770)<br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रामसेवक कोंऱ्हाळे बु. (Khata: 223)<br/>• गोपाळा दगडु माळशिकारे (Khata: 36)<br/>• दादाराम दगडु माळशिकारे (Khata: 58)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3840942,18.1029053,0 74.3840785,18.1028432,0 74.3837515,18.1014693,0 74.3834677,18.1015418,0 74.3832187,18.1016064,0 74.3835173,18.1026072,0 74.3836812,18.103094,0 74.3838743,18.1037238,0 74.3839808,18.1040713,0 74.3844952,18.1058082,0 74.3845024,18.1058262,0 74.384508,18.1058415,0 74.3845134,18.1058568,0 74.3845185,18.1058722,0 74.3845233,18.1058877,0 74.3845277,18.1059033,0 74.384532,18.105919,0 74.3845358,18.1059347,0 74.3845394,18.1059504,0 74.3845427,18.1059663,0 74.3845457,18.1059822,0 74.3845484,18.1059981,0 74.3845507,18.106014,0 74.3845528,18.1060301,0 74.3845546,18.1060462,0 74.384556,18.1060622,0 74.3845572,18.1060783,0 74.384558,18.1060947,0 74.3846061,18.1060958,0 74.3847309,18.106101,0 74.384822,18.1061062,0 74.3848104,18.1059663,0 74.3848116,18.105847,0 74.3846598,18.1052277,0 74.3843753,18.104013,0 74.3840942,18.1029053,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98P<br/>
+        <b>Plot ID:</b> WbQ1o7ETSHW3EyeTubRWzA<br/>
+        <b>Calculated Area:</b> 4816.38 Sq. Mtr. (0.4816 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3849933,18.1077253,0 74.3848562,18.1065581,0 74.3848275,18.1062951,0 74.3845755,18.1062832,0 74.3846909,18.1077595,0 74.3847214,18.1077538,0 74.3847196,18.1077942,0 74.384722,18.1077942,0 74.3847314,18.1077941,0 74.3847408,18.1077937,0 74.3847503,18.1077933,0 74.3847597,18.1077927,0 74.3847691,18.107792,0 74.3847785,18.1077911,0 74.3847879,18.10779,0 74.3847972,18.1077887,0 74.3848065,18.1077874,0 74.3848159,18.1077859,0 74.3848252,18.1077843,0 74.3848344,18.1077825,0 74.3848436,18.1077806,0 74.3848528,18.1077784,0 74.384862,18.1077762,0 74.3848711,18.1077738,0 74.3848801,18.1077713,0 74.3848891,18.1077687,0 74.3848981,18.1077659,0 74.3849069,18.1077629,0 74.3849158,18.1077598,0 74.3849246,18.1077566,0 74.3849333,18.1077533,0 74.3849419,18.1077497,0 74.3849506,18.1077461,0 74.384959,18.1077423,0 74.3849675,18.1077384,0 74.3849759,18.1077344,0 74.3849841,18.1077301,0 74.3849933,18.1077253,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> 0M6nmsjDTM2xyL3fhnYdeA<br/>
+        <b>Calculated Area:</b> 9271.44 Sq. Mtr. (0.9271 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल  बाळासो  माळशिकारे (Khata: 1774)<br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रामसेवक कोंऱ्हाळे बु. (Khata: 223)<br/>• कुसुम मारुती माळशिकारे (Khata: 236)<br/>• सुरेखा दत्तात्रय माळशिकारे (Khata: 237)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.384558,18.1060947,0 74.3845572,18.1060783,0 74.384556,18.1060622,0 74.3845546,18.1060462,0 74.3845528,18.1060301,0 74.3845507,18.106014,0 74.3845484,18.1059981,0 74.3845457,18.1059822,0 74.3845427,18.1059663,0 74.3845394,18.1059504,0 74.3845358,18.1059347,0 74.384532,18.105919,0 74.3845277,18.1059033,0 74.3845233,18.1058877,0 74.3845185,18.1058722,0 74.3845134,18.1058568,0 74.384508,18.1058415,0 74.3845024,18.1058262,0 74.3844952,18.1058082,0 74.3839808,18.1040713,0 74.3838743,18.1037238,0 74.3835158,18.1038349,0 74.3836078,18.1040877,0 74.3838314,18.1046971,0 74.3838388,18.1047173,0 74.3838807,18.1047797,0 74.3840907,18.1055659,0 74.3842409,18.1060928,0 74.3843563,18.1060916,0 74.3844812,18.1060927,0 74.384558,18.1060947,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99P<br/>
+        <b>Plot ID:</b> 50q4D4_RRkGJYhKaNkf53g<br/>
+        <b>Calculated Area:</b> 4921.35 Sq. Mtr. (0.4921 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3846909,18.1077595,0 74.3845755,18.1062832,0 74.3842198,18.1062571,0 74.3843487,18.1070152,0 74.3843809,18.1072082,0 74.3845056,18.1077946,0 74.3846909,18.1077595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> PY8Gl8r7TpGLCd8XCx8F0w<br/>
+        <b>Calculated Area:</b> 5532.31 Sq. Mtr. (0.5532 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल  बाळासो  माळशिकारे (Khata: 1772)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3838743,18.1037238,0 74.3836812,18.103094,0 74.3835173,18.1026072,0 74.3831131,18.1027265,0 74.3834336,18.1036084,0 74.3835158,18.1038349,0 74.3838743,18.1037238,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> lJVRrN65RXyw3SywSogpmQ<br/>
+        <b>Calculated Area:</b> 5710.39 Sq. Mtr. (0.5710 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सदाशिव  खोमणे, अरविंद  सदाशिव  खोमणे (Khata: 184)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3835173,18.1026072,0 74.3832187,18.1016064,0 74.3827519,18.1017277,0 74.3827272,18.101729,0 74.3831131,18.1027265,0 74.3835173,18.1026072,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> GmBSY4vpSpORGkXsMo5Oyg<br/>
+        <b>Calculated Area:</b> 14889.47 Sq. Mtr. (1.4889 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• इसाक शेखलाल शेख (Khata: 14)<br/>• शहाजान इसाक शेख (Khata: 171)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3831131,18.1027265,0 74.3827272,18.101729,0 74.3815967,18.1021232,0 74.3812559,18.1022568,0 74.3815237,18.1027646,0 74.3821486,18.1025614,0 74.3822735,18.1027988,0 74.382345,18.1029622,0 74.3829789,18.1027508,0 74.3831131,18.1027265,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> HwMoSSBcTVGU44qYPyPppw<br/>
+        <b>Calculated Area:</b> 8170.67 Sq. Mtr. (0.8171 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मेघराज  तानाजी  मिंड (Khata: 1801)<br/>• संकेत  गोविंद  माळशिकारे (Khata: 342)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3826195,18.1035752,0 74.382498,18.1033118,0 74.382345,18.1029622,0 74.3822735,18.1027988,0 74.3821486,18.1025614,0 74.3815237,18.1027646,0 74.3819536,18.1035799,0 74.3820318,18.1037449,0 74.3826195,18.1035752,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> fdFu7L1tSKOmlhoBUEvgig<br/>
+        <b>Calculated Area:</b> 8428.43 Sq. Mtr. (0.8428 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता शिवाजी माळशिकारे (Khata: 255)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3834336,18.1036084,0 74.3831131,18.1027265,0 74.3829789,18.1027508,0 74.382345,18.1029622,0 74.382498,18.1033118,0 74.3826195,18.1035752,0 74.3826905,18.1037294,0 74.3827031,18.1037448,0 74.3827153,18.1037603,0 74.3827272,18.103776,0 74.3827388,18.1037919,0 74.3827444,18.1037999,0 74.3834336,18.1036084,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> JTKbD57_RYuAUm77EG1m8w<br/>
+        <b>Calculated Area:</b> 3952.58 Sq. Mtr. (0.3953 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुदीप  साहेबराव  माळशिकारे (Khata: 1783)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3828784,18.1040619,0 74.3828744,18.1040502,0 74.3828677,18.104032,0 74.3828607,18.1040139,0 74.3828533,18.1039961,0 74.3828456,18.1039782,0 74.3828375,18.1039605,0 74.3828291,18.103943,0 74.3828204,18.1039256,0 74.3828114,18.1039084,0 74.382802,18.1038912,0 74.3827922,18.1038743,0 74.3827822,18.1038574,0 74.3827719,18.1038408,0 74.3827611,18.1038243,0 74.3827502,18.103808,0 74.3827444,18.1037999,0 74.3827388,18.1037919,0 74.3827272,18.103776,0 74.3827153,18.1037603,0 74.3827031,18.1037448,0 74.3826905,18.1037294,0 74.3826195,18.1035752,0 74.3820318,18.1037449,0 74.3820701,18.1038258,0 74.3822798,18.1042402,0 74.3828784,18.1040619,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> R0G8P1gJTwizgVVCtbzyKg<br/>
+        <b>Calculated Area:</b> 9615.23 Sq. Mtr. (0.9615 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विश्वास बापुराव अडागळे (Khata: 1760)<br/>• ज्ञानदेव तात्याबा आडागळे, नामदेव तात्याबा आडागळे, प्रभाकर तात्याबा आडागळे, रेखा संदेश साठे, जनाबाई तात्याबा आडागळे (Khata: 49)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3838314,18.1046971,0 74.3836078,18.1040877,0 74.3835158,18.1038349,0 74.3834336,18.1036084,0 74.3827444,18.1037999,0 74.3827502,18.103808,0 74.3827611,18.1038243,0 74.3827719,18.1038408,0 74.3827822,18.1038574,0 74.3827922,18.1038743,0 74.382802,18.1038912,0 74.3828114,18.1039084,0 74.3828204,18.1039256,0 74.3828291,18.103943,0 74.3828375,18.1039605,0 74.3828456,18.1039782,0 74.3828533,18.1039961,0 74.3828607,18.1040139,0 74.3828677,18.104032,0 74.3828744,18.1040502,0 74.3828784,18.1040619,0 74.3828807,18.1040684,0 74.3828866,18.1040868,0 74.3828923,18.1041052,0 74.3828976,18.1041238,0 74.3829038,18.104148,0 74.3829169,18.1041837,0 74.3829306,18.1042193,0 74.382945,18.1042545,0 74.3829601,18.1042895,0 74.3829758,18.1043243,0 74.3829923,18.1043587,0 74.3830093,18.104393,0 74.3830271,18.1044269,0 74.3830455,18.1044606,0 74.3830644,18.1044939,0 74.3830841,18.104527,0 74.3831044,18.1045596,0 74.3831353,18.1046072,0 74.3833441,18.1050381,0 74.3838314,18.1046971,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> lmYiB3gLTJGXy7b7SmNBfQ<br/>
+        <b>Calculated Area:</b> 8290.49 Sq. Mtr. (0.8290 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नितीन  संजय  पवार (Khata: 1788)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3833441,18.1050381,0 74.3831353,18.1046072,0 74.3831044,18.1045596,0 74.3830841,18.104527,0 74.3830644,18.1044939,0 74.3830455,18.1044606,0 74.3830271,18.1044269,0 74.3830093,18.104393,0 74.3829923,18.1043587,0 74.3829758,18.1043243,0 74.3829601,18.1042895,0 74.382945,18.1042545,0 74.3829306,18.1042193,0 74.3829169,18.1041837,0 74.3829038,18.104148,0 74.3828976,18.1041238,0 74.3828923,18.1041052,0 74.3828866,18.1040868,0 74.3828807,18.1040684,0 74.3828784,18.1040619,0 74.3822798,18.1042402,0 74.3825126,18.1046998,0 74.3828486,18.1053624,0 74.3828683,18.1054012,0 74.3828721,18.1054086,0 74.3833441,18.1050381,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> 2jFexVQxSVq_pe8a9tyBqw<br/>
+        <b>Calculated Area:</b> 11990.22 Sq. Mtr. (1.1990 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ढगन रामचंद्र भिसे, दत्तात्रय रामचंद्र भिसे, नारायण रामचंद्र भिसे, सौ. लिलाबाई अशोक पाटोळे, सौ. सुलाबाई भिवा घोलप, आनंद रामचंद्र भिसे, सिताबाई रामचंद्र भिसे, सौ. कलाबाई आनंदराव सकट, सौ. चांगुणा सदाशिव जाधव, सौ. छबुबाई भाऊ खंडागळे (Khata: 119)<br/>• दत्तात्रय  किसन  खोमणे (Khata: 1637)<br/>• राजेंद्र सदाशिव  खोमणे, अरविंद  सदाशिव  खोमणे (Khata: 184)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3842409,18.1060928,0 74.3840907,18.1055659,0 74.3838807,18.1047797,0 74.3838388,18.1047173,0 74.3838314,18.1046971,0 74.3833441,18.1050381,0 74.3828721,18.1054086,0 74.3830641,18.1057835,0 74.3831089,18.1057887,0 74.383176,18.1057976,0 74.383218,18.1058091,0 74.383221,18.10581,0 74.383224,18.1058108,0 74.383227,18.1058116,0 74.3832299,18.1058123,0 74.3832329,18.1058132,0 74.3832358,18.105814,0 74.3832388,18.1058148,0 74.3832418,18.1058156,0 74.3832448,18.1058165,0 74.3832478,18.1058173,0 74.3832507,18.1058181,0 74.3832537,18.1058189,0 74.3832567,18.1058197,0 74.3832597,18.1058205,0 74.3832627,18.1058213,0 74.3832656,18.1058222,0 74.3832685,18.105823,0 74.3832715,18.1058238,0 74.3832745,18.1058246,0 74.3832775,18.1058255,0 74.3832805,18.1058263,0 74.3832834,18.1058271,0 74.3832864,18.1058279,0 74.3832894,18.1058288,0 74.3832924,18.1058295,0 74.3832954,18.1058303,0 74.3832983,18.1058312,0 74.3833013,18.105832,0 74.3833042,18.1058328,0 74.3833072,18.1058336,0 74.3833102,18.1058345,0 74.3833132,18.1058353,0 74.3833161,18.1058361,0 74.3833191,18.1058369,0 74.3833221,18.1058378,0 74.3833251,18.1058386,0 74.3833281,18.1058394,0 74.383331,18.1058402,0 74.383334,18.1058411,0 74.383337,18.1058419,0 74.3833399,18.1058427,0 74.3833429,18.1058436,0 74.3833458,18.1058444,0 74.3833488,18.1058452,0 74.3833518,18.105846,0 74.3833548,18.1058469,0 74.3833577,18.1058477,0 74.3833607,18.1058485,0 74.3833637,18.1058493,0 74.3833667,18.1058502,0 74.3833697,18.105851,0 74.3833726,18.1058518,0 74.3833756,18.1058526,0 74.3833785,18.1058535,0 74.3833815,18.1058543,0 74.3833845,18.1058551,0 74.3833874,18.105856,0 74.3833904,18.1058568,0 74.3833934,18.1058576,0 74.3833964,18.1058584,0 74.3833993,18.1058593,0 74.3834023,18.1058601,0 74.3834053,18.1058609,0 74.3834083,18.1058617,0 74.3834113,18.1058626,0 74.3834141,18.1058634,0 74.3834171,18.1058642,0 74.3834201,18.105865,0 74.3834231,18.1058659,0 74.383426,18.1058668,0 74.383429,18.1058676,0 74.383432,18.1058685,0 74.383435,18.1058693,0 74.383438,18.1058701,0 74.3834409,18.1058709,0 74.3834439,18.1058718,0 74.3834469,18.1058726,0 74.3834499,18.1058734,0 74.3834527,18.1058742,0 74.3834557,18.1058751,0 74.3834587,18.1058759,0 74.3834617,18.1058768,0 74.3834646,18.1058777,0 74.3834676,18.1058785,0 74.3834706,18.1058793,0 74.3834736,18.1058801,0 74.3834765,18.105881,0 74.3834795,18.1058818,0 74.3834825,18.1058826,0 74.3834855,18.1058834,0 74.3834884,18.1058844,0 74.3834913,18.1058852,0 74.3834943,18.105886,0 74.3834973,18.1058868,0 74.3835002,18.1058877,0 74.3835032,18.1058885,0 74.3835062,18.1058893,0 74.3835092,18.1058903,0 74.3835122,18.1058911,0 74.3835151,18.1058919,0 74.3835181,18.1058927,0 74.3835211,18.1058936,0 74.3835239,18.1058944,0 74.3835269,18.1058952,0 74.3835299,18.1058961,0 74.3835329,18.105897,0 74.3835358,18.1058978,0 74.3835388,18.1058986,0 74.3835418,18.1058994,0 74.3835448,18.1059004,0 74.3835477,18.1059012,0 74.3835507,18.105902,0 74.3835537,18.1059029,0 74.3835567,18.1059037,0 74.3835595,18.1059045,0 74.3835625,18.1059054,0 74.3835655,18.1059063,0 74.3835685,18.1059071,0 74.3835714,18.1059079,0 74.3835744,18.1059087,0 74.3835774,18.1059097,0 74.3835803,18.1059105,0 74.3835833,18.1059113,0 74.3835863,18.1059121,0 74.3835893,18.1059131,0 74.3835922,18.1059139,0 74.3835952,18.1059147,0 74.3835981,18.1059156,0 74.3836011,18.1059165,0 74.383604,18.1059173,0 74.383607,18.1059181,0 74.38361,18.105919,0 74.3836129,18.1059198,0 74.3836159,18.1059207,0 74.3836189,18.1059215,0 74.3836219,18.1059224,0 74.3836248,18.1059233,0 74.3836278,18.1059241,0 74.3836308,18.105925,0 74.3836336,18.1059258,0 74.3836366,18.1059267,0 74.3836396,18.1059275,0 74.3836426,18.1059284,0 74.3836455,18.1059292,0 74.3836485,18.1059301,0 74.3836515,18.1059309,0 74.3836544,18.1059318,0 74.3836574,18.1059327,0 74.3836604,18.1059335,0 74.3836633,18.1059343,0 74.3836663,18.1059352,0 74.3836692,18.1059361,0 74.3836722,18.1059369,0 74.3836751,18.1059378,0 74.3836781,18.1059387,0 74.3836811,18.1059395,0 74.383684,18.1059403,0 74.383687,18.1059413,0 74.38369,18.1059421,0 74.3836929,18.1059429,0 74.3836959,18.1059438,0 74.3836989,18.1059447,0 74.3837019,18.1059455,0 74.3837047,18.1059464,0 74.3837077,18.1059472,0 74.3837107,18.1059481,0 74.3837136,18.105949,0 74.3837166,18.1059498,0 74.3837196,18.1059507,0 74.3837225,18.1059516,0 74.3837255,18.1059524,0 74.3837285,18.1059532,0 74.3837314,18.1059542,0 74.3837344,18.105955,0 74.3837374,18.1059559,0 74.3837402,18.1059567,0 74.3837432,18.1059576,0 74.3837462,18.1059585,0 74.3837491,18.1059593,0 74.3837521,18.1059601,0 74.3837551,18.1059611,0 74.383758,18.1059619,0 74.383761,18.1059628,0 74.383764,18.1059637,0 74.3837669,18.1059645,0 74.3837699,18.1059654,0 74.3837729,18.1059662,0 74.3837757,18.1059672,0 74.3837787,18.105968,0 74.3837817,18.1059688,0 74.3837846,18.1059697,0 74.3837876,18.1059706,0 74.3837906,18.1059715,0 74.3837935,18.1059723,0 74.3837965,18.1059732,0 74.3837995,18.1059741,0 74.3838024,18.1059749,0 74.3838054,18.1059758,0 74.3838083,18.1059767,0 74.3838112,18.1059776,0 74.3838142,18.1059784,0 74.3838172,18.1059793,0 74.3838201,18.1059802,0 74.3838231,18.1059811,0 74.3838261,18.1059819,0 74.383829,18.1059827,0 74.383832,18.1059837,0 74.383835,18.1059845,0 74.3838379,18.1059854,0 74.3838409,18.1059862,0 74.3838438,18.1059872,0 74.3838467,18.105988,0 74.3838497,18.1059889,0 74.3838527,18.1059898,0 74.3838556,18.1059907,0 74.3838586,18.1059915,0 74.3838615,18.1059924,0 74.3838645,18.1059933,0 74.3838675,18.1059942,0 74.3838704,18.105995,0 74.3838734,18.1059959,0 74.3838764,18.1059968,0 74.3838792,18.1059977,0 74.3838822,18.1059985,0 74.3838852,18.1059994,0 74.3838881,18.1060003,0 74.3838911,18.1060012,0 74.383894,18.106002,0 74.383897,18.106003,0 74.3839,18.1060038,0 74.3839029,18.1060047,0 74.3839059,18.1060055,0 74.3839089,18.1060065,0 74.3839118,18.1060073,0 74.3839147,18.1060082,0 74.3839177,18.1060091,0 74.3839206,18.10601,0 74.3839236,18.1060109,0 74.3839265,18.1060117,0 74.3839295,18.1060126,0 74.3839325,18.1060135,0 74.3839354,18.1060144,0 74.3839384,18.1060152,0 74.3839413,18.1060162,0 74.3839443,18.1060171,0 74.3839472,18.1060179,0 74.3839501,18.1060188,0 74.3839531,18.1060197,0 74.3839561,18.1060206,0 74.383959,18.1060214,0 74.383962,18.1060223,0 74.3839649,18.1060233,0 74.3839679,18.1060241,0 74.3839709,18.106025,0 74.3839738,18.1060258,0 74.3839768,18.1060268,0 74.3839797,18.1060277,0 74.3839826,18.1060285,0 74.3839856,18.1060295,0 74.3839885,18.1060304,0 74.3839915,18.1060312,0 74.3839944,18.1060321,0 74.3839974,18.106033,0 74.3840004,18.1060339,0 74.3840033,18.1060348,0 74.3840063,18.1060356,0 74.3840092,18.1060366,0 74.3840122,18.1060375,0 74.3840152,18.1060383,0 74.384018,18.1060392,0 74.384021,18.1060401,0 74.3840239,18.106041,0 74.3840269,18.1060419,0 74.3840299,18.1060428,0 74.3840328,18.1060437,0 74.3840358,18.1060446,0 74.3840387,18.1060454,0 74.3840417,18.1060464,0 74.3840447,18.1060473,0 74.3840476,18.1060481,0 74.3840505,18.106049,0 74.3840534,18.10605,0 74.3840564,18.1060508,0 74.3840593,18.1060517,0 74.3840623,18.1060526,0 74.3840653,18.1060536,0 74.3840682,18.1060544,0 74.3840712,18.1060553,0 74.3840741,18.1060563,0 74.3840771,18.1060571,0 74.38408,18.106058,0 74.384083,18.1060589,0 74.3840859,18.1060598,0 74.3840888,18.1060607,0 74.3840918,18.1060616,0 74.3840947,18.1060625,0 74.3840977,18.1060634,0 74.3841006,18.1060643,0 74.3841036,18.1060652,0 74.3841066,18.106066,0 74.3841095,18.106067,0 74.3841125,18.1060679,0 74.3841154,18.1060688,0 74.3841183,18.1060697,0 74.3841212,18.1060706,0 74.3841242,18.1060715,0 74.3841272,18.1060724,0 74.3841301,18.1060733,0 74.3841331,18.1060742,0 74.384136,18.1060751,0 74.384139,18.106076,0 74.3841419,18.1060769,0 74.3841449,18.1060778,0 74.3841478,18.1060787,0 74.3841508,18.1060796,0 74.3841537,18.1060806,0 74.3841566,18.1060814,0 74.3841596,18.1060823,0 74.3841625,18.1060833,0 74.3841655,18.1060842,0 74.3841684,18.1060851,0 74.3841714,18.1060859,0 74.3841743,18.1060869,0 74.3841773,18.1060878,0 74.3841802,18.1060887,0 74.3841832,18.1060896,0 74.3841861,18.1060905,0 74.384189,18.1060914,0 74.384192,18.1060923,0 74.384195,18.1060931,0 74.3842409,18.1060928,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> maQ-9i7aRqiy-_KX36639Q<br/>
+        <b>Calculated Area:</b> 2618.29 Sq. Mtr. (0.2618 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अथर्व अपाक वडील मिलन  सदाशिव  जाधव, मिलन  सदाशिव  जाधव, वैशाली  मिलन  जाधव (Khata: 288)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3828721,18.1054086,0 74.3828683,18.1054012,0 74.3828486,18.1053624,0 74.3824098,18.1052254,0 74.3824867,18.105746,0 74.3825238,18.1057466,0 74.3826215,18.1057493,0 74.3827193,18.1057539,0 74.3828169,18.1057601,0 74.3829144,18.105768,0 74.3830117,18.1057776,0 74.3830641,18.1057835,0 74.3828721,18.1054086,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> P3r6v6HmRZSzwDyBeu4qeA<br/>
+        <b>Calculated Area:</b> 72384.13 Sq. Mtr. (7.2384 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामचंद्र  विठ्ठल  खोमणे (Khata: 1795)<br/>• प्रभाकर  तात्याबा  अडागळे (Khata: 1796)<br/>• मेघराज  तानाजी  मिंड (Khata: 1801)<br/>• दत्तात्रय विठ्ठलराव  माळशिकारे (Khata: 1802)<br/>• लालासो धनंजय माळशिकारे (Khata: 231)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3824867,18.105746,0 74.3824098,18.1052254,0 74.3828486,18.1053624,0 74.3825126,18.1046998,0 74.3822798,18.1042402,0 74.3820701,18.1038258,0 74.3820318,18.1037449,0 74.3819536,18.1035799,0 74.3815237,18.1027646,0 74.3812559,18.1022568,0 74.3811965,18.1022801,0 74.3810273,18.1023065,0 74.3807766,18.1023811,0 74.3804907,18.1018096,0 74.3804756,18.10185,0 74.380316,18.1019126,0 74.379795,18.1021169,0 74.3800289,18.1025631,0 74.3800181,18.1025697,0 74.3806712,18.1038156,0 74.3812128,18.1048435,0 74.3799276,18.1045894,0 74.3799255,18.104584,0 74.379923,18.1046066,0 74.3793651,18.1045144,0 74.3802739,18.105569,0 74.3802746,18.1055699,0 74.3812008,18.1056179,0 74.3812329,18.1056226,0 74.3812712,18.1056274,0 74.381578,18.105665,0 74.3818843,18.1057071,0 74.3819472,18.1057156,0 74.3820104,18.1057231,0 74.3820736,18.1057295,0 74.3821369,18.1057349,0 74.3822003,18.1057391,0 74.3822638,18.1057422,0 74.3823274,18.1057443,0 74.382426,18.1057454,0 74.3824867,18.105746,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> FeCZqy_HTe-UcP92U4iMEg<br/>
+        <b>Calculated Area:</b> 22519.76 Sq. Mtr. (2.2520 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रल्हाद यशवंत हरपळे (Khata: 167)<br/>• ज्ञानदेव विट्ठलराव क्षीरसागर (Khata: 204)<br/>• सविता संभाजी दोडके (Khata: 220)<br/>• माधुरी बापुराव भरणे (Khata: 222)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3800181,18.1025697,0 74.379307,18.103004,0 74.379486,18.1034614,0 74.3796561,18.1038955,0 74.3799255,18.104584,0 74.3799276,18.1045894,0 74.3812128,18.1048435,0 74.3806712,18.1038156,0 74.3800181,18.1025697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> _MsextZMTmmUeafqNvDh6A<br/>
+        <b>Calculated Area:</b> 964.54 Sq. Mtr. (0.0965 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.000261 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव विट्ठलराव क्षीरसागर (Khata: 204)<br/>• शारदाबाई किसनराव भगत (Khata: 328)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3797871,18.1032772,0 74.3797492,18.1029363,0 74.3794908,18.1029511,0 74.3795088,18.103228,0 74.3797871,18.1032772,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> cwM5zlSARfqG2b6iRrAKYA<br/>
+        <b>Calculated Area:</b> 14175.09 Sq. Mtr. (1.4175 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंदराव बाजीराव माळशिकारे, लक्ष्मीबाई बाजीराव माळशिकारे (Khata: 107)<br/>• लता बाळासो क्षीरसागर (Khata: 143)<br/>• प्रल्हाद यशवंत हरपळे (Khata: 167)<br/>• ज्ञानदेव विट्ठलराव क्षीरसागर (Khata: 204)<br/>• माधुरी बापुराव भरणे (Khata: 222)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.379307,18.103004,0 74.3800181,18.1025697,0 74.3800289,18.1025631,0 74.379795,18.1021169,0 74.3781795,18.1027503,0 74.3781497,18.102775,0 74.3780727,18.102839,0 74.3784628,18.1034489,0 74.3785024,18.1034953,0 74.379307,18.103004,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> 9V0jzOlXQFaqq_Ss4Nv9Dg<br/>
+        <b>Calculated Area:</b> 4160.75 Sq. Mtr. (0.4161 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शशिकांत विठ्ठल  भोसले (Khata: 277)<br/>• प्रकाश  विठ्ठल  भोसले (Khata: 278)<br/>• हनुमंत  विठ्ठल  भोसले (Khata: 279)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.379486,18.1034614,0 74.379307,18.103004,0 74.3785024,18.1034953,0 74.3787164,18.103747,0 74.379486,18.1034614,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114P<br/>
+        <b>Plot ID:</b> MWRQ4YWIRvaOJrnLYQz9XQ<br/>
+        <b>Calculated Area:</b> 973.3 Sq. Mtr. (0.0973 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.378577,18.1037831,0 74.3783366,18.1034659,0 74.3782732,18.1035146,0 74.3781619,18.1036167,0 74.3781555,18.1036224,0 74.378384,18.1038758,0 74.378577,18.1037831,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> B4HqEVFkRGaC2x1AV1Js2g<br/>
+        <b>Calculated Area:</b> 4078.12 Sq. Mtr. (0.4078 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय वामन भोसले (Khata: 55)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3796561,18.1038955,0 74.379486,18.1034614,0 74.3787164,18.103747,0 74.3787233,18.1037551,0 74.3790417,18.1041325,0 74.3796561,18.1038955,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115P</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115P<br/>
+        <b>Plot ID:</b> PvofDBw-Sn-qdwazA_z5Mg<br/>
+        <b>Calculated Area:</b> 1340.53 Sq. Mtr. (0.1341 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3785442,18.1042816,0 74.378834,18.104186,0 74.3785511,18.1038355,0 74.378577,18.1037831,0 74.378384,18.1038758,0 74.3783856,18.1038776,0 74.3784468,18.1041074,0 74.3785044,18.1042763,0 74.3785092,18.1042926,0 74.3785099,18.1042924,0 74.3785442,18.1042816,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> माळशिकारेवाडी (Malshikarewadi)<br/>
+        <b>Taluka:</b> Baramati<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> 5IhZG-bfRZqNVCx2ypfK4g<br/>
+        <b>Calculated Area:</b> 4047.43 Sq. Mtr. (0.4047 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रल्हाद किसन माळशिकारे (Khata: 216)<br/>• दत्तात्रय वामन भोसले (Khata: 55)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.3799255,18.104584,0 74.3796561,18.1038955,0 74.3790417,18.1041325,0 74.3793109,18.1044515,0 74.3793651,18.1045144,0 74.379923,18.1046066,0 74.3799255,18.104584,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

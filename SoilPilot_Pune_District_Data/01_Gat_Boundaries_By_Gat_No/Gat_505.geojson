@@ -1,0 +1,108 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_505_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_505",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5074094,
+              18.1190617
+            ],
+            [
+              74.507417,
+              18.1190616
+            ],
+            [
+              74.5080563,
+              18.1190558
+            ],
+            [
+              74.5080332,
+              18.1189013
+            ],
+            [
+              74.5077943,
+              18.118924
+            ],
+            [
+              74.5077485,
+              18.1186217
+            ],
+            [
+              74.5063699,
+              18.1187216
+            ],
+            [
+              74.5064565,
+              18.119076
+            ],
+            [
+              74.5074094,
+              18.1190617
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "505",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6781.16,
+        "area_hectares": 0.6781,
+        "centroid_latitude": 18.1189428,
+        "centroid_longitude": 74.5074105,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "बाळा जगन्‍नाथ निकम",
+          "नितीन सखाराम निकम",
+          "संतोष  भिमदेव  निकम"
+        ],
+        "khata_numbers": [
+          "7546",
+          "6330",
+          "7201"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "505",
+            "holder_name": "बाळा जगन्‍नाथ निकम",
+            "khata_no": "6330",
+            "recorded_area": 0.1475,
+            "pot_kharaba": 0.0025,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "505",
+            "holder_name": "नितीन सखाराम निकम",
+            "khata_no": "7201",
+            "recorded_area": 0.295,
+            "pot_kharaba": 0.005,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "505",
+            "holder_name": "संतोष  भिमदेव  निकम",
+            "khata_no": "7546",
+            "recorded_area": 0.1475,
+            "pot_kharaba": 0.0025,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

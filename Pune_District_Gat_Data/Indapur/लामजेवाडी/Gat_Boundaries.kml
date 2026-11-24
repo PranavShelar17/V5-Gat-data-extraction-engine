@@ -1,0 +1,3200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>लामजेवाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> IW7KGqrETb6Ii_3xCm3NeA<br/>
+        <b>Calculated Area:</b> 3980.81 Sq. Mtr. (0.3981 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुष्का विजय साळुंके, आनंदराव नारायण चोर, इंद्रायणी मुरलीधर कदम, कमल बबनराव कदम, कविता  सुभाष  सस्ते, ज्योती  विजय  साळुंके, तान्हुबाई कृष्णा काकडे, बबन मुगूटराव बर्गे, महेश अशोक चोर, माणिक शंकर बर्गे, रामदास नारायण चोर, विमल अशोक चोर, विराज विजय साळुंके, विश्वास  संपत  साळुंके, शिवाजी नारायण चोर, शेवंताबाई दामोदर खैरे, सदाशिव नारायण चोर, ठकुबाई भ्र विष्णु बर्गे (Khata: 63)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6657268,18.2316767,0 74.6661132,18.2319733,0 74.6663874,18.2321704,0 74.6667531,18.2322428,0 74.666761,18.2317184,0 74.6657268,18.2316767,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> CPfTTaXjSGmJL8IyxJ6ODQ<br/>
+        <b>Calculated Area:</b> 80939.35 Sq. Mtr. (8.0939 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेश दिनकर देवकाते (Khata: 131)<br/>• रेश्मा महेश देवकाते (Khata: 1575)<br/>• रतन मारुती घाडगे (Khata: 189)<br/>• एकनाथ मुगुटराव घाडगे (Khata: 21)<br/>• सचिन मारुती घाडगे (Khata: 333)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6687359,18.234039,0 74.6682726,18.2328343,0 74.6676146,18.2326625,0 74.6670339,18.2323128,0 74.6667531,18.2322428,0 74.6663874,18.2321704,0 74.6659445,18.2335788,0 74.6651606,18.2336755,0 74.6648732,18.2337464,0 74.6649427,18.2337924,0 74.6662867,18.2346576,0 74.6671711,18.2352722,0 74.6690134,18.2348146,0 74.6687359,18.234039,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> akRX-VDMT_mqJFa0ksye8Q<br/>
+        <b>Calculated Area:</b> 148479.14 Sq. Mtr. (14.8479 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोपाळ नारायण बर्गे, भागीर्थी नारायण बर्गे, रमेश नारायण बर्गे (Khata: 100)<br/>• विजय आत्माराम बर्गे (Khata: 102)<br/>• प्रभाकर भगवान बर्गे (Khata: 123)<br/>• महेश दिनकर देवकाते (Khata: 131)<br/>• रेश्मा महेश देवकाते (Khata: 1575)<br/>...and 17 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6689571,18.231902,0 74.6691996,18.2318396,0 74.6694027,18.231786,0 74.6688811,18.2310889,0 74.6683018,18.2302001,0 74.6676347,18.2291284,0 74.6660341,18.2293275,0 74.6655363,18.2293714,0 74.6650855,18.2294519,0 74.6644859,18.2296908,0 74.663787,18.2304205,0 74.663556,18.2305215,0 74.6635174,18.2306041,0 74.6637622,18.2309361,0 74.6646927,18.2313896,0 74.6654022,18.2314273,0 74.6657268,18.2316767,0 74.666761,18.2317184,0 74.6667531,18.2322428,0 74.6670339,18.2323128,0 74.6676146,18.2326625,0 74.6682726,18.2328343,0 74.6687359,18.234039,0 74.6690859,18.2339735,0 74.6688009,18.2319355,0 74.6689571,18.231902,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> KZQ4AZaJT_WEPvh2_RJeeQ<br/>
+        <b>Calculated Area:</b> 8129.71 Sq. Mtr. (0.8130 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेश दिनकर देवकाते (Khata: 131)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6697178,18.2338293,0 74.6691996,18.2318396,0 74.6689571,18.231902,0 74.6691087,18.2328106,0 74.6693029,18.2339171,0 74.6697178,18.2338293,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> ciuh5HXIR465EPfY_kCqiw<br/>
+        <b>Calculated Area:</b> 11548.61 Sq. Mtr. (1.1549 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ऋतुजा  मोहन  काकडे, कल्पना दत्तात्रय फ़डके, प्राजक्ता  मोहन  काकडे, मंदा कांता देशमुख, राजवर्धन मोहन  काकडे, रेखा गुलाब काकडे, सुनंदा रविंद्र कदम, सुनिता मोहन  काकडे (Khata: 300)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.670426,18.2337061,0 74.6699627,18.2328007,0 74.6696392,18.232179,0 74.6694027,18.231786,0 74.6691996,18.2318396,0 74.6697178,18.2338293,0 74.670426,18.2337061,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> 0NHq0vPsQIi_XG-4UUbf6Q<br/>
+        <b>Calculated Area:</b> 83664.16 Sq. Mtr. (8.3664 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.11 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेश दिनकर देवकाते (Khata: 131)<br/>• कमलाकर सोमनाथ टेकावडे (Khata: 1695)<br/>• अनिल लालासो धुमाळ (Khata: 18)<br/>• गोपाळ लाला धुमाळ (Khata: 514)<br/>• शितल गोपाळ धुमाळ (Khata: 515)<br/>...and 14 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6715856,18.2359651,0 74.6715535,18.2347605,0 74.6714154,18.2346313,0 74.670426,18.2337061,0 74.6697178,18.2338293,0 74.6693029,18.2339171,0 74.6691087,18.2328106,0 74.6689571,18.231902,0 74.6688009,18.2319355,0 74.6690859,18.2339735,0 74.6687359,18.234039,0 74.6690134,18.2348146,0 74.6671711,18.2352722,0 74.6673758,18.2354142,0 74.6685592,18.2361679,0 74.6697227,18.2360896,0 74.6715856,18.2359651,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> n0QNQkqZRiqYOkXOJeDKPg<br/>
+        <b>Calculated Area:</b> 28518.34 Sq. Mtr. (2.8518 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रंजना शंकर राजपुरे (Khata: 1650)<br/>• संदिप शंकर राजपुरे (Khata: 321)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6717853,18.236935,0 74.6717858,18.236935,0 74.6715856,18.2359651,0 74.6697227,18.2360896,0 74.6685592,18.2361679,0 74.6690485,18.2364794,0 74.66996,18.2370949,0 74.6717853,18.236935,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> SvqSXfnOR9CoV9tSz7ZH8w<br/>
+        <b>Calculated Area:</b> 587.58 Sq. Mtr. (0.0588 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण यशवंत सुर्यवंशी, वामन यशवंत सुर्यवंशी, रामदास जयसिंग राजपुरे (Khata: 196)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6729747,18.2359382,0 74.6727292,18.2358895,0 74.6726823,18.2360786,0 74.6729127,18.2361451,0 74.6729747,18.2359382,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> Z3JMP2UYShSsOVHJVQK2eA<br/>
+        <b>Calculated Area:</b> 56208.39 Sq. Mtr. (5.6208 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रसन्ना सुनिल राजपुरे (Khata: 1614)<br/>• विक्रम हनुमंत राजपुरे (Khata: 1735)<br/>• शंकर हरिभाऊ राजपुरे (Khata: 460)<br/>• रामदास जयसिंग राजपुरे (Khata: 480)<br/>• हनुमंत गोविंदा राजपुरे (Khata: 586)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6739207,18.2367123,0 74.6737257,18.2345061,0 74.6734084,18.2345409,0 74.6718693,18.2347373,0 74.6715535,18.2347605,0 74.6715856,18.2359651,0 74.6717858,18.236935,0 74.6724287,18.2368615,0 74.6739207,18.2367123,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> 5SRCI2vtTD-xOBUNCHZIHw<br/>
+        <b>Calculated Area:</b> 579.87 Sq. Mtr. (0.0580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव दिनकर धुमाळ, नंदाराम बाजीराव धुमाळ, बबनराव दिनकर धुमाळ, बाळासो दिनकर धुमाळ, लालासो बाजीराव धुमाळ, सिताराम बाजीराव धुमाळ, हनुमंत दिनकर धुमाळ, सर्जेराव बाजीराव धुमाळ (Khata: 91)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.67413,18.2331638,0 74.6740119,18.2331526,0 74.6740081,18.2334255,0 74.6741756,18.2334493,0 74.6742017,18.2331708,0 74.67413,18.2331638,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> xBz2S5vBR7uRyxmma9wEsw<br/>
+        <b>Calculated Area:</b> 28745.21 Sq. Mtr. (2.8745 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुधीर महादेव धुमाळ (Khata: 1555)<br/>• निता ज्ञानदेव करे, सुरेखा सोपान करे (Khata: 1646)<br/>• ज्ञानदेव दिनकरराव धुमाळ (Khata: 290)<br/>• बबनराव दिनकरराव धुमाळ (Khata: 473)<br/>• अनिल रामदास राजपुरे (Khata: 476)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6759561,18.2338251,0 74.6758748,18.233236,0 74.6757513,18.2323997,0 74.6741119,18.2325852,0 74.67413,18.2331638,0 74.6742017,18.2331708,0 74.6741756,18.2334493,0 74.6742237,18.2340321,0 74.6759561,18.2338251,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> 0y6m4D4tS02Mx024CY5dWQ<br/>
+        <b>Calculated Area:</b> 36825.1 Sq. Mtr. (3.6825 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• परशराम माणिक बर्गे (Khata: 111)<br/>• पदमाकर साहेबराव बर्गे (Khata: 1647)<br/>• ज्योती संतोष बर्गे (Khata: 1754)<br/>• रामदास ज्ञानदेव बर्गे (Khata: 1771)<br/>• हिराबाई बाळासो बर्गे (Khata: 292)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6731177,18.2326884,0 74.6734628,18.2326584,0 74.6741119,18.2325852,0 74.6757513,18.2323997,0 74.6756559,18.2316314,0 74.6731991,18.2318155,0 74.6719666,18.2319307,0 74.671964,18.2320714,0 74.6719505,18.2328133,0 74.6731177,18.2326884,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> f-Nj237LQNitpiQ-SJz1kg<br/>
+        <b>Calculated Area:</b> 23400.28 Sq. Mtr. (2.3400 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडुरंग शंकरराव धुमाळ (Khata: 113)<br/>• कुसुम पांडुरंग धुमाळ (Khata: 1609)<br/>• किरण पांडुरंग धुमाळ (Khata: 1763)<br/>• विकास पांडुरंग  धुमाळ (Khata: 1764)<br/>• ज्ञानेश्वर विश्वनाथ मुटकुळे (Khata: 2584)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6734084,18.2345409,0 74.6734628,18.2326584,0 74.6731177,18.2326884,0 74.6731011,18.2332842,0 74.6731499,18.2332809,0 74.6731537,18.2335161,0 74.6728878,18.2335349,0 74.6718912,18.2335063,0 74.6718693,18.2347373,0 74.6734084,18.2345409,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> WILGkzRVQmuqRnA8FVCADw<br/>
+        <b>Calculated Area:</b> 584.08 Sq. Mtr. (0.0584 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश  तात्यासो  धुमाळ, कलावती बबनराव साळुंके, ग. भा.गंगुबाई तुकारांम धुमाळ, दत्तात्रय तात्यासो  धुमाळ, मनिषा गजानन रणसिंग, सखाराम तुकाराम धुमाळ, सुदाम तुकाराम धुमाळ, सुमन तात्यासो धुमाळ, पांडुरंग शंकर धुमाळ (Khata: 233)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6731011,18.2332842,0 74.6728903,18.2334114,0 74.6728878,18.2335349,0 74.6731537,18.2335161,0 74.6731499,18.2332809,0 74.6731011,18.2332842,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> yZCH6eQHTceiAUxRVhtlkw<br/>
+        <b>Calculated Area:</b> 26022.96 Sq. Mtr. (2.6023 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.245 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय तात्या धुमाळ (Khata: 1581)<br/>• अविनाश  तात्यासो  धुमाळ (Khata: 2621)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6718912,18.2335063,0 74.6728878,18.2335349,0 74.6728903,18.2334114,0 74.6731011,18.2332842,0 74.6731177,18.2326884,0 74.6719505,18.2328133,0 74.671964,18.2320714,0 74.6715899,18.2319586,0 74.6712179,18.2318066,0 74.671107,18.2323159,0 74.6709471,18.2322843,0 74.6708035,18.23264,0 74.6709821,18.2332615,0 74.6710683,18.2335718,0 74.6718987,18.2330203,0 74.6718912,18.2335063,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> MKPHiYBVQkOgz4hwIYQIkQ<br/>
+        <b>Calculated Area:</b> 16560.52 Sq. Mtr. (1.6561 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.26 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण सर्जेराव धुमाळ (Khata: 1569)<br/>• बाळासो दिनकरराव धुमाळ (Khata: 1612)<br/>• मंगल सिताराम धुमाळ (Khata: 167)<br/>• मालोजी नरसिंगराव देशमुख (Khata: 1729)<br/>• सर्जेराव बाजीराव धुमाऴ (Khata: 250)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6718693,18.2347373,0 74.6718912,18.2335063,0 74.6718987,18.2330203,0 74.6710683,18.2335718,0 74.6709821,18.2332615,0 74.6707086,18.2332464,0 74.6706741,18.232992,0 74.6705397,18.232972,0 74.6705348,18.2335013,0 74.6706248,18.2336573,0 74.6714154,18.2346313,0 74.6715535,18.2347605,0 74.6718693,18.2347373,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> j5gmqqf6ToGx4tiHZcHaVA<br/>
+        <b>Calculated Area:</b> 15778.45 Sq. Mtr. (1.5778 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण सर्जेराव धुमाळ (Khata: 1569)<br/>• ज्ञानदेव दिनकर धुमाळ (Khata: 1582)<br/>• बाळासो दिनकरराव धुमाळ (Khata: 1612)<br/>• बबनराव दिनकरराव धुमाळ (Khata: 473)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6709821,18.2332615,0 74.6708035,18.23264,0 74.6709471,18.2322843,0 74.671107,18.2323159,0 74.6707618,18.2317328,0 74.6705756,18.2316958,0 74.6705662,18.2314921,0 74.670303,18.2315312,0 74.6702483,18.2317091,0 74.6700167,18.2317282,0 74.6700055,18.2318235,0 74.6697181,18.2318975,0 74.6701518,18.2327683,0 74.6705348,18.2335013,0 74.6705397,18.232972,0 74.6706741,18.232992,0 74.6707086,18.2332464,0 74.6709821,18.2332615,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> hkB7cRwtRuaOT4M7qqnzqg<br/>
+        <b>Calculated Area:</b> 8426.12 Sq. Mtr. (0.8426 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडुरंग शंकरराव धुमाळ (Khata: 113)<br/>• कुसुम पांडुरंग धुमाळ (Khata: 1609)<br/>• मनिषा गजानन रणसिंग, पांडुरंग शंकर धुमाळ (Khata: 232)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.671964,18.2320714,0 74.6719666,18.2319307,0 74.671991,18.2311864,0 74.6718044,18.230824,0 74.6716919,18.230834,0 74.6715401,18.2316007,0 74.6709557,18.23155,0 74.6707618,18.2317328,0 74.671107,18.2323159,0 74.6712179,18.2318066,0 74.6715899,18.2319586,0 74.671964,18.2320714,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> s8odT8zvQEy0h7cZTd1QXw<br/>
+        <b>Calculated Area:</b> 18034.8 Sq. Mtr. (1.8035 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मधुकर गुलाब धुमाळ (Khata: 157)<br/>• सुभाष किसन धुमाळ (Khata: 1638)<br/>• शामराव गुलाबराव धुमाळ (Khata: 236)<br/>• शिवाजी गुलाब धुमाळ (Khata: 237)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6707618,18.2317328,0 74.6709557,18.23155,0 74.6715401,18.2316007,0 74.6716919,18.230834,0 74.6692829,18.2310777,0 74.6697181,18.2318975,0 74.6700055,18.2318235,0 74.6700167,18.2317282,0 74.6702483,18.2317091,0 74.670303,18.2315312,0 74.6705662,18.2314921,0 74.6705756,18.2316958,0 74.6707618,18.2317328,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> Po2CCawxThmKNLHv29GiXQ<br/>
+        <b>Calculated Area:</b> 79922.61 Sq. Mtr. (7.9923 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गौरी अमोल निगडे (Khata: 2613)<br/>• राजवर्धन मोहन  काकडे, ऋतुजा मोहन  काकडे, प्राजक्ता  मोहन  काकडे, सुनिता  मोहन  काकडे (Khata: 2619)<br/>• प्राजक्ता  मोहन  काकडे, मंदा कांता देशमुख, राजवर्धन मोहन  काकडे, रेखा गुलाब काकडे, ऋतुजा  मोहन  काकडे, सुनिता मोहन  काकडे, कल्पना दत्तात्रय फ़डके, सुनंदा रविंद्र कदम (Khata: 300)<br/>• नितिन बन्सीलाल जंगम, अर्जुन महारुद्र स्वामी (Khata: 355)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6756559,18.2316314,0 74.6756029,18.2312562,0 74.6754879,18.2305887,0 74.6747228,18.2306505,0 74.6742567,18.2306689,0 74.6730269,18.2307637,0 74.6719989,18.2306119,0 74.6717922,18.2305974,0 74.6717084,18.2303849,0 74.6699619,18.2305597,0 74.6696874,18.2293763,0 74.6680614,18.2294407,0 74.6686316,18.2302052,0 74.6692829,18.2310777,0 74.6716919,18.230834,0 74.6718044,18.230824,0 74.671991,18.2311864,0 74.6719666,18.2319307,0 74.6731991,18.2318155,0 74.6756559,18.2316314,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> KZXAnHFfQyCIyVP1friW5Q<br/>
+        <b>Calculated Area:</b> 32938.29 Sq. Mtr. (3.2938 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• परशराम माणिक बर्गे (Khata: 111)<br/>• ज्ञानदेव रामभाऊ काळे (Khata: 1711)<br/>• कमल साहेबराव बर्गे (Khata: 1755)<br/>• साहेबराव माणिक बर्गे (Khata: 1757)<br/>• तुषार  रामदास  बर्गे, संगीता  रामदास  बर्गे, रामदास  ज्ञानदेव  बर्गे (Khata: 1769)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6717084,18.2303849,0 74.6712631,18.229155,0 74.6702902,18.2291117,0 74.6696577,18.2290967,0 74.667846,18.2291337,0 74.6680614,18.2294407,0 74.6696874,18.2293763,0 74.6699619,18.2305597,0 74.6717084,18.2303849,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> Z2_H5dqGQk6Ft5TAlNarAw<br/>
+        <b>Calculated Area:</b> 27277.36 Sq. Mtr. (2.7277 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.13 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष किसन धुमाळ (Khata: 1638)<br/>• शामराव गुलाबराव धुमाळ (Khata: 236)<br/>• शिवाजी गुलाब धुमाळ (Khata: 237)<br/>• राहुल शामराव धुमाळ (Khata: 413)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6719914,18.2287219,0 74.6689764,18.2287468,0 74.667805,18.2287548,0 74.6675842,18.2287767,0 74.667846,18.2291337,0 74.6696577,18.2290967,0 74.6702902,18.2291117,0 74.6712631,18.229155,0 74.6717084,18.2303849,0 74.6717922,18.2305974,0 74.6719989,18.2306119,0 74.6719914,18.2287219,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> xHsFf1qORRatvuMiDkpRTQ<br/>
+        <b>Calculated Area:</b> 51610.52 Sq. Mtr. (5.1611 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत संपत धुमाळ (Khata: 150)<br/>• मिना भारत धुमाळ (Khata: 182)<br/>• अविनाश तात्यासो धुमाळ (Khata: 37)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6742567,18.2306689,0 74.6740563,18.2294643,0 74.6735791,18.229487,0 74.6734436,18.2285622,0 74.6729993,18.2285445,0 74.6730039,18.228387,0 74.672523,18.2281038,0 74.6719868,18.2282221,0 74.6719914,18.2287219,0 74.6719989,18.2306119,0 74.6730269,18.2307637,0 74.6742567,18.2306689,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> ospEnCrGSqewgMHIuooh8Q<br/>
+        <b>Calculated Area:</b> 80089.77 Sq. Mtr. (8.0090 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.08 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल सखाराम धुमाळ (Khata: 23)<br/>• सखाराम तुकाराम धुमाऴ (Khata: 247)<br/>• सुमन तात्या धुमाळ (Khata: 280)<br/>• नाथसो सुदाम धुमाळ (Khata: 97)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6740563,18.2294643,0 74.6737493,18.2275141,0 74.6735364,18.2261113,0 74.6719328,18.2264269,0 74.6706852,18.2266574,0 74.6717285,18.227193,0 74.6716281,18.2282117,0 74.6701153,18.2283083,0 74.6687636,18.2283805,0 74.667879,18.2284291,0 74.6673673,18.2284673,0 74.6675842,18.2287767,0 74.667805,18.2287548,0 74.6689764,18.2287468,0 74.6719914,18.2287219,0 74.6719868,18.2282221,0 74.672523,18.2281038,0 74.6730039,18.228387,0 74.6729993,18.2285445,0 74.6734436,18.2285622,0 74.6735791,18.229487,0 74.6740563,18.2294643,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> pKRVESxXS0yEnq-TzYqAEA<br/>
+        <b>Calculated Area:</b> 26765.21 Sq. Mtr. (2.6765 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय तात्या धुमाळ (Khata: 1581)<br/>• राजश्री बाळासाहेब मखरे (Khata: 445)<br/>• संजय मनोहर जाधव, संदिप मनोहर जाधव (Khata: 446)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6706852,18.2266574,0 74.6700777,18.2266321,0 74.6701153,18.2283083,0 74.6716281,18.2282117,0 74.6717285,18.227193,0 74.6706852,18.2266574,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> T6bd7gBjRuS7OKeDDsKQnA<br/>
+        <b>Calculated Area:</b> 28876.27 Sq. Mtr. (2.8876 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव मारुती साळुंके (Khata: 161)<br/>• रंगनाथ रघुनाथ साळुंके (Khata: 191)<br/>• माया कालीचरण भोईटे, कालीचरण आबासो भोईटे (Khata: 2608)<br/>• संगिता रामदास साळुंके (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6701153,18.2283083,0 74.6700777,18.2266321,0 74.6696713,18.2266101,0 74.6692153,18.2265841,0 74.6686105,18.226558,0 74.6687636,18.2283805,0 74.6701153,18.2283083,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> NtzaxNQRSdGHEQ6gygGAUg<br/>
+        <b>Calculated Area:</b> 34397.72 Sq. Mtr. (3.4398 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सखाराम तुकाराम धुमाऴ (Khata: 247)<br/>• दत्तात्रय तात्यासो  धुमाळ (Khata: 2623)<br/>• सुदाम तुकाराम धुमाळ (Khata: 278)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6735364,18.2261113,0 74.6741142,18.2260959,0 74.6749173,18.226067,0 74.6751056,18.2260587,0 74.675321,18.2260491,0 74.6756477,18.2260429,0 74.6761151,18.2259436,0 74.6761037,18.2256029,0 74.6746633,18.2256946,0 74.6738785,18.2257364,0 74.6729067,18.2257977,0 74.6700052,18.2260755,0 74.6696713,18.2266101,0 74.6700777,18.2266321,0 74.6706852,18.2266574,0 74.6719328,18.2264269,0 74.6735364,18.2261113,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> sQ4xzi2ASFqeh7h_n6miHQ<br/>
+        <b>Calculated Area:</b> 28393.43 Sq. Mtr. (2.8393 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हिराबाई किसन साळुंके, संगिता दत्तात्रय जगताप, दत्तात्रय किसन साळुंके (Khata: 1616)<br/>• राजेंद्र मारुती साळुंके (Khata: 202)<br/>• गणेश रंगनाथ साळुंके, प्रविण रंगनाथ साळुंके, रंगनाथ रघुनाथ  साळुंके (Khata: 281)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6747228,18.2306505,0 74.6745961,18.2296442,0 74.6743967,18.2282188,0 74.6741142,18.2260959,0 74.6735364,18.2261113,0 74.6737493,18.2275141,0 74.6740563,18.2294643,0 74.6742567,18.2306689,0 74.6747228,18.2306505,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> FtwLQKMOQ8uCssRGDRuyBA<br/>
+        <b>Calculated Area:</b> 41903.84 Sq. Mtr. (4.1904 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळु जगन्नाथ चोर (Khata: 139)<br/>• बेबी शामराव धुमाळ (Khata: 1621)<br/>• ज्ञानदेव तुकाराम चोर (Khata: 1809)<br/>• सदाशिव जगन्नाथ चोर (Khata: 243)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6754879,18.2305887,0 74.6753126,18.2291839,0 74.6749173,18.226067,0 74.6741142,18.2260959,0 74.6743967,18.2282188,0 74.6745961,18.2296442,0 74.6747228,18.2306505,0 74.6754879,18.2305887,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> WyeI7nnkQZqm-E-aO5eFBQ<br/>
+        <b>Calculated Area:</b> 16460.13 Sq. Mtr. (1.6460 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष शामराव धुमाळ (Khata: 1655)<br/>• अलका कुंडलीक शेलार (Khata: 1704)<br/>• महादेव सर्जेराव धुमाळ (Khata: 325)<br/>• कुंडलिक माधव शेलार (Khata: 464)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6761389,18.2332048,0 74.6758827,18.2318279,0 74.6757048,18.2308308,0 74.6756368,18.2308239,0 74.6755853,18.2305858,0 74.6757168,18.2305306,0 74.6755948,18.2297409,0 74.6753942,18.2283155,0 74.6752832,18.2283194,0 74.6752592,18.2281191,0 74.6753514,18.228105,0 74.6751056,18.2260587,0 74.6749173,18.226067,0 74.6753126,18.2291839,0 74.6754879,18.2305887,0 74.6756029,18.2312562,0 74.6756559,18.2316314,0 74.6757513,18.2323997,0 74.6758748,18.233236,0 74.6761389,18.2332048,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> BM-Hg1X6RtS8ChqswW7AJA<br/>
+        <b>Calculated Area:</b> 412.5 Sq. Mtr. (0.0413 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन गुलाबराव धुमाळ, कुसुम कुमार वाबळे, पांडुरंग शंकर धुमाळ, मधुकर गुलाब धुमाळ, मनिषा गजानन रणसिंग, मुक्ताबाई सोमनाथ धुमाळ, शांताबाई संपतराव निगडे, शामराव गुलाब धुमाळ, शिवाजी गुलाब धुमाळ, संतोष शामराव धुमाळ, सरुबाई गुलाब धुमाऴ, सुशिला मारुती खैरे, महादेव सर्जेराव धुमाऴ (Khata: 258)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6757168,18.2305306,0 74.6755853,18.2305858,0 74.6756368,18.2308239,0 74.6757048,18.2308308,0 74.6757588,18.2308024,0 74.6757168,18.2305306,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> ZSbbZprpSgCR9o5mSwCD4w<br/>
+        <b>Calculated Area:</b> 247.64 Sq. Mtr. (0.0248 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन गुलाब धुमाळ, कुसुम कुमार वाबळे, पांडुरंग शंकर धुमाळ, मधुकर गुलाब धुमाळ, मनिषा गजानन रणसिंग, मुक्ताबाई सोमनाथ धुमाळ, शांताबाई संपतराव शितोळे, शामराव गुलाब धुमाळ, शिवाजी गुलाब धुमाळ, सरुबाई गुलाब धुमाळ, सुशिला मारुती खैरे, भारत संपत धुमाळ (Khata: 420)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6753942,18.2283155,0 74.6753514,18.228105,0 74.6752592,18.2281191,0 74.6752832,18.2283194,0 74.6753942,18.2283155,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> gctGpj85RXC0KbK4hA7x1w<br/>
+        <b>Calculated Area:</b> 25408.76 Sq. Mtr. (2.5409 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडुरंग शंकरराव धुमाळ (Khata: 113)<br/>• कुसुम पांडुरंग धुमाळ (Khata: 1609)<br/>• किरण पांडुरंग धुमाळ (Khata: 1763)<br/>• विकास पांडुरंग  धुमाळ (Khata: 1764)<br/>• मनिषा गजानन रणसिंग, पांडुरंग शंकर धुमाळ (Khata: 232)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.676539,18.233169,0 74.6760963,18.2311351,0 74.6760013,18.2303997,0 74.6757477,18.22886,0 74.675321,18.2260491,0 74.6751056,18.2260587,0 74.6753514,18.228105,0 74.6753942,18.2283155,0 74.6755948,18.2297409,0 74.6757168,18.2305306,0 74.6757588,18.2308024,0 74.6757048,18.2308308,0 74.6758827,18.2318279,0 74.6761389,18.2332048,0 74.676539,18.233169,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> ePQrO0sQTC6cg9G6dL1-Wg<br/>
+        <b>Calculated Area:</b> 27654.69 Sq. Mtr. (2.7655 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.015 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मधुकर गुलाब धुमाळ (Khata: 157)<br/>• सुभाष किसन धुमाळ (Khata: 1638)<br/>• प्रियांका राहुल धुमाळ (Khata: 1800)<br/>• शामराव गुलाबराव धुमाळ (Khata: 236)<br/>• शिवाजी गुलाब धुमाळ (Khata: 237)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6767949,18.2331679,0 74.6765978,18.2319172,0 74.6762884,18.2301255,0 74.6759701,18.2280912,0 74.6758218,18.227126,0 74.6756477,18.2260429,0 74.675321,18.2260491,0 74.6757477,18.22886,0 74.6760013,18.2303997,0 74.6760963,18.2311351,0 74.676539,18.233169,0 74.6767949,18.2331679,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> lYX9L3dzRuW_Nt1POFuTkg<br/>
+        <b>Calculated Area:</b> 28028.61 Sq. Mtr. (2.8029 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सर्जेराव बाजीराव धुमाऴ (Khata: 250)<br/>• नंदाराम बाजीराव धुमाळ (Khata: 98)<br/>• लालासो बाजीराव धुमाळ (Khata: 516)<br/>• ज्योती अनिल राजपुरे (Khata: 425)<br/>• सर्जेराव बाजीराव धुमाऴ (Khata: 250)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6773613,18.2352043,0 74.6769728,18.233553,0 74.6768969,18.2331536,0 74.6767949,18.2331679,0 74.676539,18.233169,0 74.6761389,18.2332048,0 74.6758748,18.233236,0 74.6759561,18.2338251,0 74.6760086,18.2342396,0 74.6761901,18.2354402,0 74.6773613,18.2352043,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> iF2aeLmjRE2mM5-BMBLkxQ<br/>
+        <b>Calculated Area:</b> 61249.26 Sq. Mtr. (6.1249 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोपान मच्छिंद्र करे (Khata: 143)<br/>• निता ज्ञानदेव करे, निखिल ज्ञानदेव करे, निलेश ज्ञानदेव करे (Khata: 1586)<br/>• सागर दत्तात्रय राजपुरे (Khata: 1623)<br/>• मच्छिंद्र देवराव करे (Khata: 310)<br/>• महादेव मच्छिंद्र करे (Khata: 311)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6762475,18.2364801,0 74.6761901,18.2354402,0 74.6760086,18.2342396,0 74.6742483,18.234447,0 74.6737257,18.2345061,0 74.6739207,18.2367123,0 74.6739642,18.2367079,0 74.6746255,18.2366418,0 74.6762475,18.2364801,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> 1WaYm9PTRIiE5OFgDuoP7g<br/>
+        <b>Calculated Area:</b> 36194.64 Sq. Mtr. (3.6195 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंदाकिनी गोविंद शेलार (Khata: 1656)<br/>• राजेंद्र हरिभाऊ शेलार (Khata: 200)<br/>• रामदास ज्ञानदेव शेलार (Khata: 2590)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6780838,18.2371719,0 74.6778641,18.236229,0 74.6775888,18.2351713,0 74.6773613,18.2352043,0 74.6761901,18.2354402,0 74.6762475,18.2364801,0 74.6762623,18.2364787,0 74.6762719,18.2368759,0 74.6762914,18.2372334,0 74.6780308,18.2371733,0 74.6780838,18.2371719,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> GyLfwxREShy-a_vrX4ELXQ<br/>
+        <b>Calculated Area:</b> 34848.46 Sq. Mtr. (3.4848 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेखा भगवान जगताप (Khata: 121)<br/>• गणेश भगवान जगताप (Khata: 435)<br/>• रंजना बाळासो जगताप (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6784965,18.2371609,0 74.6795748,18.2371321,0 74.6799764,18.2371248,0 74.6809884,18.2370929,0 74.6805682,18.2359542,0 74.6778641,18.236229,0 74.6780838,18.2371719,0 74.6784965,18.2371609,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> BaJjtjEWQcKbgOjggo9kUQ<br/>
+        <b>Calculated Area:</b> 32210.55 Sq. Mtr. (3.2211 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश मारुती शेलार (Khata: 104)<br/>• संजय छगन शेलार (Khata: 1657)<br/>• विकास मारुती पवार (Khata: 2586)<br/>• विकास मारुती पवार (Khata: 2596)<br/>• वसंत मारुती शेलार (Khata: 341)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6805682,18.2359542,0 74.6803006,18.2353995,0 74.6801693,18.2351706,0 74.6795866,18.2350027,0 74.6791859,18.235001,0 74.6788082,18.235018,0 74.6780148,18.235121,0 74.6775888,18.2351713,0 74.6778641,18.236229,0 74.6805682,18.2359542,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> _abwPw1fQr6YokZX0HVWow<br/>
+        <b>Calculated Area:</b> 13065.37 Sq. Mtr. (1.3065 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.15 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कुंडलिक हरीभाऊ शेलार (Khata: 1658)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6788082,18.235018,0 74.678382,18.2335918,0 74.6776899,18.2335913,0 74.6780148,18.235121,0 74.6788082,18.235018,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> 5co6y-MtTtmAp-9hBO262Q<br/>
+        <b>Calculated Area:</b> 19331.58 Sq. Mtr. (1.9332 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0333 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव गुलाबराव शेलार (Khata: 297)<br/>• गजानन हरिभाऊ शेलार (Khata: 39)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6795866,18.2350027,0 74.6793129,18.2341106,0 74.6789647,18.2329278,0 74.6788192,18.2323841,0 74.6785704,18.2325304,0 74.678607,18.2328109,0 74.6784549,18.2330285,0 74.6784915,18.233309,0 74.678382,18.2335918,0 74.6788082,18.235018,0 74.6791859,18.235001,0 74.6795866,18.2350027,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> Nj5Z-IBgTzKa1c9H7v3UJg<br/>
+        <b>Calculated Area:</b> 19284.67 Sq. Mtr. (1.9285 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव गुलाबराव शेलार (Khata: 297)<br/>• कांतीलाल गोविंद शेलार, मंदा गोविंद शेलार, राहुल गोविंद शेलार (Khata: 44)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6802244,18.2346994,0 74.680266,18.2345903,0 74.6804164,18.2343076,0 74.6800928,18.2339763,0 74.6796065,18.2329703,0 74.6789647,18.2329278,0 74.6793129,18.2341106,0 74.6795866,18.2350027,0 74.6801693,18.2351706,0 74.6802244,18.2346994,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> fXhWPmvtQEKhSqwiWFfHIg<br/>
+        <b>Calculated Area:</b> 52524.19 Sq. Mtr. (5.2524 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासाहेब चंदर शेलार (Khata: 140)<br/>• वंदना पोपट माहुरकर, कैलास देवराव शेलार, सुशिला देवराव शेलार, अरविंद देवराव शेलार (Khata: 1731)<br/>• लता बाळासो शेलार (Khata: 343)<br/>• दौलतराव चंदर शेलार (Khata: 94)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6806677,18.2316143,0 74.6789505,18.23228,0 74.6788192,18.2323841,0 74.6789647,18.2329278,0 74.6796065,18.2329703,0 74.6800928,18.2339763,0 74.6804164,18.2343076,0 74.680266,18.2345903,0 74.6802244,18.2346994,0 74.6806182,18.23482,0 74.6812668,18.2346429,0 74.6816182,18.2343933,0 74.6811694,18.2330427,0 74.6806677,18.2316143,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> U55k-e3SQ7y3b3wEQcagqA<br/>
+        <b>Calculated Area:</b> 45305.89 Sq. Mtr. (4.5306 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश मारुती शेलार (Khata: 104)<br/>• मारुती यशवंत शेलार (Khata: 172)<br/>• सत्यम  शिवाजी शेलार (Khata: 1723)<br/>• कुसुम संपत तावरे, मंगल बबन शेलार, शंकर श्रीपती शेलार, अमित बबन शेलार, निलेश शंकर शेलार (Khata: 2566)<br/>• वसंत मारुती शेलार (Khata: 341)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6822289,18.23494,0 74.6825173,18.2342145,0 74.6824385,18.2341207,0 74.6821927,18.23337,0 74.6814072,18.2313251,0 74.6806677,18.2316143,0 74.6811694,18.2330427,0 74.6816182,18.2343933,0 74.6812668,18.2346429,0 74.6806182,18.23482,0 74.6802244,18.2346994,0 74.6801693,18.2351706,0 74.6803006,18.2353995,0 74.6822124,18.2349813,0 74.6822289,18.23494,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> md1R4MS7RVqNV5yicSL9XQ<br/>
+        <b>Calculated Area:</b> 46008.84 Sq. Mtr. (4.6009 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गौरव नाना  शेलार (Khata: 1743)<br/>• आदित्य चंद्रकांत शेलार (Khata: 1744)<br/>• राजु भिकाजी शेलार (Khata: 1812)<br/>• संदीप दिनकर शेलार (Khata: 1820)<br/>• लीलावती दत्तात्रय शेलार (Khata: 2620)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6824021,18.2360221,0 74.6822933,18.2355399,0 74.6823785,18.2353094,0 74.6822289,18.23494,0 74.6822124,18.2349813,0 74.6803006,18.2353995,0 74.6805682,18.2359542,0 74.6809884,18.2370929,0 74.6809969,18.2370925,0 74.6813379,18.2379808,0 74.6815216,18.2378823,0 74.6817594,18.2376493,0 74.6818677,18.237443,0 74.6822266,18.2375531,0 74.6821975,18.2377429,0 74.6824128,18.237701,0 74.6821671,18.23606,0 74.6824021,18.2360221,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> rHBVqbcmQl-IXsqt2DUYAQ<br/>
+        <b>Calculated Area:</b> 77750.08 Sq. Mtr. (7.7750 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत विट्ठल वाबळे (Khata: 1659)<br/>• राजेंद्र विठ्ठल वाबळे (Khata: 203)<br/>• सुनंदा मधुकर पवार, पुनम रमेश कदम, विजय विठ्ठल वाबळे, किरण सोपान हाजबे, राजेंद्र विठ्ठल वाबळे, सुप्रिया सचिन जगताप, सुर्यकांत विठ्ठल  वाबळे, चंद्रकांत विठ्ठल वाबळे, सुवर्णा रामचंद्र महाडिक, सोनाली सुनिल वाबळे (Khata: 2616)<br/>• विजय विठ्ठल वाबळे (Khata: 266)<br/>• सुर्यकांत विठ्ठल वाबळे (Khata: 285)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6842497,18.2368513,0 74.6847327,18.2352637,0 74.6847727,18.2352029,0 74.6853424,18.2342413,0 74.6854532,18.2332883,0 74.6831375,18.2339494,0 74.6826064,18.2341973,0 74.6825173,18.2342145,0 74.6822289,18.23494,0 74.6823785,18.2353094,0 74.6822933,18.2355399,0 74.6824021,18.2360221,0 74.6829583,18.2358934,0 74.6834168,18.2362776,0 74.6835801,18.2365932,0 74.6839479,18.2368748,0 74.6841025,18.2369068,0 74.6842497,18.2368513,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> Ei9HMY14Su-8x533qlkokA<br/>
+        <b>Calculated Area:</b> 111998.28 Sq. Mtr. (11.1998 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुषमादेवी बालसिंह देशमुख (Khata: 1597)<br/>• बालसिंह बाबासाहेब देशमुख (Khata: 1598)<br/>• छाया सुर्यकांत ऊर्फ सुरेश शहाणे (Khata: 1753)<br/>• संगिता सुभाष सातपुते (Khata: 1814)<br/>• सत्यनारायण पांडुरंग पवार (Khata: 204)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6842265,18.2394086,0 74.6838538,18.2375855,0 74.6838639,18.2374246,0 74.6839479,18.2368748,0 74.6835801,18.2365932,0 74.6834168,18.2362776,0 74.6829583,18.2358934,0 74.6824021,18.2360221,0 74.6821671,18.23606,0 74.6824128,18.237701,0 74.6821975,18.2377429,0 74.6822266,18.2375531,0 74.6818677,18.237443,0 74.6817594,18.2376493,0 74.6815216,18.2378823,0 74.6813379,18.2379808,0 74.6813452,18.2379999,0 74.6813931,18.2382937,0 74.6814838,18.2389476,0 74.6815085,18.238943,0 74.6821014,18.2389613,0 74.6821398,18.2397133,0 74.682189,18.2404872,0 74.6821984,18.2406342,0 74.6825502,18.2406643,0 74.6832575,18.2407249,0 74.6836811,18.2407611,0 74.6842793,18.2408736,0 74.6845087,18.2409086,0 74.6842265,18.2394086,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> ZjM0aT5dTEe1ODuc6MXbug<br/>
+        <b>Calculated Area:</b> 27747.42 Sq. Mtr. (2.7747 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अदित्य मच्छिंद्र राजपुरे (Khata: 1648)<br/>• मंगल राजेश पवार (Khata: 1721)<br/>• ज्ञानदेव सोनु पवार (Khata: 322)<br/>• विक्रम मच्छिंद्र राजपुरे (Khata: 379)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6853077,18.2385687,0 74.6849441,18.237458,0 74.6838639,18.2374246,0 74.6838538,18.2375855,0 74.6842265,18.2394086,0 74.6853851,18.2394602,0 74.6853077,18.2385687,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> pStvNfO0RJ-La0FhG_Jwhg<br/>
+        <b>Calculated Area:</b> 14178.9 Sq. Mtr. (1.4179 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उमेश बापुराव वाबळे (Khata: 1660)<br/>• स्वाती चंद्रकिशोर भोसले, चंद्रकिशोर चांगदेव भोसले (Khata: 1728)<br/>• बाळु निवृत्ती राजपुरे (Khata: 218)<br/>• केशव बापुराव वाबळे (Khata: 69)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6863746,18.2384713,0 74.6862426,18.2381128,0 74.6854642,18.2376656,0 74.6841025,18.2369068,0 74.6839479,18.2368748,0 74.6838639,18.2374246,0 74.6849441,18.237458,0 74.6853077,18.2385687,0 74.6857023,18.2385202,0 74.6863746,18.2384713,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> MAofthWcTgaWTAPliLK5Og<br/>
+        <b>Calculated Area:</b> 13100.35 Sq. Mtr. (1.3100 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल महादेव दांगडे (Khata: 1558)<br/>• अनिल महादेव दांगडे (Khata: 1559)<br/>• आशाबाई मच्छिंद्र राजपुरे (Khata: 434)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6865364,18.2388455,0 74.6863746,18.2384713,0 74.6857023,18.2385202,0 74.6853077,18.2385687,0 74.6853851,18.2394602,0 74.6864888,18.2395116,0 74.6865364,18.2388455,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> p_rGiZ1oQjKzwayCuspP9A<br/>
+        <b>Calculated Area:</b> 46077.38 Sq. Mtr. (4.6077 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.07 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• यमुना दत्तु माने (Khata: 1714)<br/>• सोमनाथ दत्तात्रय भालेराव (Khata: 1737)<br/>• हनुमंत दत्तात्रय भालेराव (Khata: 1738)<br/>• सुभाष    भगवान    सातपुते (Khata: 1834)<br/>• हरीदास अंकुश भालेराव (Khata: 2591)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6864888,18.2395116,0 74.6853851,18.2394602,0 74.6842265,18.2394086,0 74.6845087,18.2409086,0 74.6852695,18.2410247,0 74.6855676,18.241056,0 74.6860964,18.2413975,0 74.686164,18.2413657,0 74.686247,18.2414143,0 74.6866299,18.2414425,0 74.6868187,18.2414563,0 74.6869302,18.2414749,0 74.6867586,18.2406997,0 74.6864888,18.2395116,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> toztUi75QjKbBQ4m575zXA<br/>
+        <b>Calculated Area:</b> 81772.31 Sq. Mtr. (8.1772 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.72 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्री. मारूती देवस्थान शेटफळगढे (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6892864,18.239427,0 74.6904929,18.2393421,0 74.6905646,18.2386521,0 74.69057,18.2384161,0 74.689153,18.2385419,0 74.689014,18.2386138,0 74.6880871,18.2387229,0 74.6880506,18.2386722,0 74.6865364,18.2388455,0 74.6864888,18.2395116,0 74.6867586,18.2406997,0 74.6869302,18.2414749,0 74.6874271,18.2415576,0 74.6877821,18.2416166,0 74.6878876,18.2416341,0 74.6882314,18.2416793,0 74.6885532,18.2417215,0 74.6885975,18.2412354,0 74.6882683,18.239582,0 74.6888992,18.2395328,0 74.6889449,18.2394672,0 74.6892864,18.239427,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> b1G9Ic9HQLmpExt7-xmkzg<br/>
+        <b>Calculated Area:</b> 24403.57 Sq. Mtr. (2.4404 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जानकाबाई काळुराम विपट (Khata: 1768)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6892864,18.239427,0 74.6889449,18.2394672,0 74.6888992,18.2395328,0 74.6882683,18.239582,0 74.6885975,18.2412354,0 74.6885532,18.2417215,0 74.6886889,18.2417393,0 74.6890412,18.2417856,0 74.6894951,18.2418372,0 74.6893824,18.240724,0 74.6892864,18.239427,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> jdNiOh6iSL-uUhuv2ECJVg<br/>
+        <b>Calculated Area:</b> 32310.19 Sq. Mtr. (3.2310 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशा  सतिश जाधव, उज्वला दत्तात्रय  होलम, उल्हास आप्पा पवार, काशिनाथ आप्पा पवार, बायडाबाई दत्तु कदम, मारुती राऊ पवार, योगिता महादेव होलम, शितल राजेंद्र इंगवले, सागर  दत्तात्रय  पवार, सुरदास राऊ पवार, सुरेखा  दत्तात्रय  पवार, बापु राऊ पवार (Khata: 138)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6904929,18.2393421,0 74.6892864,18.239427,0 74.6893824,18.240724,0 74.6894951,18.2418372,0 74.6900496,18.2419002,0 74.6904672,18.2420013,0 74.6904929,18.2393421,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> QFvLXjqFT-CI56alfcEfdQ<br/>
+        <b>Calculated Area:</b> 66323.52 Sq. Mtr. (6.6324 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलीमा  दिपक  पवार, शोभा  लालासो  वाबळे, माऊली  लालासो  वाबळे (Khata: 428)<br/>• शोभा लालासो वाबळे (Khata: 429)<br/>• साक्षी माऊली वाबळे अ.पा.क आई.पुनम (Khata: 494)<br/>• पुनम माऊली वाबळे (Khata: 495)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6905646,18.2386521,0 74.6904929,18.2393421,0 74.6904672,18.2420013,0 74.6907792,18.2420768,0 74.6909171,18.2421101,0 74.6911774,18.2421834,0 74.6913807,18.2407259,0 74.6914945,18.2397849,0 74.6931462,18.2397199,0 74.6937444,18.2383272,0 74.6916338,18.2385442,0 74.6905646,18.2386521,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> ZpHri-iUTzedavJOxgsnVA<br/>
+        <b>Calculated Area:</b> 100361.43 Sq. Mtr. (10.0361 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित जयसिंग वाबळे (Khata: 1590)<br/>• शर्विल ज्ञानेश्वर वाबळे यांचे अ.पा.क  आई केतकी ज्ञानेश्वर वाबळे (Khata: 1823)<br/>• केतकी ज्ञानेश्वर वाबळे (Khata: 1832)<br/>• प्रतीक्षा निखील  वाबळे (Khata: 1833)<br/>• सार्थक  शितल  वाबळे अ.पा.क आजोबा जयसिंग आनंदराव वाबळे (Khata: 2583)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6946066,18.2368922,0 74.6932401,18.2369069,0 74.6906628,18.2373702,0 74.69057,18.2384161,0 74.6905646,18.2386521,0 74.6916338,18.2385442,0 74.6937444,18.2383272,0 74.6931462,18.2397199,0 74.6914945,18.2397849,0 74.6913807,18.2407259,0 74.6911774,18.2421834,0 74.6915059,18.2422758,0 74.6917238,18.242122,0 74.6921615,18.2418131,0 74.6929089,18.2405068,0 74.6935111,18.2392615,0 74.6939178,18.2386597,0 74.6942501,18.2377422,0 74.6945216,18.2371141,0 74.6945748,18.2369915,0 74.6946066,18.2368922,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> b-CBXjUnQt2Fp0DpPt6u3Q<br/>
+        <b>Calculated Area:</b> 52084.48 Sq. Mtr. (5.2084 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मी जयवंत सुतार, राहूल नारायण सुर्यवंशी, अंकुश दादासो घोरपडे, सागर शहाजी घोरपडे, संदीप गोविंदराव सुतार (Khata: 2595)<br/>• जालींदर एकनाथ कुंजीर (Khata: 349)<br/>• सुनिल एकनाथ कुंजीर (Khata: 350)<br/>• बेबी नारायण सुर्यवंशी (Khata: 351)<br/>• रंजना नारायण सर्यवंशी (Khata: 352)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.69057,18.2384161,0 74.6906628,18.2373702,0 74.6899928,18.2374866,0 74.6898327,18.2371119,0 74.6897697,18.2371303,0 74.6893017,18.2372654,0 74.6892706,18.237357,0 74.6882412,18.2376475,0 74.6882107,18.2375893,0 74.6862426,18.2381128,0 74.6863746,18.2384713,0 74.6865364,18.2388455,0 74.6880506,18.2386722,0 74.6880871,18.2387229,0 74.689014,18.2386138,0 74.689153,18.2385419,0 74.69057,18.2384161,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> lmWmmIfqTxqTLp25Gd48dw<br/>
+        <b>Calculated Area:</b> 31302.87 Sq. Mtr. (3.1303 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निवृत्ती भागुजी पवार (Khata: 105)<br/>• पोपट भागुजी पवार (Khata: 116)<br/>• प्रभाकर कृष्णा वाबळे (Khata: 122)<br/>• बापु पांडुरंग वाबळे (Khata: 1662)<br/>• हनुमंत कृष्णा वाबळे (Khata: 1698)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6897697,18.2371303,0 74.689508,18.2365443,0 74.6883895,18.2368694,0 74.6883642,18.2368189,0 74.6867148,18.2373012,0 74.6854642,18.2376656,0 74.6862426,18.2381128,0 74.6882107,18.2375893,0 74.6882412,18.2376475,0 74.6892706,18.237357,0 74.6893017,18.2372654,0 74.6897697,18.2371303,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> GmVNO06JSKC-fjVJl08cyg<br/>
+        <b>Calculated Area:</b> 37849.76 Sq. Mtr. (3.7850 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हनुमंत कृष्णा वाबळे (Khata: 1698)<br/>• वसंत कृष्णा वाबळे (Khata: 215)<br/>• भारत कृष्णा वाबळे (Khata: 347)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6906628,18.2373702,0 74.6932401,18.2369069,0 74.6946066,18.2368922,0 74.6947607,18.2364118,0 74.6939115,18.2364355,0 74.6910945,18.2364897,0 74.689508,18.2365443,0 74.6897697,18.2371303,0 74.6898327,18.2371119,0 74.6899928,18.2374866,0 74.6906628,18.2373702,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> RlWsdX7NRvCtmMwj2N-1eQ<br/>
+        <b>Calculated Area:</b> 91934.6 Sq. Mtr. (9.1935 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गौरव सुनिल वाबळे (Khata: 1705)<br/>• वैभव सुनिल वाबळे (Khata: 1706)<br/>• मनिषा सुनिल वाबळे (Khata: 253)<br/>• संग्राम दिपक वाबळे (Khata: 2606)<br/>• सुनिल राजाराम वाबळे (Khata: 282)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.689508,18.2365443,0 74.6910945,18.2364897,0 74.6939115,18.2364355,0 74.6947607,18.2364118,0 74.6948545,18.2361173,0 74.6941441,18.2360162,0 74.6913126,18.2359426,0 74.6912017,18.2359154,0 74.6909841,18.2358098,0 74.690373,18.2357885,0 74.690307,18.2355445,0 74.6897101,18.2354512,0 74.6895831,18.2356317,0 74.6889034,18.2357818,0 74.6885824,18.235905,0 74.688529,18.2358384,0 74.6875465,18.2360773,0 74.6870571,18.2361948,0 74.6842497,18.2368513,0 74.6841025,18.2369068,0 74.6854642,18.2376656,0 74.6867148,18.2373012,0 74.6883642,18.2368189,0 74.6883895,18.2368694,0 74.689508,18.2365443,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> _iwQ_5TFT3iOD6xIUB-aMA<br/>
+        <b>Calculated Area:</b> 40039.37 Sq. Mtr. (4.0039 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापु कृष्णा खोचरे (Khata: 1599)<br/>• नामदेव कृष्णा खोचरे (Khata: 1600)<br/>• उध्दव कृष्णा खोचरे (Khata: 1601)<br/>• विठ्ठल कृष्णा खोचरे (Khata: 1639)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6952935,18.2351934,0 74.6935255,18.2351158,0 74.691821,18.234865,0 74.6912017,18.2359154,0 74.6913126,18.2359426,0 74.6941441,18.2360162,0 74.6948545,18.2361173,0 74.6952935,18.2351934,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> tOhxu19YSom2S9UziWwm4w<br/>
+        <b>Calculated Area:</b> 24791.46 Sq. Mtr. (2.4791 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.19 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशिनाथ महादेव राजपुरे (Khata: 26)<br/>• सुभाष महादेव राजपुरे (Khata: 277)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6960322,18.2343206,0 74.6960068,18.2342788,0 74.6959012,18.2341586,0 74.6957158,18.2340332,0 74.6954403,18.2339226,0 74.6951817,18.2338878,0 74.6947605,18.233834,0 74.6942262,18.2337244,0 74.6940106,18.2336849,0 74.6937934,18.2337076,0 74.6934536,18.2337325,0 74.6930343,18.2337037,0 74.69278,18.2336634,0 74.6926035,18.2336018,0 74.692391,18.2335072,0 74.6922292,18.23344,0 74.6922416,18.2339775,0 74.6928343,18.2340575,0 74.6932057,18.2339133,0 74.6935068,18.2341037,0 74.6954693,18.2348685,0 74.6960322,18.2343206,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> 3s8vPNgQRqGSttf7-VFGEg<br/>
+        <b>Calculated Area:</b> 104959.72 Sq. Mtr. (10.4960 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निवृत्ती भागुजी पवार (Khata: 105)<br/>• महादेव उध्दव अवचट (Khata: 163)<br/>• रोहिदास दौलत चौधर (Khata: 1687)<br/>• शंकर दौलत चौधर (Khata: 1688)<br/>• संदिप निवृती  पवार (Khata: 1793)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6952935,18.2351934,0 74.6954693,18.2348685,0 74.6935068,18.2341037,0 74.6932057,18.2339133,0 74.6928343,18.2340575,0 74.6922416,18.2339775,0 74.6922292,18.23344,0 74.6921649,18.2334131,0 74.6919665,18.2332817,0 74.6916758,18.2331219,0 74.6913029,18.2329921,0 74.6910756,18.2329403,0 74.690845,18.2329256,0 74.6904638,18.2329122,0 74.690225,18.2329208,0 74.6901081,18.2329667,0 74.6899585,18.2329831,0 74.6898471,18.2329641,0 74.6897884,18.2329437,0 74.6897164,18.2332219,0 74.6913319,18.2340785,0 74.6912993,18.2342155,0 74.6898557,18.2342968,0 74.6897622,18.2343717,0 74.6890936,18.2344448,0 74.6888097,18.2345134,0 74.6887613,18.234454,0 74.6885869,18.2344911,0 74.6889034,18.2357818,0 74.6895831,18.2356317,0 74.6897101,18.2354512,0 74.690307,18.2355445,0 74.690373,18.2357885,0 74.6909841,18.2358098,0 74.6912017,18.2359154,0 74.691821,18.234865,0 74.6935255,18.2351158,0 74.6952935,18.2351934,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> vUpcRjwaREykGrjIaFF48A<br/>
+        <b>Calculated Area:</b> 966.35 Sq. Mtr. (0.0966 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण यशवंत सुर्यवंशी, निवृत्ती भागुजी पवार, वामन यशवंत सुर्यवंशी, पोपट भागुजी पवार (Khata: 118)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6897164,18.2332219,0 74.6894805,18.2331755,0 74.689423,18.233513,0 74.6896502,18.2335703,0 74.6897164,18.2332219,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> HxiJZNPKQhqbZX7h5C5rGw<br/>
+        <b>Calculated Area:</b> 19836.15 Sq. Mtr. (1.9836 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रुपाली विजयसिंह पवार (Khata: 1630)<br/>• स्वराज  विजयसिंह  पवार (Khata: 1631)<br/>• संदिप निवृती  पवार (Khata: 1793)<br/>• शिवराज दिलीप पवार अ.पा.क आई दिपाली (Khata: 1794)<br/>• दिपक निवृत्ती पवार (Khata: 1796)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6897164,18.2332219,0 74.6896502,18.2335703,0 74.689423,18.233513,0 74.6894805,18.2331755,0 74.6897164,18.2332219,0 74.6897884,18.2329437,0 74.6895883,18.2328733,0 74.6893511,18.2327641,0 74.6890936,18.2344448,0 74.6897622,18.2343717,0 74.6898557,18.2342968,0 74.6912993,18.2342155,0 74.6913319,18.2340785,0 74.6897164,18.2332219,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> I0JYC2dGQU6oLAIyuHaeOw<br/>
+        <b>Calculated Area:</b> 25619.06 Sq. Mtr. (2.5619 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सविता शिवाजी जगताप, महादेव वामन सुर्यवंशी, संजय वामन सुर्यवंशी, फुलाबाई वामन सुर्यवंशी (Khata: 1574)<br/>• अनिता महादेव सुर्यवंशी (Khata: 2571)<br/>• संजय वामनराव सुर्यवंशी (Khata: 2572)<br/>• गणेश  नारायण  सुर्यवंशी (Khata: 304)<br/>• पोपट भागुजी पवार (Khata: 116)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6885869,18.2344911,0 74.6887613,18.234454,0 74.6888097,18.2345134,0 74.6890936,18.2344448,0 74.6893511,18.2327641,0 74.6891415,18.2327291,0 74.6887916,18.2327186,0 74.6884828,18.23271,0 74.6882509,18.2326803,0 74.6880757,18.2326128,0 74.6880567,18.2326023,0 74.6879746,18.2345467,0 74.6879654,18.2346296,0 74.6885869,18.2344911,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> mq_TYLBRRm2awhADIdokbg<br/>
+        <b>Calculated Area:</b> 15700.17 Sq. Mtr. (1.5700 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशिनाथ महादेव राजपुरे, शारदा कुंडलिक काजळे, शोभा दिलीप दरेकर, सुभाष महादेव राजपुरे (Khata: 158)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6879654,18.2346296,0 74.6879746,18.2345467,0 74.6880567,18.2326023,0 74.6877725,18.2324441,0 74.687529,18.2323497,0 74.6874358,18.2323389,0 74.6874282,18.2329007,0 74.6873954,18.2347422,0 74.6879654,18.2346296,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> TzQ9UcpCRm-7_rnlSwG-xw<br/>
+        <b>Calculated Area:</b> 22074.91 Sq. Mtr. (2.2075 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उषा संतोष शिंदे, कस्तुरबाई बबन राजपुरे, ज्ञानेश्वर बबन राजपुरे, लता अरुण जाधव (Khata: 134)<br/>• भगवान मारुती राजपुरे (Khata: 149)<br/>• शामराव मधुकर कुलकर्णी (Khata: 152)<br/>• मच्छिंद्र शिवराम राजपुरे (Khata: 156)<br/>• दिपाली संदीप पवार (Khata: 1640)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6889034,18.2357818,0 74.6885869,18.2344911,0 74.6879654,18.2346296,0 74.6873954,18.2347422,0 74.6871659,18.2348024,0 74.6875465,18.2360773,0 74.688529,18.2358384,0 74.6885824,18.235905,0 74.6889034,18.2357818,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> jcQ8MUY2SGWQ4F-w-nSPfw<br/>
+        <b>Calculated Area:</b> 67704.1 Sq. Mtr. (6.7704 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.05 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नमिता अशोक राजपुरे, शैला अशोक राजपुरे (Khata: 10)<br/>• ज्ञानेश्वर बबन राजपुरे, लता अरुण जाधव, कस्तुरबाई बबन राजपुरे, उषा संतोष शिंदे (Khata: 134)<br/>• मच्छिंद्र शिवराम राजपुरे (Khata: 156)<br/>• धनंजय बाळासाहेब जगताप (Khata: 1748)<br/>• वैशाली विजय राजपुरे (Khata: 1749)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6875465,18.2360773,0 74.6871659,18.2348024,0 74.6873954,18.2347422,0 74.6874282,18.2329007,0 74.6874358,18.2323389,0 74.6872868,18.2323215,0 74.6871336,18.232337,0 74.6868495,18.232346,0 74.6868023,18.2332564,0 74.6867063,18.2348037,0 74.6847727,18.2352029,0 74.6847327,18.2352637,0 74.6842497,18.2368513,0 74.6870571,18.2361948,0 74.6875465,18.2360773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> hqlrtCagRjKS7O4tA7F3mg<br/>
+        <b>Calculated Area:</b> 43158.42 Sq. Mtr. (4.3158 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळु बयाजी सुर्यवंशी (Khata: 128)<br/>• ज्ञानदेव बयाजी सुर्यवंशी (Khata: 1679)<br/>• निर्मला आनंदराव सूर्यवंशी (Khata: 1752)<br/>• मंगल रामचंद्र कदम (Khata: 1815)<br/>• कैलास बाळासो सुर्यवंशी (Khata: 1817)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6868495,18.232346,0 74.6867977,18.2323477,0 74.6865146,18.2323703,0 74.6859253,18.2324212,0 74.685655,18.232486,0 74.6855261,18.2324983,0 74.6854532,18.2332883,0 74.6853424,18.2342413,0 74.6847727,18.2352029,0 74.6867063,18.2348037,0 74.6868023,18.2332564,0 74.6868495,18.232346,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> VALgfTNkSMqB4QBCW_6AJA<br/>
+        <b>Calculated Area:</b> 46849.86 Sq. Mtr. (4.6850 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंदा दादा सुर्यवंशी (Khata: 1632)<br/>• रुक्मिणी पांडुरंग सुर्यवंशी (Khata: 2599)<br/>• राहुल पांडुरंग सुर्यवंशी (Khata: 2600)<br/>• रमेश पांडुरंग सुर्यवंशी (Khata: 2601)<br/>• स्वाती रमेश सुर्यवंशी (Khata: 2605)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6854532,18.2332883,0 74.6855261,18.2324983,0 74.6852763,18.2325225,0 74.684968,18.2324743,0 74.6847495,18.2324114,0 74.6845029,18.2322771,0 74.6841621,18.2320514,0 74.6839481,18.231874,0 74.6837846,18.2317847,0 74.6835282,18.2316847,0 74.6832716,18.2316202,0 74.6830356,18.2315243,0 74.6829048,18.231426,0 74.6828638,18.2325923,0 74.6831375,18.2339494,0 74.6854532,18.2332883,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> GO8p3O1GRbOo8RRdZRPt_g<br/>
+        <b>Calculated Area:</b> 34602.29 Sq. Mtr. (3.4602 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नाना अर्जुन शेलार (Khata: 1745)<br/>• चंद्रकांत अर्जुन शेलार (Khata: 1746)<br/>• राजु भिकाजी शेलार (Khata: 1812)<br/>• संदीप दिनकर शेलार (Khata: 1820)<br/>• वैभव मुरलीधर शेलार (Khata: 2575)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6831375,18.2339494,0 74.6828638,18.2325923,0 74.6829048,18.231426,0 74.6827973,18.2313451,0 74.6825284,18.231133,0 74.6814072,18.2313251,0 74.6821927,18.23337,0 74.6824385,18.2341207,0 74.6825173,18.2342145,0 74.6826064,18.2341973,0 74.6831375,18.2339494,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> -JT0VVGCS56buqAIQ3dujg<br/>
+        <b>Calculated Area:</b> 194457.46 Sq. Mtr. (19.4457 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण सर्जेराव धुमाळ, विजय सर्जेराव धुमाळ (Khata: 1557)<br/>• लतिका भिमराव जगताप (Khata: 1610)<br/>• भागवत सुरेश मुळीक (Khata: 1668)<br/>• राहुल सुरेश मुळीक (Khata: 1669)<br/>• शारदा दत्तु मुळीक (Khata: 1670)<br/>...and 8 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.678382,18.2335918,0 74.6784915,18.233309,0 74.6784549,18.2330285,0 74.678607,18.2328109,0 74.6785704,18.2325304,0 74.6788192,18.2323841,0 74.6789505,18.23228,0 74.6806677,18.2316143,0 74.6814072,18.2313251,0 74.6825284,18.231133,0 74.6824044,18.2310352,0 74.6820483,18.2307605,0 74.6817668,18.230517,0 74.6814615,18.2302326,0 74.6812956,18.2300585,0 74.6811628,18.2298709,0 74.6809841,18.229546,0 74.6808137,18.2291567,0 74.6807001,18.2288522,0 74.6806281,18.2285716,0 74.6805906,18.2283635,0 74.6797623,18.2280481,0 74.6796308,18.2283021,0 74.679503,18.2284658,0 74.6789829,18.2286946,0 74.6786115,18.2295022,0 74.67786,18.2296397,0 74.6779621,18.2300115,0 74.6769887,18.230079,0 74.6762884,18.2301255,0 74.6765978,18.2319172,0 74.6767949,18.2331679,0 74.6768969,18.2331536,0 74.6769728,18.233553,0 74.677687,18.2335777,0 74.6776899,18.2335913,0 74.678382,18.2335918,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> Y6FL-Yh7R2SK35wpFDMITQ<br/>
+        <b>Calculated Area:</b> 184493.11 Sq. Mtr. (18.4493 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय सर्जेराव धुमाळ, नारायण सर्जेराव धुमाळ (Khata: 1557)<br/>• संजय आनंदराव साळुंके, कविता सुभाष सस्ते, दिलिप रामदास साळुंके, अनुष्का विजय साळुंके, विट्ठल शिवाजी साळुंके, विराज विजय साळुंके, ज्योती विजय साळुंके, अनुष्का विजय साळुंके अ.पा.क आई ज्योती, विराज विजय साळुंके अ.पा.क आई ज्योती, विश्वास संपत चोर, विश्वास संपत साळुंके (Khata: 263)<br/>• गणपत बापुराव सावंत (Khata: 578)<br/>• संजय आनंदराव साळुंके (Khata: 318)<br/>• रेखा राजेंद्र सूर्यवंशी, रोहित रामदास साळुंके, ताराबाई रामदास साळुंके, दिलीप रामदास साळुंके, शोभा उदयसिंह कदम (Khata: 194)<br/>...and 13 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6805906,18.2283635,0 74.6806076,18.22811,0 74.6805727,18.2278671,0 74.6805158,18.2276518,0 74.6804136,18.2273289,0 74.6803198,18.2271428,0 74.6801575,18.2268967,0 74.6800547,18.2267577,0 74.6799995,18.2266389,0 74.6799539,18.2264391,0 74.679864,18.2261779,0 74.6797493,18.2259937,0 74.6796327,18.2259082,0 74.6794788,18.2257824,0 74.6793622,18.2257163,0 74.6792147,18.2256839,0 74.6790754,18.2256824,0 74.678891,18.2256519,0 74.6787946,18.2256806,0 74.6786034,18.2257282,0 74.6782696,18.2257287,0 74.6780451,18.2256844,0 74.677898,18.2256075,0 74.6776023,18.2254059,0 74.6774823,18.2253466,0 74.6774729,18.2253419,0 74.6771519,18.2252211,0 74.6771404,18.225215,0 74.6771302,18.2252747,0 74.6771015,18.2254425,0 74.6771016,18.2256967,0 74.6761151,18.2259436,0 74.6756477,18.2260429,0 74.6758218,18.227126,0 74.6759701,18.2280912,0 74.6762884,18.2301255,0 74.6769887,18.230079,0 74.6779621,18.2300115,0 74.67786,18.2296397,0 74.6786115,18.2295022,0 74.6789829,18.2286946,0 74.679503,18.2284658,0 74.6796308,18.2283021,0 74.6797623,18.2280481,0 74.6805906,18.2283635,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> vENiGRHzRem9npcUfUI9Pg<br/>
+        <b>Calculated Area:</b> 38840.23 Sq. Mtr. (3.8840 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक जिजाबा निगडे (Khata: 13)<br/>• चंद्रकला अशोक निगडे (Khata: 1666)<br/>• विशेष भुमी संपादन अधिकारी पुणे क्र.वीस (Khata: 432)<br/>• गौतम जिजाबा निगडे (Khata: 49)<br/>• संतोष अशोक निगडे (Khata: 83)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6761151,18.2259436,0 74.6771016,18.2256967,0 74.6771015,18.2254425,0 74.6743619,18.2251006,0 74.6724387,18.2253197,0 74.6702978,18.2256646,0 74.6700052,18.2260755,0 74.6729067,18.2257977,0 74.6738785,18.2257364,0 74.6746633,18.2256946,0 74.6761037,18.2256029,0 74.6761151,18.2259436,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> xnq9IXCyRySAzEHjGXExZQ<br/>
+        <b>Calculated Area:</b> 94191.11 Sq. Mtr. (9.4191 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पार्वती बबन बर्गे (Khata: 114)<br/>• पुष्पा भास्कर बर्गे (Khata: 119)<br/>• बबन मुगुटराव बर्गे (Khata: 130)<br/>• भास्कर मुगुटराव बर्गे (Khata: 153)<br/>• हरिदास ज्ञानेश्वर बर्गे अ.पा.क आई ज्योती (Khata: 1787)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6700052,18.2260755,0 74.6702978,18.2256646,0 74.6724387,18.2253197,0 74.6743619,18.2251006,0 74.6771015,18.2254425,0 74.6771302,18.2252747,0 74.6771404,18.225215,0 74.6769941,18.2251389,0 74.676885,18.2250822,0 74.6765399,18.2248228,0 74.6764031,18.2246904,0 74.6753329,18.2239535,0 74.6746304,18.2238139,0 74.6734233,18.2239367,0 74.673406,18.22397,0 74.6733747,18.2240306,0 74.6733354,18.2241067,0 74.6732132,18.2242816,0 74.6731891,18.2243161,0 74.6731487,18.2243738,0 74.6715656,18.2246017,0 74.6711585,18.2245544,0 74.6704688,18.2244743,0 74.6697949,18.2245801,0 74.6692153,18.2265841,0 74.6696713,18.2266101,0 74.6700052,18.2260755,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> RvYWKc0QQvOzvLiVAHxikQ<br/>
+        <b>Calculated Area:</b> 22084.94 Sq. Mtr. (2.2085 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.08 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुष्पा भास्कर बर्गे (Khata: 119)<br/>• गणेश भास्कर बर्गे (Khata: 1667)<br/>• ज्ञानेश्वर बबन बर्गे (Khata: 1694)<br/>• ज्योती ज्ञानेश्वर बर्गे (Khata: 1774)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6687636,18.2283805,0 74.6686105,18.226558,0 74.6678511,18.2265153,0 74.6674863,18.2267274,0 74.667879,18.2284291,0 74.6687636,18.2283805,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> VgYu7S9wT0qpHDtMf0WzpA<br/>
+        <b>Calculated Area:</b> 39233.82 Sq. Mtr. (3.9234 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0367 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रभाकर माधव शेलार (Khata: 108)<br/>• संजय माधव शेलार (Khata: 262)<br/>• कुंडलिक माधव शेलार (Khata: 464)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.667879,18.2284291,0 74.6674863,18.2267274,0 74.6678511,18.2265153,0 74.6679574,18.2248686,0 74.6679526,18.2248693,0 74.6678944,18.2248785,0 74.6678915,18.224762,0 74.6678913,18.2247579,0 74.6668399,18.2250419,0 74.6669965,18.2257056,0 74.6667279,18.2257966,0 74.6668194,18.2262681,0 74.6669551,18.2268291,0 74.6663298,18.2270746,0 74.6670677,18.2280793,0 74.6673673,18.2284673,0 74.667879,18.2284291,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> gdPPxOf9TT-MuQG5E6GR1A<br/>
+        <b>Calculated Area:</b> 3078.58 Sq. Mtr. (0.3079 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमित बबन शेलार, आरती यशवंत काळे, इंदुबाई हरिभाऊ शेलार, कुंडलिक हरिभाऊ शेलार, कुसुम संपत तावरे, गजानन हरिभाऊ शेलार, गोविंद गुलाब शेलार, ज्ञानदेव गुलाब शेलार, नामदेव नारायण शेलार, पार्वती श्रीरंग शेलार, पुजा गणेश हुंबे, फुलाबाई अंकुश साळुंके, मंगल बबन शेलार, मंगल सुरेश धुमाळ, महादेव किसन शेलार, राजुबाई रामदास कदम, राजेंद्र हरिभाऊ शेलार, रुक्मिणी राजेंद्र दळवी, लता दिनेश बारवकर, शंकर श्रीपती शेलार, शालन दत्तात्रय दुबे, शोभा सुरेश ढगे, श्रद्धा किरण माने, संकेत अरुण काकडे, सरस्वती तुकाराम चोर, सुनंदा दत्तात्रय साळुंके, सुनिता राजेंद्र मुळीक, सुमन दत्तात्रय यादव, सुरेश भानुदास शेलार, सोमनाथ गेनबा शेलार (Khata: 110)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6635174,18.2306041,0 74.663556,18.2305215,0 74.6636093,18.2302738,0 74.6630065,18.2302362,0 74.6629079,18.2307889,0 74.6635174,18.2306041,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> JB-50cm_TMW2MZZCOgw0-A<br/>
+        <b>Calculated Area:</b> 68403.4 Sq. Mtr. (6.8403 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनिषा महादेव शेलार (Khata: 1603)<br/>• महादेव किसन शेलार (Khata: 1604)<br/>• मनोज महादेव शेलार (Khata: 1733)<br/>• सुभाष सोमनाथ शेलार (Khata: 1780)<br/>• विजय सोमनाथ शेलार (Khata: 1781)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6676347,18.2291284,0 74.666957,18.2280399,0 74.6658959,18.2281303,0 74.6641818,18.2282419,0 74.6628654,18.228351,0 74.6629266,18.2285536,0 74.6636295,18.2301927,0 74.6636093,18.2302738,0 74.663556,18.2305215,0 74.663787,18.2304205,0 74.6644859,18.2296908,0 74.6650855,18.2294519,0 74.6655363,18.2293714,0 74.6660341,18.2293275,0 74.6676347,18.2291284,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> fF0ILiNzSnyQ_5RzRnyCEA<br/>
+        <b>Calculated Area:</b> 45679.33 Sq. Mtr. (4.5679 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजय रामदास  शेलार, इंदूबाई नामदेव भापकर, उत्तम भगवान शेलार, चंद्रकला हनुमंतराव वाघ, जालिंदर भगवान शेलार, देवराव चंदर शेलार, द्वारकाबाई सदाशिव तावरे, धोंडुबाई लक्ष्मण शेलार, पद्मा पोपट घाडगे, पर्वती श्रीरंग शेलार, प्रकाश भगवान शेलार, भागवत लक्ष्मण शेलार, युवराज लक्ष्मण शेलार, रत्नप्रभा रामदास  शेलार, लिलाबाई भानुदास शेलार, लिलावती नारायण पवार, लोचणाबाई दिगांबर काटे, विजय रामदास  शेलार, विलास लक्ष्मण शेलार, शकुंतला श्रीरंग शेलार, शहाजी लक्ष्मण शेलार, संजय रामदास  शेलार, सुरेश भानुदास शेलार, सोमनाथ गेनबा शेलार, दौलत चंदर शेलार (Khata: 146)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6629266,18.2285536,0 74.6628654,18.228351,0 74.662458,18.2274191,0 74.6612692,18.2280401,0 74.6612597,18.2276979,0 74.6609726,18.2276699,0 74.6607646,18.2276606,0 74.6608088,18.227842,0 74.6609875,18.2281817,0 74.6610771,18.2285037,0 74.6610968,18.2287375,0 74.6610351,18.2288796,0 74.6608874,18.2291272,0 74.6607186,18.2293369,0 74.6606175,18.2294828,0 74.6612799,18.22945,0 74.661255,18.2302667,0 74.66256,18.2302176,0 74.6624598,18.2294702,0 74.6626673,18.2294585,0 74.6624952,18.2292835,0 74.6623705,18.2284021,0 74.662628,18.2285528,0 74.6629266,18.2285536,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> PovUMayfSuqTEvHmeeJ7Aw<br/>
+        <b>Calculated Area:</b> 7155.54 Sq. Mtr. (0.7156 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजय रामदास  शेलार, विजय रामदास  शेलार, संजय रामदास  शेलार, रत्नप्रभा रामदास  शेलार (Khata: 412)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.662458,18.2274191,0 74.6623513,18.2271495,0 74.6623441,18.2271326,0 74.6613665,18.2274958,0 74.6613725,18.2273329,0 74.6609553,18.2273027,0 74.6609726,18.2276699,0 74.6612597,18.2276979,0 74.6612692,18.2280401,0 74.662458,18.2274191,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> aZROkWhtTwSM6S4190th6g<br/>
+        <b>Calculated Area:</b> 46303.85 Sq. Mtr. (4.6304 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.1 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजय रामदास शेलार (Khata: 6)<br/>• विजय रामदास शेलार (Khata: 1633)<br/>• शुभांगी  शहाजी शेलार, साईराज शहाजी शेलार, प्रिया शहाजी शेलार (Khata: 1587)<br/>• युवराज लक्ष्मण  शेलार (Khata: 1588)<br/>• विलास लक्ष्मण  शेलार (Khata: 1589)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.666957,18.2280399,0 74.6663298,18.2270746,0 74.6642265,18.2272556,0 74.662458,18.2274191,0 74.6628654,18.228351,0 74.6641818,18.2282419,0 74.6658959,18.2281303,0 74.666957,18.2280399,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> tV-GvUm6TEe1aIV4haHnOw<br/>
+        <b>Calculated Area:</b> 27391.07 Sq. Mtr. (2.7391 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.14 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भालचंद्र आनंदराव शेलार (Khata: 151)<br/>• एकनाथ आनंदराव शेलार (Khata: 22)<br/>• शिवाजी आनंदराव शेलार (Khata: 239)<br/>• सत्यवान आनंदराव शेलार (Khata: 254)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6663298,18.2270746,0 74.6669551,18.2268291,0 74.6668194,18.2262681,0 74.6648824,18.2266346,0 74.6623513,18.2271495,0 74.662458,18.2274191,0 74.6642265,18.2272556,0 74.6663298,18.2270746,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> c0ajl3FjQ9ynlNvIkOltOw<br/>
+        <b>Calculated Area:</b> 28524.09 Sq. Mtr. (2.8524 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सखाराम शेलार (Khata: 1681)<br/>• सुनिल सखाराम शेलार (Khata: 283)<br/>• अनिल सखाराम शेलार (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6623513,18.2271495,0 74.6648824,18.2266346,0 74.6668194,18.2262681,0 74.6667279,18.2257966,0 74.6655219,18.2260499,0 74.6637002,18.2264781,0 74.6622013,18.2268315,0 74.6621344,18.2266946,0 74.6613381,18.226789,0 74.6613725,18.2273329,0 74.6613665,18.2274958,0 74.6623441,18.2271326,0 74.6623513,18.2271495,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> tP0lcjxXQlmQk9Wc7jQGeQ<br/>
+        <b>Calculated Area:</b> 12155.15 Sq. Mtr. (1.2155 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजित जनार्दन रणदिवे (Khata: 1644)<br/>• शोभा उत्तम शेलार (Khata: 1642)<br/>• जालिंदर भगवान शेलार (Khata: 1580)<br/>• नंदिनी जालिदर शेलार (Khata: 1643)<br/>• प्रकाश भगवान शेलार (Khata: 145)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6621344,18.2266946,0 74.6618182,18.2259892,0 74.6616489,18.2259939,0 74.6613255,18.2259956,0 74.6612838,18.2260653,0 74.6609178,18.2265943,0 74.660725,18.2269264,0 74.6606794,18.2271271,0 74.6606958,18.2272848,0 74.6609553,18.2273027,0 74.6613725,18.2273329,0 74.6613381,18.226789,0 74.6621344,18.2266946,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> 1bSKuAoZRSijn-CrWMXzJg<br/>
+        <b>Calculated Area:</b> 788.03 Sq. Mtr. (0.0788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल सखाराम शेलार, एकनाथ आनंदराव शेलार ए.कु.मॅ., जयश्री राजेंद्र कोंडे, राजेंद्र सखाराम शेलार, राणी सखाराम शेलार, शकुंतला सखाराम शेलार, सुनिल सखाराम शेलार, सुरेखा शहाजी मोरे, माधवराव यादवराव शेलार (Khata: 171)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6603853,18.2261569,0 74.6602214,18.2261361,0 74.6601109,18.2265478,0 74.6602712,18.2265558,0 74.6603853,18.2261569,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> iPblQBiqRVmXFGTkUf6PsA<br/>
+        <b>Calculated Area:</b> 9584.77 Sq. Mtr. (0.9585 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सखाराम शेलार, शकुंतला सखाराम शेलार, सुनिल सखाराम शेलार, अनिल सखाराम शेलार (Khata: 248)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6595624,18.2271078,0 74.6596923,18.2265232,0 74.6601109,18.2265478,0 74.6602214,18.2261361,0 74.6586121,18.2260133,0 74.6586093,18.2260133,0 74.6585472,18.2260133,0 74.6585226,18.2260133,0 74.6584979,18.2260132,0 74.6585844,18.2261313,0 74.6587679,18.2262792,0 74.6590247,18.2264652,0 74.659269,18.226719,0 74.6594036,18.2269934,0 74.6594493,18.2271141,0 74.6595624,18.2271078,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> S4zj8cX6ShOOobN1CtSKSw<br/>
+        <b>Calculated Area:</b> 67566.3 Sq. Mtr. (6.7566 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.9 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजनाबाई तुकाराम शितोळे, इंदु चंद्रकांत कुतवळ, किरण त्रिबंक शेलार, कुसुम शहाजी घाडगे, कुसुम संपत तावरे, गणेश रथलावत  नाईक, चंद्रकांत अर्जुन शेलार, चंद्रभागा सहदेव कुतवळ, चिनकाबाई श्रीपती शेलार, दामोदर गणपत शेलार, दिनकर तुकाराम शेलार, नाना अर्जुन शेलार, फ़ुलाबाई अंकुश साळुंके, बबन तुकाराम शेलार, मंगल बबन शेलार, मंगल लक्ष्मण काळे, मंदा त्रिबंक शेलार, महेंद्र त्रिबंक शेलार, मिनाक्षी गोरख शेलार, मुरलीधर गणपत शेलार, राजेंद्र भिकु शेलार, राहुल शिवाजी वाघमारे, लालासो माणिकराव भापकर, लिलावती दत्तात्रय शेलार, विशाल गोरख शेलार, शंकर श्रीपती शेलार, सगुनाबाई लक्ष्मण वाबळे, सिताबाई महादेव जगताप, सिंधु बबन देशमुख, सुजाता गोरख शेलार, सुंदराबाई शिवाजी खराडे, सुधीर राममनोहर गुप्ता, सुनंदा दत्तात्रय साळुंके, सुनिता विकास सोनवणे, हिराबाई तुकाराम शेलार, अमित बबन शेलार (Khata: 2618)<br/>• सुरेश ईश्वर भोईटे (Khata: 418)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6594493,18.2271141,0 74.6594036,18.2269934,0 74.659269,18.226719,0 74.6590247,18.2264652,0 74.6587679,18.2262792,0 74.6585844,18.2261313,0 74.6584979,18.2260132,0 74.6574336,18.2260121,0 74.6573528,18.2257116,0 74.6572399,18.2253022,0 74.65723,18.2252862,0 74.6569889,18.2252843,0 74.6567709,18.2252826,0 74.656269,18.2252641,0 74.6560717,18.2252568,0 74.6564711,18.2263977,0 74.6569257,18.2276964,0 74.6569761,18.2278404,0 74.6584155,18.2282374,0 74.6584877,18.2283467,0 74.6589542,18.2278815,0 74.6594493,18.2271141,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> lLkzMUI8SCWKD3tjUtjkng<br/>
+        <b>Calculated Area:</b> 7934.51 Sq. Mtr. (0.7935 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.1 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माधवराव यादवराव शेलार (Khata: 170)<br/>• भामाबाई तुळशीदास  सोनवणे (Khata: 1727)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6608718,18.2261983,0 74.6603853,18.2261569,0 74.6602712,18.2265558,0 74.6601109,18.2265478,0 74.6596923,18.2265232,0 74.6595624,18.2271078,0 74.6604328,18.2272253,0 74.6604233,18.227189,0 74.6603803,18.2270384,0 74.6604231,18.2268509,0 74.6605744,18.2265839,0 74.6608079,18.2262988,0 74.6608718,18.2261983,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> 5awZ4rRTRhaIYIHcScM-Mg<br/>
+        <b>Calculated Area:</b> 8113.84 Sq. Mtr. (0.8114 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0175 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भालचंद्र आनंदराव शेलार (Khata: 151)<br/>• एकनाथ आनंदराव शेलार (Khata: 22)<br/>• शिवाजी आनंदराव शेलार (Khata: 239)<br/>• सत्यवान आनंदराव शेलार (Khata: 254)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6605508,18.2276764,0 74.6604819,18.2274154,0 74.6604328,18.2272253,0 74.6595624,18.2271078,0 74.6594493,18.2271141,0 74.6595059,18.2271786,0 74.6600088,18.2275774,0 74.6597709,18.2279116,0 74.6597322,18.2284411,0 74.6601432,18.2284909,0 74.6602808,18.2276496,0 74.6605508,18.2276764,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> eEwTmsB4RgKt2BdcIVnrFQ<br/>
+        <b>Calculated Area:</b> 4638.44 Sq. Mtr. (0.4638 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लता दिनेश बारवकर (Khata: 1627)<br/>• शालन दत्तात्रय डुंबे, आरती यशवंत काळे, राजेंद्र हरिभाऊ शेलार, राजुबाई रामदास कदम, मंगल सुरेश धुमाळ, ज्ञानदेव गुलाब शेलार, गजानन हरिभाऊ शेलार, इंदुबाई हरिभाऊ शेलार, कुंडलिक हरिभाऊ शेलार, पुजा गणेश हुंबे, गोविंद गुलाब शेलार, श्रद्धा किरण माने, सुमन दत्तात्रय यादव, संकेत अरुण काकडे (Khata: 1628)<br/>• शंकर श्रीपती शेलार, मंगल बबन शेलार, सुनंदा दत्तात्रय साळुंके, अमित बबन शेलार, कुसुम संपत तावरे, फुलाबाई अंकुश साळुंके (Khata: 1693)<br/>• संजय रामदास  शेलार, विजय रामदास  शेलार, अजय रामदास  शेलार, रत्नप्रभा रामदास  शेलार (Khata: 412)<br/>• वंदना पोपट माहुरकर, देवराव चंदर शेलार, अरविंद देवराव शेलार, सुशिला देवराव शेलार, कैलास देवराव शेलार (Khata: 93)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6605508,18.2276764,0 74.6602808,18.2276496,0 74.6601432,18.2284909,0 74.6607643,18.2285665,0 74.6606981,18.2281613,0 74.6605818,18.2277934,0 74.6605508,18.2276764,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> c5fzBWAJRoq-Q_AeBRPOug<br/>
+        <b>Calculated Area:</b> 3195.21 Sq. Mtr. (0.3195 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश भगवान शेलार (Khata: 145)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6607643,18.2285665,0 74.6601432,18.2284909,0 74.6597322,18.2284411,0 74.659711,18.2286835,0 74.6606927,18.2288483,0 74.6607416,18.228724,0 74.6607643,18.2285665,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> 4tHTKuA8SrmNdXVs6iffjg<br/>
+        <b>Calculated Area:</b> 7469.24 Sq. Mtr. (0.7469 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किरण त्रिबंक शेलार, महेंद्र त्रिबंक शेलार, मंदा त्रिबंक शेलार (Khata: 576)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6606927,18.2288483,0 74.659711,18.2286835,0 74.6596543,18.2293409,0 74.6597886,18.2293558,0 74.6598311,18.2294581,0 74.6599451,18.2294809,0 74.6600204,18.2295428,0 74.6600033,18.229698,0 74.6602245,18.2297407,0 74.660223,18.2295265,0 74.6602693,18.2294344,0 74.6604597,18.2292627,0 74.6606449,18.2289686,0 74.6606927,18.2288483,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> Rev9PRaqR0CXYNkPzddeKg<br/>
+        <b>Calculated Area:</b> 24562.03 Sq. Mtr. (2.4562 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लता प्रभाकर  शेलार (Khata: 1560)<br/>• समीर    प्रभाकर  शेलार (Khata: 1561)<br/>• प्रभाकर श्रीरंग शेलार (Khata: 532)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.659711,18.2286835,0 74.6597322,18.2284411,0 74.6597709,18.2279116,0 74.6600088,18.2275774,0 74.6595059,18.2271786,0 74.6594493,18.2271141,0 74.6589542,18.2278815,0 74.6584877,18.2283467,0 74.6587203,18.2287443,0 74.6590554,18.229506,0 74.6600033,18.229698,0 74.6600204,18.2295428,0 74.6599451,18.2294809,0 74.6598311,18.2294581,0 74.6597886,18.2293558,0 74.6596543,18.2293409,0 74.659711,18.2286835,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> ZAKoAdVJQb2L8UkGwWo39A<br/>
+        <b>Calculated Area:</b> 13578.17 Sq. Mtr. (1.3578 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सखाराम शेलार (Khata: 1681)<br/>• सुनिल सखाराम शेलार (Khata: 283)<br/>• अनिल सखाराम शेलार (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6585641,18.2293111,0 74.6584898,18.2291647,0 74.6581629,18.2284715,0 74.6569586,18.2281425,0 74.6571855,18.2287945,0 74.6573784,18.2293487,0 74.6585641,18.2293111,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> ng5jfSg2TCWRHocbtOZkjg<br/>
+        <b>Calculated Area:</b> 26532.07 Sq. Mtr. (2.6532 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.42 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोज शिवाजीराव  जगताप, विजय गौतम घाडगे, वृषाली सुर्यकांत घाडगे, सुप्रिया सुनिल धुमाळ, सुरेखा सुर्यकांत घाडगे, सुशिल सुर्यकांत घाडगे, स्नेहलता सुर्यकांत घाडगे, हर्षद  शिवाजीराव  जगताप, कुसुम गौतम घाडगे (Khata: 48)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6626987,18.2342121,0 74.6623895,18.2335571,0 74.6620599,18.2334918,0 74.6619756,18.2335103,0 74.6608224,18.2336506,0 74.6607007,18.2336975,0 74.6607506,18.2339641,0 74.6607926,18.2347226,0 74.6608294,18.2349056,0 74.6609324,18.2353047,0 74.6616732,18.2353318,0 74.6617937,18.2344051,0 74.6626987,18.2342121,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> OE6NRTM6Q0aT-ith2No3mQ<br/>
+        <b>Calculated Area:</b> 570.43 Sq. Mtr. (0.0570 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुसयाबाई  तुळशिराम  सुर्यवंशी, किसन  महादु  सुर्यवंशी, तुकाराम  तुळशिराम  सुर्यवंशी, दिनकर  महादु  सुर्यवंशी, फुलाबाई साहेबराव सुर्यवंशी, मंगल  सोपाना  जगताप, मुक्ताबाई  रामदास  काटे, विट्ठल  शंकर  सुर्यवंशी, विठाबाई  बाळासो  तावरे, हरीभाऊ  तुळशिराम  सुर्यवंशी, नामा  बाळा  सुर्यवंशी (Khata: 1703)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6581648,18.233343,0 74.6578673,18.2332721,0 74.6578469,18.2334441,0 74.6581428,18.2334912,0 74.6581648,18.233343,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> QcrtKDedTCu-icqHhIOicA<br/>
+        <b>Calculated Area:</b> 6218.86 Sq. Mtr. (0.6219 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमर लक्ष्मणराव घाडगे (Khata: 1634)<br/>• सुप्रिया  राजेंद्र  वाघ, सागर  दत्तात्रय  निगडे (Khata: 2589)<br/>• सुप्रिया राजेंद्र वाघ, सागर दत्तात्रय निगडे (Khata: 2607)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6584665,18.2331977,0 74.6577192,18.2330383,0 74.6577285,18.2334186,0 74.65825,18.2341653,0 74.6584688,18.2341662,0 74.6584665,18.2331977,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> PKIMmdbETPCOzVlAv_7nHw<br/>
+        <b>Calculated Area:</b> 6514.35 Sq. Mtr. (0.6514 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोरख दिनकर  सुर्यवंशी, ग्यानदेव दिनकर  सुर्यवंशी, रुक्मिणी दिनकर सुर्यवंशी, नामदेव  दिनकर  सुर्यवंशी (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6594283,18.2333765,0 74.6587925,18.2332504,0 74.6588103,18.2341696,0 74.6594503,18.2342085,0 74.6594283,18.2333765,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> 9r5jI-lbR9iVzf-DW1wr7w<br/>
+        <b>Calculated Area:</b> 29123.62 Sq. Mtr. (2.9124 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंदा दादा सुर्यवंशी (Khata: 1632)<br/>• अमर लक्ष्मणराव घाडगे (Khata: 1634)<br/>• जयश्री राजेंद्र साळुंके (Khata: 1682)<br/>• राजेंद्र चंद्रकांत साळुंके (Khata: 1683)<br/>• अमर लक्ष्मणराव घाडगे (Khata: 1819)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6593695,18.2352366,0 74.6605915,18.2351321,0 74.6605644,18.2350069,0 74.6605285,18.2347428,0 74.6605066,18.2346825,0 74.6598899,18.2343193,0 74.659705,18.2334258,0 74.6594283,18.2333765,0 74.6594503,18.2342085,0 74.6588103,18.2341696,0 74.6586488,18.2341669,0 74.6586236,18.233223,0 74.6584665,18.2331977,0 74.6584688,18.2341662,0 74.65825,18.2341653,0 74.6582853,18.234216,0 74.6584653,18.2352244,0 74.6584839,18.235329,0 74.6593695,18.2352366,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> 5JVTGGqTQsCO57Rzd6fYaA<br/>
+        <b>Calculated Area:</b> 879.13 Sq. Mtr. (0.0879 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ऋषीकेश राजेंद्र  सुर्यवंशी, शुभम नवनाथ सुर्यवंशी (Khata: 1717)<br/>• चुनीलाल सखाराम सुर्यवंशी, नारायण यशवंत सुर्यवंशी, बळवंत बयाजी सुर्यवंशी, बापु बयाजी सुर्यवंशी, बाळु बयाजी सुर्यवंशी, मंदाकिनी हनुमंत सुर्यवंशी, वामन यशवंत सुर्यवंशी, लक्ष्मीबाई सखाराम सुर्यवंशी, वर्षा विष्णु बर्ग़े, विट्ठल सखाराम सुर्यवंशी ए.कु.मॅ., विठ्ठल सखाराम सुर्यवंशी, शशिकला शशिकांत रकटे, अनुसया दत्तात्रय शेळके, राणी विजय मोरे, गणेश हनुमंत सुर्यवंशी (Khata: 249)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6586043,18.2360042,0 74.6586457,18.2362353,0 74.6589337,18.2362068,0 74.6589152,18.2359447,0 74.6586043,18.2360042,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> mDcoJlTZS6SK7Ls6fkX-Mw<br/>
+        <b>Calculated Area:</b> 40579.62 Sq. Mtr. (4.0580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विजय जगन्नाथ पवार (Khata: 71)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6593695,18.2352366,0 74.6584839,18.235329,0 74.6585297,18.2355859,0 74.6586043,18.2360042,0 74.6589152,18.2359447,0 74.6589337,18.2362068,0 74.6586457,18.2362353,0 74.6587734,18.2369524,0 74.6587756,18.2369647,0 74.6589041,18.2376095,0 74.6606543,18.237771,0 74.6603331,18.2359621,0 74.6595481,18.2361287,0 74.6593695,18.2352366,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> CrbVybBlTLWUPQQ08_iPPw<br/>
+        <b>Calculated Area:</b> 24743.32 Sq. Mtr. (2.4743 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.17 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र जगन्नाथ पवार (Khata: 136)<br/>• शुभम नवनाथ सुर्यवंशी, ऋषीकेश राजेंद्र  सुर्यवंशी (Khata: 1717)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6605915,18.2351321,0 74.6593695,18.2352366,0 74.6595481,18.2361287,0 74.6603331,18.2359621,0 74.6606543,18.237771,0 74.6609955,18.2378093,0 74.6617545,18.2378869,0 74.6616631,18.2377976,0 74.6614875,18.2375532,0 74.6612338,18.2372661,0 74.6611085,18.2370588,0 74.6609424,18.236688,0 74.6607377,18.2362037,0 74.6606907,18.2359982,0 74.6606482,18.2353951,0 74.6605915,18.2351321,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> Zas4eQ-9S5OHDN85fzhkOg<br/>
+        <b>Calculated Area:</b> 59334.25 Sq. Mtr. (5.9334 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.29 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक श्रीपती पवार (Khata: 371)<br/>• संजय श्रीपती पवार (Khata: 372)<br/>• राजेंद्र श्रीपती पवार (Khata: 442)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6600797,18.2399981,0 74.660702,18.2399798,0 74.6615266,18.2399407,0 74.6609955,18.2378093,0 74.6606543,18.237771,0 74.6589041,18.2376095,0 74.6589103,18.2376402,0 74.6590886,18.2394271,0 74.6591483,18.2400252,0 74.6600797,18.2399981,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> jotWuIwES6a9QbkeEL0mSg<br/>
+        <b>Calculated Area:</b> 43558.44 Sq. Mtr. (4.3558 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.34 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय शिवाजी निगडे (Khata: 238)<br/>• कमल दत्तात्रय निगडे (Khata: 391)<br/>• अश्विनी अनिल निगडे (Khata: 392)<br/>• त्रिबंक साधु काळे (Khata: 457)<br/>• बाळासो जिजाबा निगडे (Khata: 528)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6604147,18.2433112,0 74.6607963,18.2432898,0 74.660782,18.243064,0 74.660616,18.2430716,0 74.6602351,18.2409243,0 74.6600797,18.2399981,0 74.6591483,18.2400252,0 74.6591577,18.2401195,0 74.6593468,18.2421032,0 74.6594426,18.2427779,0 74.6595477,18.2433801,0 74.6596246,18.2438212,0 74.6604147,18.2433112,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> Wd80lt_2RWOg3JYsoK0zbg<br/>
+        <b>Calculated Area:</b> 7862.06 Sq. Mtr. (0.7862 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाबुलाल  गेनबा  बोराडे (Khata: 374)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6605772,18.2442285,0 74.6605681,18.243747,0 74.6604147,18.2433112,0 74.6596246,18.2438212,0 74.6597101,18.2443109,0 74.6601164,18.2443128,0 74.6605772,18.2442285,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> 6USSy4cPRGu2hwORXYhuyQ<br/>
+        <b>Calculated Area:</b> 33746.8 Sq. Mtr. (3.3747 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाबुलाल गेनबा बोराडे (Khata: 135)<br/>• अलका नरसिंग बोराडे (Khata: 1684)<br/>• पोपट बबन बोराडे (Khata: 1805)<br/>• सागर बबन बोराडे (Khata: 1806)<br/>• अमर सर्जेराव बोराडे (Khata: 1807)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6619914,18.2481225,0 74.6606335,18.2468283,0 74.6599545,18.2462056,0 74.6600089,18.2466518,0 74.660156,18.247858,0 74.6601653,18.2482283,0 74.6601749,18.2486115,0 74.6601757,18.2489482,0 74.6603214,18.2490227,0 74.6603241,18.2490241,0 74.6603241,18.2490241,0 74.6604817,18.2491045,0 74.6607844,18.2492593,0 74.6607845,18.2492592,0 74.6612211,18.2489225,0 74.6613546,18.248278,0 74.6614396,18.2482573,0 74.6618639,18.2481536,0 74.6619914,18.2481225,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> upqCBG4JRKS2s_Aa3oMSTQ<br/>
+        <b>Calculated Area:</b> 64332.46 Sq. Mtr. (6.4332 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.25 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भागवत विलास सिरसट (Khata: 1570)<br/>• उषाताई महादेव शिरसट (Khata: 159)<br/>• मोनाली ज्ञानेश्वर सिरसट (Khata: 1826)<br/>• विकास सदाशिव शिरसट (Khata: 244)<br/>• सुवर्णा बाळु शिरसट (Khata: 284)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6629828,18.2478802,0 74.6629319,18.2472371,0 74.6628399,18.2459272,0 74.6625504,18.2451789,0 74.6625401,18.2451496,0 74.6622929,18.2444477,0 74.6620862,18.2446229,0 74.6611378,18.2440697,0 74.6608514,18.2443537,0 74.6610291,18.2448893,0 74.6606161,18.244949,0 74.6606938,18.2455593,0 74.6614089,18.2466714,0 74.6622536,18.2480584,0 74.6629828,18.2478802,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> zY4XvNV8SwWwaHNpTkGpNw<br/>
+        <b>Calculated Area:</b> 39324.3 Sq. Mtr. (3.9324 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहित हरिचंद्र काळे (Khata: 1635)<br/>• अमोल अशोक घुले (Khata: 1636)<br/>• रतनबाई विश्वनाथ निगडे (Khata: 174)<br/>• विश्वनाथ आनंदराव निगडे (Khata: 226)<br/>• त्रिबंक साधु काळे (Khata: 457)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6611378,18.2440697,0 74.6615395,18.2432774,0 74.6613965,18.2428528,0 74.6611722,18.2419229,0 74.660702,18.2399798,0 74.6600797,18.2399981,0 74.6602351,18.2409243,0 74.660616,18.2430716,0 74.660782,18.243064,0 74.6607963,18.2432898,0 74.6604147,18.2433112,0 74.6605681,18.243747,0 74.6605772,18.2442285,0 74.6606161,18.244949,0 74.6610291,18.2448893,0 74.6608514,18.2443537,0 74.6611378,18.2440697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> 5m9IXHu2TWqFWhAmVKrsNQ<br/>
+        <b>Calculated Area:</b> 44982.44 Sq. Mtr. (4.4982 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण खाशाबा निगडे (Khata: 38)<br/>• बाळासो खाशाबा निगडे (Khata: 424)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6622929,18.2444477,0 74.6622928,18.2444475,0 74.6622385,18.2442934,0 74.661918,18.2434479,0 74.6620024,18.2434593,0 74.6623047,18.2435001,0 74.662397,18.2435173,0 74.6624687,18.2435307,0 74.661855,18.241189,0 74.6615266,18.2399407,0 74.660702,18.2399798,0 74.6611722,18.2419229,0 74.6613965,18.2428528,0 74.6615395,18.2432774,0 74.6611378,18.2440697,0 74.6620862,18.2446229,0 74.6622929,18.2444477,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> JNBEJX5kSeqUKBegNF5-Pg<br/>
+        <b>Calculated Area:</b> 57728.1 Sq. Mtr. (5.7728 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजिवणी  त्रिंबक  काळे (Khata: 1716)<br/>• नवनाथ ज्ञानदेव सुर्यवंशी (Khata: 1783)<br/>• ऋषिकेश राजेंद्र सुर्यवंशी (Khata: 1829)<br/>• संगिता दत्तात्रय शिंदे, संदिप लक्ष्मण  निगडे, जालिंदर लक्ष्मण  निगडे, इंदुबाई लक्ष्मण निगडे, पुष्पा अर्जुन शितोळे, लता संजय शिंदे (Khata: 206)<br/>• संदिप लक्ष्मण निगडे (Khata: 255)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6640504,18.2435012,0 74.6640231,18.2434914,0 74.6640192,18.2434108,0 74.6639705,18.2423966,0 74.6639997,18.2423941,0 74.6641917,18.242378,0 74.6641927,18.2423423,0 74.6642052,18.2419275,0 74.664241,18.2410453,0 74.6642201,18.2409954,0 74.6642458,18.2409553,0 74.6639607,18.2409525,0 74.661855,18.241189,0 74.6624687,18.2435307,0 74.663043,18.2436379,0 74.6637554,18.2435325,0 74.6640504,18.2435012,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> nd2rXLyXRWqGtl0NK3MoVg<br/>
+        <b>Calculated Area:</b> 53914.33 Sq. Mtr. (5.3914 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.22 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोनाली विलास कदम (Khata: 436)<br/>• राजश्री सतिश कदम (Khata: 84)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6642458,18.2409553,0 74.6641463,18.2408164,0 74.6637922,18.240604,0 74.663439,18.2403514,0 74.6631082,18.2400561,0 74.6628335,18.2397649,0 74.6626553,18.2394592,0 74.6624699,18.2390778,0 74.6623659,18.2387191,0 74.6623341,18.2385662,0 74.6622383,18.2383918,0 74.6620255,18.2381531,0 74.6617545,18.2378869,0 74.6609955,18.2378093,0 74.6615266,18.2399407,0 74.661855,18.241189,0 74.6639607,18.2409525,0 74.6642458,18.2409553,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> AaZef4zOQJ20jV9WSz5kDQ<br/>
+        <b>Calculated Area:</b> 15552.91 Sq. Mtr. (1.5553 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किरण दत्तात्रय राजपुरे (Khata: 1835)<br/>• स्वर्णव सागर राजपुरे अ.पा.क आजोबा दत्तात्रय (Khata: 1838)<br/>• समरराज सागर राजपुरे अ.पा.क आजोबा दत्तात्रय (Khata: 1839)<br/>• प्रतिक किरण राजपुरे अ.पा.क आजोबा दत्तात्रय (Khata: 1840)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6698573,18.2388175,0 74.6697262,18.2382984,0 74.6671527,18.238738,0 74.6672879,18.23921,0 74.6698573,18.2388175,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> WlOahfE5QvuCFtKGr2tWiw<br/>
+        <b>Calculated Area:</b> 17559.96 Sq. Mtr. (1.7560 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजवीर अभिजित राजपुरे अ.पा.क. आई अक्षता, शार्वी  अभिजित  राजपुरे अ.पा.क. आई अक्षता, अक्षता अभिजित राजपुरे (Khata: 1583)<br/>• दत्तात्रय शिवाजी निगडे (Khata: 238)<br/>• राजवीर अभिजीत राजपुरे, तर्फे अ.पा.क. आजोबा गजानन तुकाराम राजपुरे (Khata: 2593)<br/>• शुभम गजानन राजपुरे (Khata: 2594)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6689415,18.2395491,0 74.6695456,18.2395144,0 74.6699771,18.2394941,0 74.6700045,18.2394939,0 74.6698573,18.2388175,0 74.6672879,18.23921,0 74.6674498,18.2397757,0 74.6680798,18.2395986,0 74.6689415,18.2395491,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> 2oGgMvrBQ1mMM-t11Oi55A<br/>
+        <b>Calculated Area:</b> 419.89 Sq. Mtr. (0.0420 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल शिवाजी निगडे, कुसुम हरिभाऊ परकाळे, दत्तात्रय शिवाजी निगडे, नारायण खाशाबा निगडे, बाळासो खाशाबा निगडे, लिलाबाई माणसिंग जगताप, लिलाबाई मानसिंग जगताप, सुमन आप्पासो धुमाळ, लालासो आनंदराव निगडे (Khata: 1690)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6714873,18.2394736,0 74.6714626,18.2392608,0 74.6713142,18.2392687,0 74.6712982,18.2394785,0 74.6712988,18.2394784,0 74.6714658,18.2394765,0 74.6714873,18.2394736,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> yweXEJQcSnWE3Z1XEXdMvQ<br/>
+        <b>Calculated Area:</b> 27444.53 Sq. Mtr. (2.7445 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कुसुम हरिभाऊ परकाळे (Khata: 1784)<br/>• धर्मनाथ आप्पासोा धुमाळ (Khata: 1790)<br/>• कृष्णा निवृत्ती ताटे (Khata: 2611)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6712982,18.2394785,0 74.6713142,18.2392687,0 74.6714626,18.2392608,0 74.6714873,18.2394736,0 74.671488,18.2394735,0 74.6718378,18.2394268,0 74.6717433,18.238668,0 74.6717345,18.2386625,0 74.6715913,18.2385086,0 74.6709527,18.2380399,0 74.6697262,18.2382984,0 74.6698573,18.2388175,0 74.6700045,18.2394939,0 74.6712982,18.2394785,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> iPYmsXC6QQWVLCZoFt2qcg<br/>
+        <b>Calculated Area:</b> 30324.14 Sq. Mtr. (3.0324 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष बाळासो निगडे, राहुल बाळासो निगडे (Khata: 142)<br/>• कालीचरण दिलिप निगडे, केतन  दिलीप   निगडे, कांता दिलिप निगडे (Khata: 535)<br/>• अजिक्य चंद्रकांत  निगडे, संगिता चंद्रकांत  निगडे, ओंकार  चंद्रकांत  निगडे (Khata: 54)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6671527,18.238738,0 74.6697262,18.2382984,0 74.6709527,18.2380399,0 74.6704195,18.2376492,0 74.6689577,18.2379655,0 74.6687645,18.2379978,0 74.6674351,18.2382651,0 74.6664599,18.2385026,0 74.6650992,18.238784,0 74.6644641,18.2389159,0 74.6645374,18.2392081,0 74.6662158,18.2389253,0 74.6671527,18.238738,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> po_sVA1xQFejootyg0KpaQ<br/>
+        <b>Calculated Area:</b> 291.66 Sq. Mtr. (0.0292 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजिक्य चंद्रकांत  निगडे, ओंकार  चंद्रकांत  निगडे, कांता दिलिप निगडे, कालिचरण दिलिप निगडे अ.पा.क.आई कांता, किरण त्रिबंक शेलार, केतन  दिलीप   निगडे, मंदा त्रिबंक शेलार, महेंद्र त्रिबंक शेलार, राहुल बाळासो निगडे, संगिता चंद्रकांत  निगडे, संतोष बाळासो निगडे, मोहन कृष्णा निगडे (Khata: 538)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6689577,18.2379655,0 74.6689009,18.2378369,0 74.6687263,18.2378727,0 74.6687645,18.2379978,0 74.6689577,18.2379655,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> t6BTbwVrSk2cBuAPP6KvQA<br/>
+        <b>Calculated Area:</b> 61242.91 Sq. Mtr. (6.1243 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निता ज्ञानदेव करे, निखिल ज्ञानदेव करे, निलेश ज्ञानदेव करे (Khata: 1586)<br/>• राजेंद्र मारुती निगडे (Khata: 1663)<br/>• सुरेखा राजेंद्र निगडे (Khata: 1664)<br/>• सुदर्शन राजेंद्र निगडे (Khata: 1665)<br/>• मोहन कृष्णा निगडे (Khata: 178)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6645374,18.2392081,0 74.6644641,18.2389159,0 74.6650992,18.238784,0 74.6664599,18.2385026,0 74.6674351,18.2382651,0 74.6687645,18.2379978,0 74.6687263,18.2378727,0 74.6689009,18.2378369,0 74.6689577,18.2379655,0 74.6704195,18.2376492,0 74.6701133,18.2374241,0 74.6696687,18.237125,0 74.66854,18.2372627,0 74.6679918,18.2373649,0 74.6673441,18.2375944,0 74.6659585,18.238006,0 74.6652727,18.2381649,0 74.6640645,18.2384297,0 74.6638492,18.2385308,0 74.6627061,18.2390678,0 74.6630382,18.2396203,0 74.6633358,18.2399023,0 74.6642028,18.2392005,0 74.6642892,18.2392708,0 74.6645374,18.2392081,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> 3TSTVYJETa2DJpKi7CLzVg<br/>
+        <b>Calculated Area:</b> 100904.14 Sq. Mtr. (10.0904 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.3 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विक्रम हनुमंत राजपुरे (Khata: 1735)<br/>• चांगदेव भगवान भोसले (Khata: 2579)<br/>• समरराज सागर राजपुरे चे अ.पा.क. आई माधुरी सागर राजपुरे (Khata: 2580)<br/>• स्वर्णव सागर राजपुरे चे अ.पा.क. आई माधुरी सागर राजपुरे (Khata: 2581)<br/>• स्वर्णिका किरण राजपुरे चे अ.पा.क. आई सारिका किरण राजपुरे (Khata: 2582)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6696687,18.237125,0 74.668482,18.2363261,0 74.6681941,18.2361446,0 74.6669183,18.2364211,0 74.6652603,18.2367609,0 74.6645864,18.2369178,0 74.6640301,18.237095,0 74.6632601,18.2373471,0 74.6621138,18.2378481,0 74.6624194,18.2381255,0 74.6624893,18.2383218,0 74.6625684,18.2384725,0 74.6626362,18.2387565,0 74.6627061,18.2390678,0 74.6638492,18.2385308,0 74.6640645,18.2384297,0 74.6652727,18.2381649,0 74.6659585,18.238006,0 74.6673441,18.2375944,0 74.6679918,18.2373649,0 74.66854,18.2372627,0 74.6696687,18.237125,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>124</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 124<br/>
+        <b>Plot ID:</b> e_4h1E5MSHyqVNVSkIRHrw<br/>
+        <b>Calculated Area:</b> 83812.84 Sq. Mtr. (8.3813 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री राजेंद्र साळुंके (Khata: 1682)<br/>• राजेंद्र चंद्रकांत साळुंके (Khata: 1683)<br/>• जालींदर लक्ष्मण निगडे (Khata: 1685)<br/>• लतिका बाबुराव गायकवाड (Khata: 1686)<br/>• संतोष बाळासो भोसले (Khata: 2573)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6681941,18.2361446,0 74.6668439,18.2352915,0 74.6654669,18.2356435,0 74.6651422,18.2356592,0 74.6634939,18.2357841,0 74.6614792,18.2369197,0 74.6613605,18.2369692,0 74.6617064,18.2373758,0 74.6621138,18.2378481,0 74.6632601,18.2373471,0 74.6640301,18.237095,0 74.6645864,18.2369178,0 74.6652603,18.2367609,0 74.6669183,18.2364211,0 74.6681941,18.2361446,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>125</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 125<br/>
+        <b>Plot ID:</b> CGvre533Qo2OAR6hef7foQ<br/>
+        <b>Calculated Area:</b> 105485.75 Sq. Mtr. (10.5486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुल रंगनाथ घाडगे (Khata: 1637)<br/>• मारुती मुगुटराव घाडगे (Khata: 175)<br/>• रतन मारुती घाडगे (Khata: 189)<br/>• एकनाथ मुगुटराव घाडगे (Khata: 21)<br/>• सचिन मारुती घाडगे (Khata: 333)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6668439,18.2352915,0 74.6664824,18.2350199,0 74.6652831,18.2342411,0 74.6646028,18.2337996,0 74.6626987,18.2342121,0 74.6617937,18.2344051,0 74.6616732,18.2353318,0 74.6609324,18.2353047,0 74.660941,18.2357842,0 74.6610566,18.2364564,0 74.6611757,18.2367365,0 74.6613605,18.2369692,0 74.6614792,18.2369197,0 74.6634939,18.2357841,0 74.6651422,18.2356592,0 74.6654669,18.2356435,0 74.6668439,18.2352915,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>126</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 126<br/>
+        <b>Plot ID:</b> zEPwKCzjQg-yX_Kdd77POw<br/>
+        <b>Calculated Area:</b> 12444.04 Sq. Mtr. (1.2444 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0033 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमर लक्ष्मणराव घाडगे (Khata: 1634)<br/>• रंगनाथ मुगुटराव घाडगे (Khata: 192)<br/>• रविंद्र मारुती घाडगे (Khata: 448)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.661848,18.2331312,0 74.6617385,18.2322996,0 74.6612798,18.2323552,0 74.6605548,18.231947,0 74.660528,18.2324467,0 74.6607875,18.2325217,0 74.6609088,18.2333555,0 74.661848,18.2331312,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>127</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 127<br/>
+        <b>Plot ID:</b> nsjvk0BpSdS7jy7xnX6CGA<br/>
+        <b>Calculated Area:</b> 1859.12 Sq. Mtr. (0.1859 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.08 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजिक्य चंद्रकांत  निगडे, ओंकार  चंद्रकांत  निगडे, कांता दिलिप निगडे, कालिचरण दिलिप निगडे अ.पा.क. आई कांता, केतन दिलिप निगडे अ.पा.क आई कांता, राहुल बाळासो निगडे, संगिता चंद्रकांत  निगडे, संतोष बाळासो निगडे, मोहन कृष्णा निगडे (Khata: 537)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6644118,18.2316471,0 74.6642685,18.2318418,0 74.6648716,18.2322372,0 74.6648897,18.2319476,0 74.6644118,18.2316471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>128</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 128<br/>
+        <b>Plot ID:</b> C7w0AX1MS3ik_SuUQIWo1w<br/>
+        <b>Calculated Area:</b> 1023.81 Sq. Mtr. (0.1024 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित पांडुरंग निगडे, उत्तम जयसिंग निगडे, कांताबाई पांडुरंग निगडे, दत्तात्रय धोंडीबा निगडे, निखिल नानासो निगडे, प्राची नानासो निगडे, फ़ुलाबाई नारायण देशमुख, मंगल अशोक भोसले, विठ्ठल धोंडीबा निगडे, शंकर धोंडीबा निगडे, शालन वसंत यादव, शिवाजी धोंडीबा निगडे, शैला सुनिल कदम, सुंदराबाई जयसिंग निगडे, सुरेखा नानासो निगडे, सोमनाथ पांडुरंग निगडे (Khata: 59)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6644118,18.2316471,0 74.6640895,18.2314424,0 74.6639709,18.2316417,0 74.6642685,18.2318418,0 74.6644118,18.2316471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>129</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 129<br/>
+        <b>Plot ID:</b> yjkQLAIWRnS5FEcsxP4p8Q<br/>
+        <b>Calculated Area:</b> 957.39 Sq. Mtr. (0.0957 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ गुलाब निगडे ए.कु.मॅ. (Khata: 1699)<br/>• मोहन कृष्णा निगडे (Khata: 178)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6640895,18.2314424,0 74.6637714,18.23125,0 74.663668,18.231435,0 74.6639709,18.2316417,0 74.6640895,18.2314424,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>130</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 130<br/>
+        <b>Plot ID:</b> JRr-KY68R1WKa4hlpiROZg<br/>
+        <b>Calculated Area:</b> 801.61 Sq. Mtr. (0.0802 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण नाईकराव निगडे (Khata: 101)<br/>• दिनकर नाईकराव निगडे (Khata: 423)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6637714,18.23125,0 74.663505,18.2310795,0 74.6633858,18.2312498,0 74.663668,18.231435,0 74.6637714,18.23125,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>131</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 131<br/>
+        <b>Plot ID:</b> qD2rrKydSq2PL3V9FCicCg<br/>
+        <b>Calculated Area:</b> 845.3 Sq. Mtr. (0.0845 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सागर दत्तात्रय निगडे, कविता संतोष मत्रे, सुप्रिया राजेंद्र वाघ, रेश्मा निलेश शिंदे, उज्ज्वला दत्तात्रय निगडे (Khata: 486)<br/>• अनिल लालासो धुमाळ, कल्पना मालोजी देशमुख, गोपाळ लालासो धुमाळ, लालासो बाजीराव धुमाळ (Khata: 68)<br/>• दत्तात्रय जिजाबा निगडे, गौतम जिजाबा निगडे, अशोक जिजाबा निगडे, गणपत जिजाबा निगडे, बाळु जिजाबा निगडे (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.663505,18.2310795,0 74.6632867,18.2309379,0 74.6630165,18.2310008,0 74.6633858,18.2312498,0 74.663505,18.2310795,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>132</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 132<br/>
+        <b>Plot ID:</b> 2fcfht9eT0qYVyWOa72eDw<br/>
+        <b>Calculated Area:</b> 5033.55 Sq. Mtr. (0.5034 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल शिवाजी निगडे, दत्तात्रय शिवाजी निगडे (Khata: 1606)<br/>• बाळासो खाशाबा निगडे, नारायण खाशाबा निगडे (Khata: 1607)<br/>• सुमन आप्पासाहेब धुमाळ, लिलावती मानसिंग जगताप, द्रौपदी रामचंद्र निगडे, कुसुम हरिभाऊ परकाळे (Khata: 1608)<br/>• लालासो आनंदराव निगडे (Khata: 212)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6651018,18.2319018,0 74.6648141,18.2317565,0 74.6648264,18.2316194,0 74.6645257,18.231458,0 74.6638931,18.2310998,0 74.6635101,18.2308858,0 74.6632867,18.2309379,0 74.663505,18.2310795,0 74.6637714,18.23125,0 74.6640895,18.2314424,0 74.6644118,18.2316471,0 74.6648897,18.2319476,0 74.6648716,18.2322372,0 74.6650525,18.2322985,0 74.6651018,18.2319018,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>133</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 133<br/>
+        <b>Plot ID:</b> vKQqaBZ8TDG-vqF1fFMuyg<br/>
+        <b>Calculated Area:</b> 65112.38 Sq. Mtr. (6.5112 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मिनाक्षी सुशिलकुमार चव्हाण, वृषाली उत्तम शिंदे, संजय उत्तमराव घाडगे, वैशाली सुनिल जगताप, सुभद्रा उत्तमराव घाडगे, समर उत्तमराव घाडगे, सुनिता सुरेश धुमाळ, अनिता रविंद्र जगताप (Khata: 1593)<br/>• प्रमिला  कृष्णराव  घाडगे, मनोज  कृष्णराव  घाडगे, मनिषा  मनोहर  कदम, महेंद्र  कृष्णराव  घाडगे (Khata: 1594)<br/>• भुजंगराव गणपती घाडगे (Khata: 1595)<br/>• लक्ष्मण गणपती घाडगे (Khata: 1596)<br/>• महेंद्र कृष्णा घाडगे (Khata: 166)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6646028,18.2337996,0 74.6637964,18.2332769,0 74.6620083,18.2321337,0 74.6611085,18.2315496,0 74.6608062,18.2313681,0 74.6606738,18.2313487,0 74.660369,18.2315175,0 74.6596072,18.2320558,0 74.659511,18.2324488,0 74.6595899,18.2327488,0 74.6598718,18.2330056,0 74.6601286,18.2331647,0 74.6604804,18.2334237,0 74.6605139,18.2334653,0 74.6607007,18.2336975,0 74.6608224,18.2336506,0 74.6619756,18.2335103,0 74.6620599,18.2334918,0 74.6623895,18.2335571,0 74.6626987,18.2342121,0 74.6646028,18.2337996,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>135</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> लामजेवाडी (लामजेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 135<br/>
+        <b>Plot ID:</b> EosLALs0QlyHi2izCuh8Eg<br/>
+        <b>Calculated Area:</b> 17579.55 Sq. Mtr. (1.7580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.6663874,18.2321704,0 74.6661132,18.2319733,0 74.6653307,18.2320174,0 74.6651606,18.2336755,0 74.6659445,18.2335788,0 74.6663874,18.2321704,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

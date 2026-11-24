@@ -1,0 +1,3248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>जंक्शन Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> 07HlyV0mRB-1QiB7I3OAGg<br/>
+        <b>Calculated Area:</b> 1563.95 Sq. Mtr. (0.1564 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल ज्ञानदेव खारतोडे, विद्यादेवी माधव गावडे, जयाबाई ज्ञानदेव खारतोडे (Khata: 1005)<br/>• नितीन चंद्रकांत बरळ (Khata: 1077)<br/>• अजीतकुमार पवनलाल गांधी, राजेंद्रकुमार मोतीलाल दोशी, रिखवलाल पवनलाल गांधी (Khata: 38)<br/>• विनोद धनपाल गांधी (Khata: 39)<br/>• नामदेव शंकर भांड (Khata: 754)<br/>...and 16 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7706885,18.0874513,0 74.7706805,18.0873971,0 74.7696622,18.0874256,0 74.7689611,18.0874878,0 74.769001,18.0875622,0 74.7706885,18.0874513,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> RX-0kGbkSD2lNumYnE5jGg<br/>
+        <b>Calculated Area:</b> 3636.62 Sq. Mtr. (0.3637 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रंजना  सिद्धेश्वर  फुले (Khata: 122)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7691057,18.0877577,0 74.769001,18.0875622,0 74.7689611,18.0874878,0 74.7678853,18.087561,0 74.7679916,18.0878407,0 74.7691057,18.0877577,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> ON7dd71ORMG_9V7ve1ZA5Q<br/>
+        <b>Calculated Area:</b> 7867.71 Sq. Mtr. (0.7868 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नारायण शिंदे, महादेव हनुमंत शिंदे, उत्तम  नारायण  शिंदे., सहदेव हनुमंत शिंदे (Khata: 1063)<br/>• हिरालाल बबन माढेकर, सुनिल बबन माढेकर, अरूणा रविंद्र शिंदे, तानाजी हरिभाऊ पोंदकुले (Khata: 1065)<br/>• जयदिप गणपत शिंदे, प्रदीप मदन शिंदे (Khata: 1066)<br/>• जितेंद्र सुभाष शिंदे, निलेश मल्हारी शिंदे (Khata: 1067)<br/>• योगेश काशिनाथ हिंगणे (Khata: 1108)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7691057,18.0877577,0 74.7679916,18.0878407,0 74.7681401,18.0882264,0 74.7693522,18.0885145,0 74.7692895,18.0880953,0 74.7691057,18.0877577,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> 8Glq9mU6RVCoUt_d59M5Zg<br/>
+        <b>Calculated Area:</b> 13576.69 Sq. Mtr. (1.3577 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अभिजीत रामचंद्र भरणे (Khata: 1094)<br/>• तानाजी बापु देशमाने, रिखवलाल पवनलाल गांधी (Khata: 1095)<br/>• आफ्रोज शकील खान, साजिद शाहीद खान (Khata: 1138)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• धैर्यशील  औदुंबर  हिंगमिरे (Khata: 984)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7698922,18.0892982,0 74.7702038,18.089226,0 74.7701569,18.0891505,0 74.7700253,18.0888946,0 74.7684019,18.0885157,0 74.7682421,18.0884859,0 74.7684206,18.0889298,0 74.7686798,18.0895598,0 74.7698922,18.0892982,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> aWzWeePDRRqRlULiGKM9_A<br/>
+        <b>Calculated Area:</b> 11971.51 Sq. Mtr. (1.1972 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत श्रीहरी पवार (Khata: 104)<br/>• भारत तुकाराम चवरे (Khata: 1041)<br/>• अशोक  गणपत  काळे (Khata: 1158)<br/>• राजकुमार चांदू भोसले (Khata: 1201)<br/>• करण लालासाहेब सपकळ (Khata: 1245)<br/>...and 14 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.770448,18.089544,0 74.7706971,18.0894843,0 74.7709652,18.0894034,0 74.771092,18.089365,0 74.7712157,18.0893274,0 74.7715833,18.0892158,0 74.7717889,18.0891541,0 74.7719332,18.0891107,0 74.7717529,18.0886962,0 74.7703367,18.0889571,0 74.7700253,18.0888946,0 74.7701569,18.0891505,0 74.7702038,18.089226,0 74.7698922,18.0892982,0 74.7700807,18.0896617,0 74.7703831,18.0895591,0 74.770448,18.089544,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> HUuifIncQM2ocVsaGGUazg<br/>
+        <b>Calculated Area:</b> 5543.64 Sq. Mtr. (0.5544 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक  गणपत  काळे (Khata: 1158)<br/>• आनंदराव पांडुरंग काळे (Khata: 13)<br/>• भागवत पांडुरंग काळे (Khata: 14)<br/>• राजेंद्र  यशवंत  काळे, सुभद्रा  यशवंत  काळे (Khata: 15)<br/>• हणमंत पांडुरंग काळे (Khata: 16)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7692174,18.0898313,0 74.7700807,18.0896617,0 74.7698922,18.0892982,0 74.7686798,18.0895598,0 74.7688112,18.0898711,0 74.7692174,18.0898313,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> 6Z9RJN-_RgqXOBHBTAQAig<br/>
+        <b>Calculated Area:</b> 3956.3 Sq. Mtr. (0.3956 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबन बापुराव काळे (Khata: 17)<br/>• दिलिप बापुराव काळे (Khata: 18)<br/>• बाळासो बापुराव काळे (Khata: 19)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7698026,18.0902142,0 74.769696,18.0899833,0 74.7693306,18.0900305,0 74.7692174,18.0898313,0 74.7688112,18.0898711,0 74.7690867,18.0905117,0 74.7692548,18.0904342,0 74.7693736,18.0902874,0 74.7698026,18.0902142,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> 8lP8Eo5PQAOU78WX70huGQ<br/>
+        <b>Calculated Area:</b> 10532.75 Sq. Mtr. (1.0533 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश  किसन  खांडेकर  ग्रामपंचायत जंक्शन (Khata: 1223)<br/>• बाळासो  निवृत्ती  गोरे (Khata: 1257)<br/>• दत्तात्रय महादेव गावडे, मनोरंजन बापुसो धुमाळ, कृष्णा महादेव गावडे, ऋषिकेश राजेंद्र  गावडे, विष्णु महादेव गावडे, जानकी सदाशिव गायकवाड (Khata: 35)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7717563,18.0900227,0 74.7716999,18.0898715,0 74.7712618,18.0899694,0 74.7709577,18.0900423,0 74.7707865,18.0900837,0 74.7707499,18.0900368,0 74.7707197,18.0899878,0 74.7706602,18.0898902,0 74.7706068,18.0898033,0 74.7705452,18.089703,0 74.7704967,18.0896238,0 74.770448,18.089544,0 74.7703831,18.0895591,0 74.7700807,18.0896617,0 74.7692174,18.0898313,0 74.7693306,18.0900305,0 74.769696,18.0899833,0 74.7698026,18.0902142,0 74.7703395,18.0901033,0 74.7704904,18.090473,0 74.7717563,18.0900227,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> ls-d3YaeQmO9oO2VR4CQ9A<br/>
+        <b>Calculated Area:</b> 254.78 Sq. Mtr. (0.0255 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नासिर अजिज सय्यद, मोहोब्बत अजिज सय्यद, लियाकत अजिज सय्यद, अफलत अजिज सय्यद (Khata: 144)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7707335,18.0895624,0 74.7706971,18.0894843,0 74.770448,18.089544,0 74.7704967,18.0896238,0 74.7707335,18.0895624,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> FSfnQiAXTNWJykEB-USS6g<br/>
+        <b>Calculated Area:</b> 257.72 Sq. Mtr. (0.0258 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चांगदेव नारायण मांढरे (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7707745,18.0896501,0 74.7707547,18.0896072,0 74.7707335,18.0895624,0 74.7704967,18.0896238,0 74.7705452,18.089703,0 74.7707745,18.0896501,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> a6tpZAkYTgu7IEaJgpaDFQ<br/>
+        <b>Calculated Area:</b> 292.08 Sq. Mtr. (0.0292 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नासिर अजिज सय्यद, मोहोब्बत अजिज सय्यद, लियाकत अजिज सय्यद, अफलत अजिज सय्यद (Khata: 144)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7708209,18.0897488,0 74.7708047,18.0897141,0 74.7707745,18.0896501,0 74.7705452,18.089703,0 74.7706068,18.0898033,0 74.7708209,18.0897488,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> rLc2eEmORQKzxt1ktA-oOw<br/>
+        <b>Calculated Area:</b> 242.39 Sq. Mtr. (0.0242 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रफुल्ल रामचंद्र तांबडे, रमेश रामचंद्र तांबडे, भिकु रामचंद्र तांबडे (Khata: 74)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7708617,18.0898368,0 74.7708209,18.0897488,0 74.7706068,18.0898033,0 74.7706602,18.0898902,0 74.7708617,18.0898368,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> 2BtKixaLSdyoXEPhhSllBA<br/>
+        <b>Calculated Area:</b> 261.87 Sq. Mtr. (0.0262 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ  बाबुराव  कांबळे, दगडाबाई  ईश्वर  मोरे, नाना  बाबुराव  कांबळे, पोपट  बाबुराव  कांबळे, भागाबाई  भीमराव  लोंढे, महादेव  बाबुराव  कांबळे, मीनाक्षी भीमराव  लोंढे, सिद्धार्थ  बाबुराव  कांबळे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709099,18.0899397,0 74.7708617,18.0898368,0 74.7706602,18.0898902,0 74.7707197,18.0899878,0 74.7709099,18.0899397,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> XSOX7utoSLCBOPt-KOrQhQ<br/>
+        <b>Calculated Area:</b> 242.2 Sq. Mtr. (0.0242 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ  बाबुराव  कांबळे, दगडाबाई  ईश्वर  मोरे, नाना  बाबुराव  कांबळे, पोपट  बाबुराव  कांबळे, भागाबाई  भीमराव  लोंढे, महादेव  बाबुराव  कांबळे, मीनाक्षी भीमराव  लोंढे, सिद्धार्थ  बाबुराव  कांबळे (Khata: 8)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709577,18.0900423,0 74.7709099,18.0899397,0 74.7707197,18.0899878,0 74.7707499,18.0900368,0 74.7707865,18.0900837,0 74.7709577,18.0900423,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> 5xlk8ebFRKSFPdcQMpiDTw<br/>
+        <b>Calculated Area:</b> 409.82 Sq. Mtr. (0.0410 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुराधा प्रकाश पाटकळे, मंगल राजाराम मरवडकर, गणेश राजाराम मरवडकर (Khata: 1007)<br/>• मोहन नाना कडू, अक्षय  कुंडलिक  कडू, विठ्ठल नाना कडू, अलका अजिनाथ कवितके, अर्चना  कुंडलिक  कडू, अंजली नाना कडू, आशिष  कुंडलिक  कडू (Khata: 5)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7712618,18.0899694,0 74.7712068,18.0898644,0 74.7709099,18.0899397,0 74.7709577,18.0900423,0 74.7712618,18.0899694,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> jgmmmZw1Qi2pe_ofvksD_w<br/>
+        <b>Calculated Area:</b> 851.21 Sq. Mtr. (0.0851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव नारायण जानकर, अशोक नारायण जानकर (Khata: 170)<br/>• स्मिता भिमराव कांबळे (Khata: 801)<br/>• जयवंत पुरुषोत्तम जकाते (Khata: 802)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7712068,18.0898644,0 74.7710931,18.0896465,0 74.7708047,18.0897141,0 74.7708209,18.0897488,0 74.7708617,18.0898368,0 74.7709099,18.0899397,0 74.7712068,18.0898644,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> W3IzW_0OTY-U26oIApogbg<br/>
+        <b>Calculated Area:</b> 399.07 Sq. Mtr. (0.0399 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किशोर भानुदास बंडगर, सुरेश भानुदास बंडगर, मंगल भानुदास बंडगर (Khata: 121)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7710931,18.0896465,0 74.7710367,18.0895397,0 74.7707547,18.0896072,0 74.7707745,18.0896501,0 74.7708047,18.0897141,0 74.7710931,18.0896465,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> MFwPATCeQlOdBZN_XQV7eA<br/>
+        <b>Calculated Area:</b> 473.47 Sq. Mtr. (0.0473 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश बाबुराव जाधव (Khata: 65)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7710367,18.0895397,0 74.7709652,18.0894034,0 74.7706971,18.0894843,0 74.7707335,18.0895624,0 74.7707547,18.0896072,0 74.7710367,18.0895397,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> WGlGGW9-TRqIuWzg5XYCoQ<br/>
+        <b>Calculated Area:</b> 793.24 Sq. Mtr. (0.0793 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिध्दनाथ जिजाबा जानकर (Khata: 1256)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.771335,18.0898318,0 74.7712436,18.0896555,0 74.771092,18.089365,0 74.7709652,18.0894034,0 74.7710367,18.0895397,0 74.7710931,18.0896465,0 74.7712068,18.0898644,0 74.771335,18.0898318,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> 1-hbVlILShOLCdakX4ocbQ<br/>
+        <b>Calculated Area:</b> 485.79 Sq. Mtr. (0.0486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापु छगन देशमाने (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.771367,18.0896245,0 74.7712157,18.0893274,0 74.771092,18.089365,0 74.7712436,18.0896555,0 74.771367,18.0896245,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> f9byXaSwTrSE21nxgbPfbg<br/>
+        <b>Calculated Area:</b> 285.55 Sq. Mtr. (0.0286 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संकेत  किसन  भगत, सारिका विक्रांत लंभाते, अनिता  किसन  भगत (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7714564,18.0898011,0 74.771367,18.0896245,0 74.7712436,18.0896555,0 74.771335,18.0898318,0 74.7714564,18.0898011,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> xP9qCiZDRXyjLENYbkEe_w<br/>
+        <b>Calculated Area:</b> 645.51 Sq. Mtr. (0.0646 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रेश्मा सलीम मनेरी (Khata: 1122)<br/>• योगेश शिवाजी इंगवले (Khata: 1296)<br/>• शिवाजी महादेव जाधव (Khata: 804)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7716999,18.0898715,0 74.7716533,18.0897516,0 74.7714564,18.0898011,0 74.771335,18.0898318,0 74.7712068,18.0898644,0 74.7712618,18.0899694,0 74.7716999,18.0898715,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> dQNEUaV2QOmswgX3fe8Xbw<br/>
+        <b>Calculated Area:</b> 747.6 Sq. Mtr. (0.0748 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण मनाजी गायकवाड (Khata: 36)<br/>• दशरथ धर्मा गावडे, प्रभावती धर्मा गावडे, रामचंद्र धर्मा गावडे (Khata: 805)<br/>• जनार्दन बन्सी परीट (Khata: 806)<br/>• शिवाजी शंकर पाटोळे (Khata: 807)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7721365,18.0896444,0 74.7719663,18.0896808,0 74.771781,18.0897208,0 74.7716533,18.0897516,0 74.7716999,18.0898715,0 74.7721782,18.0897681,0 74.7721365,18.0896444,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> cVKvwYXfQnynTP4hO_PfNg<br/>
+        <b>Calculated Area:</b> 2226.21 Sq. Mtr. (0.2226 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी  रामा  इंगवले (Khata: 1216)<br/>• महादेव रामचंद्र माने (Khata: 162)<br/>• रामचंद्र बाबुराव मिसाळ, विजयकुमार बाबुराव मिसाळ (Khata: 808)<br/>• रामदास निवृत्ती कोंगे, शिवाजी निवृत्ती कोंगे (Khata: 809)<br/>• भारत मोतीचंद शहा (Khata: 810)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7716533,18.0897516,0 74.771781,18.0897208,0 74.7715833,18.0892158,0 74.7712157,18.0893274,0 74.771367,18.0896245,0 74.7714564,18.0898011,0 74.7716533,18.0897516,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> c_ydCpG9SRaDA7IQW7AItw<br/>
+        <b>Calculated Area:</b> 1291.92 Sq. Mtr. (0.1292 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किमया  अभिजित  जाधव, कैलास अंबादास कदम, जालिंदर अंबादास कदम, ज्योती  विलास  कदम, दिलीप अंबादास कदम, मच्छिंद्र अंबादास कदम, वैशाली  विलास  कदम, सुमन  विलास  कदम, दादासाहेब अंबादास कदम, विजय अंबादास कदम (Khata: 1045)<br/>• लक्ष्मी पोपटराव वाघमोरे, संतोष पोपटराव वाघमोरे, राहुल पोपटराव वाघमोरे (Khata: 1240)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7719663,18.0896808,0 74.7717889,18.0891541,0 74.7715833,18.0892158,0 74.771781,18.0897208,0 74.7719663,18.0896808,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> ZYgR5VFESBS44Pv6rno9dg<br/>
+        <b>Calculated Area:</b> 1097.5 Sq. Mtr. (0.1098 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ पिंताबर गोतसुर्य (Khata: 47)<br/>• भास्कर नरहरी चौधरी (Khata: 814)<br/>• विठ्ठल भिमराव सुर्यगंध (Khata: 815)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7721365,18.0896444,0 74.7720565,18.089407,0 74.7719332,18.0891107,0 74.7717889,18.0891541,0 74.7719663,18.0896808,0 74.7721365,18.0896444,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> Vevi9eQmRrmpEwQrkMhSIg<br/>
+        <b>Calculated Area:</b> 1848.44 Sq. Mtr. (0.1848 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंद  आगंद  पाटोळे (Khata: 102)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• महंमद बाबुलाल तांबोळी (Khata: 795)<br/>• सुंदराबाई दिनकर पाटोळे (Khata: 817)<br/>• शारदाबाई दिलीप पाटोळे (Khata: 818)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7722294,18.0893657,0 74.7719945,18.0886522,0 74.7717529,18.0886962,0 74.7719332,18.0891107,0 74.7720565,18.089407,0 74.7722294,18.0893657,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> Rj-_bogdT3O8hO45mU-Hdg<br/>
+        <b>Calculated Area:</b> 1408.62 Sq. Mtr. (0.1409 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिता भुषण काळे, भावना विठ्ठल काळे, योगेश भुषण काळे अ.पा.क. अनिता, मृणाल भुषण काळे अ.पा.क. अनिता (Khata: 1047)<br/>• केशर तात्याबा राऊत, विजय तात्याबा राऊत (Khata: 1078)<br/>• अक्षय राजकुमार भोसले (Khata: 1275)<br/>• दिक्षय दिलीप भोसले (Khata: 1276)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7723836,18.0893289,0 74.7721579,18.0886231,0 74.7719945,18.0886522,0 74.7722294,18.0893657,0 74.7723836,18.0893289,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> e6q3mGbyTkOM1kWy_fN04g<br/>
+        <b>Calculated Area:</b> 513.55 Sq. Mtr. (0.0514 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रज्जाक बादशहा मणेरी (Khata: 57)<br/>• रुस्तुम सब्जु पाटोळे (Khata: 824)<br/>• मंगल अजीत पाटोळे (Khata: 825)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7723034,18.0896088,0 74.7722611,18.0894674,0 74.7722294,18.0893657,0 74.7720565,18.089407,0 74.7721365,18.0896444,0 74.7723034,18.0896088,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> BvvsP4caR92E3voZxW--5w<br/>
+        <b>Calculated Area:</b> 477.75 Sq. Mtr. (0.0478 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• घनशाम चांदू भोसले (Khata: 118)<br/>• घनःश्याम चांदु भाेसले (Khata: 1285)<br/>• संतोष  विष्णु  लांडे, सागर नारायण लांडे, शैला नारायण लांडे, विठ्ठल अनंता लांडे, संजय विष्णु  लांडे (Khata: 216)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7724635,18.0895683,0 74.7723836,18.0893289,0 74.7722294,18.0893657,0 74.7722611,18.0894674,0 74.7723034,18.0896088,0 74.7724635,18.0895683,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> yurqbL5MRMODCFaDmCv2Hg<br/>
+        <b>Calculated Area:</b> 13613.83 Sq. Mtr. (1.3614 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप सोपाना साळुंखे (Khata: 1040)<br/>• मंगेश जयकुमार गांधी (Khata: 1107)<br/>• इंनूस झुंबर तांबोळी (Khata: 1125)<br/>• ताजुद्दीन इब्राहीम तांबोळी (Khata: 1208)<br/>• चकोर  हुकुमचंद  शहा (Khata: 1259)<br/>...and 37 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7733728,18.0899711,0 74.773137,18.0892574,0 74.7730627,18.0889819,0 74.7729391,18.0885259,0 74.7726436,18.0885519,0 74.7721579,18.0886231,0 74.7723836,18.0893289,0 74.7724635,18.0895683,0 74.7726501,18.0901334,0 74.7733728,18.0899711,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> nFUD1-coQCeNPdExgYKyXQ<br/>
+        <b>Calculated Area:</b> 2398.64 Sq. Mtr. (0.2399 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वाती  महेंद्र  शिंदे (Khata: 1059)<br/>• अमर  सदाशिव  मोहळकर, प्रताप  खंडू  मोहोळकर, वसंत  खंडू  मोहोळकर, शोभा  खंडू  मोहोळकर, सुषमा  सदाशिव  मोहोळकर, अनुराधा  निखील  शेंडे, श्रीकांत  खंडू  मोहोळकर (Khata: 156)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7735097,18.0889256,0 74.7733812,18.0884868,0 74.7729391,18.0885259,0 74.7730627,18.0889819,0 74.7735097,18.0889256,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> 7LiqOxFtREKPQENgF7g-SA<br/>
+        <b>Calculated Area:</b> 5226.08 Sq. Mtr. (0.5226 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजकुमार चाँदु भोसले (Khata: 142)<br/>• बाबु नाना होळ (Khata: 279)<br/>• नारायण शंकर चव्हाण (Khata: 859)<br/>• मंगल सुरेश पालके, रमेश दादा भोसले, शारदा बबलु म्हस्के, संगिता बाळु जगताप, सुनिता भारत चव्हाण, अनिता मल्लेश मोरे, आद्रिका दादा भोसले, आशा संजय पोरे, तुळसाबाई दादा भोसले (Khata: 860)<br/>• हणमंत पांडुरंग काळे, आनंदराव पांडुरंग काळे, लोचना पांडुरंग काळे, राजेंद्र  यशवंत  काळे, भागवत पांडुरंग काळे, सुभद्रा  यशवंत  काळे (Khata: 861)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7737913,18.089877,0 74.7736585,18.0894397,0 74.7735097,18.0889256,0 74.7730627,18.0889819,0 74.773137,18.0892574,0 74.7733728,18.0899711,0 74.7737913,18.089877,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> t51AHrJ8QKOkfWGtdIJiSQ<br/>
+        <b>Calculated Area:</b> 21550.17 Sq. Mtr. (2.1550 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयदीप मारुती कोळी, ज्योती प्रमोद कोळी, प्रीती विकास गायकवाड, रुक्मिणी  मारुती कोळी, हरिचंद्र कृष्णा कोळी (Khata: 22)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7737913,18.089877,0 74.7733728,18.0899711,0 74.7726501,18.0901334,0 74.7724635,18.0895683,0 74.7723034,18.0896088,0 74.7721365,18.0896444,0 74.7721782,18.0897681,0 74.7716999,18.0898715,0 74.7717563,18.0900227,0 74.7728375,18.0906791,0 74.773047,18.0910625,0 74.7736815,18.0911304,0 74.7741672,18.0911783,0 74.7737913,18.089877,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> bRth4nWNSeiGEcoaEJQ0BQ<br/>
+        <b>Calculated Area:</b> 20771.97 Sq. Mtr. (2.0772 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.25 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र राज्य शेती महामंडळ (मर्यादीत) मुंबई (Khata: 145)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.773047,18.0910625,0 74.7728375,18.0906791,0 74.7717563,18.0900227,0 74.7704904,18.090473,0 74.7703129,18.0905387,0 74.7705022,18.090999,0 74.7727684,18.0910329,0 74.773047,18.0910625,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> d3qI4EPpRM6-Xgt8IWzWPw<br/>
+        <b>Calculated Area:</b> 11441.9 Sq. Mtr. (1.1442 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वप्नील संजय भोसले (Khata: 1288)<br/>• छाया संजय भोसले (Khata: 1289)<br/>• राजकुमार चाँदु भोसले (Khata: 142)<br/>• युवराज कृष्णा नेटके (Khata: 1112)<br/>• महादेव पांडुरंग वाघमारे (Khata: 1211)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7694837,18.0910414,0 74.7696559,18.0910354,0 74.7704055,18.0910035,0 74.7705022,18.090999,0 74.7703129,18.0905387,0 74.7704904,18.090473,0 74.7703395,18.0901033,0 74.7698026,18.0902142,0 74.7693736,18.0902874,0 74.7692548,18.0904342,0 74.7690867,18.0905117,0 74.7691512,18.0906606,0 74.7693243,18.0910469,0 74.7694837,18.0910414,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> H3Tv7kPISpeGE2pIeUvtEw<br/>
+        <b>Calculated Area:</b> 24588.2 Sq. Mtr. (2.4588 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.08 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन पोपट बनकर (Khata: 106)<br/>• अमित पोपट बनकर (Khata: 107)<br/>• अस्मिता श्रीमंत बनकर (Khata: 313)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7741901,18.0912641,0 74.7741672,18.0911783,0 74.7736815,18.0911304,0 74.773047,18.0910625,0 74.7727684,18.0910329,0 74.7705022,18.090999,0 74.7704055,18.0910035,0 74.7696559,18.0910354,0 74.7701216,18.0914605,0 74.7719842,18.0917227,0 74.7741901,18.0912641,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> sXcRojUJTli4iM7Uj1Ckwg<br/>
+        <b>Calculated Area:</b> 13956.58 Sq. Mtr. (1.3957 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.28 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप बाबुराव बनकर (Khata: 119)<br/>• अस्मिता श्रीमंत बनकर (Khata: 313)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7743078,18.0917208,0 74.7741901,18.0912641,0 74.7719842,18.0917227,0 74.7701216,18.0914605,0 74.7702245,18.0917816,0 74.7724385,18.0919001,0 74.7743078,18.0917208,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> g2ZjtcR2TNuBUNPlTUXZTg<br/>
+        <b>Calculated Area:</b> 11925.18 Sq. Mtr. (1.1925 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाबासो धोंडीबा बनकर (Khata: 116)<br/>• घनशाम चांदू भोसले (Khata: 118)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7743844,18.0920068,0 74.7743078,18.0917208,0 74.7724385,18.0919001,0 74.7702245,18.0917816,0 74.7702867,18.0920416,0 74.7709544,18.0920456,0 74.7722641,18.092089,0 74.7724164,18.0920856,0 74.7724139,18.0921726,0 74.7743844,18.0920068,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> XCRhmAg0RZ-k11I65SDyWg<br/>
+        <b>Calculated Area:</b> 334.13 Sq. Mtr. (0.0334 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप  बाबुराव  बनकर, बाबासो धोंडीबा बनकर, वसंत  ज्ञानदेव  बनकर, विकी  विठ्ठल  बनकर, बापू  ज्ञानदेव  बनकर (Khata: 317)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7724139,18.0921726,0 74.7724164,18.0920856,0 74.7722641,18.092089,0 74.7722721,18.0922693,0 74.7724127,18.0922969,0 74.7724139,18.0921726,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> 8jSuyqLkQNKOeMwhDzZAig<br/>
+        <b>Calculated Area:</b> 14330.85 Sq. Mtr. (1.4331 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दशरथ काशीनाथ बनकर (Khata: 110)<br/>• हेमंत काशीनाथ बनकर (Khata: 111)<br/>• वसंत  ज्ञानदेव  बनकर, विकी  विठ्ठल  बनकर, बापू  ज्ञानदेव  बनकर (Khata: 120)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7744356,18.0921911,0 74.7743844,18.0920068,0 74.7724139,18.0921726,0 74.7724127,18.0922969,0 74.7722721,18.0922693,0 74.7722641,18.092089,0 74.7709544,18.0920456,0 74.7702867,18.0920416,0 74.7704109,18.0925605,0 74.771829,18.0923237,0 74.7722798,18.0924768,0 74.7744356,18.0921911,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> I4elL0JhTRu2S7vjwTjh3Q<br/>
+        <b>Calculated Area:</b> 16040.97 Sq. Mtr. (1.6041 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहीत  श्रीमंत  बनकर (Khata: 1166)<br/>• दशरथ  काशिनाथ  बनकर (Khata: 1167)<br/>• हेमंत  काशिनात बनकर (Khata: 1168)<br/>• हिराबाई  भानुदास  बनकर (Khata: 1169)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709158,18.0929379,0 74.7744989,18.0924306,0 74.7744356,18.0921911,0 74.7722798,18.0924768,0 74.771829,18.0923237,0 74.7704109,18.0925605,0 74.7705349,18.0929991,0 74.7709158,18.0929379,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> XERku3CJQHK9sp4h8o_Ozw<br/>
+        <b>Calculated Area:</b> 13201.75 Sq. Mtr. (1.3202 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंबादास बापूराव लांडगे (Khata: 1086)<br/>• दादा बापूराव लांडगे (Khata: 1087)<br/>• काशिनाथ  गणपत  बनकर (Khata: 1195)<br/>• छाया विठ्ठल रुपनवर, जगन्नाथ यशवंत वाडकर, ज्ञानदेव भगवान वाडकर, ज्ञानोबा श्रीपती बनकर, तात्या दौलता वाडकर, देवीदास भगवान वाडकर, नामदेव विठोबा वाडकर, पोपट गणपत बनकर, प्रशांत तात्याबा वाडकर, बापूराव मारुती वाडकर, बाबा विठोबा वाडकर, बाबु श्रीपती बनकर, बायडाबाई मोहन हुलगे, बाळासो धोंडीबा बनकर, भानुदास गणपत बनकर, मच्छिंद्र यशवंत वाडकर, रंजना  खंडू  वाडकर, भिवा पांडुरंग वाडकर, रुक्मीणी उध्दव सुळ, लालासो साधु वाडकर, शिवाजी  भगवान वाडकर, शीतल  अरुण  रूपनवर, शोभा भिमराव काळे, श्रीमंत गणपत बनकर, सखुबाई आनंदराव कोकरे, सखुबाई आबा शेंडगे, संतोष अर्जुन पारखे, सरुबाई बाबु वाडकर, सारजाबाई बाबा जानकर, सुजाता  प्रमोद  माने, सुंदराबाई आबा काळे, सुरेश  भगवान वाडकर, सोनाबाई यशवंत वाडकर, अजित  खंडू  वाडकर, रामहरी धोंडीबा बनकर, कांताबाई प्रभाकर काळे, काशिनाथ गणपत बनकर (Khata: 237)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7705349,18.0929991,0 74.7704109,18.0925605,0 74.7702867,18.0920416,0 74.7702245,18.0917816,0 74.7701216,18.0914605,0 74.7696559,18.0910354,0 74.7694837,18.0910414,0 74.7699708,18.0914859,0 74.7700937,18.0919424,0 74.7696479,18.0920069,0 74.7694001,18.0921573,0 74.769583,18.0928135,0 74.7696759,18.0931532,0 74.7705349,18.0929991,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> FeyiDSY_TiiekEsqJi07lQ<br/>
+        <b>Calculated Area:</b> 2641.71 Sq. Mtr. (0.2642 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप बाबुराव बनकर (Khata: 119)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7699708,18.0914859,0 74.7697012,18.0917406,0 74.7694573,18.0918169,0 74.7693307,18.0917838,0 74.7694001,18.0921573,0 74.7696479,18.0920069,0 74.7700937,18.0919424,0 74.7699708,18.0914859,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> lCFyT65iQO-oC9-4ozh4Uw<br/>
+        <b>Calculated Area:</b> 4586.94 Sq. Mtr. (0.4587 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमित  पोपट  बनकर (Khata: 1170)<br/>• सचिन  पोपट  बाकर (Khata: 1171)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7699708,18.0914859,0 74.7694837,18.0910414,0 74.7693243,18.0910469,0 74.7691222,18.0910616,0 74.769297,18.0916044,0 74.7693307,18.0917838,0 74.7694573,18.0918169,0 74.7697012,18.0917406,0 74.7699708,18.0914859,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> j4o6zuwrTe6w7CKuu5-SUA<br/>
+        <b>Calculated Area:</b> 5850.45 Sq. Mtr. (0.5850 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वसंत  ज्ञानदेव  बनकर, विकी  विठ्ठल  बनकर, बापू  ज्ञानदेव  बनकर (Khata: 120)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.769297,18.0916044,0 74.7691222,18.0910616,0 74.7682112,18.0911229,0 74.7683527,18.091641,0 74.769297,18.0916044,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> EVBEpfxVSzWHg0BUmhGIEA<br/>
+        <b>Calculated Area:</b> 6062.06 Sq. Mtr. (0.6062 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दशरथ काशीनाथ बनकर (Khata: 110)<br/>• हेमंत काशीनाथ बनकर (Khata: 111)<br/>• सदाशिव भानुदास बनकर (Khata: 113)<br/>• बबन भानुदास बनकर (Khata: 114)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7677541,18.0911496,0 74.7674606,18.0911657,0 74.7674305,18.0924447,0 74.7680265,18.0923521,0 74.7679887,18.0918833,0 74.7677725,18.0919042,0 74.7677541,18.0911496,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> _GfgrhEBQXm5cHTVsZ40yA<br/>
+        <b>Calculated Area:</b> 947.89 Sq. Mtr. (0.0948 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• काशीनाथ गणपत बनकर, पोपट गणपत बनकर, बापू  ज्ञानदेव  बनकर, भानुदास गणपत बनकर, रामहरी धोंडीबा बनकर, वसंत  ज्ञानदेव  बनकर, विकी  विठ्ठल  बनकर, श्रीमंत गणपत बनकर, बाबू श्रीपती बनकर (Khata: 1109)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7693307,18.0917838,0 74.7691861,18.0917459,0 74.7689163,18.0918238,0 74.768949,18.0919615,0 74.7692095,18.0919132,0 74.7694001,18.0921573,0 74.7693307,18.0917838,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> LdE6WZzVTnygUebkU17ojQ<br/>
+        <b>Calculated Area:</b> 5347.73 Sq. Mtr. (0.5348 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलीप बाबुराव बनकर (Khata: 119)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.769583,18.0928135,0 74.7694001,18.0921573,0 74.7692095,18.0919132,0 74.768949,18.0919615,0 74.7688615,18.0919776,0 74.7690712,18.0929078,0 74.769583,18.0928135,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> L2ysMemsRLC7cWzK8xHZ0g<br/>
+        <b>Calculated Area:</b> 8034.49 Sq. Mtr. (0.8034 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामहरी धोंडीबा बनकर (Khata: 117)<br/>• बाबासो अर्जुन करगळ, छबुराव अर्जुन करगळ (Khata: 954)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7690712,18.0929078,0 74.7688615,18.0919776,0 74.768949,18.0919615,0 74.7689163,18.0918238,0 74.7691861,18.0917459,0 74.7693307,18.0917838,0 74.769297,18.0916044,0 74.7683527,18.091641,0 74.7685634,18.0924331,0 74.7684585,18.0925126,0 74.7686187,18.0929768,0 74.7690712,18.0929078,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> F23ETw30Tza7_YnTjwwyuw<br/>
+        <b>Calculated Area:</b> 20372.98 Sq. Mtr. (2.0373 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दशरथ काशीनाथ बनकर (Khata: 110)<br/>• हेमंत काशीनाथ बनकर (Khata: 111)<br/>• सदाशिव भानुदास बनकर (Khata: 113)<br/>• बबन भानुदास बनकर (Khata: 114)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7687306,18.0933421,0 74.7686187,18.0929768,0 74.7684585,18.0925126,0 74.7685634,18.0924331,0 74.7683527,18.091641,0 74.7682112,18.0911229,0 74.7677541,18.0911496,0 74.7677725,18.0919042,0 74.7679887,18.0918833,0 74.7680265,18.0923521,0 74.7674305,18.0924447,0 74.7674226,18.0925871,0 74.7677772,18.093514,0 74.7687306,18.0933421,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> tVMFjTs_RxC7po0q0gICAQ<br/>
+        <b>Calculated Area:</b> 4108.78 Sq. Mtr. (0.4109 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वसंत  ज्ञानदेव  बनकर, विकी  विठ्ठल  बनकर, बापू  ज्ञानदेव  बनकर (Khata: 120)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7696759,18.0931532,0 74.769583,18.0928135,0 74.7690712,18.0929078,0 74.7686187,18.0929768,0 74.7687306,18.0933421,0 74.7696759,18.0931532,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> ORb1vWBjTQmIvsUTQbUjFg<br/>
+        <b>Calculated Area:</b> 39314.08 Sq. Mtr. (3.9314 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुभाष  प्रल्हाद  महामुनी (Khata: 1147)<br/>• सुरेश  प्रल्हाद  महामुनी (Khata: 1148)<br/>• सतेज  प्रल्हाद  महामुनी (Khata: 1149)<br/>• संजय  प्रल्हाद  महामुनी (Khata: 1150)<br/>• सिताराम दशरथ भोसले (Khata: 134)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7692212,18.094507,0 74.7701129,18.0943745,0 74.7706179,18.0943091,0 74.7712431,18.0941838,0 74.7709331,18.0930768,0 74.7709158,18.0929379,0 74.7705349,18.0929991,0 74.7696759,18.0931532,0 74.7687306,18.0933421,0 74.7677772,18.093514,0 74.7677448,18.09356,0 74.767883,18.0940115,0 74.7688608,18.0938892,0 74.7690562,18.0945321,0 74.7692212,18.094507,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> kgyRUZEeSl2EqQIuvvuKBA<br/>
+        <b>Calculated Area:</b> 7794.69 Sq. Mtr. (0.7795 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.59 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मुरुमखाणीकडे . . (Khata: 166)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.768305,18.094653,0 74.7690562,18.0945321,0 74.7688608,18.0938892,0 74.767883,18.0940115,0 74.7680829,18.0946622,0 74.768305,18.094653,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> rfrkbU4vS7-0dYsXnsA6dg<br/>
+        <b>Calculated Area:</b> 53865.11 Sq. Mtr. (5.3865 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल शिवाजी भोसले (Khata: 135)<br/>• वंदना बाबासो भोसले (Khata: 136)<br/>• बाबासो शंकर भोसले (Khata: 138)<br/>• रामदास गणपत गलांडे (Khata: 33)<br/>• रमेश गणपत गलांडे (Khata: 34)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7650471,18.0951959,0 74.7663525,18.0950568,0 74.767125,18.0949791,0 74.7680829,18.0946622,0 74.767883,18.0940115,0 74.7677448,18.09356,0 74.76576,18.0937105,0 74.7647375,18.093973,0 74.7643666,18.0944869,0 74.7644759,18.0952568,0 74.7650471,18.0951959,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> ShTs1qLaRtiT0cBztMXamQ<br/>
+        <b>Calculated Area:</b> 12837.04 Sq. Mtr. (1.2837 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ब्रम्हदेव  जगन्नाथ  लोदाडे (Khata: 1213)<br/>• दत्तु बाबु लोदाडे (Khata: 206)<br/>• भानुदास बाबु लोदाडे (Khata: 207)<br/>• हणमंत तात्याबा लोदाडे (Khata: 208)<br/>• सर्जेराव तात्याबा लोदाडे (Khata: 209)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7655972,18.0969773,0 74.7654995,18.0966593,0 74.7654133,18.0963787,0 74.7652978,18.0960045,0 74.765253,18.0958597,0 74.7652113,18.095725,0 74.7651439,18.0955069,0 74.7650915,18.0953376,0 74.7650471,18.0951959,0 74.7644759,18.0952568,0 74.7646532,18.0965225,0 74.7655122,18.096952,0 74.7656396,18.0971158,0 74.7655972,18.0969773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> j-RcwRPoQFCwRcthq4UPbg<br/>
+        <b>Calculated Area:</b> 2788.36 Sq. Mtr. (0.2788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव जगन्नाथ लोदाडे (Khata: 1050)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7657077,18.0953109,0 74.7663537,18.0952826,0 74.7663525,18.0950568,0 74.7650471,18.0951959,0 74.7650915,18.0953376,0 74.7657077,18.0953109,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> vpo7yxW2Rmu0Qizte10MTw<br/>
+        <b>Calculated Area:</b> 1277.36 Sq. Mtr. (0.1277 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सर्जेराव तात्याबा लोदाडे (Khata: 209)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7657349,18.0955009,0 74.7657077,18.0953109,0 74.7650915,18.0953376,0 74.7651439,18.0955069,0 74.7657349,18.0955009,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> AdU-FQG8T_C9laTYil_Cxw<br/>
+        <b>Calculated Area:</b> 1282.17 Sq. Mtr. (0.1282 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सर्जेराव तात्याबा लोदाडे (Khata: 209)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7660067,18.095498,0 74.7660133,18.0954039,0 74.7660903,18.0953925,0 74.7661734,18.0953929,0 74.7661849,18.0954268,0 74.7661939,18.0954958,0 74.7663553,18.0954942,0 74.7663537,18.0952826,0 74.7657077,18.0953109,0 74.7657349,18.0955009,0 74.7660067,18.095498,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> 4CmrslJpRn2ACoSfOVhm5g<br/>
+        <b>Calculated Area:</b> 209.25 Sq. Mtr. (0.0209 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जगन्नाथ गोपाळा लोदाडे, दत्तु बाबु लोदाडे ए.कु.मॅ., भानुदास बाबु लोदाडे, सर्जेराव तात्याबा लोदाडे, हनुमंत तात्याबा लोदाडे, वसंत तात्याबा लोदाडे (Khata: 780)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7661939,18.0954958,0 74.7661849,18.0954268,0 74.7661734,18.0953929,0 74.7660903,18.0953925,0 74.7660133,18.0954039,0 74.7660067,18.095498,0 74.7661939,18.0954958,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> Fyco9ze7QGmY7H4XIPBwng<br/>
+        <b>Calculated Area:</b> 1512.5 Sq. Mtr. (0.1512 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तु बाबु लोदाडे (Khata: 206)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7663569,18.0957055,0 74.7663553,18.0954942,0 74.7661939,18.0954958,0 74.7660067,18.095498,0 74.7657349,18.0955009,0 74.7657659,18.0957156,0 74.7663569,18.0957055,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> R0shkAjbRVGbtNtz05qe3g<br/>
+        <b>Calculated Area:</b> 1455.18 Sq. Mtr. (0.1455 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माणिक कृष्णा घुले (Khata: 48)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7657659,18.0957156,0 74.7657349,18.0955009,0 74.7651439,18.0955069,0 74.7652113,18.095725,0 74.7657659,18.0957156,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> 4xtELKEWS4yYkAnRo96WJg<br/>
+        <b>Calculated Area:</b> 1712.99 Sq. Mtr. (0.1713 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हणमंत तात्याबा लोदाडे (Khata: 208)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7663579,18.09583,0 74.7663569,18.0957055,0 74.7657659,18.0957156,0 74.7652113,18.095725,0 74.765253,18.0958597,0 74.7663579,18.09583,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> KPUbH4-QSG-SUPdDF6witQ<br/>
+        <b>Calculated Area:</b> 2063.64 Sq. Mtr. (0.2064 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हणमंत तात्याबा लोदाडे (Khata: 208)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7663593,18.0960103,0 74.7663579,18.09583,0 74.765253,18.0958597,0 74.7652978,18.0960045,0 74.7663593,18.0960103,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> 9asKQbOCTruROjST3we8tQ<br/>
+        <b>Calculated Area:</b> 4116.48 Sq. Mtr. (0.4116 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनोद शिवाजी लोदाडे, वैभव शिवाजी लोदाडे, वैशाली विजय मोरे, जिजाबाई शिवाजी लोदाडे (Khata: 1212)<br/>• भानुदास बाबु लोदाडे (Khata: 207)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.766362,18.0963334,0 74.7663593,18.0960103,0 74.7652978,18.0960045,0 74.7654133,18.0963787,0 74.766362,18.0963334,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> v23I5aMORt6iJW1G7OadhQ<br/>
+        <b>Calculated Area:</b> 3228.05 Sq. Mtr. (0.3228 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भानुदास बाबु लोदाडे (Khata: 207)<br/>• वसंत तात्याबा लोदाडे (Khata: 985)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7663652,18.0966584,0 74.766362,18.0963334,0 74.7654133,18.0963787,0 74.7654995,18.0966593,0 74.7663652,18.0966584,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> Ogzk-4hsQ3up7hULLB3PPg<br/>
+        <b>Calculated Area:</b> 3092.49 Sq. Mtr. (0.3092 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वसंत तात्याबा लोदाडे (Khata: 985)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.766369,18.0969864,0 74.7663652,18.0966584,0 74.7654995,18.0966593,0 74.7655972,18.0969773,0 74.766369,18.0969864,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> VQe-Zys5SJyoc0TgPLikmQ<br/>
+        <b>Calculated Area:</b> 5116.18 Sq. Mtr. (0.5116 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नामदेव वाडकर, हणमंत बाबासो वाडकर (Khata: 1074)<br/>• चंद्रकांत मनाजी झेंडे (Khata: 70)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.767524,18.0969965,0 74.767489,18.0965479,0 74.7668518,18.0966219,0 74.7663652,18.0966584,0 74.766369,18.0969864,0 74.767524,18.0969965,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> 1YOISncIRi2p3_JlQlhO-A<br/>
+        <b>Calculated Area:</b> 3947.35 Sq. Mtr. (0.3947 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सोपान माणिक वाडकर (Khata: 220)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.767489,18.0965479,0 74.7674674,18.0962812,0 74.766362,18.0963334,0 74.7663652,18.0966584,0 74.7668518,18.0966219,0 74.767489,18.0965479,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> hhwvvXYMSxKfqVcYzk6Tsw<br/>
+        <b>Calculated Area:</b> 41291.83 Sq. Mtr. (4.1292 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राणी नवनाथ मारकड (Khata: 1221)<br/>• सोमनाथ शंकर लोदाडे (Khata: 204)<br/>• शंकर नामदेव लोदाडे (Khata: 205)<br/>• भारती सोमनाथ लोदाडे (Khata: 873)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7688911,18.0963975,0 74.7687911,18.0959167,0 74.768305,18.094653,0 74.7680829,18.0946622,0 74.767125,18.0949791,0 74.7663525,18.0950568,0 74.7663537,18.0952826,0 74.7663553,18.0954942,0 74.7663569,18.0957055,0 74.7663579,18.09583,0 74.7663593,18.0960103,0 74.766362,18.0963334,0 74.7674674,18.0962812,0 74.767489,18.0965479,0 74.7675007,18.0965467,0 74.7688911,18.0963975,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> 3fXnSCa6QHKb10Wdn0rhFg<br/>
+        <b>Calculated Area:</b> 12528.63 Sq. Mtr. (1.2529 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिकेत  अविनाश  लोंढे, किरण  नंदकुमार  लोंढे, किशोरी  नंदू  येसनकर, तेजस  नंदकुमार  लोंढे, दुर्योधन निवृत्ती लोंढे, परिमल  अविनाश  लोंढे, पोर्णिमा  संजय  लोंढे, प्रणिता  अविनाश  लोंढे, भारती ज्ञानदेव निकाळजे, महानंदा रामदास घोडके, मृणाल  संजय  लोंढे, वंदना  संजय  लोंढे, विमल मधुकर चव्हाण, शुभम  अविनाश  लोंढे, स्वाती  नंदकुमार  लोंढे, अशोक  युवराज  लोंढे (Khata: 203)<br/>• अनिकेत  अविनाश  लोंढे, किरण  नंदकुमार  लोंढे, किशोरी  नंदू  येसनकर, तेजस  नंदकुमार  लोंढे, दुर्योधन निवृत्ती लोंढे, परिमल  अविनाश  लोंढे, पोर्णिमा  संजय  लोंढे, प्रणिता  अविनाश  लोंढे, भारती ज्ञानदेव निकाळजे, महानंदा रामदास घोडके, मृणाल  संजय  लोंढे, वंदना  संजय  लोंढे, विमल मधुकर चव्हाण, शुभम  अविनाश  लोंढे, स्वाती  नंदकुमार  लोंढे, अशोक  युवराज  लोंढे (Khata: 203)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7694749,18.0957297,0 74.7693841,18.0951852,0 74.7692212,18.094507,0 74.7690562,18.0945321,0 74.768305,18.094653,0 74.7687911,18.0959167,0 74.7694749,18.0957297,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> wLlUCF1TQtiDmfks5PcZ2Q<br/>
+        <b>Calculated Area:</b> 7485.68 Sq. Mtr. (0.7486 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिताराम दशरथ भोसले (Khata: 134)<br/>• विठ्ठल नागु भोसले (Khata: 140)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7699196,18.0951013,0 74.7702743,18.0952147,0 74.7701129,18.0943745,0 74.7692212,18.094507,0 74.7693841,18.0951852,0 74.7699196,18.0951013,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> aCjUwbdsTTW1LYu-26dwOA<br/>
+        <b>Calculated Area:</b> 4841.62 Sq. Mtr. (0.4842 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छाया विठ्ठल रुपनवर, बापूराव मारुती वाडकर, शोभा भिमराव काळे (Khata: 234)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7707632,18.0950914,0 74.7706647,18.0946169,0 74.7706179,18.0943091,0 74.7701129,18.0943745,0 74.7702743,18.0952147,0 74.7707632,18.0950914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> j-b_bl9kSIq-2VDnX5vwHg<br/>
+        <b>Calculated Area:</b> 10073.67 Sq. Mtr. (1.0074 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्योतीराम बापू दडस (Khata: 1097)<br/>• बाबा बापू दडस (Khata: 1099)<br/>• तेजश्री  माणिक  दडस, मोहिनी  नाथा  हेगडकर, अभिषेक  माणिक  दडस, भागीरथी  माणिक  दडस (Khata: 1100)<br/>• भगवान बापू दडस (Khata: 1101)<br/>• सतिश  आबा  दडस (Khata: 1312)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7715532,18.0959681,0 74.7724335,18.0956339,0 74.7721716,18.0950927,0 74.7708955,18.0955684,0 74.7709347,18.0957595,0 74.7710124,18.0960615,0 74.7710429,18.0961554,0 74.7715532,18.0959681,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> il9Xo5ZRT0OGVYWULsac7g<br/>
+        <b>Calculated Area:</b> 17665.16 Sq. Mtr. (1.7665 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादेव तात्या चव्हाण (Khata: 50)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7721716,18.0950927,0 74.771742,18.0940861,0 74.7712431,18.0941838,0 74.7706179,18.0943091,0 74.7706647,18.0946169,0 74.7707632,18.0950914,0 74.7708523,18.0954727,0 74.7708955,18.0955684,0 74.7721716,18.0950927,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> _RE-8n4IQnm4gg_IrfAEeA<br/>
+        <b>Calculated Area:</b> 8414.82 Sq. Mtr. (0.8415 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंदराव पांडुरंग काळे (Khata: 13)<br/>• भागवत पांडुरंग काळे (Khata: 14)<br/>• राजेंद्र  यशवंत  काळे, सुभद्रा  यशवंत  काळे (Khata: 15)<br/>• हणमंत पांडुरंग काळे (Khata: 16)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709347,18.0957595,0 74.7708955,18.0955684,0 74.7708523,18.0954727,0 74.7707632,18.0950914,0 74.7702743,18.0952147,0 74.7699196,18.0951013,0 74.7700259,18.0957734,0 74.7701111,18.0962474,0 74.7703461,18.0961709,0 74.7703499,18.0959595,0 74.7709347,18.0957595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> kOfaDDEXTB6LoOGJpW0d8g<br/>
+        <b>Calculated Area:</b> 4446.73 Sq. Mtr. (0.4447 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नामदेव वाडकर (Khata: 1123)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7700259,18.0957734,0 74.7699196,18.0951013,0 74.7693841,18.0951852,0 74.7694749,18.0957297,0 74.7695048,18.0959043,0 74.7700259,18.0957734,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> VeS7BlDyQPqxNQMIhtoDww<br/>
+        <b>Calculated Area:</b> 5629.62 Sq. Mtr. (0.5630 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लिहून घेणार नं २ रामचंद्र ज्ञानदेव खरात (Khata: 1218)<br/>• लिहून घेणार नं १ सौरभ बलभीम खरात (Khata: 1219)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7696087,18.0964317,0 74.7695048,18.0959043,0 74.7694749,18.0957297,0 74.7687911,18.0959167,0 74.7688911,18.0963975,0 74.7689323,18.0965634,0 74.7696087,18.0964317,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> fnBcNb8gRYOtsdnqO32YMw<br/>
+        <b>Calculated Area:</b> 9445.23 Sq. Mtr. (0.9445 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हनुमंत  पांडुरंग  काळे (Khata: 1161)<br/>• बाळकृष्ण दशरथ वाडकर (Khata: 1246)<br/>• सोमनाथ दशरथ वाडकर (Khata: 1247)<br/>• अजित  खंडू वाडकर, सुजाता  प्रमोद  माने, रंजना  खंडू  वाडकर (Khata: 293)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7701111,18.0962474,0 74.7700259,18.0957734,0 74.7695048,18.0959043,0 74.7696087,18.0964317,0 74.7697117,18.0967676,0 74.769819,18.0970953,0 74.7701196,18.0970754,0 74.7702785,18.0975939,0 74.7705192,18.0976137,0 74.7701111,18.0962474,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> uQpa0F5yQa-R_y54Lis12w<br/>
+        <b>Calculated Area:</b> 9374.06 Sq. Mtr. (0.9374 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेश भगवान वाडकर (Khata: 225)<br/>• महेंद्र सुरेश वाडकर (Khata: 1269)<br/>• सतीश चंद्रकांत वाडकर (Khata: 1270)<br/>• भामाबाई चंद्रकांत वाडकर (Khata: 227)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.77076,18.0961506,0 74.7710124,18.0960615,0 74.7709347,18.0957595,0 74.7703499,18.0959595,0 74.7703461,18.0961709,0 74.7701111,18.0962474,0 74.7705192,18.0976137,0 74.7709882,18.0976516,0 74.7704954,18.0962116,0 74.77076,18.0961506,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> Gdi4a2AfS3-FLyor5aPU6A<br/>
+        <b>Calculated Area:</b> 4989.03 Sq. Mtr. (0.4989 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत तात्याबा वाडकर (Khata: 1048)<br/>• मच्छिंद्र यशवंत वाडकर (Khata: 235)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.77076,18.0961506,0 74.7704954,18.0962116,0 74.7709882,18.0976516,0 74.7712857,18.0976749,0 74.77076,18.0961506,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> uwt0pkcCQL-KvKzEYtNEKw<br/>
+        <b>Calculated Area:</b> 11502.15 Sq. Mtr. (1.1502 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• छाया विठ्ठल रुपनवर, बापूराव मारुती वाडकर, शोभा भिमराव काळे (Khata: 234)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7719675,18.0983221,0 74.7719561,18.0980237,0 74.7722465,18.0979894,0 74.772191,18.0978218,0 74.7720765,18.0974791,0 74.7719878,18.0972154,0 74.7714617,18.0973729,0 74.7712329,18.096708,0 74.7710429,18.0961554,0 74.7710124,18.0960615,0 74.77076,18.0961506,0 74.7712857,18.0976749,0 74.7713708,18.0979211,0 74.771683,18.097924,0 74.7718004,18.0983195,0 74.7719675,18.0983221,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> sh5lCAjKTDWDB7_mu5J06A<br/>
+        <b>Calculated Area:</b> 3809.47 Sq. Mtr. (0.3809 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय प्रल्हाद मोरे (Khata: 262)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7717568,18.0965381,0 74.7715532,18.0959681,0 74.7710429,18.0961554,0 74.7712329,18.096708,0 74.7717568,18.0965381,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> cvTo6mtrSKWzEaOMvBFfGQ<br/>
+        <b>Calculated Area:</b> 7431.54 Sq. Mtr. (0.7432 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भागुबाई मारुती वाडकर, संदिप मारुती वाडकर, बापुराव मारुती वाडकर (Khata: 868)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7727041,18.0962304,0 74.7726838,18.0961331,0 74.7726262,18.0958687,0 74.7724335,18.0956339,0 74.7715532,18.0959681,0 74.7717568,18.0965381,0 74.7727041,18.0962304,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> wKIz-2tzQvaZo_yXA5X0kA<br/>
+        <b>Calculated Area:</b> 5912.84 Sq. Mtr. (0.5913 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा दत्तु वाडकर (Khata: 1124)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7724556,18.097075,0 74.7723069,18.0967046,0 74.7727674,18.0965447,0 74.7727041,18.0962304,0 74.7717568,18.0965381,0 74.7719878,18.0972154,0 74.7724556,18.097075,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> xpBi5M9USPCIZfQjnNdUZA<br/>
+        <b>Calculated Area:</b> 2135.84 Sq. Mtr. (0.2136 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7728451,18.0969582,0 74.7728306,18.0968751,0 74.7727674,18.0965447,0 74.7723069,18.0967046,0 74.7724556,18.097075,0 74.7728451,18.0969582,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> G5V3M_S-ScmxzIbtLFWvyw<br/>
+        <b>Calculated Area:</b> 4564.78 Sq. Mtr. (0.4565 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष पांडुरंग खरात (Khata: 1220)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7719878,18.0972154,0 74.7717568,18.0965381,0 74.7712329,18.096708,0 74.7714617,18.0973729,0 74.7719878,18.0972154,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> zHsG8L9xR06rGVSctSp8QQ<br/>
+        <b>Calculated Area:</b> 3467.8 Sq. Mtr. (0.3468 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश नारायण वाडकर (Khata: 221)<br/>• विजय नारायण वाडकर (Khata: 291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7729126,18.0973594,0 74.7728451,18.0969582,0 74.7724556,18.097075,0 74.7719878,18.0972154,0 74.7720765,18.0974791,0 74.7729126,18.0973594,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> uibWbsrzQcejRz2QQtR2Lg<br/>
+        <b>Calculated Area:</b> 3705.13 Sq. Mtr. (0.3705 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुरेश भगवान वाडकर (Khata: 225)<br/>• आप्पासाहेब बाबुराव कोकरे (Khata: 1042)<br/>• उज्वला अशोक हरणवर, सतिश  चंद्रकांत वाडकर, सागर चंद्रकांत वाडकर, भामाबाई चंद्रकांत वाडकर (Khata: 232)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7727846,18.0978191,0 74.7729612,18.0976555,0 74.772927,18.0974472,0 74.7729126,18.0973594,0 74.7720765,18.0974791,0 74.772191,18.0978218,0 74.7727846,18.0978191,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> _9P-zry5ScyrupF8BC4ZRA<br/>
+        <b>Calculated Area:</b> 1454.47 Sq. Mtr. (0.1454 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नामदेव वाडकर (Khata: 1123)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7727846,18.0978191,0 74.772191,18.0978218,0 74.7722465,18.0979894,0 74.7723299,18.0982397,0 74.7727846,18.0978191,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> kN4zxZmJQiq0DCIoRRXqHg<br/>
+        <b>Calculated Area:</b> 1219.33 Sq. Mtr. (0.1219 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत तात्याबा वाडकर (Khata: 1048)<br/>• वसंत खंडू मोहोळकर (Khata: 158)<br/>• मच्छिंद्र यशवंत वाडकर (Khata: 235)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7723299,18.0982397,0 74.7722465,18.0979894,0 74.7719561,18.0980237,0 74.7719675,18.0983221,0 74.7722362,18.0983263,0 74.7723299,18.0982397,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> kLGoErq9QUmGtlMML5Y3RQ<br/>
+        <b>Calculated Area:</b> 3897.67 Sq. Mtr. (0.3898 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश नारायण वाडकर (Khata: 221)<br/>• विजय नारायण वाडकर (Khata: 291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7715607,18.0984291,0 74.7716007,18.0983162,0 74.7718004,18.0983195,0 74.771683,18.097924,0 74.7713708,18.0979211,0 74.771503,18.0983046,0 74.7712473,18.0983027,0 74.7709717,18.0983005,0 74.7694253,18.0982852,0 74.7694296,18.0983612,0 74.7715607,18.0984291,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> Hie81ctoTQSGHff7dAX3mA<br/>
+        <b>Calculated Area:</b> 1094.41 Sq. Mtr. (0.1094 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा दत्तु वाडकर (Khata: 1124)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7713708,18.0979211,0 74.7711377,18.097919,0 74.7712473,18.0983027,0 74.771503,18.0983046,0 74.7713708,18.0979211,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> BXbIFBUISi21C5Kn-f96FQ<br/>
+        <b>Calculated Area:</b> 1248.53 Sq. Mtr. (0.1249 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा  दत्तू  वाडकर, उत्तम  नामदेव  वाडकर, एकनाथ बाबासो वाडकर, गोपाळा दौलता वाडकर, गोविंद रामा वाडकर, पांडुरंग हरी वाडकर, बाबु यशवंत वाडकर, महादु तात्या वाडकर ए.कु.मॅ., हनूमंत बाबासो वाडकर (Khata: 320)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7712473,18.0983027,0 74.7711377,18.097919,0 74.7708564,18.0979162,0 74.7709717,18.0983005,0 74.7712473,18.0983027,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> vCfI0XvmT7-QsJ7AiFEnGg<br/>
+        <b>Calculated Area:</b> 4136.69 Sq. Mtr. (0.4137 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा दत्तु वाडकर (Khata: 1124)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7708564,18.0979162,0 74.7711377,18.097919,0 74.7713708,18.0979211,0 74.7712857,18.0976749,0 74.7709882,18.0976516,0 74.7705192,18.0976137,0 74.7702785,18.0975939,0 74.7700739,18.0975771,0 74.770186,18.0979416,0 74.7708564,18.0979162,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> -KN-O3xoTRK2927jG5IpOA<br/>
+        <b>Calculated Area:</b> 9671.07 Sq. Mtr. (0.9671 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महादू तात्या वाडकर ए.कु.मॅ. (Khata: 226)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709717,18.0983005,0 74.7708564,18.0979162,0 74.770186,18.0979416,0 74.7700739,18.0975771,0 74.7699768,18.0975679,0 74.7693819,18.0975111,0 74.7693975,18.0977908,0 74.7694202,18.0981932,0 74.7694253,18.0982852,0 74.7709717,18.0983005,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> I7-dOchgT22uqCv_lCuQOA<br/>
+        <b>Calculated Area:</b> 5199.53 Sq. Mtr. (0.5200 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नामदेव वाडकर (Khata: 1123)<br/>• विठ्ठल नागु भोसले (Khata: 140)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)<br/>• संजय शिवाजी भोसले (Khata: 986)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.769819,18.0970953,0 74.7697117,18.0967676,0 74.7690191,18.0968353,0 74.7690775,18.0970858,0 74.7693601,18.0971004,0 74.7693819,18.0975111,0 74.7699768,18.0975679,0 74.769819,18.0970953,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> TuZ9NDHHRaCQmEUQzWKNIw<br/>
+        <b>Calculated Area:</b> 12438.46 Sq. Mtr. (1.2438 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुणा दत्तु वाडकर, उत्तम नामदेव वाडकर (Khata: 1115)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7690775,18.0970858,0 74.7690191,18.0968353,0 74.7697117,18.0967676,0 74.7696087,18.0964317,0 74.7689323,18.0965634,0 74.7688911,18.0963975,0 74.7675007,18.0965467,0 74.767489,18.0965479,0 74.767524,18.0969965,0 74.7690775,18.0970858,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> nHdmb0MCRVKYZxpNvZ81kg<br/>
+        <b>Calculated Area:</b> 29525.93 Sq. Mtr. (2.9526 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पोपट विठ्ठल भोसले (Khata: 1301)<br/>• सोमनाथ विठ्ठल भोसले, पोपट विठ्ठल भोसले (Khata: 139)<br/>• विठ्ठल नागु भोसले (Khata: 140)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7693975,18.0977908,0 74.7693819,18.0975111,0 74.7693601,18.0971004,0 74.7690775,18.0970858,0 74.767524,18.0969965,0 74.766369,18.0969864,0 74.7655972,18.0969773,0 74.7656396,18.0971158,0 74.7660703,18.0976721,0 74.7693975,18.0977908,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> CpdBTkg4ToSMFZOKE9IDzg<br/>
+        <b>Calculated Area:</b> 18103.6 Sq. Mtr. (1.8104 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.22 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंगल शिवाजी भोसले (Khata: 135)<br/>• वंदना बाबासो भोसले (Khata: 136)<br/>• बाबासो शंकर भोसले (Khata: 138)<br/>• संजय शिवाजी भोसले (Khata: 986)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7690015,18.0982083,0 74.7694202,18.0981932,0 74.7693975,18.0977908,0 74.7660703,18.0976721,0 74.7664932,18.0982479,0 74.7684466,18.098228,0 74.7690015,18.0982083,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> G3ob3K7fT_qW1pNymdZ-jQ<br/>
+        <b>Calculated Area:</b> 1075.15 Sq. Mtr. (0.1075 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिताराम दशरथ माळी (Khata: 1137)<br/>• सोमनाथ विठ्ठल भोसले, पोपट विठ्ठल भोसले (Khata: 139)<br/>• संजय शिवाजी भोसले (Khata: 986)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7694296,18.0983612,0 74.7694253,18.0982852,0 74.7694202,18.0981932,0 74.7690015,18.0982083,0 74.7690353,18.0983306,0 74.7691759,18.0983403,0 74.769256,18.0985011,0 74.7694384,18.0985118,0 74.7694296,18.0983612,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> naEK0_JqTYmCqgyMDp0fvQ<br/>
+        <b>Calculated Area:</b> 7591.06 Sq. Mtr. (0.7591 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश  पांडुरंग  धापटे, अबासो भगवान  भरणे (Khata: 1204)<br/>• आबासो भगवान भरणे (Khata: 1209)<br/>• मंगल शिवाजी भोसले (Khata: 135)<br/>• वंदना बाबासो भोसले (Khata: 136)<br/>• बाबासो शंकर भोसले (Khata: 138)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7715607,18.0984291,0 74.7694296,18.0983612,0 74.7694384,18.0985118,0 74.7694446,18.0986205,0 74.7714321,18.098793,0 74.7715607,18.0984291,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> TqH4iZJpSFaLC6hIFlU_Cw<br/>
+        <b>Calculated Area:</b> 29824.78 Sq. Mtr. (2.9825 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बायडाबाई हरिदास शिंदे, सतिष नाना शिंदे, अंजनाबाई भिकु शिंदे, गणपत नाना शिंदे (Khata: 1037)<br/>• सिताराम दशरथ माळी (Khata: 1137)<br/>• उल्केश  दत्तात्रय  जगदाळे, किसन  दिनकर  जाधव (Khata: 1234)<br/>• तात्याबा सिताराम भोसले (Khata: 132)<br/>• अर्जुन सिताराम भोसले (Khata: 133)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7695052,18.0990073,0 74.7713317,18.0990755,0 74.7714321,18.098793,0 74.7694446,18.0986205,0 74.7694384,18.0985118,0 74.769256,18.0985011,0 74.7691759,18.0983403,0 74.7690353,18.0983306,0 74.7690015,18.0982083,0 74.7684466,18.098228,0 74.7664932,18.0982479,0 74.7669594,18.0989744,0 74.7672662,18.0989875,0 74.76948,18.098926,0 74.7695052,18.0990073,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> VDyl4JpGRSWWTzkf7WS94g<br/>
+        <b>Calculated Area:</b> 7907.92 Sq. Mtr. (0.7908 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.16 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल नागु भोसले (Khata: 140)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7711901,18.0994719,0 74.7713317,18.0990755,0 74.7695052,18.0990073,0 74.769626,18.0993936,0 74.770929,18.0994733,0 74.7711901,18.0994719,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> kZY2EY_pSqqqoVSJoQ3A6g<br/>
+        <b>Calculated Area:</b> 201540.39 Sq. Mtr. (20.1540 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो मार्तंडराव पाटील (Khata: 1128)<br/>• दिपक दादासाहेब पाटील, संजीव बलभिम पाटील, अरविंद बलभिम पाटील, विजय दादासाहेब पाटील, सुभाष बलभिम पाटील, सुरेंद्रनाथ बलभिम पाटील, निर्मला दादासाहेब पाटील (Khata: 1129)<br/>• बाबासो शंकरराव पाटील (Khata: 1130)<br/>• श्रेयस अनिरुध्द पाटील, अदिराज प्रदीप पाटील (Khata: 1131)<br/>• यशवंत सुरेश लोदाडे, महादेव  हेमंत  लोदाडे, राजेंद्रकुमार सुरेश लोदाडे, संगिता  संदिप  राजेपांढरे, नरेंद्र सुरेश लोदाडे, इंदुबाई  हेमंत  लोदाडे, मिनाक्षी मोहन आदूर (Khata: 1132)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7710367,18.1027755,0 74.7712712,18.1021395,0 74.771378,18.1013634,0 74.7712253,18.0995958,0 74.7711901,18.0994719,0 74.770929,18.0994733,0 74.769626,18.0993936,0 74.7695052,18.0990073,0 74.76948,18.098926,0 74.7672662,18.0989875,0 74.7669594,18.0989744,0 74.7666369,18.0999811,0 74.7660429,18.101079,0 74.7663848,18.1016362,0 74.7671094,18.1027417,0 74.7679109,18.1027482,0 74.7686625,18.1028525,0 74.7710367,18.1027755,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> Rr6rK3uAT8q1fhm-cHuN3g<br/>
+        <b>Calculated Area:</b> 17542.72 Sq. Mtr. (1.7543 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.035 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास पंडित लांडगे (Khata: 1010)<br/>• केदार प्रकाश वाघमोडे (Khata: 1237)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7709512,18.1030067,0 74.7710367,18.1027755,0 74.7686625,18.1028525,0 74.7679109,18.1027482,0 74.7671094,18.1027417,0 74.767508,18.1033459,0 74.768237,18.1033249,0 74.7709512,18.1030067,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> lg--dagxQW-BY3Y_CTd_fA<br/>
+        <b>Calculated Area:</b> 46893.48 Sq. Mtr. (4.6893 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास पंडित लांडगे (Khata: 1010)<br/>• अंबादास बापूराव लांडगे (Khata: 1086)<br/>• दादा बापूराव लांडगे (Khata: 1087)<br/>• मंदार प्रकाश वाघमोडे (Khata: 1162)<br/>• पांडुरंग तुकाराम बोंद्रे, दादा आण्णा सांगळे, दयानंद दत्तात्रय सांगळे, गणेश पोपट सांगळे, तात्याराम तुकाराम बोंद्रे, गुण्याबा राघू बोंद्रे, भाऊ गुलाब सांगळे, महादेव भाऊ सांगळे, बाळासो पोपट सांगळे (Khata: 1184)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7702958,18.1046438,0 74.7708247,18.1033492,0 74.7709512,18.1030067,0 74.768237,18.1033249,0 74.767508,18.1033459,0 74.7679793,18.1040575,0 74.7680987,18.104684,0 74.7702775,18.104645,0 74.7702958,18.1046438,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> yUmhoc7qRxuwDgySx4avtg<br/>
+        <b>Calculated Area:</b> 49777.33 Sq. Mtr. (4.9777 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सचिन बजरंग वाघमोडे (Khata: 1090)<br/>• शुभांगी सचिन वाघमोडे (Khata: 1091)<br/>• लिलावती बजरंग वाघमोडे (Khata: 250)<br/>• पुष्पा प्रकाश वाघमोडे (Khata: 251)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7734195,18.1045463,0 74.7733847,18.102764,0 74.7715887,18.1027599,0 74.7709704,18.1044361,0 74.7709376,18.1046065,0 74.7725135,18.1047617,0 74.7732836,18.1048322,0 74.7734195,18.1045463,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109/X</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109/X<br/>
+        <b>Plot ID:</b> W7OAgbGjQTS1J7T9jXJ3LA<br/>
+        <b>Calculated Area:</b> 10470.12 Sq. Mtr. (1.0470 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमर  सदाशिव  मोहळकर, अनुराधा  निखील  शेंडे, प्रताप  खंडू  मोहोळकर, वसंत  खंडू  मोहोळकर, श्रीकांत  खंडू  मोहोळकर, सुषमा  सदाशिव  मोहोळकर, शोभा  खंडू  मोहोळकर (Khata: 156)<br/>• सीमा वसंत मोहोळकर (Khata: 1104)<br/>• रोहित वसंत मोहोळकर (Khata: 1236)<br/>• हर्षवर्धन प्रताप मोहोळकर (Khata: 1163)<br/>• प्रताप खंडू मोहोळकर (Khata: 1111)<br/>...and 20 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7757037,18.1026394,0 74.7756974,18.1024283,0 74.7756953,18.1023471,0 74.7756975,18.1020552,0 74.7740126,18.1021277,0 74.7740093,18.1026041,0 74.7757037,18.1026394,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> P31eR8q8QHq7zwBsglo-xg<br/>
+        <b>Calculated Area:</b> 35643.19 Sq. Mtr. (3.5643 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजवर्धन  निलेश  पाटील (Khata: 1093)<br/>• आशुतोष  निलेश  पाटील (Khata: 1197)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7759088,18.0989868,0 74.7757987,18.0980055,0 74.7751512,18.0981332,0 74.7742634,18.0978319,0 74.7740484,18.0978289,0 74.7736576,18.0977906,0 74.7731313,18.0983496,0 74.7730821,18.0984598,0 74.773139,18.0991995,0 74.7759088,18.0989868,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> VoCgcXtXRwepJ8JzxG6yhw<br/>
+        <b>Calculated Area:</b> 15003.48 Sq. Mtr. (1.5003 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रकाश साहेबराव वाडकर (Khata: 1088)<br/>• सुजाता अजय रणमोडे (Khata: 1114)<br/>• रोहित श्रीमंत बनकर, हेमंत काशिनाथ बनकर (Khata: 1152)<br/>• दिलावर वजीर मुलाणी (Khata: 1165)<br/>• राजकुमार चाँदु भोसले (Khata: 142)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7758152,18.0975079,0 74.7758165,18.0974785,0 74.7758356,18.0972321,0 74.7740992,18.0967981,0 74.7737476,18.0968064,0 74.7728306,18.0968751,0 74.7728451,18.0969582,0 74.7729126,18.0973594,0 74.772927,18.0974472,0 74.7731144,18.0974252,0 74.7731297,18.0975394,0 74.7738308,18.0972141,0 74.7758152,18.0975079,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> N7Pw8A_dSumXM4CQOQd9PQ<br/>
+        <b>Calculated Area:</b> 12091.93 Sq. Mtr. (1.2092 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मुंगाजी बाबुराव सांगळे, लक्ष्मण नामदेव खारतोडे, शिवाजी बाबुराव सांगळे, जनार्दन बाबुराव सांगळे, भामाबाई यशवंत सांगळे, सुरेश जंगलू लोंढे, धनंजय बापूराव सांगळे (Khata: 1141)<br/>• धनंजय बापुराव सांगळे, रहिमान  शहाबुद्दीन  मुलाणी, लक्ष्मण नामदेव खारतोडे, मुगाजी  बाबुराव  सांगळे, बाळासो मारुती मेरगळ, सुरेश जंगलू लोंढे, अमजद  शहाबुद्दीन  मुलाणी, जनार्दन बाबुराव सांगळे, भामाबाई यशवंत सांगळे, शिवाजी बाबुराव सांगळे (Khata: 1142)<br/>• शिवाजी भगवान वाडकर (Khata: 1143)<br/>• बकुल अनिल चुघ (Khata: 1302)<br/>• देवीदास भगवान वाडकर (Khata: 222)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.775881,18.0966627,0 74.7747477,18.0966211,0 74.7740126,18.0965813,0 74.7727674,18.0965447,0 74.7728306,18.0968751,0 74.7737476,18.0968064,0 74.7740992,18.0967981,0 74.7758356,18.0972321,0 74.7758571,18.0969597,0 74.775881,18.0966627,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> A_fQ2NNqSvOtg0U9Q_9RJQ<br/>
+        <b>Calculated Area:</b> 16736.87 Sq. Mtr. (1.6737 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नर्मदाबाई दशरथ वाडकर (Khata: 219)<br/>• सोपान माणिक वाडकर (Khata: 220)<br/>• प्रकाश नारायण वाडकर (Khata: 221)<br/>• विजय नारायण वाडकर (Khata: 291)<br/>• छबाताई नारायण वाडकर (Khata: 292)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.775881,18.0966627,0 74.7759007,18.0964214,0 74.7747905,18.0962601,0 74.774764,18.0959616,0 74.7726838,18.0961331,0 74.7727041,18.0962304,0 74.7727674,18.0965447,0 74.7740126,18.0965813,0 74.7747477,18.0966211,0 74.775881,18.0966627,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> RFzg0z4EQhyt8cC2LxLSHA<br/>
+        <b>Calculated Area:</b> 4901.03 Sq. Mtr. (0.4901 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.015 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित  खंडू वाडकर, सुजाता  प्रमोद  माने, रंजना  खंडू  वाडकर (Khata: 293)<br/>• लालासो साधु वाडकर (Khata: 294)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7759262,18.0961191,0 74.7759379,18.0959874,0 74.774764,18.0959616,0 74.7747905,18.0962601,0 74.7759007,18.0964214,0 74.7759262,18.0961191,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> 2LH4XxxQS2-UMlvMYcAwtg<br/>
+        <b>Calculated Area:</b> 9377.5 Sq. Mtr. (0.9377 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उत्तम नामदेव वाडकर (Khata: 1123)<br/>• अरुणा दत्तु वाडकर (Khata: 1124)<br/>• एकनाथ  बाबासो  वाडकर, हनूमंत  बाबासो  वाडकर (Khata: 239)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.774764,18.0959616,0 74.7759379,18.0959874,0 74.7759611,18.0957457,0 74.7726142,18.0958135,0 74.7726262,18.0958687,0 74.7726838,18.0961331,0 74.774764,18.0959616,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> GvlCju9eT1uFUwZRIR-rcA<br/>
+        <b>Calculated Area:</b> 88580.45 Sq. Mtr. (8.8580 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीमंत गणपत बनकर (Khata: 105)<br/>• पोपट गणपत बनकर (Khata: 108)<br/>• काशिनाथ गणपत बनकर (Khata: 109)<br/>• भानुदास गणपत बनकर (Khata: 112)<br/>• चंद्रकांत मनाजी झेंडे (Khata: 70)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7759611,18.0957457,0 74.7759884,18.0954937,0 74.7761107,18.0944342,0 74.7761836,18.093711,0 74.7761869,18.0936805,0 74.771742,18.0940861,0 74.7721716,18.0950927,0 74.7724335,18.0956339,0 74.7726262,18.0958687,0 74.7726142,18.0958135,0 74.7759611,18.0957457,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> mY3A-JysTT6mFOfX1KqDYw<br/>
+        <b>Calculated Area:</b> 199270.48 Sq. Mtr. (19.9270 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• महाराष्ट्र  औद्योगिक  विकास महामंडळ (Khata: 1307)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.771742,18.0940861,0 74.7761869,18.0936805,0 74.7763226,18.0923786,0 74.7762919,18.0920387,0 74.7763098,18.0917622,0 74.7763248,18.0916027,0 74.7763951,18.0908541,0 74.7764114,18.0904456,0 74.7764262,18.0900727,0 74.776439,18.0897524,0 74.7765112,18.0887087,0 74.7765167,18.0884916,0 74.776121,18.0884349,0 74.7760878,18.0881365,0 74.7733812,18.0884868,0 74.7735097,18.0889256,0 74.7736585,18.0894397,0 74.7737913,18.089877,0 74.7741672,18.0911783,0 74.7741901,18.0912641,0 74.7743078,18.0917208,0 74.7743844,18.0920068,0 74.7744356,18.0921911,0 74.7744989,18.0924306,0 74.7709158,18.0929379,0 74.7709331,18.0930768,0 74.7712431,18.0941838,0 74.771742,18.0940861,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> R6kavGvJRJ6vkaBEyRKP-A<br/>
+        <b>Calculated Area:</b> 1644.03 Sq. Mtr. (0.1644 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजकुमार चांदू भोसले (Khata: 1201)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7765241,18.0881139,0 74.7760878,18.0881365,0 74.776121,18.0884349,0 74.7765167,18.0884916,0 74.7765241,18.0881139,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> RPuDApbjR8GRNCpE3SBx-A<br/>
+        <b>Calculated Area:</b> 449.67 Sq. Mtr. (0.0450 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0038 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश राजेंद्र खरवडे (Khata: 1116)<br/>• विठ्ठल महादेव खरवडे (Khata: 1117)<br/>• रेवणसिध्द महालिंग खरवडे (Khata: 1118)<br/>• शोभा विठ्ठल महाजन, कांताबाई माधव गारुळे, सुरेखा सुरेश नरुळे, लक्ष्मीबाई विश्वनाथ पापत, मंगल माधव कोठावळे (Khata: 1144)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7765357,18.0877874,0 74.776538,18.0877253,0 74.7765377,18.0876547,0 74.7762584,18.087646,0 74.7762822,18.0878008,0 74.7765357,18.0877874,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> NkHygPhmS-GuvQaKAKFVew<br/>
+        <b>Calculated Area:</b> 617.79 Sq. Mtr. (0.0618 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अक्षय राजकुमार भोसले (Khata: 1279)<br/>• दिक्षय दिलीप भोसले (Khata: 1280)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7765377,18.0876547,0 74.7765359,18.0874842,0 74.776228,18.0874549,0 74.7762584,18.087646,0 74.7765377,18.0876547,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> sKRtXxUQRraja-PifG-sew<br/>
+        <b>Calculated Area:</b> 313.46 Sq. Mtr. (0.0313 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राष्ट्रपती भारत  सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1295)<br/>• राजकुमार चाँदु भोसले (Khata: 142)<br/>• हनुमंत एकनाथ ठोंबरे, वसंत एकनाथ ठोंबरे (Khata: 296)<br/>• अलका नामदेव लोहकरे, दिलीप नामदेव लोहकरे (Khata: 303)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7762584,18.087646,0 74.776228,18.0874549,0 74.7760982,18.0874443,0 74.7761112,18.0876421,0 74.7762584,18.087646,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> lWOhmppqRzi9l2uP-oCicw<br/>
+        <b>Calculated Area:</b> 291.46 Sq. Mtr. (0.0291 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र  प्रभाकर  कुंभार, गजानन  प्रभाकर  कुंभार (Khata: 1232)<br/>• अंजली  प्रितम  व्होरा, राजेश  अनिलकुमार  शहा, वैशाली  अनिलकुमार  शहा (Khata: 1233)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7762822,18.0878008,0 74.7762584,18.087646,0 74.7761112,18.0876421,0 74.776121,18.0878097,0 74.7762822,18.0878008,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> 7S9xWcGMQG6sePEmIUI10g<br/>
+        <b>Calculated Area:</b> 559.61 Sq. Mtr. (0.0560 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश राजेंद्र खरवडे (Khata: 1116)<br/>• विठ्ठल महादेव खरवडे (Khata: 1117)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.776121,18.0878097,0 74.7761112,18.0876421,0 74.7760982,18.0874443,0 74.7759546,18.0874329,0 74.7760107,18.0878192,0 74.776121,18.0878097,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>124</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 124<br/>
+        <b>Plot ID:</b> yZpiOAoSRHOOoADKrT-ASA<br/>
+        <b>Calculated Area:</b> 609.17 Sq. Mtr. (0.0609 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• वसंत एकनाथ ठोंबरे (Khata: 274)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7760107,18.0878192,0 74.7759546,18.0874329,0 74.7758311,18.0874312,0 74.7758736,18.0878375,0 74.7760107,18.0878192,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>125</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 125<br/>
+        <b>Plot ID:</b> BuUctFPGTyWULQMFchOn8A<br/>
+        <b>Calculated Area:</b> 597.92 Sq. Mtr. (0.0598 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कांताबाई हनुमंत ठोंबरे, हनुमंत एकनाथ ठोंबरे, गणेश वसंत ठोंबरे (Khata: 217)<br/>• शशीकांत बाबुराव चव्हाण (Khata: 300)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7758736,18.0878375,0 74.7758311,18.0874312,0 74.7756838,18.0874291,0 74.7757758,18.0878502,0 74.7758736,18.0878375,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>126</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 126<br/>
+        <b>Plot ID:</b> AJkgLITRSv6AZywhCR9sTg<br/>
+        <b>Calculated Area:</b> 1101.33 Sq. Mtr. (0.1101 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजली प्रीतम व्होरा, राजेश अनिलकुमार शहा, अंजली  प्रितम व्होरा (Khata: 1140)<br/>• दामू दौला सोनवणे (Khata: 1145)<br/>• अक्षय राजकुमार भोसले (Khata: 1277)<br/>• दिक्षय दिलीप भोसले (Khata: 1278)<br/>• संजय बाबुराव बोराडे, सुवर्णा लक्ष्मण बोराडे (Khata: 68)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7765341,18.0873972,0 74.775648,18.087281,0 74.7756838,18.0874291,0 74.7758311,18.0874312,0 74.7759546,18.0874329,0 74.7760982,18.0874443,0 74.776228,18.0874549,0 74.7765359,18.0874842,0 74.7765341,18.0873972,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>127</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 127<br/>
+        <b>Plot ID:</b> e8qBN7ztRYOTwdVTwQ-PIQ<br/>
+        <b>Calculated Area:</b> 1654.48 Sq. Mtr. (0.1654 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेश अनिलकुमार शहा, अंजली  प्रितम व्होरा, अंजली प्रीतम व्होरा (Khata: 1140)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• शाहू  नाना  पाटील (Khata: 24)<br/>• स्वाती  प्रितमकुमार  अष्टीकर, संदिप  सुभाषचंद्र  शहा, भावना  सुभाषचंद्र  शहा (Khata: 256)<br/>• राजेंद्र पांडुरंग काळे, संजय पांडुरंग काळे (Khata: 44)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7757758,18.0878502,0 74.7756838,18.0874291,0 74.775648,18.087281,0 74.7754433,18.0872651,0 74.7755107,18.0878851,0 74.7757758,18.0878502,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>128</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 128<br/>
+        <b>Plot ID:</b> Y3MCrHSHRPe3rZuq3UM0FA<br/>
+        <b>Calculated Area:</b> 4757.46 Sq. Mtr. (0.4757 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.015 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोषी  ओमप्रकाश भाटीया, योगेश  ओमप्रकाश भाटीया (Khata: 1186)<br/>• भारत लक्ष्मीनारायण भाटीया, यशपाल लक्ष्मीनारायण भाटीया, रमेश लक्ष्मीनारायण भाटीया, आशा सुनील  भाटीया, रवींद्र लक्ष्मीनारायण भाटीया, राजकुमार लक्ष्मीनारायण भाटीया, सतीश लक्ष्मीनारायण भाटीया (Khata: 1187)<br/>• दिलीप  देवकीनंदन  भाटीया, आयुष घनशाम भाटिया, हरिष  देवकीनंदन  भाटीया, जगन्नाथ  देवकीनंदन भाटीया (Khata: 1188)<br/>• सुमित  कैलास  भाटीया, प्रेमचंद  चुनीलाल  भाटीया, विनोद  चुनीलाल  भाटीया, अशोक चुनीलाल भाटीया (Khata: 1189)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7755107,18.0878851,0 74.7754433,18.0872651,0 74.7748467,18.0872195,0 74.7749178,18.0879621,0 74.7755107,18.0878851,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>129</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 129<br/>
+        <b>Plot ID:</b> wLtwJQkLQlOSJatsp27XKQ<br/>
+        <b>Calculated Area:</b> 18069.18 Sq. Mtr. (1.8069 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रस्ता रुंदीकरण  मनिषा संजीव पाटील (Khata: 1177)<br/>• मनीषा संजीव पाटील (Khata: 1084)<br/>• मा.राष्ट्रपती भारत सरकार रस्ते वाहतुक व महामार्ग मंत्रालय (Khata: 1291)<br/>• मनीषा संजीव पाटील (Khata: 1084)<br/>• मनीषा संजीव पाटील, विजय दादासाहेब पाटील, सुभाष बलभीमराव पाटील, सुरेंद्रनाथ बलभीमराव पाटील, निर्मला दादासाहेब पाटील, अरविंद बलभीमराव पाटील, दिपक दादासाहेब पाटील (Khata: 1083)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7749178,18.0879621,0 74.7748467,18.0872195,0 74.7741205,18.0871685,0 74.7729396,18.0873133,0 74.773225,18.0881645,0 74.7749178,18.0879621,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>130</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 130<br/>
+        <b>Plot ID:</b> sghW1EWUS92JgcomZb5CVQ<br/>
+        <b>Calculated Area:</b> 7408.79 Sq. Mtr. (0.7409 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ललिता  चंद्रकांत  मोहोळकर (Khata: 1058)<br/>• राजेश  राजकुमार  सोनार, सुशिल  राजकुमार  सोनार (Khata: 1235)<br/>• फिरोज जमाल सय्यद, सुरज जमाल सय्यद, अमजद जमाल सय्यद (Khata: 1260)<br/>• प्रफुल्ल लक्ष्मण मोहोळकर (Khata: 305)<br/>• श्रीरंग पांडुरंग चव्हाण (Khata: 52)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.773225,18.0881645,0 74.7729396,18.0873133,0 74.7721164,18.0873384,0 74.7723538,18.0880893,0 74.773075,18.0880398,0 74.7730933,18.0881799,0 74.773225,18.0881645,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>131</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 131<br/>
+        <b>Plot ID:</b> aOLkbvjRQ-m5U_eHv4JwFg<br/>
+        <b>Calculated Area:</b> 1371.78 Sq. Mtr. (0.1372 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.4 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मुरुमखाणीकडे . . (Khata: 166)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7730933,18.0881799,0 74.773075,18.0880398,0 74.7723538,18.0880893,0 74.7724127,18.0882757,0 74.7730933,18.0881799,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>132</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 132<br/>
+        <b>Plot ID:</b> RK_cNL2BSBuKxYURCaOYmg<br/>
+        <b>Calculated Area:</b> 3799.08 Sq. Mtr. (0.3799 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गिरीश शंकर कुलकर्णी एकुम्या (Khata: 1243)<br/>• प्रभावती नरहर महाजन (Khata: 1249)<br/>• वृंदा हनुमंत मुळे (Khata: 1250)<br/>• संजय रघुनाथ मुळे (Khata: 542)<br/>• महादेव रामदास पाठक (Khata: 543)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7719236,18.0873454,0 74.7715239,18.0873619,0 74.7717569,18.0881983,0 74.7721279,18.0881651,0 74.7719236,18.0873454,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>133</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 133<br/>
+        <b>Plot ID:</b> pAe8ARzgQouuatx2XgFDZQ<br/>
+        <b>Calculated Area:</b> 5838.09 Sq. Mtr. (0.5838 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.4 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मुरुमखाणीकडे . . (Khata: 166)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7712422,18.0885073,0 74.7707633,18.0878327,0 74.7700993,18.0885192,0 74.7701942,18.0886833,0 74.7702808,18.0886993,0 74.7712422,18.0885073,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>134</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> जंक्शन (जंक्शन)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 134<br/>
+        <b>Plot ID:</b> JeTqEhWYSw-p6DfHa0OFbQ<br/>
+        <b>Calculated Area:</b> 13494.27 Sq. Mtr. (1.3494 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मयुरा रामचंद्र  चव्हाण (Khata: 1053)<br/>• भिमराव राजाराम कुंभार (Khata: 1126)<br/>• शंकर  शाहू  पाटील (Khata: 1127)<br/>• जयश्री  प्रशांत  कोंडके, राजेंद्रकुमार  अमृतराव  पवार, मेघा  शंकर  पाटील, सुर्यकांत   अमृतराव  पवार (Khata: 1136)<br/>• श्रेणीक  नेमीनाथ  सासवडे (Khata: 1159)<br/>...and 29 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7724127,18.0882757,0 74.7723538,18.0880893,0 74.7721164,18.0873384,0 74.7719236,18.0873454,0 74.7721279,18.0881651,0 74.7717569,18.0881983,0 74.7715239,18.0873619,0 74.7706805,18.0873971,0 74.7706885,18.0874513,0 74.7707396,18.0877986,0 74.7707633,18.0878327,0 74.7712422,18.0885073,0 74.7724127,18.0882757,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

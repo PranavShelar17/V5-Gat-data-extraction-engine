@@ -1,0 +1,156 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_310_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_310",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5091161,
+              18.1091623
+            ],
+            [
+              74.5086803,
+              18.1079068
+            ],
+            [
+              74.5081095,
+              18.106306
+            ],
+            [
+              74.5081044,
+              18.1062919
+            ],
+            [
+              74.507764,
+              18.105344
+            ],
+            [
+              74.5071268,
+              18.1036471
+            ],
+            [
+              74.5064223,
+              18.1037802
+            ],
+            [
+              74.5064002,
+              18.1037843
+            ],
+            [
+              74.5072441,
+              18.1059497
+            ],
+            [
+              74.5073191,
+              18.1060597
+            ],
+            [
+              74.5078286,
+              18.1071169
+            ],
+            [
+              74.5083345,
+              18.1081733
+            ],
+            [
+              74.5086592,
+              18.1090992
+            ],
+            [
+              74.5090582,
+              18.1091567
+            ],
+            [
+              74.5090988,
+              18.1091625
+            ],
+            [
+              74.5091161,
+              18.1091623
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "310",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 39869.5,
+        "area_hectares": 3.987,
+        "centroid_latitude": 18.1068814,
+        "centroid_longitude": 74.5080239,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "शिवाजीराव दयाराम जाधव",
+          "सतिश भालचंद्र जाधव",
+          "दयाराम सिताराम जाधव इ.तीन",
+          "भीमदेव नामदेव वाघमोडे",
+          "विठ्ठल नाना वाघमोडे"
+        ],
+        "khata_numbers": [
+          "1043",
+          "7141",
+          "6608",
+          "354",
+          "1006"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "310",
+            "holder_name": "शिवाजीराव दयाराम जाधव",
+            "khata_no": "1006",
+            "recorded_area": 2.03,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "310",
+            "holder_name": "सतिश भालचंद्र जाधव",
+            "khata_no": "1043",
+            "recorded_area": 1.21,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "310",
+            "holder_name": "दयाराम सिताराम जाधव इ.तीन",
+            "khata_no": "354",
+            "recorded_area": 0.29,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "310",
+            "holder_name": "भीमदेव नामदेव वाघमोडे",
+            "khata_no": "6608",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "310",
+            "holder_name": "विठ्ठल नाना वाघमोडे",
+            "khata_no": "7141",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

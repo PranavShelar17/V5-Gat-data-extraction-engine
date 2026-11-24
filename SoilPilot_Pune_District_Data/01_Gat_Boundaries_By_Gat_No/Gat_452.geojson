@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_452_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_452",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5049256,
+              18.1129582
+            ],
+            [
+              74.5049235,
+              18.1129144
+            ],
+            [
+              74.5046268,
+              18.1119344
+            ],
+            [
+              74.5046129,
+              18.1119494
+            ],
+            [
+              74.5040577,
+              18.111982
+            ],
+            [
+              74.5033793,
+              18.1120204
+            ],
+            [
+              74.5033622,
+              18.1120214
+            ],
+            [
+              74.50282,
+              18.1120527
+            ],
+            [
+              74.5028081,
+              18.1120534
+            ],
+            [
+              74.5027882,
+              18.1120547
+            ],
+            [
+              74.5030383,
+              18.1131941
+            ],
+            [
+              74.5049256,
+              18.1129582
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "452",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 24068.52,
+        "area_hectares": 2.4069,
+        "centroid_latitude": 18.1123411,
+        "centroid_longitude": 74.5038557,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "सुर्यकांत चंदराव धुमाळ",
+          "दत्तात्रय चंदराव धुमाळ",
+          "विरेंद्र पांडूरंग भुंजे",
+          "प्रथमेश विरेंद्र भुंजे"
+        ],
+        "khata_numbers": [
+          "8799",
+          "2405",
+          "2426",
+          "2406"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "452",
+            "holder_name": "सुर्यकांत चंदराव धुमाळ",
+            "khata_no": "2405",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "452",
+            "holder_name": "दत्तात्रय चंदराव धुमाळ",
+            "khata_no": "2406",
+            "recorded_area": 0.54,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "452",
+            "holder_name": "विरेंद्र पांडूरंग भुंजे",
+            "khata_no": "2426",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "452",
+            "holder_name": "प्रथमेश विरेंद्र भुंजे",
+            "khata_no": "8799",
+            "recorded_area": 0.35,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_412_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_412",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4982731,
+              18.1056766
+            ],
+            [
+              74.4981528,
+              18.1049793
+            ],
+            [
+              74.4979039,
+              18.1036439
+            ],
+            [
+              74.4974703,
+              18.103711
+            ],
+            [
+              74.497609,
+              18.1048598
+            ],
+            [
+              74.4977203,
+              18.1057296
+            ],
+            [
+              74.4982731,
+              18.1056766
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "412",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12030.98,
+        "area_hectares": 1.2031,
+        "centroid_latitude": 18.1048967,
+        "centroid_longitude": 74.4979146,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "मनिषा अमेय शिंदे, राहुल शांताराम गराडे, रुद्रेश दत्तात्रय तावरे"
+        ],
+        "khata_numbers": [
+          "8366"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "412",
+            "holder_name": "मनिषा अमेय शिंदे, राहुल शांताराम गराडे, रुद्रेश दत्तात्रय तावरे",
+            "khata_no": "8366",
+            "recorded_area": 1.13,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_11_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5164134,
+              18.1351839
+            ],
+            [
+              74.5164357,
+              18.134478
+            ],
+            [
+              74.5160111,
+              18.1344743
+            ],
+            [
+              74.5161923,
+              18.1352659
+            ],
+            [
+              74.5162961,
+              18.1352274
+            ],
+            [
+              74.5164134,
+              18.1351839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "11",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2866.0,
+        "area_hectares": 0.2866,
+        "centroid_latitude": 18.1349689,
+        "centroid_longitude": 74.5162937,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "सचिन छबन लोणकर, लक्ष्मी छबन लोणकर, मंगल मोहन बारवकर, सुनिल छबन लोणकर",
+          "सविता  श्रीकांत  जळक, श्रीरंग  बयाजी  लोणकर, विठ्ठल  बयाजी  लोणकर"
+        ],
+        "khata_numbers": [
+          "321",
+          "590"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "11",
+            "holder_name": "सचिन छबन लोणकर, लक्ष्मी छबन लोणकर, मंगल मोहन बारवकर, सुनिल छबन लोणकर",
+            "khata_no": "321",
+            "recorded_area": 0.33,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "11",
+            "holder_name": "सविता  श्रीकांत  जळक, श्रीरंग  बयाजी  लोणकर, विठ्ठल  बयाजी  लोणकर",
+            "khata_no": "590",
+            "recorded_area": 0.07,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

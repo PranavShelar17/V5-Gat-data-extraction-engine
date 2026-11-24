@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_582_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_582",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4894977,
+              18.155132
+            ],
+            [
+              74.4895151,
+              18.1548761
+            ],
+            [
+              74.4869465,
+              18.1549852
+            ],
+            [
+              74.4868877,
+              18.1552999
+            ],
+            [
+              74.4894977,
+              18.155132
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "582",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 8582.35,
+        "area_hectares": 0.8582,
+        "centroid_latitude": 18.155085,
+        "centroid_longitude": 74.4884689,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "रमेश दत्तात्रय सस्ते"
+        ],
+        "khata_numbers": [
+          "1623"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "582",
+            "holder_name": "रमेश दत्तात्रय सस्ते",
+            "khata_no": "1623",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.09,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

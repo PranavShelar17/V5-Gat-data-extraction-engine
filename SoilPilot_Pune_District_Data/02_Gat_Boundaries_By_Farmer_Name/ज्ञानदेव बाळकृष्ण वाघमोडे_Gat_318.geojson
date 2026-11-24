@@ -1,0 +1,64 @@
+{
+  "type": "FeatureCollection",
+  "name": "ज्ञानदेव बाळकृष्ण वाघमोडे_Gat_318",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ज्ञानदेव बाळकृष्ण वाघमोडे_Gat_318",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5093203,
+              18.1075137
+            ],
+            [
+              74.5090193,
+              18.1064446
+            ],
+            [
+              74.5086748,
+              18.1064143
+            ],
+            [
+              74.5090574,
+              18.1075556
+            ],
+            [
+              74.5090603,
+              18.1075645
+            ],
+            [
+              74.5093203,
+              18.1075137
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "ज्ञानदेव बाळकृष्ण वाघमोडे",
+        "gat_number": "318",
+        "khata_number": "1297",
+        "recorded_area_ha": 0.19,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 3966.81,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1071678,
+        "centroid_longitude": 74.5090754,
+        "all_co_holders_on_gat": [
+          "ज्ञानदेव बाळकृष्ण वाघमोडे",
+          "महेश मच्छिद्रं वाघमोडे, भामाबाई मच्छिद्रं वाघमोडे"
+        ]
+      }
+    }
+  ]
+}

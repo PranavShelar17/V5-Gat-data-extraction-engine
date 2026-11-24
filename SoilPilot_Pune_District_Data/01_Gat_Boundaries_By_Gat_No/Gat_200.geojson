@@ -1,0 +1,88 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_200_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_200",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5212486,
+              18.1234109
+            ],
+            [
+              74.5212437,
+              18.1233793
+            ],
+            [
+              74.5218255,
+              18.1231777
+            ],
+            [
+              74.5217755,
+              18.1230273
+            ],
+            [
+              74.5206101,
+              18.1234297
+            ],
+            [
+              74.5206015,
+              18.1234325
+            ],
+            [
+              74.5195137,
+              18.1237985
+            ],
+            [
+              74.5195678,
+              18.1239764
+            ],
+            [
+              74.5212486,
+              18.1234109
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "200",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 5025.45,
+        "area_hectares": 0.5025,
+        "centroid_latitude": 18.1234493,
+        "centroid_longitude": 74.5208483,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "अशोक आनंदराव तावरे, पार्वती आनंदराव तावरे, मालन नानासाहेब भोसले, शिवाजी आनंदराव तावरे, दिलीप आनंदराव तावरे"
+        ],
+        "khata_numbers": [
+          "76"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "200",
+            "holder_name": "अशोक आनंदराव तावरे, पार्वती आनंदराव तावरे, मालन नानासाहेब भोसले, शिवाजी आनंदराव तावरे, दिलीप आनंदराव तावरे",
+            "khata_no": "76",
+            "recorded_area": 0.35,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

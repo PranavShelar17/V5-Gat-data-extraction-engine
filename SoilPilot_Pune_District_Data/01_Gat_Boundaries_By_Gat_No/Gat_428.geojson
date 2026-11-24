@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_428_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_428",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5055252,
+              18.1092897
+            ],
+            [
+              74.5054137,
+              18.1089765
+            ],
+            [
+              74.5054023,
+              18.1089443
+            ],
+            [
+              74.5050649,
+              18.1080094
+            ],
+            [
+              74.5050496,
+              18.1079669
+            ],
+            [
+              74.5049372,
+              18.1076863
+            ],
+            [
+              74.5036035,
+              18.1079578
+            ],
+            [
+              74.5042397,
+              18.1094149
+            ],
+            [
+              74.5042963,
+              18.1095928
+            ],
+            [
+              74.5043192,
+              18.1095864
+            ],
+            [
+              74.5055252,
+              18.1092897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "428",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 26354.4,
+        "area_hectares": 2.6354,
+        "centroid_latitude": 18.1087923,
+        "centroid_longitude": 74.5048524,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "शुभांगी बाळासाहेब कदम, सुलोचना वसंत गायकवाड, मनोज वसंत गायकवाड, प्रितम वसंत गायकवाड, शिला बापूराव नलवडे",
+          "योगेश भरत गायकवाड, राहुल भरत गायकवाड",
+          "मनोज  वसंत  गायकवाड",
+          "मनोज  वसंत  गायकवाड, प्रितम  वसंत  गायकवाड",
+          "प्रितम  वसंत  गायकवाड"
+        ],
+        "khata_numbers": [
+          "6875",
+          "6699",
+          "1120",
+          "6881",
+          "6887"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "428",
+            "holder_name": "शुभांगी बाळासाहेब कदम, सुलोचना वसंत गायकवाड, मनोज वसंत गायकवाड, प्रितम वसंत गायकवाड, शिला बापूराव नलवडे",
+            "khata_no": "1120",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "428",
+            "holder_name": "योगेश भरत गायकवाड, राहुल भरत गायकवाड",
+            "khata_no": "6699",
+            "recorded_area": 1.225,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "428",
+            "holder_name": "मनोज  वसंत  गायकवाड",
+            "khata_no": "6875",
+            "recorded_area": 0.555,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "428",
+            "holder_name": "मनोज  वसंत  गायकवाड, प्रितम  वसंत  गायकवाड",
+            "khata_no": "6881",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "428",
+            "holder_name": "प्रितम  वसंत  गायकवाड",
+            "khata_no": "6887",
+            "recorded_area": 0.555,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

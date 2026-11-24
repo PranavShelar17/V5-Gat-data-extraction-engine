@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "name": "नितीन विजयकुमार शहा_Gat_684",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "नितीन विजयकुमार शहा_Gat_684",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.508411,
+              18.1347343
+            ],
+            [
+              74.5084499,
+              18.1347304
+            ],
+            [
+              74.5084069,
+              18.134474
+            ],
+            [
+              74.5081831,
+              18.1345041
+            ],
+            [
+              74.5082307,
+              18.1347503
+            ],
+            [
+              74.508411,
+              18.1347343
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "नितीन विजयकुमार शहा",
+        "gat_number": "684",
+        "khata_number": "6627",
+        "recorded_area_ha": 0.04,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 665.38,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1346546,
+        "centroid_longitude": 74.5083488,
+        "all_co_holders_on_gat": [
+          "नितीन विजयकुमार शहा"
+        ]
+      }
+    }
+  ]
+}

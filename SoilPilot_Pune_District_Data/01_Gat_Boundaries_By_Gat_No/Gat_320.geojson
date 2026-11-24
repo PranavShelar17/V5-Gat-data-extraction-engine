@@ -1,0 +1,104 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_320_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_320",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5099367,
+              18.1070639
+            ],
+            [
+              74.5099329,
+              18.1071168
+            ],
+            [
+              74.5104035,
+              18.1088798
+            ],
+            [
+              74.510625,
+              18.1088374
+            ],
+            [
+              74.5103477,
+              18.1074399
+            ],
+            [
+              74.5105116,
+              18.1073947
+            ],
+            [
+              74.5104213,
+              18.1069859
+            ],
+            [
+              74.5099367,
+              18.1070639
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "320",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 7077.11,
+        "area_hectares": 0.7077,
+        "centroid_latitude": 18.1075978,
+        "centroid_longitude": 74.5102644,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "सुनील मानसिंग गायकवाड, अनिल मानसिंग गायकवाड, अरुण मानसिंग गायकवाड, संध्या पोपटराव परकाळे, सुनिल मानसिंग गायकवाड",
+          "अशोक  निवृत्ती  गायकवाड",
+          "अशोक निवृत्ती गायकवाड, अजित निवृत्ती गायकवाड"
+        ],
+        "khata_numbers": [
+          "8303",
+          "709",
+          "8302"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "320",
+            "holder_name": "सुनील मानसिंग गायकवाड, अनिल मानसिंग गायकवाड, अरुण मानसिंग गायकवाड, संध्या पोपटराव परकाळे, सुनिल मानसिंग गायकवाड",
+            "khata_no": "709",
+            "recorded_area": 0.34,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "320",
+            "holder_name": "अशोक  निवृत्ती  गायकवाड",
+            "khata_no": "8302",
+            "recorded_area": 0.24,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "320",
+            "holder_name": "अशोक निवृत्ती गायकवाड, अजित निवृत्ती गायकवाड",
+            "khata_no": "8303",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

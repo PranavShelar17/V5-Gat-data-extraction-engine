@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_186_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_186",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5246332,
+              18.1232782
+            ],
+            [
+              74.5244929,
+              18.1228505
+            ],
+            [
+              74.5234517,
+              18.1232261
+            ],
+            [
+              74.5221036,
+              18.1236935
+            ],
+            [
+              74.520642,
+              18.1242285
+            ],
+            [
+              74.5207402,
+              18.1245038
+            ],
+            [
+              74.5229092,
+              18.123821
+            ],
+            [
+              74.5246332,
+              18.1232782
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "186",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 17901.26,
+        "area_hectares": 1.7901,
+        "centroid_latitude": 18.12361,
+        "centroid_longitude": 74.5229507,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "विवेक शंकरराव तावरे"
+        ],
+        "khata_numbers": [
+          "924"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "186",
+            "holder_name": "विवेक शंकरराव तावरे",
+            "khata_no": "924",
+            "recorded_area": 1.85,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_404_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_404",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5038794,
+              18.1064266
+            ],
+            [
+              74.5038754,
+              18.1063312
+            ],
+            [
+              74.5035721,
+              18.1055345
+            ],
+            [
+              74.5035659,
+              18.1055181
+            ],
+            [
+              74.5028289,
+              18.1034549
+            ],
+            [
+              74.5024022,
+              18.1035389
+            ],
+            [
+              74.5023976,
+              18.1036236
+            ],
+            [
+              74.5029225,
+              18.1052007
+            ],
+            [
+              74.5033508,
+              18.1064899
+            ],
+            [
+              74.5038794,
+              18.1064266
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "404",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 18248.77,
+        "area_hectares": 1.8249,
+        "centroid_latitude": 18.1052545,
+        "centroid_longitude": 74.5032674,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "अनिल संपतराव धुमाळ",
+          "शुभांगी  अनिल  धुमाळ",
+          "मंथन  अनिल  धुमाळ",
+          "शंभुराज राजीव शिंदे",
+          "राजश्री राजीव शिंदे"
+        ],
+        "khata_numbers": [
+          "7204",
+          "149",
+          "8194",
+          "7205",
+          "8193"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "404",
+            "holder_name": "अनिल संपतराव धुमाळ",
+            "khata_no": "149",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "404",
+            "holder_name": "शुभांगी  अनिल  धुमाळ",
+            "khata_no": "7204",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "404",
+            "holder_name": "मंथन  अनिल  धुमाळ",
+            "khata_no": "7205",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "404",
+            "holder_name": "शंभुराज राजीव शिंदे",
+            "khata_no": "8193",
+            "recorded_area": 0.35,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "404",
+            "holder_name": "राजश्री राजीव शिंदे",
+            "khata_no": "8194",
+            "recorded_area": 1.0,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

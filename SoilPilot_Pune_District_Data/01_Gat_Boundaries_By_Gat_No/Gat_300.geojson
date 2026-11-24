@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_300_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_300",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5095801,
+              18.1099512
+            ],
+            [
+              74.5095505,
+              18.1098385
+            ],
+            [
+              74.5092956,
+              18.109909
+            ],
+            [
+              74.5093276,
+              18.1100104
+            ],
+            [
+              74.5095801,
+              18.1099512
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "300",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 341.11,
+        "area_hectares": 0.0341,
+        "centroid_latitude": 18.109932,
+        "centroid_longitude": 74.5094668,
+        "is_valid_geometry": true,
+        "total_farmers": 0,
+        "farmer_names": [],
+        "khata_numbers": [],
+        "all_landholders_records": []
+      }
+    }
+  ]
+}

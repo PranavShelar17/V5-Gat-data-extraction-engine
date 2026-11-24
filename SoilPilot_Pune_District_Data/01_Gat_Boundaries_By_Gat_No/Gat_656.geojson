@@ -1,0 +1,102 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_656_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_656",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5010064,
+              18.1389125
+            ],
+            [
+              74.4998314,
+              18.1382814
+            ],
+            [
+              74.4991501,
+              18.1391757
+            ],
+            [
+              74.5003225,
+              18.1398331
+            ],
+            [
+              74.5010064,
+              18.1389125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "656",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 17611.97,
+        "area_hectares": 1.7612,
+        "centroid_latitude": 18.139023,
+        "centroid_longitude": 74.5002633,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "लालासो  दगडू  बनसोडे",
+          "महेंद्र कृष्णराव  बनसोडे, अजित कृष्णराव बनसोडे",
+          "दिलीप दगडू बनसोडे",
+          "प्रनोल  राजेंद्र  बनसोडे"
+        ],
+        "khata_numbers": [
+          "7313",
+          "7306",
+          "7308",
+          "7307"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "656",
+            "holder_name": "लालासो  दगडू  बनसोडे",
+            "khata_no": "7306",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.03,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "656",
+            "holder_name": "महेंद्र कृष्णराव  बनसोडे, अजित कृष्णराव बनसोडे",
+            "khata_no": "7307",
+            "recorded_area": 0.27,
+            "pot_kharaba": 0.02,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "656",
+            "holder_name": "दिलीप दगडू बनसोडे",
+            "khata_no": "7308",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.03,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "656",
+            "holder_name": "प्रनोल  राजेंद्र  बनसोडे",
+            "khata_no": "7313",
+            "recorded_area": 0.25,
+            "pot_kharaba": 0.03,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

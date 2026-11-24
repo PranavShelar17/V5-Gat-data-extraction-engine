@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "name": "प्रभाकर शिवाजीराव निंबाळकर_Gat_399",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "प्रभाकर शिवाजीराव निंबाळकर_Gat_399",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5061787,
+              18.107087
+            ],
+            [
+              74.5061052,
+              18.1069763
+            ],
+            [
+              74.5055824,
+              18.1072373
+            ],
+            [
+              74.5056957,
+              18.107487
+            ],
+            [
+              74.5061787,
+              18.107087
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "प्रभाकर शिवाजीराव निंबाळकर",
+        "gat_number": "399",
+        "khata_number": "7210",
+        "recorded_area_ha": 0.17,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1422.39,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1071749,
+        "centroid_longitude": 74.5059481,
+        "all_co_holders_on_gat": [
+          "प्रभाकर शिवाजीराव निंबाळकर"
+        ]
+      }
+    }
+  ]
+}

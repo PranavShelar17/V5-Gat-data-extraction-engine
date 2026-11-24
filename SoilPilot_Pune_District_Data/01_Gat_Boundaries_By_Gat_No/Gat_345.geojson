@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_345_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_345",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5079474,
+              18.1006151
+            ],
+            [
+              74.5087962,
+              18.1005439
+            ],
+            [
+              74.5087561,
+              18.1002911
+            ],
+            [
+              74.5087542,
+              18.1002791
+            ],
+            [
+              74.508752,
+              18.1002676
+            ],
+            [
+              74.5069782,
+              18.1003591
+            ],
+            [
+              74.5070442,
+              18.1006706
+            ],
+            [
+              74.5070499,
+              18.1006912
+            ],
+            [
+              74.5079474,
+              18.1006151
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "345",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6348.4,
+        "area_hectares": 0.6348,
+        "centroid_latitude": 18.1004814,
+        "centroid_longitude": 74.5080028,
+        "is_valid_geometry": true,
+        "total_farmers": 4,
+        "farmer_names": [
+          "मंदाकिनी रोहिदास दडस",
+          "चैतन्य भगवान दडस, राधिका सुरज पिसाळ, वैष्णवी सागर नरुटे, गजानन रामचंद्र दडस, वर्षा भगवान दडस",
+          "रोहिदास हरी दडस, नंदकुमार हरी दडस, राजेंद्र हरी दडस",
+          "रोहीदास हरीचंद्र दडस"
+        ],
+        "khata_numbers": [
+          "645",
+          "7016",
+          "6277",
+          "8392"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "345",
+            "holder_name": "मंदाकिनी रोहिदास दडस",
+            "khata_no": "6277",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "345",
+            "holder_name": "चैतन्य भगवान दडस, राधिका सुरज पिसाळ, वैष्णवी सागर नरुटे, गजानन रामचंद्र दडस, वर्षा भगवान दडस",
+            "khata_no": "645",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "345",
+            "holder_name": "रोहिदास हरी दडस, नंदकुमार हरी दडस, राजेंद्र हरी दडस",
+            "khata_no": "7016",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "345",
+            "holder_name": "रोहीदास हरीचंद्र दडस",
+            "khata_no": "8392",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          }
+        ]
+      }
+    }
+  ]
+}

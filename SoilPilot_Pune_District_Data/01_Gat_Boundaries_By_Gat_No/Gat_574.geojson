@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_574_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_574",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.489369,
+              18.1571868
+            ],
+            [
+              74.4893849,
+              18.1568828
+            ],
+            [
+              74.4865614,
+              18.1571037
+            ],
+            [
+              74.4865119,
+              18.1573934
+            ],
+            [
+              74.4865113,
+              18.1573969
+            ],
+            [
+              74.489369,
+              18.1571868
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "574",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 9843.9,
+        "area_hectares": 0.9844,
+        "centroid_latitude": 18.1571917,
+        "centroid_longitude": 74.4879512,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "दत्तात्रय किसनराव सुर्वे"
+        ],
+        "khata_numbers": [
+          "1605"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "574",
+            "holder_name": "दत्तात्रय किसनराव सुर्वे",
+            "khata_no": "1605",
+            "recorded_area": 0.72,
+            "pot_kharaba": 0.09,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

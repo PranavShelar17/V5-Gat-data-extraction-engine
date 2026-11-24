@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "रोशन नवनाथ जगताप_Gat_256",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "रोशन नवनाथ जगताप_Gat_256",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5282251,
+              18.115887
+            ],
+            [
+              74.5282238,
+              18.1158617
+            ],
+            [
+              74.5281699,
+              18.115532
+            ],
+            [
+              74.5276383,
+              18.1156522
+            ],
+            [
+              74.527659,
+              18.1157406
+            ],
+            [
+              74.527721,
+              18.1160057
+            ],
+            [
+              74.5282251,
+              18.115887
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "रोशन नवनाथ जगताप",
+        "gat_number": "256",
+        "khata_number": "9219",
+        "recorded_area_ha": 0.13,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2249.61,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1157952,
+        "centroid_longitude": 74.5279803,
+        "all_co_holders_on_gat": [
+          "हनुमंत विठ्ठल तावरे ए.कु.मॅ",
+          "रोशन नवनाथ जगताप"
+        ]
+      }
+    }
+  ]
+}

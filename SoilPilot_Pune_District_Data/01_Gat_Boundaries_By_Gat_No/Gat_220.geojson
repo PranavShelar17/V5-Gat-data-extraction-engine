@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_220_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_220",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5243946,
+              18.1194581
+            ],
+            [
+              74.5252394,
+              18.1192461
+            ],
+            [
+              74.5252161,
+              18.1186176
+            ],
+            [
+              74.5241629,
+              18.1189384
+            ],
+            [
+              74.5241495,
+              18.1189423
+            ],
+            [
+              74.5223458,
+              18.1194661
+            ],
+            [
+              74.5205997,
+              18.11998
+            ],
+            [
+              74.5205888,
+              18.1199837
+            ],
+            [
+              74.5205534,
+              18.1203027
+            ],
+            [
+              74.5215651,
+              18.1200341
+            ],
+            [
+              74.5231554,
+              18.1195994
+            ],
+            [
+              74.524344,
+              18.1193006
+            ],
+            [
+              74.5243946,
+              18.1194581
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "220",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 22083.85,
+        "area_hectares": 2.2084,
+        "centroid_latitude": 18.1194867,
+        "centroid_longitude": 74.5231315,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "चेतन विलासराव भोसले",
+          "विलास दिनकरराव भोसले"
+        ],
+        "khata_numbers": [
+          "926",
+          "8504"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "220",
+            "holder_name": "चेतन विलासराव भोसले",
+            "khata_no": "8504",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "220",
+            "holder_name": "विलास दिनकरराव भोसले",
+            "khata_no": "926",
+            "recorded_area": 1.71,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

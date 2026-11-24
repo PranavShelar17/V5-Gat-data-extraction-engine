@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_275_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_275",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5223203,
+              18.1141701
+            ],
+            [
+              74.5238823,
+              18.1140614
+            ],
+            [
+              74.5247155,
+              18.1139895
+            ],
+            [
+              74.5247049,
+              18.114108
+            ],
+            [
+              74.5260189,
+              18.1139426
+            ],
+            [
+              74.5266195,
+              18.1138437
+            ],
+            [
+              74.5266934,
+              18.1140469
+            ],
+            [
+              74.5280991,
+              18.1137185
+            ],
+            [
+              74.5280473,
+              18.1131744
+            ],
+            [
+              74.5263234,
+              18.1134341
+            ],
+            [
+              74.5252226,
+              18.1135445
+            ],
+            [
+              74.5249997,
+              18.1135669
+            ],
+            [
+              74.5222125,
+              18.1138477
+            ],
+            [
+              74.5218124,
+              18.1138868
+            ],
+            [
+              74.5217378,
+              18.1142112
+            ],
+            [
+              74.5223203,
+              18.1141701
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "275",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 33560.4,
+        "area_hectares": 3.356,
+        "centroid_latitude": 18.1138573,
+        "centroid_longitude": 74.5247331,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "कुसुम रामभाऊ सस्ते",
+          "विनोद रामभाऊ सस्ते"
+        ],
+        "khata_numbers": [
+          "187",
+          "931"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "275",
+            "holder_name": "कुसुम रामभाऊ सस्ते",
+            "khata_no": "187",
+            "recorded_area": 1.91,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "275",
+            "holder_name": "विनोद रामभाऊ सस्ते",
+            "khata_no": "931",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

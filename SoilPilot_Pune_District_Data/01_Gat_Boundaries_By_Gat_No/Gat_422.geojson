@@ -1,0 +1,166 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_422_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_422",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5022854,
+              18.1120875
+            ],
+            [
+              74.502025,
+              18.1112709
+            ],
+            [
+              74.5015862,
+              18.1097695
+            ],
+            [
+              74.5011687,
+              18.1083269
+            ],
+            [
+              74.501173,
+              18.1082315
+            ],
+            [
+              74.5010544,
+              18.1077638
+            ],
+            [
+              74.500661,
+              18.1064236
+            ],
+            [
+              74.5004879,
+              18.1064204
+            ],
+            [
+              74.5001574,
+              18.1064809
+            ],
+            [
+              74.5004339,
+              18.107543
+            ],
+            [
+              74.5004439,
+              18.1076612
+            ],
+            [
+              74.5011219,
+              18.1102178
+            ],
+            [
+              74.5014134,
+              18.1112822
+            ],
+            [
+              74.5016616,
+              18.1114237
+            ],
+            [
+              74.5018111,
+              18.1120991
+            ],
+            [
+              74.5022854,
+              18.1120875
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "422",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 36746.31,
+        "area_hectares": 3.6746,
+        "centroid_latitude": 18.1093181,
+        "centroid_longitude": 74.5012356,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "महेंद्रकुमार मारुतराव भोसले",
+          "एकनाथ पाटलू गिऱ्हे",
+          "विराज  किशोर  भोसले, कल्पना  किशोर  भोसले",
+          "अलका राजाराम ढाळे",
+          "शंभूराज  राहुल  भोसले  अ.पा.क. आई मनिषा",
+          "भिमदेव  एकनाथ  गिऱ्हे"
+        ],
+        "khata_numbers": [
+          "6986",
+          "146",
+          "1137",
+          "152",
+          "8147",
+          "3130"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "422",
+            "holder_name": "महेंद्रकुमार मारुतराव भोसले",
+            "khata_no": "1137",
+            "recorded_area": 1.4917,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "422",
+            "holder_name": "एकनाथ पाटलू गिऱ्हे",
+            "khata_no": "146",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "422",
+            "holder_name": "विराज  किशोर  भोसले, कल्पना  किशोर  भोसले",
+            "khata_no": "152",
+            "recorded_area": 0.095,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "422",
+            "holder_name": "अलका राजाराम ढाळे",
+            "khata_no": "3130",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "422",
+            "holder_name": "शंभूराज  राहुल  भोसले  अ.पा.क. आई मनिषा",
+            "khata_no": "6986",
+            "recorded_area": 1.1933,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "422",
+            "holder_name": "भिमदेव  एकनाथ  गिऱ्हे",
+            "khata_no": "8147",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_258_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_258",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.526906,
+              18.1160298
+            ],
+            [
+              74.5270364,
+              18.1159995
+            ],
+            [
+              74.5271399,
+              18.1158769
+            ],
+            [
+              74.5271954,
+              18.1158623
+            ],
+            [
+              74.527659,
+              18.1157406
+            ],
+            [
+              74.5276383,
+              18.1156522
+            ],
+            [
+              74.5271551,
+              18.1157765
+            ],
+            [
+              74.5265726,
+              18.1159594
+            ],
+            [
+              74.5265537,
+              18.1158609
+            ],
+            [
+              74.5252709,
+              18.1160951
+            ],
+            [
+              74.5252866,
+              18.1164069
+            ],
+            [
+              74.526906,
+              18.1160298
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "258",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 5910.09,
+        "area_hectares": 0.591,
+        "centroid_latitude": 18.1159408,
+        "centroid_longitude": 74.5267767,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "रमेश मारुती तावरे"
+        ],
+        "khata_numbers": [
+          "772"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "258",
+            "holder_name": "रमेश मारुती तावरे",
+            "khata_no": "772",
+            "recorded_area": 0.85,
+            "pot_kharaba": 0.01,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

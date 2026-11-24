@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "name": "सुशिला बाळासो वाघमोडे_Gat_356",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "सुशिला बाळासो वाघमोडे_Gat_356",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5081426,
+              18.0972692
+            ],
+            [
+              74.5080671,
+              18.0969053
+            ],
+            [
+              74.5067173,
+              18.0968639
+            ],
+            [
+              74.5058006,
+              18.0968696
+            ],
+            [
+              74.5059622,
+              18.0974697
+            ],
+            [
+              74.5069342,
+              18.097371
+            ],
+            [
+              74.5081426,
+              18.0972692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "सुशिला बाळासो वाघमोडे",
+        "gat_number": "356",
+        "khata_number": "7183",
+        "recorded_area_ha": 0.4,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 12809.02,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.0971454,
+        "centroid_longitude": 74.5071095,
+        "all_co_holders_on_gat": [
+          "सुशिला बाळासो वाघमोडे",
+          "सुधीर बाळासो वाघमोडे",
+          "वंदना गोपिचंद वाघमोडे"
+        ]
+      }
+    }
+  ]
+}

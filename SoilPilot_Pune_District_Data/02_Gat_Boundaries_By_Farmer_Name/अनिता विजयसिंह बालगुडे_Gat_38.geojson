@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "name": "अनिता विजयसिंह बालगुडे_Gat_38",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "अनिता विजयसिंह बालगुडे_Gat_38",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5187704,
+              18.1288014
+            ],
+            [
+              74.5187526,
+              18.1285721
+            ],
+            [
+              74.5187342,
+              18.1283349
+            ],
+            [
+              74.5181464,
+              18.1284099
+            ],
+            [
+              74.5181372,
+              18.128411
+            ],
+            [
+              74.5181533,
+              18.129033
+            ],
+            [
+              74.5187853,
+              18.1289932
+            ],
+            [
+              74.5187704,
+              18.1288014
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "अनिता विजयसिंह बालगुडे",
+        "gat_number": "38",
+        "khata_number": "3081",
+        "recorded_area_ha": 0.49,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 4627.58,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1286696,
+        "centroid_longitude": 74.5185313,
+        "all_co_holders_on_gat": [
+          "अनिता विजयसिंह बालगुडे, नितिन शामराव तावरे, माया प्रताप गायकवाड, वनिता बाळासाहेब वाबळे, शारदा शामराव तावरे"
+        ]
+      }
+    }
+  ]
+}

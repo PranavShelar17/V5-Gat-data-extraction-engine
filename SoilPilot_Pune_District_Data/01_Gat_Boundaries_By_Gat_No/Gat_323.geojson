@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_323_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_323",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5120023,
+              18.1087072
+            ],
+            [
+              74.5115205,
+              18.1088211
+            ],
+            [
+              74.5115456,
+              18.1090015
+            ],
+            [
+              74.5120226,
+              18.1088896
+            ],
+            [
+              74.512003,
+              18.1087159
+            ],
+            [
+              74.5120023,
+              18.1087072
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "323",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 1047.76,
+        "area_hectares": 0.1048,
+        "centroid_latitude": 18.1088071,
+        "centroid_longitude": 74.5118494,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "दि.माळेगांव बुः स.सा.कारखाना लि."
+        ],
+        "khata_numbers": [
+          "3023"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "323",
+            "holder_name": "दि.माळेगांव बुः स.सा.कारखाना लि.",
+            "khata_no": "3023",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

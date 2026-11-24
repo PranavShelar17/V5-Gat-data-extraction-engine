@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_391_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_391",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5022972,
+              18.1033976
+            ],
+            [
+              74.5015341,
+              18.1013452
+            ],
+            [
+              74.5010923,
+              18.1015748
+            ],
+            [
+              74.5012402,
+              18.1019769
+            ],
+            [
+              74.5012451,
+              18.1019901
+            ],
+            [
+              74.5018297,
+              18.1035746
+            ],
+            [
+              74.5022972,
+              18.1033976
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "391",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12573.4,
+        "area_hectares": 1.2573,
+        "centroid_latitude": 18.1024653,
+        "centroid_longitude": 74.501648,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "बेबीताई  महादेव  जाधव, लता  प्रकाश  जाचक, विमल  लालासाहेब  यादव, शकुंतला  बबन  तावरे, शुशीला  शिवाजी  जराड, सरस्वती दादासाहेब  रंधवे, चंद्रकांत मारुती  तावरे"
+        ],
+        "khata_numbers": [
+          "1050"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "391",
+            "holder_name": "बेबीताई  महादेव  जाधव, लता  प्रकाश  जाचक, विमल  लालासाहेब  यादव, शकुंतला  बबन  तावरे, शुशीला  शिवाजी  जराड, सरस्वती दादासाहेब  रंधवे, चंद्रकांत मारुती  तावरे",
+            "khata_no": "1050",
+            "recorded_area": 1.22,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

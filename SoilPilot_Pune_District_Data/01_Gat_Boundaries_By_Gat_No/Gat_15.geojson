@@ -1,0 +1,266 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_15_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_15",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5169421,
+              18.1326898
+            ],
+            [
+              74.5166215,
+              18.1326007
+            ],
+            [
+              74.5157939,
+              18.1324923
+            ],
+            [
+              74.5158139,
+              18.1329157
+            ],
+            [
+              74.5157688,
+              18.1332265
+            ],
+            [
+              74.515721,
+              18.133285
+            ],
+            [
+              74.5158001,
+              18.1333749
+            ],
+            [
+              74.5164876,
+              18.1339503
+            ],
+            [
+              74.5168885,
+              18.134225
+            ],
+            [
+              74.5169022,
+              18.1342304
+            ],
+            [
+              74.5169421,
+              18.1326898
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "15",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 16626.97,
+        "area_hectares": 1.6627,
+        "centroid_latitude": 18.1332437,
+        "centroid_longitude": 74.5163347,
+        "is_valid_geometry": true,
+        "total_farmers": 18,
+        "farmer_names": [
+          "रणजीत प्रतापसिंह जाधवराव",
+          "अतुल महारूद्र भुंजे . .",
+          "दिलीप  जयवंत  धुमाळ, यतीन  बापुराव घुले",
+          "निखील साहेबराव दरेकर",
+          "गणेश मोरेश्वर देव",
+          "वैभव विजयसिंह देशमुख",
+          "चंद्रकांत सिताराम सस्ते",
+          "महाराष्ट्र शासन",
+          "पांडुरंग बबनराव घोडके, सुनिता संजय यादव",
+          "रविराज राजेंद्र जगताप",
+          "प्रज्योत अनिलकुमार दोशी",
+          "पदमाकर श्रीपाद दंडवते",
+          "कलिम सिराज खान",
+          "राधेशाम  बिल्डर्स अॅड डेव्हलपर्स या भागीदारी फार्म तर्फे  भागीदार सुयोग शामराव  सातपुते, राधेशाम  बिल्डर्स अॅड डेव्हलपर्स या भागीदारी फार्म तर्फे  भागीदार सुमित शामराव  सातपुते",
+          "विनायक जगन्नाथ गुळवे",
+          "विद्या प्रदीप जगदाळे",
+          "सुनिता सुनिल नायर",
+          "राजेंद्र सोपानराव राऊत, दिलीप सोपानराव सुर्यवंशी"
+        ],
+        "khata_numbers": [
+          "463",
+          "8413",
+          "8892",
+          "7175",
+          "6196",
+          "8891",
+          "7915",
+          "906",
+          "7026",
+          "6195",
+          "1777",
+          "6519",
+          "3613",
+          "298",
+          "6520",
+          "6521",
+          "6191",
+          "6522"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "15",
+            "holder_name": "रणजीत प्रतापसिंह जाधवराव",
+            "khata_no": "3613",
+            "recorded_area": 0.16,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "15",
+            "holder_name": "अतुल महारूद्र भुंजे . .",
+            "khata_no": "7915",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.01,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "15",
+            "holder_name": "दिलीप  जयवंत  धुमाळ, यतीन  बापुराव घुले",
+            "khata_no": "8891",
+            "recorded_area": 0.2,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "15",
+            "holder_name": "निखील साहेबराव दरेकर",
+            "khata_no": "8892",
+            "recorded_area": 0.1,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "15",
+            "holder_name": "गणेश मोरेश्वर देव",
+            "khata_no": "906",
+            "recorded_area": 0.285,
+            "pot_kharaba": 0.005,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.1",
+            "holder_name": "वैभव विजयसिंह देशमुख",
+            "khata_no": "6519",
+            "recorded_area": 0.047426,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.10",
+            "holder_name": "चंद्रकांत सिताराम सस्ते",
+            "khata_no": "298",
+            "recorded_area": 0.042048,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.11",
+            "holder_name": "महाराष्ट्र शासन",
+            "khata_no": "1777",
+            "recorded_area": 0.083997,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.12",
+            "holder_name": "पांडुरंग बबनराव घोडके, सुनिता संजय यादव",
+            "khata_no": "6522",
+            "recorded_area": 0.12601,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.2",
+            "holder_name": "रविराज राजेंद्र जगताप",
+            "khata_no": "6191",
+            "recorded_area": 0.044163,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.3",
+            "holder_name": "प्रज्योत अनिलकुमार दोशी",
+            "khata_no": "8413",
+            "recorded_area": 0.043216,
+            "pot_kharaba": 0.0,
+            "holder_order": 11
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.4",
+            "holder_name": "पदमाकर श्रीपाद दंडवते",
+            "khata_no": "463",
+            "recorded_area": 0.050392,
+            "pot_kharaba": 0.0,
+            "holder_order": 12
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.5",
+            "holder_name": "कलिम सिराज खान",
+            "khata_no": "7175",
+            "recorded_area": 0.050427,
+            "pot_kharaba": 0.0,
+            "holder_order": 13
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.6",
+            "holder_name": "राधेशाम  बिल्डर्स अॅड डेव्हलपर्स या भागीदारी फार्म तर्फे  भागीदार सुयोग शामराव  सातपुते, राधेशाम  बिल्डर्स अॅड डेव्हलपर्स या भागीदारी फार्म तर्फे  भागीदार सुमित शामराव  सातपुते",
+            "khata_no": "7026",
+            "recorded_area": 0.050763,
+            "pot_kharaba": 0.0,
+            "holder_order": 14
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.7",
+            "holder_name": "विनायक जगन्नाथ गुळवे",
+            "khata_no": "6520",
+            "recorded_area": 0.023002,
+            "pot_kharaba": 0.0,
+            "holder_order": 15
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.7",
+            "holder_name": "विद्या प्रदीप जगदाळे",
+            "khata_no": "6521",
+            "recorded_area": 0.027501,
+            "pot_kharaba": 0.0,
+            "holder_order": 16
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.8",
+            "holder_name": "सुनिता सुनिल नायर",
+            "khata_no": "6195",
+            "recorded_area": 0.051822,
+            "pot_kharaba": 0.0,
+            "holder_order": 17
+          },
+          {
+            "sub_survey_no": "15/प्लॉटनं.9",
+            "holder_name": "राजेंद्र सोपानराव राऊत, दिलीप सोपानराव सुर्यवंशी",
+            "khata_no": "6196",
+            "recorded_area": 0.047833,
+            "pot_kharaba": 0.0,
+            "holder_order": 18
+          }
+        ]
+      }
+    }
+  ]
+}

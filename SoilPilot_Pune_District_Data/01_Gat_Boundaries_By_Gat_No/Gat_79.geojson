@@ -1,0 +1,108 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_79_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_79",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4893717,
+              18.1682922
+            ],
+            [
+              74.4892433,
+              18.1680828
+            ],
+            [
+              74.4892419,
+              18.1680807
+            ],
+            [
+              74.4874606,
+              18.1686778
+            ],
+            [
+              74.4856256,
+              18.1692824
+            ],
+            [
+              74.4856548,
+              18.1694357
+            ],
+            [
+              74.4860047,
+              18.1693203
+            ],
+            [
+              74.487058,
+              18.1690012
+            ],
+            [
+              74.4893717,
+              18.1682922
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "79",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 8686.96,
+        "area_hectares": 0.8687,
+        "centroid_latitude": 18.1687184,
+        "centroid_longitude": 74.4876702,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "प्रतिभा शरदचंद्र पवार",
+          "सुप्रिया सदानंद सुळे",
+          "शरदचंद्रजी गोविंदराव पवार"
+        ],
+        "khata_numbers": [
+          "6935",
+          "939",
+          "6936"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "79",
+            "holder_name": "प्रतिभा शरदचंद्र पवार",
+            "khata_no": "6935",
+            "recorded_area": 0.11,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "79",
+            "holder_name": "सुप्रिया सदानंद सुळे",
+            "khata_no": "6936",
+            "recorded_area": 1.85,
+            "pot_kharaba": 0.06,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "79",
+            "holder_name": "शरदचंद्रजी गोविंदराव पवार",
+            "khata_no": "939",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

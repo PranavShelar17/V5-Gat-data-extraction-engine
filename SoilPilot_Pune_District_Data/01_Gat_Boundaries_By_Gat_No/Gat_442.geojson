@@ -1,0 +1,168 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_442_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_442",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5081881,
+              18.11167
+            ],
+            [
+              74.5082037,
+              18.111669
+            ],
+            [
+              74.5083764,
+              18.1116669
+            ],
+            [
+              74.5089086,
+              18.1115947
+            ],
+            [
+              74.5086428,
+              18.1108475
+            ],
+            [
+              74.5084476,
+              18.110882
+            ],
+            [
+              74.508416,
+              18.1107734
+            ],
+            [
+              74.5081421,
+              18.1108632
+            ],
+            [
+              74.5082287,
+              18.1112017
+            ],
+            [
+              74.5078649,
+              18.1112941
+            ],
+            [
+              74.5077991,
+              18.1110879
+            ],
+            [
+              74.5080148,
+              18.1110611
+            ],
+            [
+              74.5079797,
+              18.1108942
+            ],
+            [
+              74.5076506,
+              18.1109554
+            ],
+            [
+              74.5074974,
+              18.1105629
+            ],
+            [
+              74.5064079,
+              18.1108922
+            ],
+            [
+              74.5066023,
+              18.1117738
+            ],
+            [
+              74.5066103,
+              18.1117733
+            ],
+            [
+              74.5081881,
+              18.11167
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "442",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 23052.83,
+        "area_hectares": 2.3053,
+        "centroid_latitude": 18.1112175,
+        "centroid_longitude": 74.5079036,
+        "is_valid_geometry": true,
+        "total_farmers": 5,
+        "farmer_names": [
+          "इऱफान आदम शेख",
+          "तनवीर आदम शेख",
+          "शुकर अदम शेख",
+          "इऱसाल आदम शेख",
+          "युसुफ हसन खान"
+        ],
+        "khata_numbers": [
+          "754",
+          "6475",
+          "6407",
+          "6482",
+          "6459"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "442",
+            "holder_name": "इऱफान आदम शेख",
+            "khata_no": "6407",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "442",
+            "holder_name": "तनवीर आदम शेख",
+            "khata_no": "6459",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "442",
+            "holder_name": "शुकर अदम शेख",
+            "khata_no": "6475",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "442",
+            "holder_name": "इऱसाल आदम शेख",
+            "khata_no": "6482",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "442",
+            "holder_name": "युसुफ हसन खान",
+            "khata_no": "754",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          }
+        ]
+      }
+    }
+  ]
+}

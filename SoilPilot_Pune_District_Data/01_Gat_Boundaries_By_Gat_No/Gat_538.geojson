@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_538_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_538",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5052876,
+              18.1257185
+            ],
+            [
+              74.504499,
+              18.125446
+            ],
+            [
+              74.5040172,
+              18.1254903
+            ],
+            [
+              74.5041811,
+              18.1262628
+            ],
+            [
+              74.5054027,
+              18.1265359
+            ],
+            [
+              74.5054153,
+              18.1265383
+            ],
+            [
+              74.5052876,
+              18.1257185
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "538",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 12215.98,
+        "area_hectares": 1.2216,
+        "centroid_latitude": 18.1259586,
+        "centroid_longitude": 74.5048701,
+        "is_valid_geometry": true,
+        "total_farmers": 10,
+        "farmer_names": [
+          "अंकुश पाटील वाबळे",
+          "पुतळाबाई आत्माराम पवार, विठ्ठल आत्माराम पवार, संतोष आत्माराम पवार, सुनिता बाळासाहेब काळे, अनिता जोतीराम चव्हाण, राणी शिवाजी सांळूखे",
+          "विमल नारायण जगताप",
+          "राजाराम कृष्णाजी गोफणे",
+          "साहेबराव कृष्णाजी गोफणे",
+          "महादेव मारुती शहाणे",
+          "धनाजी बाबुराव पवार",
+          "रामचंद्र पाटील वाबळे",
+          "संजय  किसन  पवार",
+          "अभिजित  सतिश  पवार अ पा क आई मनिषा सतिश पवार"
+        ],
+        "khata_numbers": [
+          "7708",
+          "7709",
+          "1484",
+          "115",
+          "1518",
+          "6409",
+          "403",
+          "1440",
+          "116",
+          "1392"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "538",
+            "holder_name": "अंकुश पाटील वाबळे",
+            "khata_no": "115",
+            "recorded_area": 0.795,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "पुतळाबाई आत्माराम पवार, विठ्ठल आत्माराम पवार, संतोष आत्माराम पवार, सुनिता बाळासाहेब काळे, अनिता जोतीराम चव्हाण, राणी शिवाजी सांळूखे",
+            "khata_no": "116",
+            "recorded_area": 0.8,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "विमल नारायण जगताप",
+            "khata_no": "1392",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "राजाराम कृष्णाजी गोफणे",
+            "khata_no": "1440",
+            "recorded_area": 0.695,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "साहेबराव कृष्णाजी गोफणे",
+            "khata_no": "1484",
+            "recorded_area": 0.7,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "महादेव मारुती शहाणे",
+            "khata_no": "1518",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "धनाजी बाबुराव पवार",
+            "khata_no": "403",
+            "recorded_area": 0.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "रामचंद्र पाटील वाबळे",
+            "khata_no": "6409",
+            "recorded_area": 0.775,
+            "pot_kharaba": 0.0,
+            "holder_order": 8
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "संजय  किसन  पवार",
+            "khata_no": "7708",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 9
+          },
+          {
+            "sub_survey_no": "538",
+            "holder_name": "अभिजित  सतिश  पवार अ पा क आई मनिषा सतिश पवार",
+            "khata_no": "7709",
+            "recorded_area": 0.3,
+            "pot_kharaba": 0.0,
+            "holder_order": 10
+          }
+        ]
+      }
+    }
+  ]
+}

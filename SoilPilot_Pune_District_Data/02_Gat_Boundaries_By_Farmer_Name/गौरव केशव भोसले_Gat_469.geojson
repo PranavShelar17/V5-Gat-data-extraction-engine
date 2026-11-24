@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "गौरव केशव भोसले_Gat_469",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "गौरव केशव भोसले_Gat_469",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5051826,
+              18.1146643
+            ],
+            [
+              74.5043773,
+              18.1147884
+            ],
+            [
+              74.5044939,
+              18.1150972
+            ],
+            [
+              74.5052367,
+              18.1149284
+            ],
+            [
+              74.5051826,
+              18.1146643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "गौरव केशव भोसले",
+        "gat_number": "469",
+        "khata_number": "9032",
+        "recorded_area_ha": 0.14,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2741.82,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1148285,
+        "centroid_longitude": 74.5048946,
+        "all_co_holders_on_gat": [
+          "बकुळाबाई माणिकराव तावरे, अनिल माणिकराव तावरे, अशोक माणिकराव तावरे, विकी लालासो  तावरे, अनिकेत लालासो  तावरे, भिमदेव माणिकराव तावरे, रेखा लालासो तावरे, लता बाळासो क्षिरसागर",
+          "गौरव केशव भोसले, निहाल दिलीप भोसले"
+        ]
+      }
+    }
+  ]
+}

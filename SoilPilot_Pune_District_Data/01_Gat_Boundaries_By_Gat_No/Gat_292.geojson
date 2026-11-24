@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_292_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_292",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.509485,
+              18.1111537
+            ],
+            [
+              74.5094273,
+              18.1109927
+            ],
+            [
+              74.5089744,
+              18.1110819
+            ],
+            [
+              74.5090284,
+              18.1112354
+            ],
+            [
+              74.509485,
+              18.1111537
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "292",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 892.96,
+        "area_hectares": 0.0893,
+        "centroid_latitude": 18.1111235,
+        "centroid_longitude": 74.50928,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "अशोक रघुनाथ निंबाळकर"
+        ],
+        "khata_numbers": [
+          "8788"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "292",
+            "holder_name": "अशोक रघुनाथ निंबाळकर",
+            "khata_no": "8788",
+            "recorded_area": 0.08,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

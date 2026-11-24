@@ -1,0 +1,3656 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>रणमोडवाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> CEyg_YRFSLiKntcBxh5MpA<br/>
+        <b>Calculated Area:</b> 15302.16 Sq. Mtr. (1.5302 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुखदेव केसू साळुंके (Khata: 240)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• सुमन मथुरदास  साळुंके, अर्जुन मथुरदास साळुंके, वंदना रामचंद्र मांगडे, मंदाकिनी दत्तात्रय जाधव (Khata: 711)<br/>• महादेव केसू साळुंके (Khata: 803)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8052423,18.0447805,0 74.8044387,18.0435934,0 74.8042487,18.0436725,0 74.8038717,18.0437251,0 74.8040582,18.0452218,0 74.8052423,18.0447805,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> ws54dngqQj-o5Rcaru8W4w<br/>
+        <b>Calculated Area:</b> 15175.14 Sq. Mtr. (1.5175 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कैलास तानाजी साळुंके (Khata: 1016)<br/>• तानाजी किसन सांळुके (Khata: 237)<br/>• शिवाजी नारायण सांळुके (Khata: 269)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8040582,18.0452218,0 74.8038717,18.0437251,0 74.8030123,18.043984,0 74.8032854,18.0455094,0 74.8040582,18.0452218,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> TTu1gR1ESKyrx-nl88P0HA<br/>
+        <b>Calculated Area:</b> 14262.71 Sq. Mtr. (1.4263 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• ज्योती युवराज मिस्किन, शालन चंद्रकांत साळुंके, सुनिता महादेव रणमोडे, सुर्यकांत चंद्रकांत साळुंके, सरस्वती नारायण पवार (Khata: 844)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8032854,18.0455094,0 74.8030123,18.043984,0 74.8027903,18.0440509,0 74.8026051,18.0443053,0 74.8023761,18.0443732,0 74.8024044,18.0451108,0 74.8023122,18.045233,0 74.8023798,18.0458463,0 74.8032854,18.0455094,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> btsuVhw3Tnuiu_3qlOGBIw<br/>
+        <b>Calculated Area:</b> 5347.44 Sq. Mtr. (0.5347 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी नारायण साळुंके (Khata: 1112)<br/>• मंदाकिनी दत्तात्रय जाधव, सुमन मथुरदास  साळुंके, वंदना रामचंद्र मांगडे, अर्जुन मथुरदास साळुंके (Khata: 713)<br/>• कांतीलाल पंढरीनाथ साळूंके, सुनिता दत्तात्रय रणमोडे (Khata: 714)<br/>• सुखदेव केशव साळुंके (Khata: 715)<br/>• महादेव केशव साळुंके (Khata: 716)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8001646,18.0443087,0 74.8002257,18.0449412,0 74.8008815,18.0448154,0 74.8008036,18.0440758,0 74.8001646,18.0443087,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> zpE1j2dHRcKcFLK_z9Lk9g<br/>
+        <b>Calculated Area:</b> 212384.49 Sq. Mtr. (21.2384 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णु जानबा साळुंके (Khata: 265)<br/>• रुक्मिणी पंढरीनाथ सावंत, श्रीरंग पंढरीनाथ सावंत (Khata: 508)<br/>• संतोषकुमार मारुती साळुंके (Khata: 517)<br/>• नंदकुमार मारुती साळुंके (Khata: 519)<br/>• आनंदराव मारुती साळुंके (Khata: 521)<br/>...and 18 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8023798,18.0458463,0 74.8023122,18.045233,0 74.8024044,18.0451108,0 74.8023761,18.0443732,0 74.8026051,18.0443053,0 74.8027903,18.0440509,0 74.8030123,18.043984,0 74.8038717,18.0437251,0 74.8042487,18.0436725,0 74.8044387,18.0435934,0 74.8039792,18.0428952,0 74.803506,18.0425238,0 74.8033046,18.0415884,0 74.8033711,18.0410342,0 74.8034144,18.039955,0 74.8006716,18.0403111,0 74.8001324,18.0403943,0 74.7998779,18.0403843,0 74.7998916,18.040697,0 74.7999664,18.0415433,0 74.8000182,18.0424857,0 74.8001113,18.0436405,0 74.8001646,18.0443087,0 74.8008036,18.0440758,0 74.8008815,18.0448154,0 74.8002257,18.0449412,0 74.8003429,18.0464124,0 74.8012814,18.0463251,0 74.8023798,18.0458463,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> fLYH4zDcRSO9XsgwfD0B5Q<br/>
+        <b>Calculated Area:</b> 277454.08 Sq. Mtr. (27.7454 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नयन विठठल पांडुळे (Khata: 1009)<br/>• अक्षय धनंजय पांडुळे (Khata: 1010)<br/>• धनंजय आण्णा पांडुळे (Khata: 754)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973801,18.0406405,0 74.7977075,18.0405962,0 74.7996719,18.0403762,0 74.7994928,18.0390511,0 74.8005134,18.0389381,0 74.8006716,18.0403111,0 74.8034144,18.039955,0 74.8034256,18.0396766,0 74.8034465,18.0390352,0 74.8034575,18.0376589,0 74.7993767,18.0381638,0 74.7992106,18.0373293,0 74.7973362,18.0380715,0 74.7966742,18.0377043,0 74.7953156,18.0369297,0 74.7951744,18.0368109,0 74.7951405,18.0367665,0 74.7950846,18.0374893,0 74.7941338,18.0374978,0 74.7943726,18.0406517,0 74.7946592,18.0406442,0 74.795566,18.0407202,0 74.7961615,18.0407378,0 74.7965959,18.0407635,0 74.7973801,18.0406405,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> T-28kMXpQy6dlIJBRm6y_Q<br/>
+        <b>Calculated Area:</b> 274679.22 Sq. Mtr. (27.4679 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुळशिराम महादु रकटे, धोंडाबाई पांडुरंग पवार, बाबुराव महादु रकटे, विष्णू महादु रकटे (Khata: 305)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8034575,18.0376589,0 74.8034592,18.0374391,0 74.8034621,18.0367826,0 74.8034769,18.0359554,0 74.8034896,18.0354576,0 74.8034979,18.0351731,0 74.803491,18.0340985,0 74.8034909,18.0339998,0 74.8034882,18.0335993,0 74.8034924,18.0335327,0 74.803523,18.0330244,0 74.8004223,18.0328405,0 74.7982129,18.0327226,0 74.7984997,18.0341151,0 74.7992106,18.0373293,0 74.7993767,18.0381638,0 74.8034575,18.0376589,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> P43yw63ERMuYGOIImH1JgA<br/>
+        <b>Calculated Area:</b> 200025.75 Sq. Mtr. (20.0026 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.26 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7992106,18.0373293,0 74.7984997,18.0341151,0 74.7982129,18.0327226,0 74.7956763,18.0326271,0 74.7951467,18.0326071,0 74.7947463,18.032592,0 74.794994,18.0341591,0 74.7953795,18.036742,0 74.7961308,18.0371445,0 74.7974871,18.0378518,0 74.7987683,18.0374423,0 74.7992106,18.0373293,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> lTnaIkaJSjKH6iPygLuFUQ<br/>
+        <b>Calculated Area:</b> 537.01 Sq. Mtr. (0.0537 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पुतळाबाई रघुनाथ रणमोडे, भागवत रघुनाथ रणमोडे, मालन अशोक काळे, लोचना विश्वनाथ निकम, संपत रघुनाथ रणमोडे, गोरख रघुनाथ रणमोडे (Khata: 423)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7968104,18.0367975,0 74.796627,18.0366838,0 74.7965322,18.0369016,0 74.7967469,18.0369686,0 74.7968104,18.0367975,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> CTTMjwl5SoGMci5VLZhnuQ<br/>
+        <b>Calculated Area:</b> 3722.18 Sq. Mtr. (0.3722 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवानंद किसन लावंड, रोहिणी पोपट शिंदे (Khata: 440)<br/>• बाबुराव रामचंद्र लावंड (Khata: 847)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7999664,18.0415433,0 74.7998916,18.040697,0 74.7995452,18.0407215,0 74.7995706,18.0415797,0 74.7999664,18.0415433,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> 1XLAU0o0R7eNS3-z6VHNYw<br/>
+        <b>Calculated Area:</b> 29999.91 Sq. Mtr. (3.0000 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• मारुती गेनू गोसावी (Khata: 1013)<br/>• अंकुश किसन गोसावी, बाळु किसन गोसावी (Khata: 73)<br/>• भगवान  विष्णु  गोसावी, भारत  विष्णु  गोसावी, सरस्वती  रामचंद्र  गोसावी, हिराबाई  विष्णु  गोसावी, अलका  राजेंद्र  गोसावी, बाळु  विष्णु  गोसावी (Khata: 71)<br/>• जगन्नाथ शिवराम गोसावी (Khata: 896)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7995706,18.0415797,0 74.7995452,18.0407215,0 74.7998916,18.040697,0 74.7998779,18.0403843,0 74.7996719,18.0403762,0 74.7977075,18.0405962,0 74.7973801,18.0406405,0 74.797544,18.0417672,0 74.7995706,18.0415797,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> kY-1cDhFSKKDbHXBaNhdMA<br/>
+        <b>Calculated Area:</b> 25824.7 Sq. Mtr. (2.5825 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बळीराम  उद्धव  गोसावी (Khata: 1107)<br/>• प्रविण बळीराम गोसावी (Khata: 462)<br/>• विशाल दत्तात्रय साळुंखे (Khata: 502)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8000182,18.0424857,0 74.7999664,18.0415433,0 74.7995706,18.0415797,0 74.797544,18.0417672,0 74.7976112,18.0422277,0 74.7976534,18.0424814,0 74.7976871,18.0426612,0 74.8000182,18.0424857,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> UGvnKtcBQ4WTy-xS6rXawQ<br/>
+        <b>Calculated Area:</b> 52947.04 Sq. Mtr. (5.2947 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम महादूपुरी  गोसावी (Khata: 1102)<br/>• तुकाराम महादूपुरी  गोसावी (Khata: 1103)<br/>• विशाल दत्तात्रय साळुंखे (Khata: 502)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• शशांक जयकुमार गांधी, चकोर जयकुमार गांधी, रेखा अनिल मेहता, वृषाली विरधवल व्होरा (Khata: 349)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7991275,18.0465259,0 74.7990097,18.0449611,0 74.798629,18.0448098,0 74.7986691,18.0443467,0 74.7987172,18.0437959,0 74.7992316,18.0437713,0 74.8001113,18.0436405,0 74.8000182,18.0424857,0 74.7976871,18.0426612,0 74.7978338,18.0434464,0 74.7982301,18.0434047,0 74.7983835,18.0442542,0 74.797977,18.044315,0 74.7980098,18.0445392,0 74.7980768,18.0449066,0 74.7981266,18.0451783,0 74.7982639,18.0459322,0 74.7983847,18.0465953,0 74.7991275,18.0465259,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> t0eqL4nDSS6yh_LbVT8r8g<br/>
+        <b>Calculated Area:</b> 14896.97 Sq. Mtr. (1.4897 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती गेनू गोसावी (Khata: 1013)<br/>• सुदाम शंकर गोसावी (Khata: 1052)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• अंकुश किसन गोसावी, बाळु किसन गोसावी (Khata: 73)<br/>• आशा दशरथ गोसावी, अमोल  बापू गोसावी, मच्छींद्र निवृत्ती गोसावी, रतन अर्जुन गोसावी, राजेंद्र अर्जुन गोसावी, रामचंद्र निवृत्ती गोसावी, लक्ष्मीबाई निवृत्ती गोसावी, विजय  बापू गोसावी, शोभा  बापू गोसावी, संगीता चंद्रकांत भारती, सचिन अर्जुन गोसावी, बाळु निवृत्ती गोसावी, दत्तु निवृत्ती गोसावी, बबन निवृत्ती गोसावी (Khata: 76)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7996485,18.0450871,0 74.8002257,18.0449412,0 74.8001646,18.0443087,0 74.8001113,18.0436405,0 74.7992316,18.0437713,0 74.7991845,18.0443798,0 74.7993018,18.0451117,0 74.7996485,18.0450871,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> zLvDXZ3vRIiOhrTrgQURuA<br/>
+        <b>Calculated Area:</b> 8530.48 Sq. Mtr. (0.8530 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.2 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8003429,18.0464124,0 74.8002257,18.0449412,0 74.7996485,18.0450871,0 74.799918,18.0464522,0 74.8003429,18.0464124,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> vjIF7KC5ReS7b3MXFjDTxw<br/>
+        <b>Calculated Area:</b> 15855.72 Sq. Mtr. (1.5856 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश किसन गोसावी, अमोल  बापू गोसावी, अलका  राजेंद्र  गोसावी, आशा दशरथ गोसावी, इंदु रेवण गोसावी, जगन्नाथ शिवराम गोसावी, दत्तू निवृत्ती गोसावी, बबन निवृत्ती गोसावी, बळीराम उध्दव गोसावी, बाळु किसन गोसावी, बाळु निवृत्ती गोसावी, बाळु  विष्णु  गोसावी, भगवान  विष्णु  गोसावी, भारत  विष्णु  गोसावी, मच्छिंद्र निवृत्ती गोसावी, मधुकर शंकर गोसावी, मारुती गेनुपूरी गोसावी, रतन अर्जुन गोसावी, राजेंद्र अर्जुन गोसावी, राजेंद्र पांडुरंग गोसावी, रामचंद्र निवृत्ती गोसावी, लक्ष्मीबाई निवृत्ती गोसावी, विजय  बापू गोसावी, शोभा  बापू गोसावी, संगिता चंद्रकांत भारती, सचिन अर्जुन गोसावी, सरस्वती  रामचंद्र  गोसावी, सिंधु भिमराव गोसावी, सुदाम शंकर गोसावी, हिराबाई  विष्णु  गोसावी, तुकाराम महादुपूरी गोसावी (Khata: 906)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.799918,18.0464522,0 74.7996485,18.0450871,0 74.7993018,18.0451117,0 74.7991845,18.0443798,0 74.7986691,18.0443467,0 74.798629,18.0448098,0 74.7990097,18.0449611,0 74.7991275,18.0465259,0 74.799918,18.0464522,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> X2Qj3ypUSxGQCJjjsyQiEg<br/>
+        <b>Calculated Area:</b> 3497.42 Sq. Mtr. (0.3497 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रविण बळीराम गोसावी (Khata: 462)<br/>• कोंडाबाई  उद्धव  गोसावी, बळीराम  उद्धव  गोसावी (Khata: 681)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7992316,18.0437713,0 74.7987172,18.0437959,0 74.7986691,18.0443467,0 74.7991845,18.0443798,0 74.7992316,18.0437713,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> TDut5Y4yTqKyEmfvSkiKVA<br/>
+        <b>Calculated Area:</b> 4126.79 Sq. Mtr. (0.4127 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7978338,18.0434464,0 74.797977,18.044315,0 74.7983835,18.0442542,0 74.7982301,18.0434047,0 74.7978338,18.0434464,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> NImRM6TAT2yhivvqjWjhpw<br/>
+        <b>Calculated Area:</b> 3725.33 Sq. Mtr. (0.3725 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिपाली महेश जाधव, चंद्रकांत विट्टल साळुंके, समीर माणिक साळुंके, सुनिल माणिक साळुंके, सुरेखा कांतीलाल सांळुके, सुलोचना माणिक साळुंके, निवृत्ती विट्टल साळुंके, अमोल कांतीलाल साळुंके (Khata: 256)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• तानाजी  किसन  साळुंके, मंडोदरी  किसन  साळुंके, गंगुबाई  लक्ष्मण  लावंड, शिवाजी नारायण साळुंके (Khata: 751)<br/>• बळीराम भगवान साळुंके, अभिषेक तुकाराम साळुंके, केशरबाई भ्र सुरेश साळुंके, कौशल्‍या शिवाजी कदम, ज्ञानेश्वर भगवान साळुंके, पद्मावती तुकाराम साळुंके, भाऊसाहेब सुरेश  साळुंके, मंडोदरी भ्र भगवान साळुंके, सखाराम भगवान साळुंके, सुवर्णा  सुरेश  साळुंके, अपुर्वा तुकाराम साळुंके (Khata: 889)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7983847,18.0465953,0 74.7982639,18.0459322,0 74.7981134,18.0459126,0 74.7979343,18.0463028,0 74.7975889,18.0463567,0 74.797791,18.0466503,0 74.7983847,18.0465953,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> XSOiWu2tTxeJHA_VkcDD3g<br/>
+        <b>Calculated Area:</b> 1879.31 Sq. Mtr. (0.1879 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजना जानबा साळुंके, अपुर्वा तुकाराम साळुंके, अभिषेक तुकाराम साळुंके, अमोल कांतीलाल साळुंके, कुसूम अविनाश मोरे, केशरबाई भ्र सुरेश साळुंके, कौशल्‍या शिवाजी कदम, गंगुबाई  लक्ष्मण  लावंड, चंद्रकांत विट्टल साळुंके, ज्ञानेश्वर भगवान साळुंके, तानाजी  किसन  साळुंके, दत्तात्रय जानबा साळुंके, दशरथ जानबा साळुंके, दिपाली महेश जाधव, निवृत्ती विट्टल साळुंके, पद्मावती तुकाराम साळुंके, भाऊसाहेब सुरेश  साळुंके, मंगल अभिमन्यु काळकुटे, मंडोदरी  किसन  साळुंके, मंडोदरी भ्र भगवान साळुंके, मिराबाई ज्ञानदेव कणसे, विजया गोरख शिंदे, विष्णु जानबा साळुंके, शितल माणिक साळुंके, शिवाजी नारायण साळुंके, सखाराम भगवान साळुंके, समीर माणिक साळुंके, सुनिल माणिक साळुंके, सुरेखा कांतीलाल सांळुके, सुलोचना माणिक साळुंके, सुवर्णा  सुरेश  साळुंके, बळीराम भगवान साळुंके (Khata: 951)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973889,18.0458432,0 74.7974395,18.0461395,0 74.797511,18.0462437,0 74.797888,18.0461943,0 74.7977799,18.0458215,0 74.7973889,18.0458432,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> OwvRsBGdRsG21E21p_fK8Q<br/>
+        <b>Calculated Area:</b> 3917.61 Sq. Mtr. (0.3918 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णु जानबा साळुंके (Khata: 265)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973889,18.0458432,0 74.7973209,18.0454466,0 74.7964949,18.0455083,0 74.7965158,18.0456169,0 74.7974395,18.0461395,0 74.7973889,18.0458432,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> EwckF_iOTKmpdcvkBDl9bg<br/>
+        <b>Calculated Area:</b> 7729.6 Sq. Mtr. (0.7730 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी नारायण सांळुके (Khata: 269)<br/>• गंगुबाई  लक्ष्मण  लावंड, तानाजी  किसन  साळुंके, मंडोदरी  किसन  साळुंके (Khata: 851)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7982639,18.0459322,0 74.7981266,18.0451783,0 74.7972946,18.0452777,0 74.7973209,18.0454466,0 74.7973889,18.0458432,0 74.7977799,18.0458215,0 74.797888,18.0461943,0 74.797511,18.0462437,0 74.7975889,18.0463567,0 74.7979343,18.0463028,0 74.7981134,18.0459126,0 74.7982639,18.0459322,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> -CEfWBOnSkqsjqG5EMYRFQ<br/>
+        <b>Calculated Area:</b> 2762.61 Sq. Mtr. (0.2763 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिंधुबाई संपत पवार (Khata: 106)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7981266,18.0451783,0 74.7980768,18.0449066,0 74.7972494,18.0449912,0 74.7972946,18.0452777,0 74.7981266,18.0451783,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> 0SL_92G2SqSNjJr7SZkW9w<br/>
+        <b>Calculated Area:</b> 3367.75 Sq. Mtr. (0.3368 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निवृत्ती विट्टल साळुंके (Khata: 254)<br/>• सुलोचना माणिक साळुंके (Khata: 307)<br/>• दिपाली महेश जाधव, सुरेखा कांतीलाल सांळुके, अमोल कांतीलाल साळुंके (Khata: 513)<br/>• चंद्रकांत विट्टल साळुंके (Khata: 747)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7980768,18.0449066,0 74.7980098,18.0445392,0 74.7971994,18.0446717,0 74.7972494,18.0449912,0 74.7980768,18.0449066,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> jnJnbofQQCyZUgZMSgIH-Q<br/>
+        <b>Calculated Area:</b> 18170.76 Sq. Mtr. (1.8171 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय जानबा साळुंके, दशरथ जानबा साळुंके, विष्णु जानबा साळुंके (Khata: 262)<br/>• मारुती भानुदास साळुंके, मोहिनी  महेश  साळुंखे, रितेशराज  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सुंदर तुळशिराम साळुंखे, ईश्वरी  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सतिश तुळशिराम साळुंखे, कन्हैया  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, माधुरी  मदन  देसाई (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973209,18.0454466,0 74.7972946,18.0452777,0 74.7972494,18.0449912,0 74.7971994,18.0446717,0 74.7971372,18.0442761,0 74.796791,18.0443066,0 74.7965008,18.042705,0 74.7962422,18.0427572,0 74.7959721,18.0428119,0 74.795993,18.0429205,0 74.7962275,18.0429211,0 74.796251,18.0431352,0 74.7960393,18.0431605,0 74.7961509,18.0437345,0 74.7965429,18.0436743,0 74.796592,18.0440254,0 74.7966033,18.0443263,0 74.7962742,18.0443695,0 74.7964949,18.0455083,0 74.7973209,18.0454466,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> y_UKbA_cSVOigKpSAKr1EA<br/>
+        <b>Calculated Area:</b> 15637.51 Sq. Mtr. (1.5638 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निवृत्ती विट्टल साळुंके (Khata: 254)<br/>• सुलोचना माणिक साळुंके (Khata: 307)<br/>• दिपाली महेश जाधव, सुरेखा कांतीलाल सांळुके, अमोल कांतीलाल साळुंके (Khata: 513)<br/>• चंद्रकांत विट्टल साळुंके (Khata: 747)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7980098,18.0445392,0 74.797977,18.044315,0 74.7978338,18.0434464,0 74.7968046,18.0435107,0 74.7967639,18.0433383,0 74.7966096,18.0426841,0 74.7965008,18.042705,0 74.796791,18.0443066,0 74.7971372,18.0442761,0 74.7971994,18.0446717,0 74.7980098,18.0445392,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> 3PwFuqZ5Q4SKRgP3Qh9i_A<br/>
+        <b>Calculated Area:</b> 8522.14 Sq. Mtr. (0.8522 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अपुर्वा तुकाराम साळुंके, अभिषेक तुकाराम साळुंके, केशरबाई भ्र सुरेश साळुंके, कौशल्‍या शिवाजी कदम, ज्ञानेश्वर भगवान साळुंके, पद्मावती तुकाराम साळुंके, भाऊसाहेब सुरेश  साळुंके, मंडोदरी भ्र भगवान साळुंके, सखाराम भगवान साळुंके, सुवर्णा  सुरेश  साळुंके, बळीराम भगवान साळुंके (Khata: 615)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7978338,18.0434464,0 74.7976871,18.0426612,0 74.7976534,18.0424814,0 74.7969842,18.0426112,0 74.7970479,18.0432881,0 74.7967639,18.0433383,0 74.7968046,18.0435107,0 74.7978338,18.0434464,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> CgX37L5rS-CfdPBB68gd1A<br/>
+        <b>Calculated Area:</b> 161664.11 Sq. Mtr. (16.1664 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गुणवंत  रामचंद्र   रणमोडे (Khata: 1037)<br/>• सचिन तानाजी शेळके (Khata: 1100)<br/>• विकास बजरंग शेळके (Khata: 1101)<br/>• योगेश्वरी  आशिष  जगताप अपाक वृषाली आशिष जगताप, वृषाली  आशिष  जगताप, ज्ञानेश्वरी  आशिष  जगताप अपाक वृषाली आशिष जगताप (Khata: 539)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7963602,18.0473025,0 74.7978137,18.0466864,0 74.797791,18.0466503,0 74.7975889,18.0463567,0 74.797511,18.0462437,0 74.7974395,18.0461395,0 74.7965158,18.0456169,0 74.7964949,18.0455083,0 74.7962742,18.0443695,0 74.7962193,18.0440865,0 74.7961509,18.0437345,0 74.7960393,18.0431605,0 74.795993,18.0429205,0 74.7959721,18.0428119,0 74.7959265,18.0425779,0 74.7956743,18.0412795,0 74.795566,18.0407202,0 74.7946592,18.0406442,0 74.7943726,18.0406517,0 74.7937074,18.0408171,0 74.7938172,18.0412979,0 74.7944378,18.0438898,0 74.7949125,18.0458668,0 74.7946453,18.0460364,0 74.7948005,18.0474687,0 74.7950183,18.0484096,0 74.7963602,18.0473025,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> 42vRoM3mQau0tnNWzb_GWw<br/>
+        <b>Calculated Area:</b> 1220.0 Sq. Mtr. (0.1220 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भारत  दशरथ  साळुंके (Khata: 1015)<br/>• दत्तात्रय जानबा साळुंके (Khata: 263)<br/>• विष्णु जानबा साळुंके (Khata: 265)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.796592,18.0440254,0 74.7962193,18.0440865,0 74.7962742,18.0443695,0 74.7966033,18.0443263,0 74.796592,18.0440254,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> 8H-NZWvQQaCVX0aByqCFdA<br/>
+        <b>Calculated Area:</b> 1615.74 Sq. Mtr. (0.1616 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल दत्तात्रय साळुंके (Khata: 1095)<br/>• दत्तात्रय जानबा साळुंके (Khata: 263)<br/>• अमोल कांतीलाल साळुंके, दिपाली महेश जाधव, सुलोचना माणिक साळुंके (Khata: 458)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.796592,18.0440254,0 74.7965429,18.0436743,0 74.7961509,18.0437345,0 74.7962193,18.0440865,0 74.796592,18.0440254,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> naJqM_yISu-0DkB3jd3_kA<br/>
+        <b>Calculated Area:</b> 598.15 Sq. Mtr. (0.0598 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय जानबा साळुंके, दशरथ जानबा साळुंके, विष्णु जानबा साळुंके (Khata: 262)<br/>• मारुती भानुदास साळुंके, मोहिनी  महेश  साळुंखे, रितेशराज  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सुंदर तुळशिराम साळुंखे, ईश्वरी  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सतिश तुळशिराम साळुंखे, कन्हैया  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, माधुरी  मदन  देसाई (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.795993,18.0429205,0 74.7960393,18.0431605,0 74.796251,18.0431352,0 74.7962275,18.0429211,0 74.795993,18.0429205,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> UfEb0EPBRUuQdbpqZ28w9g<br/>
+        <b>Calculated Area:</b> 700.6 Sq. Mtr. (0.0701 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल दत्तात्रय साळुंखे (Khata: 502)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7962422,18.0427572,0 74.7961982,18.0425614,0 74.7959265,18.0425779,0 74.7959721,18.0428119,0 74.7962422,18.0427572,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> pnJ6d_bnTMOYL4BOU9NgVw<br/>
+        <b>Calculated Area:</b> 14169.28 Sq. Mtr. (1.4169 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ईश्वरी  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, कन्हैया  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, माधुरी  मदन  देसाई, मारुती भानुदास साळुंके, मोहिनी  महेश  साळुंखे, रितेशराज  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सुंदर तुळशिराम साळुंखे, सतिश तुळशिराम साळुंखे (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7976112,18.0422277,0 74.797544,18.0417672,0 74.7973801,18.0406405,0 74.7965959,18.0407635,0 74.7969099,18.0423462,0 74.7976112,18.0422277,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> m6aJPvBbROmO3BpM3iQuhQ<br/>
+        <b>Calculated Area:</b> 8552.36 Sq. Mtr. (0.8552 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अपुर्वा तुकाराम साळुंके, अभिषेक तुकाराम साळुंके, केशरबाई भ्र सुरेश साळुंके, कौशल्‍या शिवाजी कदम, ज्ञानेश्वर भगवान साळुंके, पद्मावती तुकाराम साळुंके, भाऊसाहेब सुरेश  साळुंके, मंडोदरी भ्र भगवान साळुंके, सखाराम भगवान साळुंके, सुवर्णा  सुरेश  साळुंके, बळीराम भगवान साळुंके (Khata: 889)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7969099,18.0423462,0 74.7965959,18.0407635,0 74.7961615,18.0407378,0 74.7962386,18.0411733,0 74.7964594,18.0424222,0 74.7969099,18.0423462,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> wm9n5dtkQyOF9p7EiXuXtQ<br/>
+        <b>Calculated Area:</b> 13238.51 Sq. Mtr. (1.3239 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ईश्वरी  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, कन्हैया  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, माधुरी  मदन  देसाई, मारुती भानुदास साळुंके, मोहिनी  महेश  साळुंखे, रितेशराज  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सुंदर तुळशिराम साळुंखे, सतिश तुळशिराम साळुंखे (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7965008,18.042705,0 74.7966096,18.0426841,0 74.7969842,18.0426112,0 74.7976534,18.0424814,0 74.7976112,18.0422277,0 74.7969099,18.0423462,0 74.7964594,18.0424222,0 74.7962386,18.0411733,0 74.7956743,18.0412795,0 74.7959265,18.0425779,0 74.7961982,18.0425614,0 74.7962422,18.0427572,0 74.7965008,18.042705,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> BgFhHsECQj-vFL_GlBonFg<br/>
+        <b>Calculated Area:</b> 3425.31 Sq. Mtr. (0.3425 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ईश्वरी  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, कन्हैया  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, माधुरी  मदन  देसाई, मारुती भानुदास साळुंके, मोहिनी  महेश  साळुंखे, रितेशराज  महेश  साळुंखे  अ पा क आई मोहिनी महेश साळुंखे, सुंदर तुळशिराम साळुंखे, सतिश तुळशिराम साळुंखे (Khata: 267)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7962386,18.0411733,0 74.7961615,18.0407378,0 74.795566,18.0407202,0 74.7956743,18.0412795,0 74.7962386,18.0411733,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> FZ7twTjKQxybgCwavK5VXw<br/>
+        <b>Calculated Area:</b> 41560.59 Sq. Mtr. (4.1561 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0054 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इंडस्ट्रीज कं (Khata: 785)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7947463,18.032592,0 74.7935922,18.0325033,0 74.7935495,18.0325,0 74.7935939,18.0326743,0 74.7936653,18.0329521,0 74.7937544,18.033301,0 74.7944396,18.0357104,0 74.7953795,18.036742,0 74.794994,18.0341591,0 74.7947463,18.032592,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> ILIJ6uTCQUi6yVNrq93eQQ<br/>
+        <b>Calculated Area:</b> 1130.47 Sq. Mtr. (0.1130 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7936653,18.0329521,0 74.7935939,18.0326743,0 74.7932741,18.0327186,0 74.7932719,18.0329758,0 74.7936653,18.0329521,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> dbTZClf2RLWzSxOtH8IZ_g<br/>
+        <b>Calculated Area:</b> 34573.52 Sq. Mtr. (3.4574 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7937544,18.033301,0 74.7922509,18.0332128,0 74.7922354,18.0344137,0 74.7941225,18.0353768,0 74.7944396,18.0357104,0 74.7937544,18.033301,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> alRIldk4Tv62DnmifwfQ4A<br/>
+        <b>Calculated Area:</b> 11849.25 Sq. Mtr. (1.1849 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7936653,18.0329521,0 74.7932719,18.0329758,0 74.7932741,18.0327186,0 74.7935939,18.0326743,0 74.7935495,18.0325,0 74.7924756,18.0324174,0 74.7923448,18.0324073,0 74.7922589,18.0325951,0 74.7922509,18.0332128,0 74.7937544,18.033301,0 74.7936653,18.0329521,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> Rb3c4S0MQ7WSp_ABx-gbwA<br/>
+        <b>Calculated Area:</b> 49268.42 Sq. Mtr. (4.9268 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7922509,18.0332128,0 74.7922589,18.0325951,0 74.7909896,18.0324175,0 74.7903175,18.0323234,0 74.7887799,18.0322498,0 74.7886422,18.0324417,0 74.7884458,18.0323178,0 74.7883345,18.0322477,0 74.7882854,18.0322168,0 74.788182,18.0324175,0 74.7881757,18.0324298,0 74.7896616,18.0331229,0 74.7922354,18.0344137,0 74.7922509,18.0332128,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> 7rAZ7aDsTp-quL-a0AyUeQ<br/>
+        <b>Calculated Area:</b> 42952.27 Sq. Mtr. (4.2952 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• इरिगेशन खाते . (Khata: 6)<br/>• औरंगाबाद डिसलरी प्रा.लि. (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7911143,18.0341074,0 74.7905702,18.0338411,0 74.7880891,18.0326382,0 74.7878892,18.033716,0 74.788676,18.0347219,0 74.790943,18.0349478,0 74.7911143,18.0341074,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> PYaX7Xt9RFC9HZ-W5zT7Pw<br/>
+        <b>Calculated Area:</b> 72850.26 Sq. Mtr. (7.2850 Ha)<br/>
+        <b>Pot Kharaba:</b> 1.24 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7904066,18.0375767,0 74.7906581,18.0363447,0 74.7895524,18.0363615,0 74.789778,18.0359764,0 74.7898165,18.0355704,0 74.7903694,18.0354487,0 74.7908524,18.0353917,0 74.790943,18.0349478,0 74.788676,18.0347219,0 74.7880426,18.0360739,0 74.7880902,18.036515,0 74.7882284,18.0377922,0 74.7882385,18.0378847,0 74.7904066,18.0375767,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> P2Uki2N-Sv6OqofqfX_D8A<br/>
+        <b>Calculated Area:</b> 123883.55 Sq. Mtr. (12.3884 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• औरंगाबाद डिसलरी प्रा.लि. (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7941338,18.0374978,0 74.7950846,18.0374893,0 74.7951405,18.0367665,0 74.7950445,18.0366427,0 74.7940359,18.0355601,0 74.792618,18.034843,0 74.7911143,18.0341074,0 74.790943,18.0349478,0 74.7908524,18.0353917,0 74.7906581,18.0363447,0 74.7904066,18.0375767,0 74.7941338,18.0374978,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> U1YrFB_MSZCrA7RW9RVv7Q<br/>
+        <b>Calculated Area:</b> 151054.39 Sq. Mtr. (15.1054 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.09 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• औरंगाबाद डिसलरी प्रा.लि. (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7924509,18.0410697,0 74.7937074,18.0408171,0 74.7943726,18.0406517,0 74.7941338,18.0374978,0 74.7904066,18.0375767,0 74.7907495,18.0413026,0 74.7924509,18.0410697,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> YpOaxJJEREuLrRH5jhajOQ<br/>
+        <b>Calculated Area:</b> 94792.8 Sq. Mtr. (9.4793 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.12 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7907495,18.0413026,0 74.7904066,18.0375767,0 74.7882385,18.0378847,0 74.7884633,18.0399562,0 74.788547,18.0404984,0 74.7887294,18.0416755,0 74.7887294,18.0416756,0 74.7907495,18.0413026,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> jco-9IjnSlua1OGT1h0Diw<br/>
+        <b>Calculated Area:</b> 37117.73 Sq. Mtr. (3.7118 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• औरंगाबाद डिसलरी प्रा.लि. (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7925628,18.0419354,0 74.7924509,18.0410697,0 74.7907495,18.0413026,0 74.7887294,18.0416756,0 74.7887309,18.041686,0 74.78884,18.0424176,0 74.7888453,18.0424358,0 74.7925628,18.0419354,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> lLZbh-gHTf6-MNjpkihRWQ<br/>
+        <b>Calculated Area:</b> 20660.02 Sq. Mtr. (2.0660 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7926116,18.0423096,0 74.7925628,18.0419354,0 74.7888453,18.0424358,0 74.789006,18.0429914,0 74.7926116,18.0423096,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> c3_s2AhiTGG6m_AEiT2WGA<br/>
+        <b>Calculated Area:</b> 47029.79 Sq. Mtr. (4.7030 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7928192,18.0435973,0 74.7926116,18.0423096,0 74.789006,18.0429914,0 74.7892641,18.0438843,0 74.7928192,18.0435973,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> VXnDOFXiTdG54_UE7WZq6A<br/>
+        <b>Calculated Area:</b> 246228.49 Sq. Mtr. (24.6228 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अविनाश जनार्दन लकडे (Khata: 1078)<br/>• जनार्दन बाबुराव लकडे (Khata: 1079)<br/>• महादेव भानुदास अर्जुन (Khata: 1083)<br/>• प्रकाश निवृत्ती साळुंके (Khata: 1094)<br/>• शोभा जगन्नाथ बोन्द्रे, श्रीकृष्ण मारुती कदम, दादासो मारुती कदम, वैशाली सुनिल चव्हाण, अलका विजय गुळुमकर, चांगुणाबाई मारुती कदम (Khata: 334)<br/>...and 21 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7926382,18.0497714,0 74.7946747,18.0489963,0 74.7947312,18.0488995,0 74.7949327,18.0485555,0 74.7950183,18.0484096,0 74.7948005,18.0474687,0 74.7946453,18.0460364,0 74.7949125,18.0458668,0 74.7944378,18.0438898,0 74.7938172,18.0412979,0 74.7937074,18.0408171,0 74.7924509,18.0410697,0 74.7925628,18.0419354,0 74.7926116,18.0423096,0 74.7928192,18.0435973,0 74.7934381,18.045661,0 74.7906927,18.0458236,0 74.7908399,18.0465121,0 74.7909897,18.0472121,0 74.7912038,18.0482142,0 74.7913431,18.0488662,0 74.7913988,18.0491267,0 74.7915512,18.0497987,0 74.7926382,18.0497714,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> t16kHuC9QsuCHg1eH9tg4A<br/>
+        <b>Calculated Area:</b> 226418.63 Sq. Mtr. (22.6419 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भिमराव मनोहर निकम (Khata: 613)<br/>• अर्जुन मनोहर निकम, नामदेव मनोहर निकम, भिमराव मनोहर निकम (Khata: 648)<br/>• विद्या विलास गोसावी (Khata: 881)<br/>• गणपत जगन्नाथ पवार (Khata: 321)<br/>• वर्षाराणी नामदेव घोगरे (Khata: 1044)<br/>...and 29 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7883748,18.046091,0 74.7895292,18.0459579,0 74.7899185,18.0459129,0 74.7906927,18.0458236,0 74.7934381,18.045661,0 74.7928192,18.0435973,0 74.7892641,18.0438843,0 74.789006,18.0429914,0 74.7888453,18.0424358,0 74.78884,18.0424176,0 74.7888922,18.0427671,0 74.7872918,18.0430631,0 74.7869172,18.0429857,0 74.78654,18.0429862,0 74.7863389,18.0429865,0 74.7857446,18.0429872,0 74.7857548,18.0434078,0 74.785754,18.0434826,0 74.7857483,18.0438544,0 74.785746,18.0440164,0 74.7857382,18.0445513,0 74.7857333,18.0448674,0 74.7857875,18.0456246,0 74.7858237,18.0461256,0 74.7858548,18.0464426,0 74.7883748,18.046091,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> mjxQw4eaSi-8rVck6El84Q<br/>
+        <b>Calculated Area:</b> 1258.24 Sq. Mtr. (0.1258 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन पांडुरंग कदम, महादेव पांडुरंग कदम, रेखा सुरेश चिंचनकर, लता हनुमंत निकम, दिलीप पांडुरंग कदम (Khata: 12)<br/>• सुमन किसन कदम (Khata: 13)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7899185,18.0459129,0 74.7895292,18.0459579,0 74.7895722,18.0462207,0 74.7899782,18.0461794,0 74.7899185,18.0459129,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> wQmsnUekRha8mFk67OYubw<br/>
+        <b>Calculated Area:</b> 19025.0 Sq. Mtr. (1.9025 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन किसन कदम (Khata: 13)<br/>• नंदा किसन कदम (Khata: 14)<br/>• वैभव किसन  कदम (Khata: 995)<br/>• द्रोपदाबाई वामन गुळमकर (Khata: 838)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7909897,18.0472121,0 74.7908399,18.0465121,0 74.7885154,18.0467936,0 74.7884938,18.0467963,0 74.7886021,18.0474413,0 74.7909897,18.0472121,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> c0n1_KElSHSHyNB9qXPxPg<br/>
+        <b>Calculated Area:</b> 20790.59 Sq. Mtr. (2.0791 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन पांडुरंग कदम, महादेव पांडुरंग कदम, रेखा सुरेश चिंचनकर, लता हनुमंत निकम, दिलीप पांडुरंग कदम (Khata: 12)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7884938,18.0467963,0 74.7883748,18.046091,0 74.7858548,18.0464426,0 74.7858979,18.0468815,0 74.7859202,18.0471076,0 74.7884938,18.0467963,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> TRRRDLs3QO-HRfFdG8Kl1A<br/>
+        <b>Calculated Area:</b> 21312.88 Sq. Mtr. (2.1313 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गुलशन  अस्लम  शेख, मुस्कान  अक्तर  शेख अ.पा.क.आई मुमताज, सिमरन  खलील  सय्यद, मुमताज  अक्तर  शेख (Khata: 352)<br/>• विजय किसन कदम (Khata: 374)<br/>• वैभव किसन कदम (Khata: 523)<br/>• वैभव किसन कदम (Khata: 523)<br/>• महाराष्ट्र सरकार (Khata: 481)<br/>...and 20 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7886021,18.0474413,0 74.7884938,18.0467963,0 74.7859202,18.0471076,0 74.7859924,18.0478425,0 74.7886021,18.0474413,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> 4YNvDPtgTu2XTRh25WkeYQ<br/>
+        <b>Calculated Area:</b> 73021.77 Sq. Mtr. (7.3022 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीकृष्ण मारुती कदम (Khata: 10)<br/>• सुरज विजय गुळुमकर (Khata: 1115)<br/>• चांगुणाबाई मारुती कदम (Khata: 1134)<br/>• संजय लक्ष्मण वावरे (Khata: 224)<br/>• जयवंत लक्ष्मण वावरे (Khata: 225)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7881956,18.0487651,0 74.7901623,18.048405,0 74.7912038,18.0482142,0 74.7909897,18.0472121,0 74.7886021,18.0474413,0 74.7859924,18.0478425,0 74.7860959,18.0488949,0 74.7858105,18.048984,0 74.7858569,18.0492344,0 74.7881956,18.0487651,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> EYPfaCzFQRmCL2LPUnO3kA<br/>
+        <b>Calculated Area:</b> 7945.86 Sq. Mtr. (0.7946 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ऋषिकेश मल्हारी बोंद्रे (Khata: 1031)<br/>• निखील मल्हारी बोंद्रे (Khata: 1032)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7913431,18.0488662,0 74.7912038,18.0482142,0 74.7901623,18.048405,0 74.7902758,18.0490012,0 74.7913431,18.0488662,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> htKTXpYeQ52b8aCYv6p6Bg<br/>
+        <b>Calculated Area:</b> 1540.74 Sq. Mtr. (0.1541 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विशाल शिवराम बोंद्रे (Khata: 468)<br/>• पंढरीनाथ शंकर बोंद्रे (Khata: 801)<br/>• विष्णू शंकर बोंद्रे (Khata: 802)<br/>• ज्ञानदेव दत्तात्रय बोंद्रे (Khata: 839)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.789524,18.0491057,0 74.7895029,18.0488891,0 74.7889131,18.048961,0 74.7889422,18.049187,0 74.789524,18.0491057,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> 3m2fOOhsRh-3YuR1T_OvVA<br/>
+        <b>Calculated Area:</b> 11737.09 Sq. Mtr. (1.1737 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राज्यपाल म.रा.तर्फे मा.मुख्य कार्यकारी अधिकारी जि.प.पुणे तर्फे ग्रामपंचायत मौजे  रणमोडवाडी ता.इंदापूर जि.पुणे (Khata: 1007)<br/>• विष्णु शंकर बोंद्रे, पंढरिनाथ शंकर बोंद्रे (Khata: 469)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7889422,18.049187,0 74.7889131,18.048961,0 74.7895029,18.0488891,0 74.789524,18.0491057,0 74.7902758,18.0490012,0 74.7901623,18.048405,0 74.7881956,18.0487651,0 74.7882704,18.0492808,0 74.7889422,18.049187,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> n_q_N3EZS4Sdtw5oRr8RJA<br/>
+        <b>Calculated Area:</b> 16194.11 Sq. Mtr. (1.6194 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आवडाबाई तुळशिराम बोंद्रे (Khata: 110)<br/>• नारायण तुळशीराम बोंद्रे (Khata: 113)<br/>• श्रीकृष्ण तुळशिराम बोंद्रे (Khata: 115)<br/>• जगन्नाथ तुळशिराम बोंद्रे (Khata: 840)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7882929,18.0497402,0 74.790016,18.0495345,0 74.790673,18.0494111,0 74.7906261,18.0492582,0 74.7913988,18.0491267,0 74.7913431,18.0488662,0 74.7902758,18.0490012,0 74.789524,18.0491057,0 74.7889422,18.049187,0 74.7882704,18.0492808,0 74.7881581,18.0493017,0 74.7882272,18.0497494,0 74.7882929,18.0497402,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> 3mTgyt5cSNq8rjrtEoLv5A<br/>
+        <b>Calculated Area:</b> 14877.34 Sq. Mtr. (1.4877 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र राज्य सरकार (Khata: 574)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7914214,18.0501329,0 74.7915512,18.0497987,0 74.7913988,18.0491267,0 74.7906261,18.0492582,0 74.790673,18.0494111,0 74.790016,18.0495345,0 74.7901735,18.0502954,0 74.7914214,18.0501329,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> cC0fDEakSrm2zkBgOr_0qw<br/>
+        <b>Calculated Area:</b> 16707.61 Sq. Mtr. (1.6708 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक तुळशिराम बोंद्रे (Khata: 116)<br/>• नंदकुमार तुळशिराम बोंद्रे (Khata: 117)<br/>• राजाराम तुळशिराम बोंद्रे (Khata: 118)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7901735,18.0502954,0 74.790016,18.0495345,0 74.7882929,18.0497402,0 74.7883969,18.0505741,0 74.7901735,18.0502954,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> ReLclcHnTo2BJ-SB1kmKOw<br/>
+        <b>Calculated Area:</b> 11286.08 Sq. Mtr. (1.1286 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंबुताई दिनकर बोंद्रे (Khata: 125)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7881581,18.0493017,0 74.7882704,18.0492808,0 74.7881956,18.0487651,0 74.7858569,18.0492344,0 74.7859186,18.049568,0 74.7881491,18.0492436,0 74.7881581,18.0493017,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> 1qjibV2nRQSb4kdYVLAUgA<br/>
+        <b>Calculated Area:</b> 8969.21 Sq. Mtr. (0.8969 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7859186,18.049568,0 74.7858569,18.0492344,0 74.7858105,18.048984,0 74.7849625,18.0492488,0 74.7848113,18.0492961,0 74.7842326,18.0494769,0 74.7842864,18.0498102,0 74.7859186,18.049568,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> urRv5LIPSH-Zv3uNlMvIZA<br/>
+        <b>Calculated Area:</b> 23037.73 Sq. Mtr. (2.3038 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजाराम तुळशिदास बोंद्रे, नंदकुमार तुळशिदास बोंद्रे, अशोक तुळशिदास बोंद्रे (Khata: 109)<br/>• नारायण तुळशिराम बोंद्रे, राजाराम तुळशिराम बोंद्रे, विट्टल तुळशिराम बोंद्रे, श्रीकृष्ण तुळशिराम बोंद्रे, आवडाबाई तुळशिराम बोंद्रे, जगन्नाथ तुळशिराम बोंद्रे, नंदकुमार तुळशिराम बोंद्रे, अशोक तुळशिराम बोंद्रे (Khata: 112)<br/>• विट्टल तुळशिराम बोंद्रे (Khata: 119)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7861772,18.0500405,0 74.7882272,18.0497494,0 74.7881581,18.0493017,0 74.7881491,18.0492436,0 74.7859186,18.049568,0 74.7842864,18.0498102,0 74.7843651,18.0502977,0 74.7861772,18.0500405,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> 1m3ev1ncRSG3wpmZRHYPSg<br/>
+        <b>Calculated Area:</b> 20643.77 Sq. Mtr. (2.0644 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7883969,18.0505741,0 74.7882929,18.0497402,0 74.7882272,18.0497494,0 74.7861772,18.0500405,0 74.786313,18.0508526,0 74.7883969,18.0505741,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> Gqy95fBDReKThDQ4oRXGTQ<br/>
+        <b>Calculated Area:</b> 18788.38 Sq. Mtr. (1.8788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जया मल्हारी बोंद्रे (Khata: 1030)<br/>• मल्हारी दिनकर बोंद्रे (Khata: 126)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.786313,18.0508526,0 74.7861772,18.0500405,0 74.7843651,18.0502977,0 74.7844404,18.0507643,0 74.784508,18.0512137,0 74.786313,18.0508526,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> TG7pXY00RgaBlbXZypm2og<br/>
+        <b>Calculated Area:</b> 880.57 Sq. Mtr. (0.0881 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माणिक विट्टल रणमोडे, शहाजी विट्टल रणमोडे, चंपाबाई शामराव रणमोडे, जयश्री  गुलाब  रणमोडे, पोपट शामराव रणमोडे, भिमराव शामराव रणमोडे, रुक्मिणी विट्टल रणमोडे, शशिकला  गुलाब  रणमोडे, अंकुश विट्टल रणमोडे, सुखदेव शिवराम रणमोडे, हेमंत  गुलाब  रणमोडे (Khata: 1020)<br/>• कांतीलाल पांडुरंग रणमोडे, उदयसिंह पांडुरंग रणमोडे, शिवाजी पांडुरंग रणमोडे, लोचनाबाई पांडुरंग रणमोडे, विजया पांडुरंग भोसले, पांडुरंग  हिराचंद  गायकवाड (Khata: 1086)<br/>• पांडुरंग हिराचंद गायकवाड (Khata: 1088)<br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• रमेश नामदेव माने (Khata: 543)<br/>...and 5 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7895808,18.0508341,0 74.789518,18.0505919,0 74.789214,18.0506478,0 74.7893,18.0508912,0 74.7895808,18.0508341,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> EgVka2ESQamWUhlogG4GyA<br/>
+        <b>Calculated Area:</b> 3248.97 Sq. Mtr. (0.3249 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7849613,18.0539384,0 74.7846787,18.0530164,0 74.7843912,18.0530984,0 74.784688,18.0540035,0 74.7849613,18.0539384,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> DWksZMyPQwqoEUpcDI6IhA<br/>
+        <b>Calculated Area:</b> 10125.67 Sq. Mtr. (1.0126 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रशेखर शहाजीराव पवार (Khata: 100)<br/>• अर्जुन भानुदास बारवकर (Khata: 296)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7857598,18.0564962,0 74.7854775,18.055622,0 74.7849613,18.0539384,0 74.784688,18.0540035,0 74.7848821,18.0545969,0 74.7853533,18.0565855,0 74.7857598,18.0564962,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> wW9iX_aZSQCWJ0CfLzvcaw<br/>
+        <b>Calculated Area:</b> 26787.92 Sq. Mtr. (2.6788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष भारत पवार (Khata: 1029)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7877223,18.0627241,0 74.7869933,18.0598479,0 74.7868532,18.0594924,0 74.7863664,18.0575645,0 74.7859964,18.0564363,0 74.7848213,18.0528749,0 74.7847606,18.0528829,0 74.7847766,18.0529886,0 74.7846787,18.0530164,0 74.7849613,18.0539384,0 74.7854775,18.055622,0 74.7857598,18.0564962,0 74.786586,18.0593669,0 74.7868627,18.060287,0 74.7875941,18.0627826,0 74.7877223,18.0627241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> YmjsY5LTShqVA1WizxFYYw<br/>
+        <b>Calculated Area:</b> 30770.93 Sq. Mtr. (3.0771 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7885124,18.0569901,0 74.7882018,18.0558795,0 74.7859964,18.0564363,0 74.7863664,18.0575645,0 74.7885124,18.0569901,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> RCcYvjeZSI2UcJFJh_9k0Q<br/>
+        <b>Calculated Area:</b> 19576.44 Sq. Mtr. (1.9576 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिल मल्लाप्पा संतीकर (Khata: 297)<br/>• मनोहर शहाजीराव पवार (Khata: 99)<br/>• महाराष्ट्र सरकार (Khata: 481)<br/>• अ‍ॅमिनिटी पेस अनिल शांतीलाल दोशी (Khata: 871)<br/>• महाराष्ट्र सरकार (Khata: 481)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7849242,18.0559819,0 74.7843516,18.0540571,0 74.7840923,18.0531835,0 74.7839308,18.0532295,0 74.7837856,18.0532709,0 74.7836113,18.0533184,0 74.7838004,18.0541307,0 74.7838607,18.054389,0 74.7842083,18.0557468,0 74.7843047,18.0561351,0 74.7849242,18.0559819,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> SZE-2JUVT9CUhC9RUYffiA<br/>
+        <b>Calculated Area:</b> 5170.48 Sq. Mtr. (0.5170 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुण पंढरीनाथ पवार, अश्विनी प्रमोद पवार, आशालता  कृष्णकांत  जाधव, ऋषीकेश  जयकुमार  पवार, ज्ञानदेव पंढरीनाथ पवार, दत्तात्रय पंढरीनाथ पवार, द्वारकाबाई पांडुरंग बाबार, मनिषा राहुल शेंडगे, मनोहर  शहाजी  पवार, मनोहर शहाजीराव पवार, युवराज शिवराम पवार, रतन प्रताप पवार, रुक्मीणी विट्टल नलवडे, रुपाली नानासो साळुंके, वसंत पंढरीनाथ पवार, विश्वास पंढरीनाथ पवार, शर्मिला  जयकुमार  पवार, शिवानी  सतीश  पानवळ, श्रेया  सतीश  पानवळ, सई शंतनु  वाघ, संतोष भारत पवार, चंद्रशेखर शहाजी  पवार (Khata: 910)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7851031,18.0566403,0 74.7849242,18.0559819,0 74.7843047,18.0561351,0 74.7844696,18.0568004,0 74.7851031,18.0566403,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> mS3vRsLtTgyEbS8ACyFoWQ<br/>
+        <b>Calculated Area:</b> 9750.76 Sq. Mtr. (0.9751 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनोहर शहाजीराव पवार (Khata: 99)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7853533,18.0565855,0 74.7848821,18.0545969,0 74.784688,18.0540035,0 74.7843516,18.0540571,0 74.7849242,18.0559819,0 74.7851031,18.0566403,0 74.7853533,18.0565855,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> ds0ioJsPQ4e2IFAldwUaXA<br/>
+        <b>Calculated Area:</b> 12966.63 Sq. Mtr. (1.2967 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वनिता विनायक शिंदे, प्रमोदरा शंकरराव शिंदे, राजेंद्र भिकोबा गायकवाड, राहुल भिकोबा गायकवाड, तिलोत्तमा बाजीराव पाटील, सुवर्णा दिलीप पताळे, सुशिला भिकोबा गायकवाड, वर्षा घनश्याम मोरे (Khata: 466)<br/>• पाडूरंग हिराचंद गायकवाड (Khata: 51)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7839426,18.0570256,0 74.7844696,18.0568004,0 74.7843047,18.0561351,0 74.7842083,18.0557468,0 74.7831841,18.0565383,0 74.7833255,18.0572901,0 74.7839426,18.0570256,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> LC1Uoc8nTby_W504M9YdYA<br/>
+        <b>Calculated Area:</b> 9385.47 Sq. Mtr. (0.9385 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय सोपानराव गायकवाड (Khata: 47)<br/>• चंद्रकांत सोपानराव गायकवाड (Khata: 795)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7853835,18.0576995,0 74.7851031,18.0566403,0 74.7844696,18.0568004,0 74.7846695,18.057551,0 74.784822,18.0581162,0 74.7853835,18.0576995,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> QJ7m86glTliTd8-br9iRAA<br/>
+        <b>Calculated Area:</b> 5986.55 Sq. Mtr. (0.5987 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहुल भिकोबा गायकवाड (Khata: 571)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7839795,18.0578423,0 74.7841026,18.0577902,0 74.7839426,18.0570256,0 74.7833255,18.0572901,0 74.7834886,18.0580493,0 74.7839795,18.0578423,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> 7d9IRwGHT0Knkd95K_UhDw<br/>
+        <b>Calculated Area:</b> 9100.07 Sq. Mtr. (0.9100 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उध्दव देवराव गायकवाड (Khata: 49)<br/>• दिपक उध्दव गायकवाड (Khata: 50)<br/>• सुनंदा राजेंद्र गायकवाड (Khata: 830)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7849521,18.0586013,0 74.784822,18.0581162,0 74.7846695,18.057551,0 74.7841026,18.0577902,0 74.7839795,18.0578423,0 74.7842419,18.058815,0 74.7849521,18.0586013,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> XoNu2xd_RSSBul6ogACq6A<br/>
+        <b>Calculated Area:</b> 6453.07 Sq. Mtr. (0.6453 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश सोपानराव गायकवाड (Khata: 507)<br/>• हर्षवर्धन सोपानराव गायकवाड (Khata: 758)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7842419,18.058815,0 74.7839795,18.0578423,0 74.7834886,18.0580493,0 74.7836671,18.058988,0 74.7842419,18.058815,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> azmF3u5oRn6qbhCkTJRmbg<br/>
+        <b>Calculated Area:</b> 135104.43 Sq. Mtr. (13.5104 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रकांत सोपानराव गायकवाड, रमेश सोपानराव गायकवाड, संजय सोपानराव गायकवाड, हर्षवर्धन सोपानराव गायकवाड (Khata: 488)<br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• पुष्पा राजेलाल पलंगे, बाळासाहेब वसंतराव कांबळे, माया भारत खडके, रत्नाबाई शिवाजी देशखैरे, अंजना वसंतराव कांबळे, रेखा बबन आदमाने, शांताबाई कृष्णात कांबळे, संजय वसंतराव कांबळे, संतोष कृष्णात कांबळे, सुरेखा शाम खडके, चंद्रकांत संपत कांबळे, रविकांत वसंतराव कांबळे, अमोल वसंतराव कांबळे, करुणा कृष्णात कांबळे, कुसूम सुरेश कोथमिरे, जया महादेव नकाते, जितेंद्र कृष्णात कांबळे (Khata: 899)<br/>• हिराचंद देवराव गायकवाड (Khata: 988)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7834886,18.0580493,0 74.7833255,18.0572901,0 74.7831841,18.0565383,0 74.7830935,18.0560603,0 74.7830464,18.0558119,0 74.7826244,18.0535865,0 74.7824948,18.0536217,0 74.7820389,18.0537895,0 74.7802841,18.054417,0 74.780607,18.0569651,0 74.7807607,18.0582007,0 74.7807999,18.0585169,0 74.7808322,18.0587763,0 74.7834886,18.0580493,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> _7Hoii66TAq-rHSCoTMeYw<br/>
+        <b>Calculated Area:</b> 112693.91 Sq. Mtr. (11.2694 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश सोपानराव गायकवाड, हर्षवर्धन सोपानराव गायकवाड, संजय सोपानराव गायकवाड, चंद्रकांत सोपानराव गायकवाड (Khata: 486)<br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• हर्षवर्धन सोपानराव गायकवाड, चंद्रकांत सोपानराव गायकवाड, संजय सोपानराव गायकवाड, रमेश सोपानराव गायकवाड (Khata: 667)<br/>• राजेंद्र भिकोबा गायकवाड, राहूल भिकोबा गायकवाड (Khata: 668)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>...and 22 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7836671,18.058988,0 74.7834886,18.0580493,0 74.7808322,18.0587763,0 74.7811044,18.0609648,0 74.7813137,18.0623745,0 74.7840764,18.0611414,0 74.7836671,18.058988,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> IwFYsoi-TIOsrN8158wqag<br/>
+        <b>Calculated Area:</b> 190982.81 Sq. Mtr. (19.0983 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.57 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र राज्य शेती महामंडळ मर्या. मुंबई (Khata: 610)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7821206,18.0648775,0 74.7825645,18.0647519,0 74.7835026,18.0645046,0 74.7836206,18.0644735,0 74.783622,18.0644732,0 74.7845822,18.0641733,0 74.7860869,18.0634741,0 74.7862143,18.0634149,0 74.7849521,18.0586013,0 74.7842419,18.058815,0 74.7836671,18.058988,0 74.7840764,18.0611414,0 74.7813137,18.0623745,0 74.7814681,18.0634144,0 74.7816485,18.0647449,0 74.7817314,18.0649903,0 74.7821206,18.0648775,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> CBfqzgUKS7-i2P4UBfPprg<br/>
+        <b>Calculated Area:</b> 42325.61 Sq. Mtr. (4.2326 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चंद्रशेखर शहाजीराव पवार (Khata: 100)<br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• चेतक हर्षवर्धन गायकवाड (Khata: 52)<br/>• राजेंद्र भिकोबा गायकवाड (Khata: 56)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7868011,18.0631461,0 74.7861449,18.0605314,0 74.7858811,18.0595776,0 74.7853835,18.0576995,0 74.784822,18.0581162,0 74.7849521,18.0586013,0 74.7862143,18.0634149,0 74.7868011,18.0631461,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> k8TgPbdKT-ehsrbNDmOkYQ<br/>
+        <b>Calculated Area:</b> 25066.13 Sq. Mtr. (2.5066 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• आयुष राहुल गायकवाड (Khata: 831)<br/>• सई शंतनु  वाघ, चंद्रशेखर शहाजी  पवार, आशालता  कृष्णकांत  जाधव, ऋषीकेश  जयकुमार  पवार, मनोहर  शहाजी  पवार, शर्मिला  जयकुमार  पवार, शिवानी  सतीश  पानवळ, श्रेया  सतीश  पानवळ (Khata: 98)<br/>• युवराज शिवराम पवार (Khata: 101)<br/>• संतोष भारत पवार (Khata: 1029)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7875941,18.0627826,0 74.7868627,18.060287,0 74.7861449,18.0605314,0 74.7868011,18.0631461,0 74.7875941,18.0627826,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> YzN1nkvxRN6wc8pnY5c9KQ<br/>
+        <b>Calculated Area:</b> 8522.75 Sq. Mtr. (0.8523 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशालता  कृष्णकांत  जाधव, ऋषिकेश  जयकुमार  पवार, मनोहर  शहाजी  पवार, शर्मिला  जयकुमार  पवार, शिवानी  सतीश  पानवळ, श्रेया सतीश  पानवळ, सई  शंतनु वाघ, चंद्रशेखर  शहाजी  पवार (Khata: 97)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7868627,18.060287,0 74.786586,18.0593669,0 74.7861661,18.0594926,0 74.7858811,18.0595776,0 74.7861449,18.0605314,0 74.7868627,18.060287,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> NByTNhU_QwCsipV0H-IiFw<br/>
+        <b>Calculated Area:</b> 9808.27 Sq. Mtr. (0.9808 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुण पंढरीनाथ पवार, अश्विनी प्रमोद सपकळ, ज्ञानदेव पंढरीनाथ पवार, दत्तात्रय पंढरीनाथ पवार, द्वारकाबाई पांडुरंग बाबर, मनिषा राहुल शेंडगे, रतन प्रताप पवार, रुक्मीणी विट्टल नलवडे, रुपाली नानासो साळंके, विश्वास पंढरीनाथ पवार, वसंत पंढरीनाथ पवार (Khata: 898)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7861661,18.0594926,0 74.7853533,18.0565855,0 74.7851031,18.0566403,0 74.7853835,18.0576995,0 74.7858811,18.0595776,0 74.7861661,18.0594926,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> A0rfbHe-Q5qcEEct_KCL1w<br/>
+        <b>Calculated Area:</b> 15008.15 Sq. Mtr. (1.5008 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• युवराज शिवराम पवार (Khata: 101)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.786586,18.0593669,0 74.7857598,18.0564962,0 74.7853533,18.0565855,0 74.7861661,18.0594926,0 74.786586,18.0593669,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> vNFR37EZTu-kG02yqDxxCw<br/>
+        <b>Calculated Area:</b> 134961.99 Sq. Mtr. (13.4962 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.33 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7877943,18.062691,0 74.7881978,18.0625058,0 74.7897453,18.0618303,0 74.7890736,18.0588956,0 74.7885124,18.0569901,0 74.7863664,18.0575645,0 74.7868532,18.0594924,0 74.7869933,18.0598479,0 74.7877223,18.0627241,0 74.7877943,18.062691,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> T8HtCoGUSLSqqjUZAKmskQ<br/>
+        <b>Calculated Area:</b> 99828.74 Sq. Mtr. (9.9829 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वालचंदनगर इ.लि.कं (Khata: 512)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7882018,18.0558795,0 74.7877835,18.0543838,0 74.7873132,18.0525427,0 74.7848213,18.0528749,0 74.7859964,18.0564363,0 74.7882018,18.0558795,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> gHmiVj-pQEmDviPTQkE3vw<br/>
+        <b>Calculated Area:</b> 249168.84 Sq. Mtr. (24.9169 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.35 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• मिराबाई सुभाष देवकर, शारदा सुदाम सुर्वे, लिलावती वामन पिसाळ (Khata: 950)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7901435,18.0616486,0 74.7916333,18.0609688,0 74.7918004,18.0608925,0 74.7912289,18.0588846,0 74.7907788,18.0567067,0 74.7898732,18.0521983,0 74.7873132,18.0525427,0 74.7877835,18.0543838,0 74.7882018,18.0558795,0 74.7885124,18.0569901,0 74.7890736,18.0588956,0 74.7897453,18.0618303,0 74.7901435,18.0616486,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> dB2DIwFdRLOhs84ydOvqng<br/>
+        <b>Calculated Area:</b> 74938.67 Sq. Mtr. (7.4939 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अरुण माणिकराव खरात (Khata: 1018)<br/>• विजय पांडुरंग खरात (Khata: 23)<br/>• निर्मला हरिभाऊ ननवरे, ललिता कांतीलाल ननवरे, शोभा सोमनाथ शेटे, सुमन भालचंद्र खरात, संगिता शिरीष खाडे (Khata: 24)<br/>• हिरालाल पांडुरंग खरात (Khata: 25)<br/>• नामदेव पांडुरंग खरात (Khata: 26)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7930359,18.060329,0 74.7935209,18.0601078,0 74.7935598,18.0600901,0 74.7928063,18.0565572,0 74.7914783,18.0570654,0 74.7917162,18.0585636,0 74.7912289,18.0588846,0 74.7918004,18.0608925,0 74.7930359,18.060329,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> 2kzf3-NJQUqDXhg7rpLvjw<br/>
+        <b>Calculated Area:</b> 269277.08 Sq. Mtr. (26.9277 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रेश्मा  रामचंद्र  रणमोडे, प्रणय  रामचंद्र  रणमोडे अपाक रेश्मा   रामचंद्र  रणमोडे, प्रणीती  रामचंद्र  रणमोडे अपाक रेश्मा रामचंद्र रणमोडे (Khata: 1011)<br/>• महाराष्ट्र राज्य सरकार (Khata: 574)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• पुष्पा रविंद्र  रणमोडे, विश्रांताबाई नारायण रणमोडे, गजानन नारायण रणमोडे, विद्या  सुनिल  माने, कुमार  रविंद्र  रणमोडे, प्रियंका  गणेश  पवार (Khata: 800)<br/>• रंजना शिवाजी रणमोडे (Khata: 861)<br/>...and 18 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.793767,18.0599893,0 74.7940196,18.0598665,0 74.7943654,18.0596982,0 74.7945895,18.0595892,0 74.7940762,18.0575165,0 74.7939205,18.0564433,0 74.7936344,18.05447,0 74.7936032,18.0541054,0 74.7935568,18.0538975,0 74.7931574,18.0521035,0 74.7926382,18.0497714,0 74.7915512,18.0497987,0 74.7914214,18.0501329,0 74.7918729,18.0518239,0 74.7898732,18.0521983,0 74.7907788,18.0567067,0 74.7912289,18.0588846,0 74.7917162,18.0585636,0 74.7914783,18.0570654,0 74.7928063,18.0565572,0 74.7935598,18.0600901,0 74.793767,18.0599893,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> E41htu6tRBedsanrpFKFvg<br/>
+        <b>Calculated Area:</b> 20176.94 Sq. Mtr. (2.0177 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हणुमंत विष्णु रणमोडे (Khata: 384)<br/>• हणुमंत विष्णु रणमोडे (Khata: 384)<br/>• गणपत विष्णू रणमोडे (Khata: 385)<br/>• गणपत विष्णू रणमोडे (Khata: 385)<br/>• रमेश विष्णू रणमोडे (Khata: 387)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7944815,18.0533699,0 74.7941732,18.0518841,0 74.7931574,18.0521035,0 74.7935568,18.0538975,0 74.7944815,18.0533699,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> rzyPVnn6T7eJEmwM9cDZkg<br/>
+        <b>Calculated Area:</b> 81236.56 Sq. Mtr. (8.1237 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानेश्वरी  आशिष  जगताप अपाक वृषाली आशिष जगताप, योगेश्वरी  आशिष  जगताप अपाक वृषाली आशिष जगताप, वृषाली  आशिष  जगताप (Khata: 1048)<br/>• जनाबाई आप्पाजी निकम, पार्वती मारुती रणमोडे, रमेश मारुती रणमोडे, लिलावती अर्जुन रणमोडे, सरस्वती अर्जुन निकम, हरीश्चंद्र मारुती रणमोडे, अरविंद मारुती रणमोडे, इंद्रायणी शहाजी केदंळे, चतुरा दत्तात्रय गलांडे (Khata: 506)<br/>• महाराष्ट्र राज्य सरकार (Khata: 574)<br/>• स्वाती दशरथ उभे, ज्योती नितीन मेणसे, किर्ती वसंत जगताप (Khata: 873)<br/>• हणुमंत विष्णु रणमोडे (Khata: 384)<br/>...and 9 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7954804,18.0527915,0 74.7947633,18.0494032,0 74.7946747,18.0489963,0 74.7926382,18.0497714,0 74.7931574,18.0521035,0 74.7941732,18.0518841,0 74.7944815,18.0533699,0 74.7954804,18.0527915,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> hvA9NmasTwO3zqXswtKfJw<br/>
+        <b>Calculated Area:</b> 25730.88 Sq. Mtr. (2.5731 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कांतीलाल शंकर रणमोडे (Khata: 298)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.795005,18.0562756,0 74.7948498,18.0554123,0 74.7947499,18.0548551,0 74.7946264,18.0541663,0 74.7936344,18.05447,0 74.7939205,18.0564433,0 74.795005,18.0562756,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> oM5rtu7BT6mmu8slPU0kPg<br/>
+        <b>Calculated Area:</b> 55748.55 Sq. Mtr. (5.5749 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रणजित  तानाजी  रणमोडे (Khata: 1122)<br/>• योगेश  भिमराव  रणमोडे (Khata: 1124)<br/>• अजिंक्य  अर्जुन  रणमोडे (Khata: 1125)<br/>• तुषार  लहुचंद  रणमोडे (Khata: 1126)<br/>• विनोद  सूर्याजी  रणमोडे (Khata: 1127)<br/>...and 11 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7947604,18.0595061,0 74.7955175,18.0591378,0 74.7959641,18.0589204,0 74.7961272,18.058841,0 74.7963088,18.0587527,0 74.7961227,18.0572853,0 74.7952366,18.0573954,0 74.7950808,18.0566998,0 74.795005,18.0562756,0 74.7939205,18.0564433,0 74.7940762,18.0575165,0 74.7945895,18.0595892,0 74.7947604,18.0595061,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> uSEBlFIgSkK-QjO1gSPfsQ<br/>
+        <b>Calculated Area:</b> 13100.28 Sq. Mtr. (1.3100 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुल नामदेवराव सावंत, अशुतोष नामदेवराव सावंत, अशोक खाशेराव सावंत, आशादेवी नामदेवराव सावंत, जय खाशेराव सावंत, प्रताप खाशेराव सावंत, संजय खाशेराव सावंत, विजय खाशेराव सावंत (Khata: 308)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7964824,18.0586597,0 74.7970782,18.0583407,0 74.7970955,18.0583306,0 74.7969841,18.0571788,0 74.7961227,18.0572853,0 74.7963088,18.0587527,0 74.7964824,18.0586597,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> 6iY7OzH-R_idjkLVB0jM2g<br/>
+        <b>Calculated Area:</b> 19193.78 Sq. Mtr. (1.9194 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कमल रघुनाथ सावंत, जयश्री अशोक गायकवाड, राणी राजेंद्र पाटील, रोहीणी विलास वाबळे, विलास रघुनाथ  सावंत, विश्वजीत सुभाष सावंत, सिमा सुभाष सावंत, मोनाली सचिन कंद (Khata: 275)<br/>• रजनी राजाराम सावंत (Khata: 278)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7961227,18.0572853,0 74.7969841,18.0571788,0 74.7969824,18.0571638,0 74.7968595,18.0560065,0 74.7961998,18.0560395,0 74.7961053,18.0565782,0 74.7950808,18.0566998,0 74.7952366,18.0573954,0 74.7961227,18.0572853,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> 2cinLKnrSNaa0Hen8tot3A<br/>
+        <b>Calculated Area:</b> 9298.8 Sq. Mtr. (0.9299 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भगवान रामराव सावंत, हरिश्चंद्र रामराव सावंत, साहेबराव कृष्णराव सावंत (Khata: 272)<br/>• समीर प्रकाश पाटील (Khata: 339)<br/>• अभिजित प्रकाश पाटील (Khata: 879)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7961998,18.0560395,0 74.7968595,18.0560065,0 74.7968002,18.055315,0 74.7956565,18.0553972,0 74.795664,18.0560518,0 74.7961998,18.0560395,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> gzIwDJAeSzeHkdsBP7iHUA<br/>
+        <b>Calculated Area:</b> 13517.47 Sq. Mtr. (1.3517 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अजित  कांतीलाल  रणमोडे (Khata: 1046)<br/>• संतोष   हनुमंत रणमोडे (Khata: 1047)<br/>• जयवर्धन अमोल सावंत, स्वाती अमोल  सावंत, सार्थक अमोल सावंत (Khata: 281)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7961998,18.0560395,0 74.795664,18.0560518,0 74.7956565,18.0553972,0 74.7948498,18.0554123,0 74.795005,18.0562756,0 74.7950808,18.0566998,0 74.7961053,18.0565782,0 74.7961998,18.0560395,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> W3Bn3zpeTk-FV90KmeWCzQ<br/>
+        <b>Calculated Area:</b> 11986.89 Sq. Mtr. (1.1987 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शशिकांत भालचंद्र  सावंत (Khata: 1092)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7956565,18.0553972,0 74.7968002,18.055315,0 74.7967547,18.0548043,0 74.7955194,18.0549693,0 74.7954985,18.054779,0 74.7947499,18.0548551,0 74.7948498,18.0554123,0 74.7956565,18.0553972,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> BWaS2iZXSIWvPFsGWf3YuA<br/>
+        <b>Calculated Area:</b> 18707.99 Sq. Mtr. (1.8708 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भगवान रामराव सावंत, हरिश्चंद्र रामराव सावंत, साहेबराव कृष्णराव सावंत (Khata: 272)<br/>• समीर प्रकाश पाटील (Khata: 339)<br/>• अभिजित प्रकाश पाटील (Khata: 879)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7967547,18.0548043,0 74.7966836,18.0541547,0 74.7953534,18.0543067,0 74.7952073,18.0535943,0 74.7945912,18.0539478,0 74.7946264,18.0541663,0 74.7947499,18.0548551,0 74.7954985,18.054779,0 74.7955194,18.0549693,0 74.7967547,18.0548043,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>115</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 115<br/>
+        <b>Plot ID:</b> 1OgzH59eS4ShVnCRzgu0tA<br/>
+        <b>Calculated Area:</b> 13734.08 Sq. Mtr. (1.3734 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुल नामदेवराव सावंत, अशुतोष नामदेवराव सावंत, अशोक खाशेराव सावंत, आनंदराव गुलाबराव सावंत, आशादेवी नामदेवराव सावंत, खाशेराव कृष्णराव सावंत, जय खाशेराव सावंत, प्रताप खाशेराव सावंत, विजय खाशेराव सावंत, संजय खाशेराव सावंत, हरिश्चंद्र रामराव सावंत, शंकर कृष्णराव सावंत (Khata: 718)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7966836,18.0541547,0 74.7966533,18.0536677,0 74.7962155,18.0536239,0 74.7961723,18.052985,0 74.7955866,18.0533547,0 74.7952073,18.0535943,0 74.7953534,18.0543067,0 74.7966836,18.0541547,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>116</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 116<br/>
+        <b>Plot ID:</b> JlEGFzhEQlWPKON0MGJv_Q<br/>
+        <b>Calculated Area:</b> 943.36 Sq. Mtr. (0.0943 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश रामचंद्र मचाले (Khata: 518)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973575,18.0527325,0 74.7974814,18.0526946,0 74.7974556,18.0524262,0 74.7973575,18.0524584,0 74.7971559,18.0525248,0 74.7971809,18.0527726,0 74.7973575,18.0527325,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>117</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 117<br/>
+        <b>Plot ID:</b> jEkvSrSgRLeda-c-0vdW0Q<br/>
+        <b>Calculated Area:</b> 3122.52 Sq. Mtr. (0.3123 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णू केसू रणमोडे (Khata: 370)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7976474,18.054689,0 74.7974814,18.0526946,0 74.7973575,18.0527325,0 74.7975057,18.0546983,0 74.7976474,18.054689,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>118</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 118<br/>
+        <b>Plot ID:</b> qlnHAPZsSSuu8s5upOypXA<br/>
+        <b>Calculated Area:</b> 4842.98 Sq. Mtr. (0.4843 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णु केशव रणमोडे (Khata: 416)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7969473,18.0547784,0 74.7970994,18.0547517,0 74.7973442,18.0547086,0 74.7972776,18.0539952,0 74.7966836,18.0541547,0 74.7967547,18.0548043,0 74.7969473,18.0547784,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>119</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 119<br/>
+        <b>Plot ID:</b> KA95-lXMSwS5gjEM9wmy4w<br/>
+        <b>Calculated Area:</b> 1930.7 Sq. Mtr. (0.1931 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णू केसू रणमोडे (Khata: 370)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7972238,18.0582543,0 74.7971371,18.0571508,0 74.7969824,18.0571638,0 74.7969841,18.0571788,0 74.7970955,18.0583306,0 74.7972238,18.0582543,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>120</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 120<br/>
+        <b>Plot ID:</b> 1cXH6A6qQDKkT5QlB3PerA<br/>
+        <b>Calculated Area:</b> 9315.16 Sq. Mtr. (0.9315 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश मारुती रणमोडे, हरीश्चंद्र मारुती रणमोडे (Khata: 428)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.797772,18.0579287,0 74.7975166,18.0548469,0 74.7975057,18.0546983,0 74.7973575,18.0527325,0 74.7971809,18.0527726,0 74.7972557,18.0535184,0 74.7972776,18.0539952,0 74.7973442,18.0547086,0 74.7975459,18.0568702,0 74.7976587,18.0579962,0 74.797772,18.0579287,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>121</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 121<br/>
+        <b>Plot ID:</b> yoUjtZU0SSqUHKEMK6bXzA<br/>
+        <b>Calculated Area:</b> 10558.15 Sq. Mtr. (1.0558 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासाहेब रामचंद्र मचाले (Khata: 520)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7976587,18.0579962,0 74.7975459,18.0568702,0 74.7973442,18.0547086,0 74.7970994,18.0547517,0 74.797196,18.055921,0 74.7973774,18.0581632,0 74.7976587,18.0579962,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>122</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 122<br/>
+        <b>Plot ID:</b> Inp1aJSuRVSnS_Z5zIzMcw<br/>
+        <b>Calculated Area:</b> 6340.95 Sq. Mtr. (0.6341 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजश्री माणिक रणमोडे (Khata: 1117)<br/>• सुखदेव शिवराम रणमोडे (Khata: 408)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7973774,18.0581632,0 74.797196,18.055921,0 74.7970994,18.0547517,0 74.7969473,18.0547784,0 74.7970705,18.0563039,0 74.7971371,18.0571508,0 74.7972238,18.0582543,0 74.7973774,18.0581632,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>123</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 123<br/>
+        <b>Plot ID:</b> b5kpT6pCSXGmSgwzz5bDwg<br/>
+        <b>Calculated Area:</b> 5021.65 Sq. Mtr. (0.5022 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश विट्टल रणमोडे, गूलाब शिवराम रणमोडे, भिमराव शामराव रणमोडे, सिताबाई शिवराम रणमोडे, सुखदेव शिवराम रणमोडे (Khata: 412)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7971371,18.0571508,0 74.7970705,18.0563039,0 74.7969473,18.0547784,0 74.7967547,18.0548043,0 74.7968002,18.055315,0 74.7968595,18.0560065,0 74.7969824,18.0571638,0 74.7971371,18.0571508,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>124</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 124<br/>
+        <b>Plot ID:</b> mcYogxT7TueybxQ4_T2deQ<br/>
+        <b>Calculated Area:</b> 47.92 Sq. Mtr. (0.0048 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री  गुलाब  रणमोडे, भिमराव शामराव रणमोडे, शशिकला  गुलाब  रणमोडे, सुखदेव शिवराम रणमोडे, हेमंत  गुलाब  रणमोडे, अंकुश विठ्ठल रणमोडे (Khata: 335)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7979584,18.0527572,0 74.7979549,18.0526817,0 74.7978959,18.0526925,0 74.7979015,18.0527243,0 74.7979083,18.0527645,0 74.7979584,18.0527572,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>125</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 125<br/>
+        <b>Plot ID:</b> P6ThzzBISROZ2WVcc2R_mw<br/>
+        <b>Calculated Area:</b> 5590.86 Sq. Mtr. (0.5591 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• जयश्री  गुलाब  रणमोडे, शशिकला  गुलाब  रणमोडे, हेमंत  गुलाब  रणमोडे (Khata: 411)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7979229,18.0578393,0 74.7977035,18.0553649,0 74.7976474,18.054689,0 74.7975057,18.0546983,0 74.7975166,18.0548469,0 74.797772,18.0579287,0 74.7979229,18.0578393,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>126</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 126<br/>
+        <b>Plot ID:</b> qSw-SyaHTGCBs00CBbo8YQ<br/>
+        <b>Calculated Area:</b> 12970.43 Sq. Mtr. (1.2970 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भिमराव शामराव रणमोडे (Khata: 410)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7980904,18.0577397,0 74.7978571,18.0546024,0 74.7977248,18.052783,0 74.7979015,18.0527243,0 74.7978959,18.0526925,0 74.7979549,18.0526817,0 74.7979509,18.052551,0 74.7974814,18.0526946,0 74.7976474,18.054689,0 74.7977035,18.0553649,0 74.7979229,18.0578393,0 74.7980904,18.0577397,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>127</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 127<br/>
+        <b>Plot ID:</b> vuxL21hUS7iHitlaMZd3Vw<br/>
+        <b>Calculated Area:</b> 11644.94 Sq. Mtr. (1.1645 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश विट्टल रणमोडे (Khata: 855)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7982397,18.0576514,0 74.7981406,18.0557541,0 74.7979584,18.0527572,0 74.7979083,18.0527645,0 74.7979015,18.0527243,0 74.7977248,18.052783,0 74.7978571,18.0546024,0 74.7980904,18.0577397,0 74.7982397,18.0576514,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>128</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 128<br/>
+        <b>Plot ID:</b> PYJSfVH0T4CgPpcMtUhzEg<br/>
+        <b>Calculated Area:</b> 37237.9 Sq. Mtr. (3.7238 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बलभीम लक्ष्मण गायकवाड (Khata: 340)<br/>• माणिक विट्टल रणमोडे (Khata: 429)<br/>• विकास माणिक रणमोडे (Khata: 581)<br/>• सुहास माणिक रणमोडे (Khata: 582)<br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7984219,18.0575432,0 74.798866,18.0572793,0 74.7987279,18.0551695,0 74.7986617,18.0537829,0 74.7985711,18.0523528,0 74.7979509,18.052551,0 74.7979549,18.0526817,0 74.7979584,18.0527572,0 74.7981406,18.0557541,0 74.7982397,18.0576514,0 74.7984219,18.0575432,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>129</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 129<br/>
+        <b>Plot ID:</b> Lw7MdjsgT_iwpLwaQoKiIQ<br/>
+        <b>Calculated Area:</b> 3404.77 Sq. Mtr. (0.3405 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश विट्टल रणमोडे, अर्जुन विट्टल रणमोडे, भिमराव विट्टल रणमोडे, लहुचंद्र विट्टल रणमोडे, सुर्याजी विट्टल रणमोडे, तानाजी विट्टल रणमोडे (Khata: 378)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7985525,18.0520648,0 74.7985155,18.0518307,0 74.7985406,18.0515734,0 74.797868,18.0518608,0 74.7979403,18.0522665,0 74.7985525,18.0520648,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>130</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 130<br/>
+        <b>Plot ID:</b> PGcrSrnvTryne0i0Zko66A<br/>
+        <b>Calculated Area:</b> 3676.3 Sq. Mtr. (0.3676 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव कोंडीबा मंडलिक, तानाजी कोंडीबा मंडलिक, भामाबाई लक्ष्मण शिन्दे, मधुकर कोंडीबा मंडलिक, राजसबाई विष्णु रणमोडे, विट्टल कोंडीबा मंडलिक, सुमन उत्तम रणमोडे, सोपान कोंडीबा मंडलिक, लालुबाई नामदेव जाधव (Khata: 85)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7979509,18.052551,0 74.7985711,18.0523528,0 74.7985525,18.0520648,0 74.7979403,18.0522665,0 74.7974556,18.0524262,0 74.7974814,18.0526946,0 74.7979509,18.052551,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>131</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 131<br/>
+        <b>Plot ID:</b> LIpsWr-TSFCyCTPjrwsUUg<br/>
+        <b>Calculated Area:</b> 7527.16 Sq. Mtr. (0.7527 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी नामदेव रणमोडे, रमेश पांडुरंग रणमोडे, एकुमॅ शिवराम संभा रणमोडे (Khata: 775)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7961723,18.052985,0 74.7968333,18.0526311,0 74.7971559,18.0525248,0 74.7973575,18.0524584,0 74.7972861,18.0521092,0 74.7961661,18.0525798,0 74.7956272,18.0530056,0 74.7955119,18.0530524,0 74.7955866,18.0533547,0 74.7961723,18.052985,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>132</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 132<br/>
+        <b>Plot ID:</b> S-CBUfxtTgWcHYpRq9-luA<br/>
+        <b>Calculated Area:</b> 9652.24 Sq. Mtr. (0.9652 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7972861,18.0521092,0 74.797868,18.0518608,0 74.7985406,18.0515734,0 74.7985124,18.051403,0 74.7981196,18.0515321,0 74.7976565,18.0517072,0 74.7972412,18.0518512,0 74.7965393,18.0521285,0 74.7960019,18.0523683,0 74.7954804,18.0527915,0 74.7955119,18.0530524,0 74.7956272,18.0530056,0 74.7961661,18.0525798,0 74.7972861,18.0521092,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>133</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 133<br/>
+        <b>Plot ID:</b> GKi26NgyRBS_CTmSP6NXGQ<br/>
+        <b>Calculated Area:</b> 25132.8 Sq. Mtr. (2.5133 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी नामदेव रणमोडे (Khata: 707)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7960019,18.0523683,0 74.7954806,18.049326,0 74.7947633,18.0494032,0 74.7954804,18.0527915,0 74.7960019,18.0523683,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>134</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 134<br/>
+        <b>Plot ID:</b> nE-OAsqZRXCZmU_-Cl5ijA<br/>
+        <b>Calculated Area:</b> 20169.01 Sq. Mtr. (2.0169 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अतुल  उत्तम  रणमोडे, कांतीलाल संभाजी  रणमोडे, दशरथ  संभाजी  रणमोडे, युवराज  विष्णू  रणमोडे, लता  चंद्रकांत  साळुंके, शिवराम  संभाजी  रणमोडे, सतीश  विष्णू  रणमोडे, संतोष तुकाराम रणमोडे, राजसबाई  विष्णू  रणमोडे (Khata: 422)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7965393,18.0521285,0 74.7960584,18.0492638,0 74.7954806,18.049326,0 74.7960019,18.0523683,0 74.7965393,18.0521285,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>135</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 135<br/>
+        <b>Plot ID:</b> MDKj22bQS_GIknEoH9VAWA<br/>
+        <b>Calculated Area:</b> 24441.97 Sq. Mtr. (2.4442 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश पांडुरंग रणमोडे (Khata: 475)<br/>• रमेश पांडुरंग रणमोडे (Khata: 475)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7972412,18.0518512,0 74.7967768,18.0491186,0 74.7964829,18.0491779,0 74.7962052,18.049234,0 74.7960584,18.0492638,0 74.7965393,18.0521285,0 74.7972412,18.0518512,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>136</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 136<br/>
+        <b>Plot ID:</b> T2a_8VH_R3uC4xLZ3wlI5g<br/>
+        <b>Calculated Area:</b> 14108.34 Sq. Mtr. (1.4108 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिता अतुल रणमोडे (Khata: 1027)<br/>• सतीश विष्णु रणमोडे (Khata: 290)<br/>• विट्टल कोंडीबा मंडलिक (Khata: 978)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7976565,18.0517072,0 74.7972132,18.0490298,0 74.7970701,18.0490588,0 74.7967768,18.0491186,0 74.7972412,18.0518512,0 74.7976565,18.0517072,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>137</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 137<br/>
+        <b>Plot ID:</b> Hz-t4405SRyLcDC_V6xiLw<br/>
+        <b>Calculated Area:</b> 13755.84 Sq. Mtr. (1.3756 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• निलेश विठ्ठल मंडलिक (Khata: 1033)<br/>• राजेश विठ्ठल मंडलिक (Khata: 1034)<br/>• राजेंद्रकुमार सुर्याजी रणमोडे (Khata: 287)<br/>• दिपक सुर्याजी रणमोडे (Khata: 524)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7981196,18.0515321,0 74.7975976,18.0489523,0 74.7972132,18.0490298,0 74.7976565,18.0517072,0 74.7981196,18.0515321,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>138</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 138<br/>
+        <b>Plot ID:</b> 3mT7dq78TVKLLNfE23wsjg<br/>
+        <b>Calculated Area:</b> 13944.73 Sq. Mtr. (1.3945 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रणजित  तानाजी  रणमोडे (Khata: 1122)<br/>• सागर  भिमराव  रणमोडे (Khata: 1123)<br/>• योगेश  भिमराव  रणमोडे (Khata: 1124)<br/>• अजिंक्य  अर्जुन  रणमोडे (Khata: 1125)<br/>• तुषार  लहुचंद  रणमोडे (Khata: 1126)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7985124,18.051403,0 74.7980911,18.048852,0 74.7975976,18.0489523,0 74.7981196,18.0515321,0 74.7985124,18.051403,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>139</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 139<br/>
+        <b>Plot ID:</b> Eagb8NAsTIO9x-M6coNH8A<br/>
+        <b>Calculated Area:</b> 12549.1 Sq. Mtr. (1.2549 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राधा संभाजी रणमोडे, रणजीत संभाजी रणमोडे (Khata: 403)<br/>• श्रीमंत सोनबा रणमोडे (Khata: 404)<br/>• माणिक विट्टल रणमोडे (Khata: 429)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7992825,18.0530242,0 74.7993,18.0520905,0 74.7989427,18.052219,0 74.7989649,18.0530855,0 74.7989975,18.0559287,0 74.7992179,18.0558948,0 74.7992825,18.0530242,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>140</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 140<br/>
+        <b>Plot ID:</b> UbZd-6PLQRCor7l-UVmXDw<br/>
+        <b>Calculated Area:</b> 108222.63 Sq. Mtr. (10.8223 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णू महादेव खरात (Khata: 829)<br/>• सुखदेव केसू साळुंके (Khata: 240)<br/>• बळीराम भगवान साळुंके (Khata: 245)<br/>• ज्ञानेश्वर भगवान सांळुके (Khata: 246)<br/>• सखाराम भगवान साळुंके (Khata: 247)<br/>...and 27 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.799223,18.0570913,0 74.8001334,18.0565535,0 74.8003122,18.0564473,0 74.8008846,18.0561527,0 74.801177,18.0560019,0 74.8018727,18.0556423,0 74.8021249,18.0555119,0 74.8019724,18.0535227,0 74.8008384,18.0537278,0 74.8005313,18.0537833,0 74.799801,18.0539154,0 74.7997826,18.0529676,0 74.7992825,18.0530242,0 74.7992179,18.0558948,0 74.7989975,18.0559287,0 74.7989649,18.0530855,0 74.7989427,18.052219,0 74.7985711,18.0523528,0 74.7986617,18.0537829,0 74.7987279,18.0551695,0 74.798866,18.0572793,0 74.7989687,18.0572406,0 74.799223,18.0570913,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>141</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 141<br/>
+        <b>Plot ID:</b> t4Z-DgtUS_OWlYNcAF2OfA<br/>
+        <b>Calculated Area:</b> 5568.26 Sq. Mtr. (0.5568 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संदिपान नामदेव रणमोडे (Khata: 414)<br/>• रमेश विट्टल रणमोडे (Khata: 415)<br/>• माणिक विट्टल रणमोडे (Khata: 429)<br/>• अरविंद विट्टल रणमोडे (Khata: 842)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7997826,18.0529676,0 74.7997617,18.0519244,0 74.7993,18.0520905,0 74.7992825,18.0530242,0 74.7997826,18.0529676,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>142</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 142<br/>
+        <b>Plot ID:</b> tkfiLdVPRz6HWMhtGdRDSw<br/>
+        <b>Calculated Area:</b> 16798.3 Sq. Mtr. (1.6798 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुर्यकांत चंद्रकांत साळुंके (Khata: 580)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8005313,18.0537833,0 74.8004239,18.0516908,0 74.7997617,18.0519244,0 74.7997826,18.0529676,0 74.799801,18.0539154,0 74.8005313,18.0537833,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>143</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 143<br/>
+        <b>Plot ID:</b> N7IifpQOQdOuG5dYQmsEHg<br/>
+        <b>Calculated Area:</b> 15124.02 Sq. Mtr. (1.5124 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भामाबाई गुलाब मोहिते (Khata: 528)<br/>• मंदाकिनी दत्तात्रय जाधव, सुमन मथुरदास  साळुंके, अर्जुन मथुरदास साळुंके, वंदना रामचंद्र मांगडे (Khata: 713)<br/>• सुनिता दत्तात्रय रणमोडे, कांतीलाल पंढरीनाथ साळूंके (Khata: 714)<br/>• सुखदेव केशव साळुंके (Khata: 715)<br/>• महादेव केशव साळुंके (Khata: 716)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8008384,18.0537278,0 74.8008289,18.0531579,0 74.8008189,18.0525444,0 74.800811,18.0520711,0 74.8018869,18.0516952,0 74.801863,18.0511831,0 74.8004239,18.0516908,0 74.8005313,18.0537833,0 74.8008384,18.0537278,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>144</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 144<br/>
+        <b>Plot ID:</b> Kr-1yelSRYeyNCec1MK7dg<br/>
+        <b>Calculated Area:</b> 6566.83 Sq. Mtr. (0.6567 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी किसन सांळुके (Khata: 237)<br/>• अर्जुन मथुरदास साळुंके, मंदाकिनी दत्तात्रय जाधव, सुमन मथुरदास  साळुंके, वंदना रामचंद्र मांगडे (Khata: 685)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8019125,18.0522456,0 74.8018869,18.0516952,0 74.800811,18.0520711,0 74.8008189,18.0525444,0 74.8019125,18.0522456,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>145</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 145<br/>
+        <b>Plot ID:</b> Hq6M5Cw3SB20541cPNq-0w<br/>
+        <b>Calculated Area:</b> 8088.36 Sq. Mtr. (0.8088 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी नारायण साळुंके (Khata: 1110)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.801942,18.0528738,0 74.8019125,18.0522456,0 74.8008189,18.0525444,0 74.8008289,18.0531579,0 74.801942,18.0528738,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>146</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 146<br/>
+        <b>Plot ID:</b> RurkXsnUTpKE7S0tL142QA<br/>
+        <b>Calculated Area:</b> 8073.99 Sq. Mtr. (0.8074 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कुसुम  अविनाश  मोरे, दत्तात्रय  जानबा  साळुंके, मंगल  अभिमन्यू  काळकुटे, मीराबाई  ज्ञानदेव  कणसे, विजया  गोरख  शिंदे, विष्णु  जानबा  साळुंके, दशरथ  जानबा  साळुंके (Khata: 990)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8019724,18.0535227,0 74.801942,18.0528738,0 74.8008289,18.0531579,0 74.8008384,18.0537278,0 74.8019724,18.0535227,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>147</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 147<br/>
+        <b>Plot ID:</b> grKHq0KMS0Wr_wltYUhh2A<br/>
+        <b>Calculated Area:</b> 327082.86 Sq. Mtr. (32.7083 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सावित्रा पिराजी भोसले, भरत पिराजी भोसले, मंदा दत्तात्रय बनसोडे, महेंद्र रामचंद्र भोसले, ताराबाई रामचंद्र भोसले, दिपाली  संतोष  गायकवाड, राजेंद्र रामचंद्र भोसले, विद्या  सुनिल  कांबळे, हिराबाई  ज्ञानदेव  भोसले, लक्ष्मण जगन्नाथ भोसले, चंदन भिवाजी गायकवाड, विलास पिराजी भोसले, वैभव  ज्ञानदेव  भोसले (Khata: 130)<br/>• मोनाली सचिन कंद, कमल रघुनाथ सावंत, राणी राजेंद्र पाटील, रोहीणी विलास वाबळे, विलास रघुनाथ  सावंत, विश्वजीत सुभाष सावंत, सिमा सुभाष सावंत, जयश्री अशोक गायकवाड (Khata: 275)<br/>• सुमन आनंदराव सावंत (Khata: 282)<br/>• नारायण नामदेव रकटे (Khata: 431)<br/>• लक्ष्मण नामदेव रकटे (Khata: 435)<br/>...and 50 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8026888,18.0551406,0 74.8029204,18.0549481,0 74.803051,18.0548389,0 74.8031856,18.0547266,0 74.8033582,18.0545902,0 74.8030867,18.0515716,0 74.8028719,18.049258,0 74.8025954,18.0469327,0 74.8025025,18.0460224,0 74.8010246,18.0465339,0 74.7978698,18.0467747,0 74.7978001,18.0470148,0 74.7979438,18.047848,0 74.7980406,18.0485077,0 74.7980911,18.048852,0 74.7985124,18.051403,0 74.7985406,18.0515734,0 74.7985155,18.0518307,0 74.7985525,18.0520648,0 74.8018523,18.05096,0 74.801863,18.0511831,0 74.8018869,18.0516952,0 74.8019125,18.0522456,0 74.801942,18.0528738,0 74.8019724,18.0535227,0 74.8021249,18.0555119,0 74.8022422,18.0554511,0 74.8024005,18.0553814,0 74.8026888,18.0551406,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>148</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 148<br/>
+        <b>Plot ID:</b> DQfbDS89R6y_wI_qmcTreQ<br/>
+        <b>Calculated Area:</b> 218278.21 Sq. Mtr. (21.8278 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुशिला सदाशिव मगर, सुलोचना औदुंबर जाधव, कृष्णदेव बयाजी महाडीक, कौशल्या जनार्दन माने (Khata: 1002)<br/>• निर्मला रमेश मचाले (Khata: 1069)<br/>• रोहिणी प्रविण शहा, प्रविण शशिकांत शहा (Khata: 1119)<br/>• अहमिंद्र प्रविण शहा (Khata: 1120)<br/>• रामचंद्र नामदेव रकटे (Khata: 209)<br/>...and 28 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8051326,18.0531943,0 74.8049871,18.051668,0 74.8048081,18.0504356,0 74.8046277,18.0494749,0 74.8045001,18.0487965,0 74.8044317,18.0484319,0 74.8041302,18.0468279,0 74.8056823,18.0465904,0 74.8056174,18.0457869,0 74.8069434,18.045234,0 74.8063742,18.0447341,0 74.8046123,18.0433922,0 74.8039792,18.0428952,0 74.8044387,18.0435934,0 74.8052423,18.0447805,0 74.8053497,18.0447407,0 74.8054615,18.0449128,0 74.8025025,18.0460224,0 74.8025954,18.0469327,0 74.8028719,18.049258,0 74.8030867,18.0515716,0 74.8033582,18.0545902,0 74.8046961,18.0535329,0 74.8051326,18.0531943,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>149</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 149<br/>
+        <b>Plot ID:</b> 3vu_xayEQI6aVMtIBxK2wg<br/>
+        <b>Calculated Area:</b> 21567.44 Sq. Mtr. (2.1567 Ha)<br/>
+        <b>Pot Kharaba:</b> 2.43 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गायरान . . (Khata: 64)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8058994,18.0525996,0 74.8064237,18.0521925,0 74.8062567,18.0510406,0 74.8049871,18.051668,0 74.8051326,18.0531943,0 74.8058994,18.0525996,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>150</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 150<br/>
+        <b>Plot ID:</b> Qu_2o7NkRpCn6_MPLFbN_w<br/>
+        <b>Calculated Area:</b> 82498.49 Sq. Mtr. (8.2498 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरकार (Khata: 1116)<br/>• गावठान विस्तार वाढ योजणेसाठी (Khata: 781)<br/>• ग्रामपंचायत कळंब . (Khata: 858)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8067984,18.0519016,0 74.8069591,18.0515843,0 74.8078508,18.0500125,0 74.8079866,18.0497613,0 74.8078171,18.0492927,0 74.8072299,18.0477283,0 74.8058897,18.0482241,0 74.8059941,18.0485727,0 74.8060989,18.0489429,0 74.8063133,18.0496969,0 74.8048081,18.0504356,0 74.8049871,18.051668,0 74.8062567,18.0510406,0 74.8064237,18.0521925,0 74.8067984,18.0519016,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>151</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 151<br/>
+        <b>Plot ID:</b> Snnfm1ElR7iOP1t-HV7s2g<br/>
+        <b>Calculated Area:</b> 16106.55 Sq. Mtr. (1.6107 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राधा संभाजी रणमोडे, रणजीत संभाजी रणमोडे (Khata: 403)<br/>• श्रीमंत सोनबा रणमोडे (Khata: 404)<br/>• नवनाथ कृष्णा रणमोडे, सोपान कृष्णा रणमोडे (Khata: 405)<br/>• मंगल दत्तात्रय रणमोडे (Khata: 975)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8060989,18.0489429,0 74.8058316,18.0490591,0 74.8051816,18.0493026,0 74.8046277,18.0494749,0 74.8048081,18.0504356,0 74.8063133,18.0496969,0 74.8060989,18.0489429,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>152</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 152<br/>
+        <b>Plot ID:</b> 0Smdk1F-Qm6eQLyfGEOs0w<br/>
+        <b>Calculated Area:</b> 4433.32 Sq. Mtr. (0.4433 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय वामन रणमोडे (Khata: 994)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8051816,18.0493026,0 74.8050912,18.048708,0 74.8045001,18.0487965,0 74.8046277,18.0494749,0 74.8051816,18.0493026,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>153</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 153<br/>
+        <b>Plot ID:</b> 8Mflx7ryRUO1pHfgfL-9gg<br/>
+        <b>Calculated Area:</b> 5484.13 Sq. Mtr. (0.5484 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवनाथ कृष्णा रणमोडे, सोपान कृष्णा रणमोडे (Khata: 405)<br/>• गजानन सोपान रणमोडे (Khata: 476)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8060989,18.0489429,0 74.8059941,18.0485727,0 74.8050912,18.048708,0 74.8051816,18.0493026,0 74.8058316,18.0490591,0 74.8060989,18.0489429,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>154</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 154<br/>
+        <b>Plot ID:</b> WKRmPQelSuCj8wAusn96mw<br/>
+        <b>Calculated Area:</b> 6382.86 Sq. Mtr. (0.6383 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्वाती विजयसिंह कदम, विजया अंकुश खटके, सुनिता किरण जाधव, नंदा नामदेव रणमोडे, संदिपान नामदेव रणमोडे (Khata: 291)<br/>• संदिपान नामदेव रणमोडे (Khata: 414)<br/>• माणिक विट्टल रणमोडे (Khata: 429)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8050912,18.048708,0 74.8059941,18.0485727,0 74.8058897,18.0482241,0 74.8044317,18.0484319,0 74.8045001,18.0487965,0 74.8050912,18.048708,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>155</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 155<br/>
+        <b>Plot ID:</b> 5XmZsTrkR_KP2Q7kxduIkA<br/>
+        <b>Calculated Area:</b> 29190.1 Sq. Mtr. (2.9190 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गजानन नारायण रणमोडे (Khata: 379)<br/>• बाळासो तात्याबा रणमोडे (Khata: 473)<br/>• महादेव तात्याबा रणमोडे (Khata: 860)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8058897,18.0482241,0 74.8056823,18.0465904,0 74.8041302,18.0468279,0 74.8044317,18.0484319,0 74.8058897,18.0482241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>156</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 156<br/>
+        <b>Plot ID:</b> qCjfIMj_QVmtYK4WlDaAtQ<br/>
+        <b>Calculated Area:</b> 1455.47 Sq. Mtr. (0.1455 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• धनाजी नामदेव रणमोडे (Khata: 707)<br/>• तानाजी विठ्ठल रणमोडे (Khata: 708)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7949327,18.0485555,0 74.7947312,18.0488995,0 74.7953632,18.0486405,0 74.7953514,18.0484444,0 74.7949327,18.0485555,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>157</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 157<br/>
+        <b>Plot ID:</b> u2WppH9HRae60xpeUQmQbg<br/>
+        <b>Calculated Area:</b> 19790.86 Sq. Mtr. (1.9791 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.16 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• दत्तात्रय धनाजी रणमोडे (Khata: 372)<br/>• शंकर धनाजी रणमोडे (Khata: 373)<br/>• रमेश विट्टल रणमोडे (Khata: 415)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7954806,18.049326,0 74.7960584,18.0492638,0 74.7962052,18.049234,0 74.7959757,18.0483458,0 74.7962123,18.0482129,0 74.7961712,18.0480659,0 74.796119,18.0478801,0 74.7964677,18.0475772,0 74.7963602,18.0473025,0 74.7950183,18.0484096,0 74.7949327,18.0485555,0 74.7953514,18.0484444,0 74.7953632,18.0486405,0 74.7947312,18.0488995,0 74.7946747,18.0489963,0 74.7947633,18.0494032,0 74.7954806,18.049326,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>158</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 158<br/>
+        <b>Plot ID:</b> DUDpttZsTtaIeyXaIzg8XA<br/>
+        <b>Calculated Area:</b> 3065.61 Sq. Mtr. (0.3066 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रमेश विट्टल रणमोडे (Khata: 415)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7964829,18.0491779,0 74.7962123,18.0482129,0 74.7959757,18.0483458,0 74.7962052,18.049234,0 74.7964829,18.0491779,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>159</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 159<br/>
+        <b>Plot ID:</b> 4R0Wj5-cRnuWbIiH1YuqMQ<br/>
+        <b>Calculated Area:</b> 1184.98 Sq. Mtr. (0.1185 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनिकेत शिवाजी रणमोडे, अनिता हर्षु चव्हाण, कमल पोपट घोगरे, चंद्रकांत दगडु रणमोडे, चंपाबाई दगडु रणमोडे, तानाजी विट्टल रणमोडे, तानाजी शिवराम निकम, तानुबाई गंगाराम रणमोडे, दशरथ सतु रणमोडे, दीप्ती गणेश निंबाळकर, धनाजी नामदेव रणमोडे, धनाजी शिवराम निकम, नितीन भारत निकम, पारुको बापु रणमोडे, पुतळा मारुती रणमोडे, प्रताप महादेव निकम, प्रभावती शहाजी गायकवाड पाटील, बायडा महादेव निंबाळकर, बाळासो भारत निकम, भरत साहेबराव रणमोडे, भामाबाई जगन्नाथ चव्हाण, भारत दगडु रणमोडे, भालचंद्र शंकर सावंत, मनिषा हनुमंत रणमोडे, महादेव सोनबा रणमोडे, रघुनाथ शंकर सावंत, रंजना शिवाजी रणमोडे, राजाराम शंकर सावंत, रामचंद्र दगडु रणमोडे, रामचंद्र साहेबराव रणमोडे, लक्ष्मण साहेबराव रणमोडे, लक्ष्मी मारुती पवार, लोचना परशुराम गायकवाड पाटील, वत्सला प्रल्हाद जाधव, विमल भारत निकम, विश्वास नामदेव निकम, शत्रुघ्न साहेबराव रणमोडे, शहाजी गंगाराम रणमोडे, शिल्पा शिवाजी रणमोडे, शुभांगी तानाजी चव्हाण, श्रीमंत सोनबा रणमोडे, संभाजी शिवराम निकम, संभाजी सोनबा रणमोडे, सुनिल दगडु रणमोडे, सुभाष दगडु रणमोडे, सुर्याजी शिवराम निकम, हिराबाई धोंडीबा जगदाळे, काशिनाथ कोंडीबा रणमोडे (Khata: 948)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7965259,18.0477257,0 74.7964677,18.0475772,0 74.796119,18.0478801,0 74.7961712,18.0480659,0 74.7963953,18.047921,0 74.7965479,18.0478805,0 74.7965259,18.0477257,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>160</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 160<br/>
+        <b>Plot ID:</b> TIxfywJ0TpKlQyy3T9dHVA<br/>
+        <b>Calculated Area:</b> 4036.97 Sq. Mtr. (0.4037 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तानाजी विट्टल रणमोडे (Khata: 940)<br/>• भिमराव विट्टल रणमोडे (Khata: 941)<br/>• लहुचंद्र विट्टल रणमोडे (Khata: 942)<br/>• सुर्याजी विट्टल रणमोडे (Khata: 943)<br/>• अर्जुन विट्टल रणमोडे (Khata: 944)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7972132,18.0490298,0 74.7975976,18.0489523,0 74.7980911,18.048852,0 74.7980406,18.0485077,0 74.7970612,18.0487266,0 74.7970701,18.0490588,0 74.7972132,18.0490298,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>161</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 161<br/>
+        <b>Plot ID:</b> 8sWtVvImTXW8I5VI1vQN6Q<br/>
+        <b>Calculated Area:</b> 21018.26 Sq. Mtr. (2.1018 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सागर भिमराव रणमोडे, योगेश भिमराव रणमोडे (Khata: 1040)<br/>• राजेंद्रकुमार सुर्याजी रणमोडे (Khata: 287)<br/>• दिपक सुर्याजी रणमोडे (Khata: 524)<br/>• सत्याभामा लक्ष्मण साबळे, रंजना मेघनाथ मोरे, वंदना सुरेश मोरे, चंपाबाई शामराव रणमोडे (Khata: 705)<br/>• धनाजी नामदेव रणमोडे (Khata: 707)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7967768,18.0491186,0 74.7970701,18.0490588,0 74.7970612,18.0487266,0 74.7980406,18.0485077,0 74.7979438,18.047848,0 74.7971137,18.04809,0 74.7970228,18.0479331,0 74.7974418,18.0476742,0 74.7973288,18.0473848,0 74.7965259,18.0477257,0 74.7965479,18.0478805,0 74.7963953,18.047921,0 74.7961712,18.0480659,0 74.7962123,18.0482129,0 74.7964829,18.0491779,0 74.7967768,18.0491186,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>162</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> रणमोडवाडी (रणमोडवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 162<br/>
+        <b>Plot ID:</b> 9xhKdkaAQUS8xpo7lI6G3w<br/>
+        <b>Calculated Area:</b> 5443.39 Sq. Mtr. (0.5443 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• म.राज्य शेती महामंडळ मुंबई (Khata: 673)<br/>• तानाजी विट्टल रणमोडे (Khata: 940)<br/>• भिमराव विट्टल रणमोडे (Khata: 941)<br/>• लहुचंद्र विट्टल रणमोडे (Khata: 942)<br/>• सुर्याजी विट्टल रणमोडे (Khata: 943)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.8088768,18.0491355,0 74.8088772,18.0491354,0 74.8095713,18.0489718,0 74.8092822,18.0487971,0 74.8090057,18.048624,0 74.8084677,18.0485084,0 74.8083244,18.0485121,0 74.8084174,18.0487504,0 74.8085881,18.0492035,0 74.8088768,18.0491355,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

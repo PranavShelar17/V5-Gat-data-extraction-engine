@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "संपत अंकुश वाबळे_Gat_193",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "संपत अंकुश वाबळे_Gat_193",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5256804,
+              18.1212811
+            ],
+            [
+              74.5258032,
+              18.1212451
+            ],
+            [
+              74.5256763,
+              18.1207579
+            ],
+            [
+              74.5256578,
+              18.1207633
+            ],
+            [
+              74.5252311,
+              18.1208858
+            ],
+            [
+              74.5252673,
+              18.1211542
+            ],
+            [
+              74.5253067,
+              18.1213665
+            ],
+            [
+              74.5256804,
+              18.1212811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "संपत  अंकुश  वाबळे",
+        "gat_number": "193",
+        "khata_number": "7116",
+        "recorded_area_ha": 0.125,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 2848.85,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1210919,
+        "centroid_longitude": 74.5255379,
+        "all_co_holders_on_gat": [
+          "संपत  अंकुश  वाबळे",
+          "कमल विश्वासराव तावरे"
+        ]
+      }
+    }
+  ]
+}

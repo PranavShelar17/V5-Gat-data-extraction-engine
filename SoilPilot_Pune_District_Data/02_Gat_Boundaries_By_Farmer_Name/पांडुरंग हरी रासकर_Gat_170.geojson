@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "पांडुरंग हरी रासकर_Gat_170",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "पांडुरंग हरी रासकर_Gat_170",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.520514,
+              18.1248915
+            ],
+            [
+              74.5195414,
+              18.1252083
+            ],
+            [
+              74.5197234,
+              18.1255794
+            ],
+            [
+              74.5198192,
+              18.1257751
+            ],
+            [
+              74.5198754,
+              18.1258896
+            ],
+            [
+              74.520751,
+              18.1255895
+            ],
+            [
+              74.520514,
+              18.1248915
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "पांडुरंग  हरी  रासकर",
+        "gat_number": "170",
+        "khata_number": "6973",
+        "recorded_area_ha": 0.55,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 8490.1,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1254036,
+        "centroid_longitude": 74.5201055,
+        "all_co_holders_on_gat": [
+          "पांडुरंग  हरी  रासकर",
+          "सिद्धार्थ पांडुरंग रासकर"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_339_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_339",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5081693,
+              18.1019197
+            ],
+            [
+              74.5081149,
+              18.1015842
+            ],
+            [
+              74.5078975,
+              18.1016198
+            ],
+            [
+              74.5078354,
+              18.101707
+            ],
+            [
+              74.5073568,
+              18.1018014
+            ],
+            [
+              74.5074227,
+              18.1020399
+            ],
+            [
+              74.5081693,
+              18.1019197
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "339",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2554.82,
+        "area_hectares": 0.2555,
+        "centroid_latitude": 18.1017988,
+        "centroid_longitude": 74.5078523,
+        "is_valid_geometry": true,
+        "total_farmers": 1,
+        "farmer_names": [
+          "शकिला हुसेन सय्यद"
+        ],
+        "khata_numbers": [
+          "3317"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "339",
+            "holder_name": "शकिला हुसेन सय्यद",
+            "khata_no": "3317",
+            "recorded_area": 0.23,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          }
+        ]
+      }
+    }
+  ]
+}

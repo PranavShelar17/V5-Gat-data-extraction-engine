@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "name": "नंदकुमार मारुती बनसोडे_Gat_642",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "नंदकुमार मारुती बनसोडे_Gat_642",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5001796,
+              18.1421961
+            ],
+            [
+              74.500146,
+              18.1422455
+            ],
+            [
+              74.4999092,
+              18.1426232
+            ],
+            [
+              74.5018187,
+              18.143079
+            ],
+            [
+              74.5018812,
+              18.1425233
+            ],
+            [
+              74.5001796,
+              18.1421961
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "नंदकुमार मारुती बनसोडे",
+        "gat_number": "642",
+        "khata_number": "6882",
+        "recorded_area_ha": 0.13,
+        "pot_kharaba_ha": 0.0175,
+        "total_gat_area_sqm": 11152.57,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1424772,
+        "centroid_longitude": 74.5006857,
+        "all_co_holders_on_gat": [
+          "प्रविण विट्ठल बनसोडे",
+          "अरविंद भिमदेव बनसोडे",
+          "विकास भिमदेव बनसोडे",
+          "बाळासो मारुती बनसोडे",
+          "नंदकुमार मारुती बनसोडे",
+          "गजानन संभुदेव बनसोडे"
+        ]
+      }
+    }
+  ]
+}

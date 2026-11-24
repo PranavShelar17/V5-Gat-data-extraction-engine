@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_256_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_256",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5282251,
+              18.115887
+            ],
+            [
+              74.5282238,
+              18.1158617
+            ],
+            [
+              74.5281699,
+              18.115532
+            ],
+            [
+              74.5276383,
+              18.1156522
+            ],
+            [
+              74.527659,
+              18.1157406
+            ],
+            [
+              74.527721,
+              18.1160057
+            ],
+            [
+              74.5282251,
+              18.115887
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "256",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2249.61,
+        "area_hectares": 0.225,
+        "centroid_latitude": 18.1157952,
+        "centroid_longitude": 74.5279803,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "हनुमंत विठ्ठल तावरे ए.कु.मॅ",
+          "रोशन नवनाथ जगताप"
+        ],
+        "khata_numbers": [
+          "9219",
+          "6603"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "256",
+            "holder_name": "हनुमंत विठ्ठल तावरे ए.कु.मॅ",
+            "khata_no": "6603",
+            "recorded_area": 0.12,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "256",
+            "holder_name": "रोशन नवनाथ जगताप",
+            "khata_no": "9219",
+            "recorded_area": 0.13,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

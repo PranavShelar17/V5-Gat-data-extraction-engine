@@ -1,0 +1,2768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>वायसेवाडी Gat Boundaries</name>
+    <description>Pune District Cadastral Boundaries for SoilPilot</description>
+    <Style id="yellowBoundary">
+      <LineStyle>
+        <color>ff00ffff</color> <!-- Bright Cadastral Yellow in KML aabbggrr format -->
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>     <!-- Zero fill: 100% transparent interior so satellite imagery is fully visible -->
+        <outline>1</outline> <!-- Yellow outline enabled -->
+      </PolyStyle>
+      <IconStyle>
+        <scale>0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>00ffffff</color>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; font-size: 13px; line-height: 1.4;">
+            <h3 style="margin: 0 0 6px 0; color: #b8860b;">Gat No: $[name]</h3>
+            $[description]
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+    <Placemark>
+      <name>1</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 1<br/>
+        <b>Plot ID:</b> 2dRTNGfDQj64sydwvV-qDA<br/>
+        <b>Calculated Area:</b> 4156.3 Sq. Mtr. (0.4156 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंजना आनंदराव कोकरे, इंदुबाई जयवंत पडळकर, कलाबाई धोंडीबा करे, कृष्णाजी महीपती पडळकर, गणपत केरा पडळकर, गंदाबाई रामभाऊ नरुटे, गिरजाबाई शंकर करे, ताराबाई आत्माराम वायसे, दादा धोंडीबा करे, धुळदेव विठोबा पडळकर, नवनाथ  निवृत्ती  पडळकर, नागरबाई ज्ञानदेव भिसे, नामदेव म्हस्कू करे, पमाबाई दादा चोरमले, बबई जगु पडळकर, बबई शंकर करे, बलभिम धोंडीबा करे, बापु दत्तू पडळकर, बाबा जगु पडळकर, बायडाबाई मारुती शिंगटे, बाळु धना करे, बाळु महीपती पडळकर, भगवान आण्णा पडळकर, भगवान पोपट करे, भाऊ जयवंत पडळकर, भामाबाई  बाबासाहेब  वाघमोडे, भालचंद्र शंकर करे, मंगल विठ्ठल घुले, मल्हारी आण्णा पडळकर, महादेव धोंडीबा करे, मारुती दत्तू पडळकर, मालन नामदेव करे, मोनिका  दत्तात्रय  करे, रंजना राजाराम सोलनकर, रामदास जयवंत पडळकर, लक्ष्मीबाई धना करे, लोचना लाला काळे, वामन धोंडीबा करे, विठाबाई ठकसेन कोळपे, विठ्ठल जगु पडळकर, विमल सर्जेराव कुलाळ, वैजंता  निवृत्ती  पडळकर, शिवा पांडू पडळकर, संभाजी केरा पडळकर, समाधान  दत्तात्रय  करे, सरुबाई महीपती पडळकर, सिंधुबाई  दत्तात्रय  करे, सुखदेव महीपती पडळकर, सुनंदाबाई सयाजी नरुटे, सुमन पोपट करे, सोनाली  दत्तात्रय  करे  अ.पा.क.आई सिंधुबाई, सोमनाथ विठोबा पडळकर, हनुमंत जयवंत पडळकर, हरीभाऊ धना करे, सुमन रामा दास (Khata: 604)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7241814,18.1880366,0 74.7241737,18.1879802,0 74.7241749,18.1872457,0 74.7235001,18.1873564,0 74.7239489,18.1880713,0 74.7241814,18.1880366,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>2</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 2<br/>
+        <b>Plot ID:</b> -7DJ6c83SuS3iIi81BOKKA<br/>
+        <b>Calculated Area:</b> 26112.8 Sq. Mtr. (2.6113 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अशोक नामदेव करे (Khata: 4)<br/>• संतोष संभाजी पडळकर (Khata: 443)<br/>• देविदास नामदेव करे (Khata: 48)<br/>• विनोद पांडूरंग करे (Khata: 513)<br/>• वेदिका दयानंद करे अपाक आई सोनाली, सोनाली दयानंद करे, श्रीतेज दयानंद करे  अपाक आई सोनाली (Khata: 636)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7241749,18.1872457,0 74.7241753,18.1870357,0 74.7241754,18.1869549,0 74.7242676,18.1845802,0 74.724251,18.1845825,0 74.7233045,18.1847071,0 74.7233392,18.1857716,0 74.7234938,18.1873462,0 74.7235001,18.1873564,0 74.7241749,18.1872457,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 3<br/>
+        <b>Plot ID:</b> z9JxQmVPTdq5zXNHz4LKfA<br/>
+        <b>Calculated Area:</b> 12886.47 Sq. Mtr. (1.2886 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशा पांडुरंग माने (Khata: 12661)<br/>• कैलास लाला वायसे, सुमित चंद्रकांत वायसे (Khata: 12667)<br/>• भानुदास शंकर वायसे, मनिषा विठ्ठल शेंडगे, मारुती सदाशिव वायसे, राजेंद्र सदाशिव वायसे, रुपाली संतोष नरुटे, विठ्ठल शंकर वायसे, तात्याराम शंकर वायसे, सुभाष शंकर वायसे, रोहिदास सोमनाथ वायसे, ताराबाई सोमनाथ वायसे, पांडूरंग कृष्णा वायसे (Khata: 603)<br/>• पांडूरंग कृष्णा वायसे (Khata: 61)<br/>• संगिता गंगाधर गरदडे (Khata: 704)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7242676,18.1845802,0 74.7243394,18.1845706,0 74.7243805,18.1836824,0 74.723217,18.1835925,0 74.7233045,18.1847071,0 74.724251,18.1845825,0 74.7242676,18.1845802,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>4</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 4<br/>
+        <b>Plot ID:</b> JRbn08p_TG-w0SsT4AogUw<br/>
+        <b>Calculated Area:</b> 5654.16 Sq. Mtr. (0.5654 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आबा  लक्ष्मण  वायसे, कल्पना देवराव श्रीराम, दत्तू आत्माराम वायसे, रामदास  लक्ष्मण  वायसे, लक्ष्मी बापूराव टीकुळे, लाला  लक्ष्मण  वायसे, मारुती आत्माराम वायसे (Khata: 526)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7244152,18.1829451,0 74.7233559,18.1828908,0 74.7233814,18.1833531,0 74.7243931,18.1834164,0 74.7244152,18.1829451,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>5</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 5<br/>
+        <b>Plot ID:</b> swJX4zLLTau2YKN2Uh4-_A<br/>
+        <b>Calculated Area:</b> 51552.14 Sq. Mtr. (5.1552 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिलिप कोंडीबा गोरड (Khata: 295)<br/>• कृष्णा मारुती बनसोडे (Khata: 296)<br/>• शंकर साहेबराव मलगुंडे (Khata: 297)<br/>• पार्वतीबाई बापु वायसे, मंगलबाई तुकाराम सोलनकर, लाला गौतम वायसे, संगीताबाई गणपत कोकरे, संजय गौतम वायसे, गजराबाई बापु वायसे, चंद्रभागा बापु वायसे, ज्ञानदेव बापु वायसे (Khata: 30)<br/>• गुराप्पा रामा लोखंडे (Khata: 405)<br/>...and 3 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7243931,18.1834164,0 74.7233814,18.1833531,0 74.7233559,18.1828908,0 74.7244152,18.1829451,0 74.7244502,18.1821896,0 74.7236518,18.182337,0 74.722925,18.1822401,0 74.7215693,18.1820012,0 74.7213045,18.1819473,0 74.7210047,18.1818862,0 74.7208287,18.183393,0 74.7209291,18.1834161,0 74.7220458,18.1835023,0 74.723217,18.1835925,0 74.7243805,18.1836824,0 74.7243931,18.1834164,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>6</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 6<br/>
+        <b>Plot ID:</b> qToVud62QAOJlAjvmuOZFw<br/>
+        <b>Calculated Area:</b> 99401.43 Sq. Mtr. (9.9401 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहूल भालचंद्र करे (Khata: 120)<br/>• बाळासाहेब दगडू देवकाते (Khata: 12658)<br/>• प्रविण सुर्यकांत झगडे (Khata: 220)<br/>• वैशाली सुधाकर झगडे (Khata: 221)<br/>• चांगदेव विठोबा कोळेकर (Khata: 222)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.720173,18.1851273,0 74.7202201,18.1851208,0 74.7206011,18.185067,0 74.720819,18.1850363,0 74.7208602,18.1850302,0 74.7211788,18.1849912,0 74.7213842,18.1849662,0 74.7209291,18.1834161,0 74.7208287,18.183393,0 74.7210047,18.1818862,0 74.7203265,18.1817482,0 74.7201089,18.1817054,0 74.7199438,18.1816851,0 74.7197212,18.1816996,0 74.7193859,18.1816872,0 74.7191224,18.1812665,0 74.7184503,18.183816,0 74.7183663,18.185371,0 74.7195934,18.1852084,0 74.720173,18.1851273,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>7</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 7<br/>
+        <b>Plot ID:</b> 6lozMTHxQBiYXmQ1JX7JRw<br/>
+        <b>Calculated Area:</b> 17881.91 Sq. Mtr. (1.7882 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव बापु वायसे (Khata: 182)<br/>• संजय गौतम वायसे (Khata: 29)<br/>• लाला गौतम वायसे (Khata: 542)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7223804,18.1848249,0 74.7220458,18.1835023,0 74.7209291,18.1834161,0 74.7213842,18.1849662,0 74.7223804,18.1848249,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>8</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 8<br/>
+        <b>Plot ID:</b> B1okUGGWR5mAgpf3iBpRAA<br/>
+        <b>Calculated Area:</b> 14972.69 Sq. Mtr. (1.4973 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडूरंग कृष्णा वायसे (Khata: 61)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7233045,18.1847071,0 74.723217,18.1835925,0 74.7220458,18.1835023,0 74.7223804,18.1848249,0 74.7233045,18.1847071,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>9</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 9<br/>
+        <b>Plot ID:</b> zPcjXPODSQOFX6DYLaWE5Q<br/>
+        <b>Calculated Area:</b> 41189.66 Sq. Mtr. (4.1190 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मच्छिंद्र सुर्यकांत सोलनकर (Khata: 384)<br/>• लक्ष्मीबाई अर्जुन सोलनकर (Khata: 387)<br/>• अशोक नामदेव करे (Khata: 4)<br/>• विनोद पांडूरंग करे (Khata: 513)<br/>• मनिषा देविदास करे (Khata: 557)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7244462,18.1899798,0 74.7242308,18.1883987,0 74.7241814,18.1880366,0 74.7239489,18.1880713,0 74.7235001,18.1873564,0 74.7234938,18.1873462,0 74.7233392,18.1857716,0 74.7233045,18.1847071,0 74.7223804,18.1848249,0 74.7225939,18.1853619,0 74.722724,18.186505,0 74.72291,18.1875128,0 74.7229189,18.187558,0 74.7230509,18.1875384,0 74.7236566,18.1886849,0 74.7236809,18.1887503,0 74.7236969,18.1888219,0 74.7237311,18.1890353,0 74.7239065,18.1900472,0 74.7239145,18.1900884,0 74.7244462,18.1899798,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 10<br/>
+        <b>Plot ID:</b> vDsDPKNzRHObdzY-DdIsWg<br/>
+        <b>Calculated Area:</b> 34974.41 Sq. Mtr. (3.4974 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• माधव सुरेश पडळकर अ.पा.क.सुरेश सुखदेव पडळकर (Khata: 12582)<br/>• धुळदेव विठोबा पडळकर (Khata: 50)<br/>• कृष्णाजी महिपती पडळकर (Khata: 619)<br/>• बाळु महिपती पडळकर (Khata: 620)<br/>• संपत  सोमनाथ पडळकर (Khata: 625)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7222905,18.1881402,0 74.7221799,18.1876684,0 74.7224204,18.1876324,0 74.7225046,18.1876199,0 74.7224851,18.1875206,0 74.7227179,18.187485,0 74.7228157,18.1874702,0 74.7228481,18.1875686,0 74.7229189,18.187558,0 74.72291,18.1875128,0 74.722724,18.186505,0 74.7225939,18.1853619,0 74.7223804,18.1848249,0 74.7213842,18.1849662,0 74.7215232,18.1857106,0 74.7217031,18.1865537,0 74.7217865,18.1869178,0 74.7219106,18.1875215,0 74.7220717,18.1883156,0 74.7222905,18.1881402,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>11</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 11<br/>
+        <b>Plot ID:</b> _yv-LkznQr22xsFUPHQ2kw<br/>
+        <b>Calculated Area:</b> 123.04 Sq. Mtr. (0.0123 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गणपत केरु पडळकर, संभाजी केरु पडळकर (Khata: 426)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7227888,18.1875773,0 74.7228481,18.1875686,0 74.7228157,18.1874702,0 74.7227179,18.187485,0 74.7227419,18.1875844,0 74.7227888,18.1875773,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>12</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 12<br/>
+        <b>Plot ID:</b> PZBdDdQ3RdKRLVxm0kDDWg<br/>
+        <b>Calculated Area:</b> 282.16 Sq. Mtr. (0.0282 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोविंद हरी पडळकर (Khata: 27)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7227419,18.1875844,0 74.7227179,18.187485,0 74.7224851,18.1875206,0 74.7225046,18.1876199,0 74.7227419,18.1875844,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>13</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 13<br/>
+        <b>Plot ID:</b> r734jd8ITda8mBcyuLAxOQ<br/>
+        <b>Calculated Area:</b> 1855.17 Sq. Mtr. (0.1855 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सरपंच ग्रामपंचायत अकोले (Khata: 605)<br/>• अर्जुन आबा सोलनकर, उद्धव सतु सोलनकर, कलावती आबा सोलनकर, दादा आबा सोलनकर, भानुदास सतु सोलनकर, रामहरी आबा सोलनकर, लाला सतु सोलनकर, वसंत आबा सोलनकर, वामन सतु सोलनकर, विजय आबा सोलनकर, सुंदर सतु सोलनकर, सुर्यकांत आबा सोलनकर (Khata: 606)<br/>• सुजित खंडू सोलनकर, अजित खंडू सोलनकर, वनिता देविदास देवकाते, संगीता शिवाजी नरुटे, सिंधुबाई खंडू सोलनकर (Khata: 706)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7225644,18.1882319,0 74.7224204,18.1876324,0 74.7221799,18.1876684,0 74.7222905,18.1881402,0 74.7223554,18.1883367,0 74.722442,18.188297,0 74.7225644,18.1882319,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>14</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 14<br/>
+        <b>Plot ID:</b> ysB_shpnTJaxZgLDv3I_aw<br/>
+        <b>Calculated Area:</b> 22253.79 Sq. Mtr. (2.2254 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विठ्ठल जगु पडळकर (Khata: 139)<br/>• मंगल विठ्ठल पडळकर (Khata: 383)<br/>• ज्ञानदेव विठ्ठल पडळकर (Khata: 462)<br/>• बाबा जगु पडळकर (Khata: 89)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.723132,18.1921831,0 74.7234736,18.1920425,0 74.7234386,18.191913,0 74.7233985,18.1917661,0 74.7229405,18.1919267,0 74.7228371,18.1915567,0 74.7227891,18.1913826,0 74.7227606,18.1912781,0 74.7227176,18.1911218,0 74.7226556,18.190896,0 74.7224556,18.1901275,0 74.7223941,18.18983,0 74.7222739,18.1893001,0 74.7222688,18.1892756,0 74.7222057,18.1889717,0 74.7220717,18.1883156,0 74.7219106,18.1875215,0 74.7217865,18.1869178,0 74.7217031,18.1865537,0 74.7215232,18.1857106,0 74.7213842,18.1849662,0 74.7211788,18.1849912,0 74.7213807,18.1862532,0 74.721507,18.1868508,0 74.7218864,18.1886083,0 74.7222563,18.190158,0 74.722422,18.1908536,0 74.7226524,18.1918761,0 74.7226529,18.1922478,0 74.723132,18.1921831,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 15<br/>
+        <b>Plot ID:</b> GydN5yx3QHSXH9AW-Szkow<br/>
+        <b>Calculated Area:</b> 9639.65 Sq. Mtr. (0.9640 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नारायण गोपाळ तांबे (Khata: 53)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7228896,18.1909622,0 74.7228242,18.1904382,0 74.7231715,18.1903262,0 74.7231531,18.190154,0 74.7230526,18.1901806,0 74.7227785,18.1892135,0 74.7225988,18.1893258,0 74.7225667,18.1892198,0 74.7222688,18.1892756,0 74.7222739,18.1893001,0 74.7223941,18.18983,0 74.7224556,18.1901275,0 74.7226556,18.190896,0 74.7227176,18.1911218,0 74.7229021,18.1910622,0 74.7228896,18.1909622,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>16</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 16<br/>
+        <b>Plot ID:</b> CzBRMsRfShafQUiadov55w<br/>
+        <b>Calculated Area:</b> 12311.1 Sq. Mtr. (1.2311 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मोहन रामा पडळकर (Khata: 115)<br/>• स्नेहल संजय पडळकर अ.पा.क.आई शोभा, महेश संजय पडळकर, शोभा संजय पडळकर (Khata: 338)<br/>• देविदास रामा पडळकर (Khata: 484)<br/>• मल्हारी आण्णा पडळकर (Khata: 611)<br/>• भगवान आण्णा पडळकर (Khata: 95)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7231531,18.190154,0 74.7234426,18.1900768,0 74.7233142,18.1895689,0 74.7230547,18.1885794,0 74.7227888,18.1875773,0 74.7227419,18.1875844,0 74.7225046,18.1876199,0 74.7224204,18.1876324,0 74.7225644,18.1882319,0 74.7227785,18.1892135,0 74.7230526,18.1901806,0 74.7231531,18.190154,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>17</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 17<br/>
+        <b>Plot ID:</b> 90B6vTyURfaZfeTH6qa53Q<br/>
+        <b>Calculated Area:</b> 14509.91 Sq. Mtr. (1.4510 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सोपाना शेंडगे (Khata: 119)<br/>• आनंदीबाई भगवान करे (Khata: 169)<br/>• प्रकाश सोपाना शेंडगे (Khata: 66)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7239145,18.1900884,0 74.7239065,18.1900472,0 74.7237311,18.1890353,0 74.7236969,18.1888219,0 74.7236809,18.1887503,0 74.7236566,18.1886849,0 74.7230509,18.1875384,0 74.7229189,18.187558,0 74.7228481,18.1875686,0 74.7227888,18.1875773,0 74.7230547,18.1885794,0 74.7233142,18.1895689,0 74.7234426,18.1900768,0 74.7234685,18.1901796,0 74.7239145,18.1900884,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>18</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 18<br/>
+        <b>Plot ID:</b> WMaFpXcjQSK1DccGs9rgHg<br/>
+        <b>Calculated Area:</b> 1086.25 Sq. Mtr. (0.1086 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• इंदुबाई जयवंत पडळकर, कृष्णाजी महीपती पडळकर, केरा मारुती पडळकर, जगु नाना पडळकर, जनाबाई ज्ञानदेव भिसे, दत्तु बाळा पडळकर, धना म्हस्कू करे, धुळदेव विठोबा पडळकर, धोंडीबा म्हस्कू करे, नवनाथ  निवृत्ती  पडळकर, नामदेव म्हस्कू करे, बाळु महीपती पडळकर, भाऊ जयवंत पडळकर, भामाबाई  बाबासाहेब  वाघमोडे, भालचंद्र शंकर करे, मल्हारी आण्णा पडळकर, रामदास जयवंत पडळकर, वैजंता  निवृत्ती  पडळकर, शिवा पांडू पडळकर, सुखदेव महीपती पडळकर, सोमनाथ विठोबा पडळकर, हनुमंत जयवंत पडळकर, भगवान आण्णा पडळकर (Khata: 593)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7244529,18.1900293,0 74.7244462,18.1899798,0 74.7239145,18.1900884,0 74.7234685,18.1901796,0 74.7235212,18.1903878,0 74.7236958,18.1903163,0 74.7236805,18.1902256,0 74.7244529,18.1900293,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>19</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 19<br/>
+        <b>Plot ID:</b> HUdCDmdxSj6uD9SNbpl0sQ<br/>
+        <b>Calculated Area:</b> 9990.71 Sq. Mtr. (0.9991 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश गोपा तांबे (Khata: 368)<br/>• शोभा आण्णा तांबे (Khata: 641)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7245124,18.1904657,0 74.7244529,18.1900293,0 74.7236805,18.1902256,0 74.7236958,18.1903163,0 74.7235212,18.1903878,0 74.7234685,18.1901796,0 74.7234426,18.1900768,0 74.7231531,18.190154,0 74.7231715,18.1903262,0 74.7228242,18.1904382,0 74.7228896,18.1909622,0 74.7245124,18.1904657,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 20<br/>
+        <b>Plot ID:</b> Yx4VdiapSOqAEjjNFfrDvA<br/>
+        <b>Calculated Area:</b> 4980.66 Sq. Mtr. (0.4981 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कविता भालचंद्र करे (Khata: 17)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7245401,18.1906744,0 74.7245198,18.1905198,0 74.7245124,18.1904657,0 74.7228896,18.1909622,0 74.7229021,18.1910622,0 74.7227176,18.1911218,0 74.7227606,18.1912781,0 74.7245401,18.1906744,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>21</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 21<br/>
+        <b>Plot ID:</b> vF4h5hHaQOGCRlB4jNB08g<br/>
+        <b>Calculated Area:</b> 2246.49 Sq. Mtr. (0.2246 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शोभा संजय पडळकर, स्नेहल संजय पडळकर अ.पा.क.आई शोभा, महेश संजय पडळकर (Khata: 338)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7245528,18.1907725,0 74.7245401,18.1906744,0 74.7227606,18.1912781,0 74.7227891,18.1913826,0 74.7245528,18.1907725,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>22</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 22<br/>
+        <b>Plot ID:</b> Il4_84iRRii2oyBn2niTuQ<br/>
+        <b>Calculated Area:</b> 3748.99 Sq. Mtr. (0.3749 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेश संजय पडळकर (Khata: 12694)<br/>• काका बलभिम पडळकर (Khata: 18)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7241857,18.191078,0 74.7245749,18.19094,0 74.7245528,18.1907725,0 74.7227891,18.1913826,0 74.7228371,18.1915567,0 74.7241857,18.191078,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>23</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 23<br/>
+        <b>Plot ID:</b> hFG7AVfjRBq7rEi7D4rERA<br/>
+        <b>Calculated Area:</b> 6320.6 Sq. Mtr. (0.6321 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विनोद पांडूरंग करे (Khata: 513)<br/>• अनिल अशोक करे (Khata: 679)<br/>• सोनाली दयानंद करे (Khata: 681)<br/>• वैभव देविदास करे अपाक आई मनिषा करे (Khata: 682)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7233985,18.1917661,0 74.7242339,18.191472,0 74.7241857,18.191078,0 74.7228371,18.1915567,0 74.7229405,18.1919267,0 74.7233985,18.1917661,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>24</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 24<br/>
+        <b>Plot ID:</b> VjAVXWr3RsW6QjuXvmzPYg<br/>
+        <b>Calculated Area:</b> 3835.15 Sq. Mtr. (0.3835 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मनिषा देविदास करे (Khata: 557)<br/>• कांतीलाल  अशोक  करे (Khata: 695)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7246408,18.1914414,0 74.7245749,18.19094,0 74.7241857,18.191078,0 74.7242339,18.191472,0 74.7233985,18.1917661,0 74.7234386,18.191913,0 74.7246408,18.1914414,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>25</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 25<br/>
+        <b>Plot ID:</b> pb2r2MEMT2K4d4nF2oqAXg<br/>
+        <b>Calculated Area:</b> 19106.05 Sq. Mtr. (1.9106 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• स्नेहल रणजित सोलनकर (Khata: 12700)<br/>• धोंडीबा म्हस्कू करे (Khata: 51)<br/>• महादेव धोंडीबा करे (Khata: 571)<br/>• वामन धोंडीबा करे (Khata: 573)<br/>• दादा धोंडीबा करे (Khata: 574)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7242319,18.1932763,0 74.7245734,18.1931018,0 74.7248451,18.1929993,0 74.7247128,18.1919919,0 74.7246941,18.1918474,0 74.7246408,18.1914414,0 74.7234386,18.191913,0 74.7234736,18.1920425,0 74.7236057,18.1925285,0 74.7238143,18.1924464,0 74.724002,18.1932997,0 74.7242319,18.1932763,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>26</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 26<br/>
+        <b>Plot ID:</b> uePNrAoJTtC8BzWgu0l4_A<br/>
+        <b>Calculated Area:</b> 6339.81 Sq. Mtr. (0.6340 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास लक्ष्मण वायसे (Khata: 127)<br/>• संभाजी केरु पडळकर (Khata: 424)<br/>• संतोष संभाजी पडळकर, प्रताप संभाजी पडळकर (Khata: 425)<br/>• लाला लक्ष्मण वायसे (Khata: 428)<br/>• आबा लक्ष्मण वायसे (Khata: 429)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7233263,18.1934116,0 74.7231548,18.1927031,0 74.7225301,18.1928379,0 74.7225737,18.1930224,0 74.7225172,18.1932424,0 74.7227985,18.1935186,0 74.7228444,18.1937605,0 74.7233263,18.1934116,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>27</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 27<br/>
+        <b>Plot ID:</b> GfO8BzS-REWZ4sf1hyyB8Q<br/>
+        <b>Calculated Area:</b> 6314.61 Sq. Mtr. (0.6315 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आप्पा दशरथ पडळकर (Khata: 582)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7225172,18.1932424,0 74.7223357,18.1930638,0 74.7222886,18.193024,0 74.7221265,18.1930594,0 74.7221144,18.1930586,0 74.7221067,18.1930449,0 74.7221026,18.1930298,0 74.7220563,18.1929374,0 74.7213968,18.19303,0 74.7214433,18.1932367,0 74.7216176,18.1933001,0 74.7216372,18.193307,0 74.72225,18.1935359,0 74.7228444,18.1937605,0 74.7227985,18.1935186,0 74.7225172,18.1932424,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>28</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 28<br/>
+        <b>Plot ID:</b> oHbtGODWQd6PxjLROtopzw<br/>
+        <b>Calculated Area:</b> 3415.79 Sq. Mtr. (0.3416 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बबई जगु पडळकर (Khata: 73)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7223968,18.1926624,0 74.7220403,18.192707,0 74.7213385,18.1927707,0 74.7213968,18.19303,0 74.7220563,18.1929374,0 74.7221026,18.1930298,0 74.7221067,18.1930449,0 74.7221144,18.1930586,0 74.7221265,18.1930594,0 74.7222886,18.193024,0 74.7223357,18.1930638,0 74.7224293,18.1928374,0 74.7223968,18.1926624,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>29</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 29<br/>
+        <b>Plot ID:</b> 2uhdiOl2QOeUCnz39StHAw<br/>
+        <b>Calculated Area:</b> 1422.82 Sq. Mtr. (0.1423 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मंजुळा संभू पडळकर (Khata: 113)<br/>• गोविंद हरी पडळकर (Khata: 27)<br/>• जगु गेना पडळकर, तुका भाऊ पडळकर, धुळदेव विठोबा पडळकर, बापु दत्तू पडळकर, महीपती विठू पडळकर, वेणुबाई महादेव करे, सोमनाथ विठोबा पडळकर, रामदास जयवंत पडळकर, कमला मारुती घुले, इंदुबाई जयवंत पडळकर, मारुती दत्तू पडळकर, केरु मारुती पडळकर (Khata: 509)<br/>• देविदास रामा पडळकर, मोहन रामा पडळकर (Khata: 581)<br/>• आप्पा दशरथ पडळकर (Khata: 582)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7225301,18.1928379,0 74.7224767,18.1926128,0 74.7224217,18.1923808,0 74.7224048,18.1922811,0 74.7224029,18.1922709,0 74.7223977,18.1922521,0 74.7224028,18.1922144,0 74.722421,18.1921643,0 74.7224243,18.1921475,0 74.7224194,18.1921287,0 74.722405,18.1921211,0 74.7223033,18.1921523,0 74.7223293,18.1922989,0 74.7223679,18.1925063,0 74.7223968,18.1926624,0 74.7224293,18.1928374,0 74.7223357,18.1930638,0 74.7225172,18.1932424,0 74.7225737,18.1930224,0 74.7225301,18.1928379,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>30</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 30<br/>
+        <b>Plot ID:</b> p8birZIKTBuYwk4mf0ta8g<br/>
+        <b>Calculated Area:</b> 1583.71 Sq. Mtr. (0.1584 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामा आण्णा पडळकर (Khata: 190)<br/>• भारत दादा पडळकर (Khata: 96)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7231548,18.1927031,0 74.7230712,18.1925107,0 74.7224767,18.1926128,0 74.7225301,18.1928379,0 74.7231548,18.1927031,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>31</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 31<br/>
+        <b>Plot ID:</b> 9TV6F0hCQrqNQ6KlTAYcxw<br/>
+        <b>Calculated Area:</b> 2847.88 Sq. Mtr. (0.2848 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• देविदास रामा पडळकर (Khata: 484)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7236057,18.1925285,0 74.7234736,18.1920425,0 74.723132,18.1921831,0 74.7230712,18.1925107,0 74.7231548,18.1927031,0 74.723433,18.1926503,0 74.7236057,18.1925285,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>32</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 32<br/>
+        <b>Plot ID:</b> l_c2neJnSjquyO7gZD_uKA<br/>
+        <b>Calculated Area:</b> 1512.51 Sq. Mtr. (0.1513 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामदास  जयवंत  पडळकर (Khata: 12687)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7223968,18.1926624,0 74.7223679,18.1925063,0 74.7219962,18.1925742,0 74.7213214,18.1926949,0 74.7213385,18.1927707,0 74.7220403,18.192707,0 74.7223968,18.1926624,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>33</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 33<br/>
+        <b>Plot ID:</b> vM4_DXkBQVenrPfO-n5fLA<br/>
+        <b>Calculated Area:</b> 2737.92 Sq. Mtr. (0.2738 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीरंग गोंविद पडळकर (Khata: 1)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7223679,18.1925063,0 74.7223293,18.1922989,0 74.721231,18.1924892,0 74.7213192,18.192685,0 74.7213214,18.1926949,0 74.7219962,18.1925742,0 74.7223679,18.1925063,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>34</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 34<br/>
+        <b>Plot ID:</b> c0SMn2cNSnOFS1tQnsXU7A<br/>
+        <b>Calculated Area:</b> 27359.75 Sq. Mtr. (2.7360 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊ  जयवंत  पडळकर (Khata: 12686)<br/>• रामदास  जयवंत  पडळकर (Khata: 12687)<br/>• हनुमंत  जयवंत  पडळकर (Khata: 12688)<br/>• गणेश भिमराव पडळकर (Khata: 12699)<br/>• राहुल मोहन ठेंगल (Khata: 12712)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7226529,18.1922478,0 74.7226524,18.1918761,0 74.722422,18.1908536,0 74.7222563,18.190158,0 74.7218864,18.1886083,0 74.721507,18.1868508,0 74.7213807,18.1862532,0 74.7211788,18.1849912,0 74.7208602,18.1850302,0 74.720819,18.1850363,0 74.7210852,18.1864764,0 74.7213361,18.1877936,0 74.7214279,18.1882681,0 74.7215163,18.1882632,0 74.7215458,18.1882666,0 74.7215574,18.1882793,0 74.7215621,18.1882974,0 74.7217369,18.1890971,0 74.7219974,18.1903576,0 74.7222667,18.1915906,0 74.7223664,18.1919562,0 74.7222794,18.1919743,0 74.7223033,18.1921523,0 74.722405,18.1921211,0 74.7224194,18.1921287,0 74.7224243,18.1921475,0 74.722421,18.1921643,0 74.7224028,18.1922144,0 74.7223977,18.1922521,0 74.7224029,18.1922709,0 74.7224048,18.1922811,0 74.7226529,18.1922478,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>35</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 35<br/>
+        <b>Plot ID:</b> nqOBtLBuR4iyTqQUP-umLQ<br/>
+        <b>Calculated Area:</b> 19596.95 Sq. Mtr. (1.9597 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवनाथ  निवृत्ती  पडळकर, भामाबाई  बाबासाहेब  वाघमोडे, वैजंता  निवृत्ती  पडळकर (Khata: 282)<br/>• भामाबाई बाबासो वाघमोडे (Khata: 283)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.720819,18.1850363,0 74.7206011,18.185067,0 74.7207338,18.1858563,0 74.7209447,18.186833,0 74.7212436,18.1883133,0 74.72133,18.1882954,0 74.7213421,18.1883725,0 74.7214451,18.1890437,0 74.7215326,18.1890249,0 74.721579,18.1892652,0 74.7214968,18.1892914,0 74.7218265,18.1906967,0 74.7219685,18.1912937,0 74.7217948,18.1913461,0 74.7219202,18.1918394,0 74.7222555,18.1918128,0 74.7222776,18.1919619,0 74.7222794,18.1919743,0 74.7223664,18.1919562,0 74.7222667,18.1915906,0 74.7219974,18.1903576,0 74.7217369,18.1890971,0 74.7215621,18.1882974,0 74.7215574,18.1882793,0 74.7215458,18.1882666,0 74.7215163,18.1882632,0 74.7214279,18.1882681,0 74.7213361,18.1877936,0 74.7210852,18.1864764,0 74.720819,18.1850363,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>36</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 36<br/>
+        <b>Plot ID:</b> d6ERxLxnToeXZI0NDMNOgA<br/>
+        <b>Calculated Area:</b> 4647.19 Sq. Mtr. (0.4647 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अंकुश मारुती पडळकर (Khata: 228)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7214968,18.1892914,0 74.7212978,18.1893219,0 74.7213859,18.189674,0 74.7216321,18.1907048,0 74.7217639,18.191225,0 74.7217948,18.1913461,0 74.7219685,18.1912937,0 74.7218265,18.1906967,0 74.7214968,18.1892914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>37</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 37<br/>
+        <b>Plot ID:</b> awTnzRleRgmD0DfLXvHrYA<br/>
+        <b>Calculated Area:</b> 849.58 Sq. Mtr. (0.0850 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैजंता  निवृत्ती  पडळकर, नवनाथ  निवृत्ती  पडळकर, भामाबाई  बाबासाहेब  वाघमोडे (Khata: 282)<br/>• शिवा पांडू पडळकर (Khata: 453)<br/>• मारुती दत्तू पडळकर (Khata: 594)<br/>• बापु दत्तू पडळकर, मारुती दत्तू पडळकर (Khata: 83)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7214968,18.1892914,0 74.721579,18.1892652,0 74.7215326,18.1890249,0 74.7214451,18.1890437,0 74.7212817,18.1890791,0 74.721239,18.1890881,0 74.7212978,18.1893219,0 74.7214968,18.1892914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>38</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 38<br/>
+        <b>Plot ID:</b> DE4_fuRNTPuaZ6WjC7L5YQ<br/>
+        <b>Calculated Area:</b> 189.7 Sq. Mtr. (0.0190 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नवनाथ  निवृत्ती  पडळकर, वैजंता  निवृत्ती  पडळकर, भामाबाई  बाबासाहेब  वाघमोडे (Khata: 282)<br/>• शिवा पांडू पडळकर (Khata: 453)<br/>• मारुती दत्तू पडळकर (Khata: 594)<br/>• बापु दत्तू पडळकर, मारुती दत्तू पडळकर (Khata: 83)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7213421,18.1883725,0 74.72133,18.1882954,0 74.7212436,18.1883133,0 74.7211279,18.1883374,0 74.7211443,18.1884164,0 74.7213421,18.1883725,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>39</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 39<br/>
+        <b>Plot ID:</b> EMGFagWpSPK-tj0kxZr1Xg<br/>
+        <b>Calculated Area:</b> 8985.04 Sq. Mtr. (0.8985 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती दत्तु पडळकर (Khata: 454)<br/>• बापु  दत्तु पडळकर (Khata: 609)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7219202,18.1918394,0 74.7217948,18.1913461,0 74.7217639,18.191225,0 74.7216321,18.1907048,0 74.7213859,18.189674,0 74.7212978,18.1893219,0 74.721239,18.1890881,0 74.7212817,18.1890791,0 74.7211443,18.1884164,0 74.7211279,18.1883374,0 74.7208865,18.1883878,0 74.7211844,18.1897307,0 74.7214706,18.19091,0 74.7217311,18.1919106,0 74.7219252,18.1918584,0 74.7219202,18.1918394,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>40</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 40<br/>
+        <b>Plot ID:</b> nZTKPJX6RI2i-lBm7gW8TQ<br/>
+        <b>Calculated Area:</b> 32851.36 Sq. Mtr. (3.2851 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• श्रीरंग गोंविद पडळकर (Khata: 1)<br/>• गणेश  बाळकृष्ण  पडळकर (Khata: 616)<br/>• बाळकृष्ण गोविंद पडळकर (Khata: 76)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7222776,18.1919619,0 74.7222555,18.1918128,0 74.7219202,18.1918394,0 74.7219252,18.1918584,0 74.7217311,18.1919106,0 74.7214706,18.19091,0 74.7211844,18.1897307,0 74.7208865,18.1883878,0 74.7211279,18.1883374,0 74.7212436,18.1883133,0 74.7209447,18.186833,0 74.7207338,18.1858563,0 74.7206011,18.185067,0 74.7202201,18.1851208,0 74.720173,18.1851273,0 74.7201985,18.1852962,0 74.7201903,18.1854147,0 74.7205458,18.1872519,0 74.7207141,18.1881863,0 74.7206683,18.1882106,0 74.7208566,18.1894579,0 74.7210577,18.1907467,0 74.7210698,18.1908204,0 74.7210871,18.1908988,0 74.7211183,18.1909968,0 74.7212233,18.1913311,0 74.7214964,18.1921857,0 74.7222776,18.1919619,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>41</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 41<br/>
+        <b>Plot ID:</b> 7y2sAz8qRkud8K2x_Dak7A<br/>
+        <b>Calculated Area:</b> 59627.45 Sq. Mtr. (5.9627 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चांगदेव आप्पा पडळकर (Khata: 298)<br/>• सुलाबाई आप्पा पडळकर, आप्पा दशरथ पडळकर (Khata: 478)<br/>• राजेंद्र बापु पडळकर (Khata: 590)<br/>• आबा बापु पडळकर (Khata: 591)<br/>• उज्वला  राजेंद्र  पडळकर (Khata: 632)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7223033,18.1921523,0 74.7222794,18.1919743,0 74.7222776,18.1919619,0 74.7214964,18.1921857,0 74.7212233,18.1913311,0 74.7211183,18.1909968,0 74.7210871,18.1908988,0 74.7210698,18.1908204,0 74.7210577,18.1907467,0 74.7208566,18.1894579,0 74.7206683,18.1882106,0 74.7207141,18.1881863,0 74.7205458,18.1872519,0 74.7201903,18.1854147,0 74.7201985,18.1852962,0 74.720173,18.1851273,0 74.7195934,18.1852084,0 74.7183663,18.185371,0 74.7183548,18.1855852,0 74.7185065,18.1863844,0 74.718589,18.1866281,0 74.7200755,18.1865007,0 74.7201601,18.1867332,0 74.7199966,18.186759,0 74.7202333,18.1878809,0 74.7203513,18.1884373,0 74.7202579,18.188461,0 74.7203687,18.1892595,0 74.7205373,18.1905175,0 74.7205871,18.1908168,0 74.7208716,18.1907523,0 74.7209483,18.1910852,0 74.7206926,18.1912605,0 74.7207329,18.1913834,0 74.7210186,18.1922038,0 74.721032,18.1922128,0 74.7210524,18.1922095,0 74.7210901,18.1922014,0 74.7212038,18.1924011,0 74.7223033,18.1921523,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>42</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 42<br/>
+        <b>Plot ID:</b> 1OJ79CHLScSxBndQdfRzBg<br/>
+        <b>Calculated Area:</b> 1400.59 Sq. Mtr. (0.1401 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गोविंद हरी पडळकर (Khata: 27)<br/>• बापु म्हतारबा पडळकर (Khata: 80)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7205871,18.1908168,0 74.7206291,18.1910672,0 74.7206926,18.1912605,0 74.7209483,18.1910852,0 74.7208716,18.1907523,0 74.7205871,18.1908168,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>43</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 43<br/>
+        <b>Plot ID:</b> faymbxV2SH62cI9Je8Z48Q<br/>
+        <b>Calculated Area:</b> 82788.3 Sq. Mtr. (8.2788 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.04 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मोहन रामा पडळकर (Khata: 115)<br/>• शोभा  संजय  पडळकर, महेश  संजय  पडळकर, देविदास रामा  पडळकर, स्नेहल  संजय  पडळकर अ.पा.क आई शोभा (Khata: 12693)<br/>• लक्ष्मण मल्हारी पडळकर (Khata: 313)<br/>• अलका शिवाजी पडळकर (Khata: 318)<br/>• देविदास रामा पडळकर (Khata: 484)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7211938,18.1931462,0 74.7214433,18.1932367,0 74.7213968,18.19303,0 74.7213385,18.1927707,0 74.7213214,18.1926949,0 74.7213192,18.192685,0 74.721231,18.1924892,0 74.7212038,18.1924011,0 74.7210901,18.1922014,0 74.7210524,18.1922095,0 74.721032,18.1922128,0 74.7210186,18.1922038,0 74.7207329,18.1913834,0 74.7206926,18.1912605,0 74.7206291,18.1910672,0 74.7205871,18.1908168,0 74.7205373,18.1905175,0 74.7203687,18.1892595,0 74.7202579,18.188461,0 74.7203513,18.1884373,0 74.7202333,18.1878809,0 74.7199966,18.186759,0 74.7201601,18.1867332,0 74.7200755,18.1865007,0 74.718589,18.1866281,0 74.719281,18.1886716,0 74.7196005,18.1902441,0 74.7201503,18.1927431,0 74.7203025,18.1933125,0 74.7211938,18.1931462,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>44</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 44<br/>
+        <b>Plot ID:</b> Z728-G58Tw-U2Un23BxHsA<br/>
+        <b>Calculated Area:</b> 82989.37 Sq. Mtr. (8.2989 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दिपाली अमोल करे (Khata: 12696)<br/>• ताई प्रताप पडळकर (Khata: 343)<br/>• अमोल दादासो करे (Khata: 344)<br/>• रुपाली संतोष पडळकर (Khata: 345)<br/>• महादेव धोंडीबा करे (Khata: 571)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.72408,18.2004432,0 74.7234648,18.1990825,0 74.7230926,18.1982583,0 74.7226353,18.1973026,0 74.7222458,18.1964825,0 74.7218115,18.1951371,0 74.7211938,18.1931462,0 74.7203025,18.1933125,0 74.7204834,18.1939894,0 74.72087,18.195432,0 74.7210167,18.1959785,0 74.7210469,18.1960895,0 74.7212298,18.1964592,0 74.7213216,18.1966446,0 74.7216483,18.1973038,0 74.7218611,18.1977336,0 74.7221066,18.1982286,0 74.7223594,18.1987386,0 74.7224157,18.1988527,0 74.7226069,18.1992391,0 74.7227852,18.1996002,0 74.7231426,18.2003236,0 74.723254,18.2005488,0 74.72408,18.2004432,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>45</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 45<br/>
+        <b>Plot ID:</b> 3Qzi6ssmQE-lLTKD7hV7Qw<br/>
+        <b>Calculated Area:</b> 28649.53 Sq. Mtr. (2.8650 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आनंत दादासो टकले (Khata: 12710)<br/>• भगवान राजाराम घुले (Khata: 455)<br/>• हनुमंत राजाराम घुले (Khata: 456)<br/>• आप्पासो राजाराम घुले (Khata: 457)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.72434,18.20041,0 74.7241964,18.2000576,0 74.7238969,18.1993794,0 74.723618,18.1987417,0 74.7234125,18.1982583,0 74.7231044,18.197585,0 74.7228232,18.1969822,0 74.722749,18.196825,0 74.7226844,18.1966656,0 74.7225825,18.1964158,0 74.7225075,18.1961722,0 74.7222671,18.1954137,0 74.7220192,18.1946254,0 74.7217111,18.1935893,0 74.7216176,18.1933001,0 74.7214433,18.1932367,0 74.7211938,18.1931462,0 74.7218115,18.1951371,0 74.7222458,18.1964825,0 74.7226353,18.1973026,0 74.7230926,18.1982583,0 74.7234648,18.1990825,0 74.72408,18.2004432,0 74.72434,18.20041,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>46</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 46<br/>
+        <b>Plot ID:</b> CIxPPRQhRZmzeZqbPLaNuw<br/>
+        <b>Calculated Area:</b> 36683.55 Sq. Mtr. (3.6684 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लक्ष्मी राजेंद्र हापटे (Khata: 12580)<br/>• राजेंद्र सदाशिव आपटे (Khata: 192)<br/>• मच्छिंद्र सदाशिव आपटे (Khata: 194)<br/>• राजेंद्र सदाशिव आपटे, शकुंतला सदाशिव आपटे, मच्छिंद्र सदाशिव आपटे, रविंद्र सदाशिव आपटे (Khata: 435)<br/>• गणेश  बाळकृष्ण  पडळकर (Khata: 616)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7246987,18.2003642,0 74.7242894,18.1993731,0 74.7240848,18.1988928,0 74.7237568,18.1980747,0 74.7235017,18.1974697,0 74.7232734,18.1969124,0 74.7231135,18.1964881,0 74.7230884,18.1964701,0 74.7230459,18.1964653,0 74.7230049,18.196446,0 74.7229794,18.1964047,0 74.7228397,18.1958268,0 74.7226168,18.1949773,0 74.722371,18.1940698,0 74.72225,18.1935359,0 74.7216372,18.193307,0 74.7216176,18.1933001,0 74.7217111,18.1935893,0 74.7220192,18.1946254,0 74.7222671,18.1954137,0 74.7225075,18.1961722,0 74.7225825,18.1964158,0 74.7226844,18.1966656,0 74.722749,18.196825,0 74.7228232,18.1969822,0 74.7231044,18.197585,0 74.7234125,18.1982583,0 74.723618,18.1987417,0 74.7238969,18.1993794,0 74.7241964,18.2000576,0 74.72434,18.20041,0 74.7246987,18.2003642,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>47</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 47<br/>
+        <b>Plot ID:</b> k1z7TpazQKiitOKK71U9Dg<br/>
+        <b>Calculated Area:</b> 36539.54 Sq. Mtr. (3.6540 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रविंद्र मारुती देवकाते (Khata: 118)<br/>• दत्तात्रय कुंडलिक कांबळे (Khata: 12690)<br/>• सविता रामभाऊ पडळकर (Khata: 210)<br/>• लिलाबाई बाबासो पडळकर (Khata: 32)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7250124,18.2003241,0 74.7249738,18.2002116,0 74.7247764,18.199648,0 74.7245672,18.1990716,0 74.7242084,18.1980978,0 74.7237588,18.196888,0 74.7236122,18.1964274,0 74.7234628,18.1963498,0 74.7231916,18.1952663,0 74.7228444,18.1937605,0 74.72225,18.1935359,0 74.722371,18.1940698,0 74.7226168,18.1949773,0 74.7228397,18.1958268,0 74.7229794,18.1964047,0 74.7230049,18.196446,0 74.7230459,18.1964653,0 74.7230884,18.1964701,0 74.7231135,18.1964881,0 74.7232734,18.1969124,0 74.7235017,18.1974697,0 74.7237568,18.1980747,0 74.7240848,18.1988928,0 74.7242894,18.1993731,0 74.7246987,18.2003642,0 74.7250124,18.2003241,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>48</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 48<br/>
+        <b>Plot ID:</b> cVOdL70nSKuGaSwL4MiAJw<br/>
+        <b>Calculated Area:</b> 40438.86 Sq. Mtr. (4.0439 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भाऊ  जयवंत  पडळकर (Khata: 12686)<br/>• रामदास  जयवंत  पडळकर (Khata: 12687)<br/>• हनुमंत  जयवंत  पडळकर (Khata: 12688)<br/>• संदीप गुलाब गरदडे (Khata: 394)<br/>• आशाबाई सुनिल पडळकर (Khata: 482)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7254438,18.2002574,0 74.7252058,18.1995861,0 74.7245944,18.1978559,0 74.7241861,18.1967082,0 74.7240882,18.1961239,0 74.7238752,18.1962887,0 74.7237416,18.1949079,0 74.7233263,18.1934116,0 74.7228444,18.1937605,0 74.7231916,18.1952663,0 74.7234628,18.1963498,0 74.7236122,18.1964274,0 74.7237588,18.196888,0 74.7242084,18.1980978,0 74.7245672,18.1990716,0 74.7247764,18.199648,0 74.7249738,18.2002116,0 74.7250124,18.2003241,0 74.7252186,18.2002977,0 74.7254438,18.2002574,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>49</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 49<br/>
+        <b>Plot ID:</b> utzjsf-7Qha_f39bCSC7Eg<br/>
+        <b>Calculated Area:</b> 19417.17 Sq. Mtr. (1.9417 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शरद दादा पडळकर (Khata: 146)<br/>• काका बलभिम पडळकर (Khata: 18)<br/>• भारत दादा पडळकर (Khata: 96)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7263711,18.2000914,0 74.7261815,18.1992607,0 74.7258886,18.1980267,0 74.7256608,18.1969878,0 74.7254268,18.1959975,0 74.7252675,18.1959784,0 74.7251776,18.1959499,0 74.7251576,18.1959164,0 74.7250223,18.1945941,0 74.7249066,18.1937003,0 74.7248522,18.1932024,0 74.7246604,18.1931838,0 74.7246239,18.193188,0 74.7246004,18.1932119,0 74.7245842,18.1932792,0 74.7246644,18.1938207,0 74.724913,18.1960119,0 74.7251945,18.1961396,0 74.7257081,18.1981302,0 74.7262006,18.2001218,0 74.7263711,18.2000914,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>50</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 50<br/>
+        <b>Plot ID:</b> Tx6lXP1rQMusyUaQz8dpjg<br/>
+        <b>Calculated Area:</b> 32642.08 Sq. Mtr. (3.2642 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मच्छिंद्र हरिभाऊ करे (Khata: 12673)<br/>• तात्या  हरिभाऊ  करे (Khata: 12674)<br/>• लिलाबाई जगन्नाथ दराडे (Khata: 135)<br/>• हरीभाऊ धनाजी करे (Khata: 181)<br/>• बाळासो धनाजी करे (Khata: 79)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7267456,18.2000242,0 74.726571,18.1992405,0 74.7261912,18.1975623,0 74.7258197,18.1959575,0 74.7255517,18.1958765,0 74.7255067,18.1953367,0 74.7252867,18.1932234,0 74.7248522,18.1932024,0 74.7249066,18.1937003,0 74.7250223,18.1945941,0 74.7251576,18.1959164,0 74.7251776,18.1959499,0 74.7252675,18.1959784,0 74.7254268,18.1959975,0 74.7256608,18.1969878,0 74.7258886,18.1980267,0 74.7261815,18.1992607,0 74.7263711,18.2000914,0 74.7267456,18.2000242,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>51</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 51<br/>
+        <b>Plot ID:</b> 5nLwZKuaSmmK_vRphLmlsQ<br/>
+        <b>Calculated Area:</b> 39356.58 Sq. Mtr. (3.9357 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राहूल भालचंद्र करे (Khata: 120)<br/>• लिलाबाई जगन्नाथ दराडे (Khata: 135)<br/>• बळीराम भालचंद्र करे (Khata: 505)<br/>• भालचंद्र शंकर करे (Khata: 99)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7271163,18.1999579,0 74.7269297,18.198987,0 74.7267922,18.1983125,0 74.7265175,18.1967885,0 74.7263431,18.1958199,0 74.7260415,18.1957776,0 74.7260212,18.1953736,0 74.7259473,18.1941123,0 74.7258976,18.1932508,0 74.7252867,18.1932234,0 74.7255067,18.1953367,0 74.7255517,18.1958765,0 74.7258197,18.1959575,0 74.7261912,18.1975623,0 74.726571,18.1992405,0 74.7267456,18.2000242,0 74.7271163,18.1999579,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>52</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 52<br/>
+        <b>Plot ID:</b> k7_Ue9miSWq-Cz-1a501qg<br/>
+        <b>Calculated Area:</b> 38174.92 Sq. Mtr. (3.8175 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• लिलाबाई जगन्नाथ दराडे (Khata: 135)<br/>• अशोक नामदेव करे (Khata: 4)<br/>• देविदास नामदेव करे (Khata: 48)<br/>• विनोद पांडूरंग करे (Khata: 513)<br/>• वेदिका दयानंद करे अपाक आई सोनाली, सोनाली दयानंद करे, श्रीतेज दयानंद करे  अपाक आई सोनाली (Khata: 636)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7273362,18.1999184,0 74.7272193,18.1986891,0 74.7270253,18.1967222,0 74.7269894,18.1963762,0 74.7269128,18.1957611,0 74.726605,18.1957041,0 74.7265906,18.1950808,0 74.7265768,18.1944724,0 74.726576,18.1944572,0 74.7265638,18.1941951,0 74.7265471,18.1938337,0 74.7265221,18.1932999,0 74.7258976,18.1932508,0 74.7259473,18.1941123,0 74.7260212,18.1953736,0 74.7260415,18.1957776,0 74.7263431,18.1958199,0 74.7265175,18.1967885,0 74.7267922,18.1983125,0 74.7269297,18.198987,0 74.7271163,18.1999579,0 74.7273362,18.1999184,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>53</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 53<br/>
+        <b>Plot ID:</b> FXn_OgozSWCLmmem-UkiPQ<br/>
+        <b>Calculated Area:</b> 1056.82 Sq. Mtr. (0.1057 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतिश रामदास आवाड (Khata: 207)<br/>• ए.कु.मॅ.दत्तु यशवंता दराडे (Khata: 585)<br/>• भामाबाई ज्ञानदेव खाडे, संतोष कुंडलिक दराडे, मोहन देवबा दराडे, लीलाबाई मनोहर मुंढे, संगीता गोरख चौधर, उज्ज्वला राजकुमार वणवे, कलावती सदाशिव खाडे, चंद्रभागा कुंडलिक दराडे (Khata: 586)<br/>• कृष्णा आण्णा दराडे (Khata: 587)<br/>• दत्त्तात्रय भानुदास दराडे (Khata: 588)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7265471,18.1938337,0 74.7265638,18.1941951,0 74.7268117,18.1941726,0 74.7268011,18.1939526,0 74.7267684,18.1937954,0 74.7265471,18.1938337,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>54</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 54<br/>
+        <b>Plot ID:</b> uKv5B7XiQXep88YcPJia7A<br/>
+        <b>Calculated Area:</b> 5336.36 Sq. Mtr. (0.5336 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• गितांजली हरिश्चंद्र दराडे (Khata: 12702)<br/>• यशराज हरीश्चंद्र दराडे (Khata: 530)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.727112,18.1936747,0 74.7270821,18.1936675,0 74.7270523,18.1936474,0 74.7265221,18.1932999,0 74.7265471,18.1938337,0 74.7267684,18.1937954,0 74.7268011,18.1939526,0 74.7268117,18.1941726,0 74.7265638,18.1941951,0 74.726576,18.1944572,0 74.7271268,18.1944687,0 74.727112,18.1936747,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>55</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 55<br/>
+        <b>Plot ID:</b> nsTSYD5tRGCFWSuXKkWCkQ<br/>
+        <b>Calculated Area:</b> 5539.79 Sq. Mtr. (0.5540 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संतोष कुंडलिक दराडे, कलावती सदाशिव खाडे, चंद्रभागा कुंडलिक दराडे, भामाबाई ज्ञानदेव खाडे, लीलाबाई मनोहर मुंढे, संगीता गोरख चौधर, उज्ज्वला राजकुमार वणवे (Khata: 545)<br/>• मोहन देवबा दराडे (Khata: 548)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7277162,18.1936707,0 74.7273054,18.1936789,0 74.7271306,18.1936794,0 74.727112,18.1936747,0 74.7271268,18.1944687,0 74.7277084,18.1944811,0 74.7277162,18.1936707,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>56</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 56<br/>
+        <b>Plot ID:</b> BKd_fwDxR3iFlu-MaKevyA<br/>
+        <b>Calculated Area:</b> 6031.7 Sq. Mtr. (0.6032 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• दत्तात्रय भानुदास दराडे (Khata: 42)<br/>• बाबा भानुदास दराडे (Khata: 88)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.728333,18.1944881,0 74.7283352,18.1944528,0 74.7283459,18.1942704,0 74.7283672,18.1939048,0 74.7283825,18.1936473,0 74.7283631,18.1936523,0 74.7281906,18.1936893,0 74.7280614,18.1937061,0 74.7279956,18.1937092,0 74.7279615,18.1937054,0 74.7277162,18.1936707,0 74.7277084,18.1944811,0 74.7282782,18.194493,0 74.728333,18.1944881,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>57</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 57<br/>
+        <b>Plot ID:</b> mcypWo6VT2esFxNzNU1NvA<br/>
+        <b>Calculated Area:</b> 727.79 Sq. Mtr. (0.0728 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ए.कु.मॅ.महादेव लक्ष्मण दराडे (Khata: 103)<br/>• दत्तात्रय मुरलीधर दराडे, छाया गोविंद चौधर, आशा कांतीलाल केकाण, भरत मुरलीधर दराडे, मुरलीधर पंढरीनाथ दराडे (Khata: 112)<br/>• सिंधुबाई बाबा दराडे (Khata: 476)<br/>• भगवान रामचंद्र दराडे, कलावती मारुती घोळवे, पांडूरंग रामचंद्र दराडे (Khata: 562)<br/>• तात्या भाऊ दराडे (Khata: 563)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7285292,18.1942599,0 74.7285289,18.1939035,0 74.7283672,18.1939048,0 74.7283459,18.1942704,0 74.7285292,18.1942599,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>58</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 58<br/>
+        <b>Plot ID:</b> NT0UQnQuRJCMJEjHabvovw<br/>
+        <b>Calculated Area:</b> 6749.91 Sq. Mtr. (0.6750 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिंधुबाई बाबा दराडे (Khata: 476)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7285289,18.1939035,0 74.7296669,18.1938884,0 74.7297293,18.193405,0 74.7295104,18.1933193,0 74.7294578,18.1933082,0 74.729411,18.193322,0 74.7293489,18.1933396,0 74.7290002,18.1934645,0 74.7286294,18.1935829,0 74.7283825,18.1936473,0 74.7283672,18.1939048,0 74.7285289,18.1939035,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>59</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 59<br/>
+        <b>Plot ID:</b> hT0jacVqQu-XkbujUvSwVQ<br/>
+        <b>Calculated Area:</b> 4336.96 Sq. Mtr. (0.4337 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• आशा कांतीलाल केकाण, छाया गोविंद चौधर, भरत मुरलीधर दराडे, मुरलीधर पंढरीनाथ दराडे, दत्तात्रय मुरलीधर दराडे (Khata: 112)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.729627,18.1941965,0 74.7296669,18.1938884,0 74.7285289,18.1939035,0 74.7285292,18.1942599,0 74.729627,18.1941965,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>60</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 60<br/>
+        <b>Plot ID:</b> 4kK2Bg5CSLC21ZFAgftEvQ<br/>
+        <b>Calculated Area:</b> 3455.2 Sq. Mtr. (0.3455 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सिंधुबाई बाबा दराडे (Khata: 476)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7295945,18.1944471,0 74.729627,18.1941965,0 74.7285292,18.1942599,0 74.7283459,18.1942704,0 74.7283352,18.1944528,0 74.7285076,18.1944611,0 74.728874,18.1944775,0 74.72932,18.1944701,0 74.7295945,18.1944471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>61</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 61<br/>
+        <b>Plot ID:</b> fVUZ0xHDRveEGbJliF4nMg<br/>
+        <b>Calculated Area:</b> 3173.24 Sq. Mtr. (0.3173 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.005 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मधुकर तात्या दराडे (Khata: 109)<br/>• बाबा तात्या दराडे (Khata: 87)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7295654,18.1946736,0 74.7295945,18.1944471,0 74.72932,18.1944701,0 74.728874,18.1944775,0 74.7285076,18.1944611,0 74.7283352,18.1944528,0 74.728333,18.1944881,0 74.7283306,18.1946955,0 74.7295654,18.1946736,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>62</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 62<br/>
+        <b>Plot ID:</b> vqAzELWST3uty5EdF56t6w<br/>
+        <b>Calculated Area:</b> 11576.94 Sq. Mtr. (1.1577 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतिश रामदास आवाड (Khata: 207)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.727229,18.1950522,0 74.7283274,18.1950035,0 74.7283306,18.1946955,0 74.728333,18.1944881,0 74.7282782,18.194493,0 74.7277084,18.1944811,0 74.7271268,18.1944687,0 74.726576,18.1944572,0 74.7265768,18.1944724,0 74.7265906,18.1950808,0 74.727229,18.1950522,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>63</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 63<br/>
+        <b>Plot ID:</b> sbfFKoczRO-WtzTL6XFvRg<br/>
+        <b>Calculated Area:</b> 23748.48 Sq. Mtr. (2.3748 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ज्ञानदेव दत्तात्रय दराडे, चांगुणाबाई बबन खाडे (Khata: 185)<br/>• नर्मदा मोहन दराडे (Khata: 38)<br/>• बबई ज्ञानदेव दराडे (Khata: 433)<br/>• भागवत सिताराम दराडे, आदिकाबाई गुलाब वणवे, महादेव सिताराम दराडे, पांडूरंग सिताराम दराडे, पुतळाबाई सिताराम दराडे (Khata: 434)<br/>• बबन देवबा दराडे (Khata: 549)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7287488,18.1968904,0 74.7286839,18.196151,0 74.7286687,18.1959804,0 74.7286184,18.1954062,0 74.7283237,18.195375,0 74.7283264,18.1951289,0 74.7283274,18.1950035,0 74.727229,18.1950522,0 74.727267,18.1955574,0 74.7275556,18.1956415,0 74.7276718,18.1962011,0 74.7277077,18.1962684,0 74.7277422,18.1963329,0 74.7278437,18.1970275,0 74.7287488,18.1968904,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>64</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 64<br/>
+        <b>Plot ID:</b> HsxeqRlVQs2Tw1l1p8bEfw<br/>
+        <b>Calculated Area:</b> 10345.85 Sq. Mtr. (1.0346 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रामहरी कृष्णा दराडे (Khata: 121)<br/>• संजय श्रीहरी दराडे (Khata: 475)<br/>• विलास आत्माराम दराडे (Khata: 488)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7277077,18.1962684,0 74.7276718,18.1962011,0 74.7275556,18.1956415,0 74.727267,18.1955574,0 74.727229,18.1950522,0 74.7265906,18.1950808,0 74.726605,18.1957041,0 74.7269128,18.1957611,0 74.7269894,18.1963762,0 74.7277077,18.1962684,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>65</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 65<br/>
+        <b>Plot ID:</b> 75fQ7Lu_TmOtjBKLrA-qMg<br/>
+        <b>Calculated Area:</b> 21638.96 Sq. Mtr. (2.1639 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• भामाबाई ज्ञानदेव खाडे, चंद्रभागा कुंडलिक दराडे, लीलाबाई मनोहर मुंढे, मोहन देवबा दराडे, नामदेव देवबा दराडे, संगीता गोरख चौधर, बबन देवबा दराडे, सतिश विठ्ठल दराडे, कलावती सदाशिव खाडे, संतोष कुंडलिक दराडे, उज्ज्वला राजकुमार वणवे (Khata: 503)<br/>• संगीता गोरख चौधर, उज्ज्वला राजकुमार वणवे, भामाबाई ज्ञानदेव खाडे, लीलाबाई मनोहर मुंढे, संतोष कुंडलिक दराडे, कलावती सदाशिव खाडे, चंद्रभागा कुंडलिक दराडे (Khata: 545)<br/>• सतिश विठ्ठल दराडे (Khata: 546)<br/>• नामदेव देवबा दराडे (Khata: 547)<br/>• मोहन देवबा दराडे (Khata: 548)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7278437,18.1970275,0 74.7277422,18.1963329,0 74.7277077,18.1962684,0 74.7269894,18.1963762,0 74.7270253,18.1967222,0 74.7272193,18.1986891,0 74.7280644,18.1985224,0 74.7279323,18.1976334,0 74.7278437,18.1970275,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>66</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 66<br/>
+        <b>Plot ID:</b> wuDm8M4WTUS-rKQcXRle5A<br/>
+        <b>Calculated Area:</b> 39186.92 Sq. Mtr. (3.9187 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• वैभव बापुराव आवाड (Khata: 12708)<br/>• ओम बापुराव आवाड (Khata: 12709)<br/>• ईश्वर सतिश आवाड (Khata: 517)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7280658,18.1997878,0 74.7289464,18.1996436,0 74.7287712,18.1971443,0 74.7287488,18.1968904,0 74.7278437,18.1970275,0 74.7279323,18.1976334,0 74.7280644,18.1985224,0 74.7272193,18.1986891,0 74.7273362,18.1999184,0 74.7280579,18.1997892,0 74.7280658,18.1997878,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>67</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 67<br/>
+        <b>Plot ID:</b> cwOPFkkeRIyfLgPBKtOstw<br/>
+        <b>Calculated Area:</b> 45417.4 Sq. Mtr. (4.5417 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विष्णू पांडूरंग दराडे (Khata: 141)<br/>• कृष्णा पांडूरंग दराडे (Khata: 21)<br/>• गिरीष  अनिल  दराडे (Khata: 663)<br/>• आशिष  सुनिल  दराडे (Khata: 664)<br/>• प्रज्वल  सुनिल  दराडे (Khata: 665)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7294558,18.1995602,0 74.7301119,18.1994286,0 74.7298481,18.1974655,0 74.7297399,18.1965808,0 74.7298606,18.1965633,0 74.729837,18.1959145,0 74.7291514,18.1960039,0 74.7291467,18.1960434,0 74.7291017,18.1960918,0 74.7290151,18.196117,0 74.7289043,18.1961285,0 74.7286839,18.196151,0 74.7287488,18.1968904,0 74.7287712,18.1971443,0 74.7289464,18.1996436,0 74.7294558,18.1995602,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>68</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 68<br/>
+        <b>Plot ID:</b> ovV2bOceSJa_6LA7Q8U9sA<br/>
+        <b>Calculated Area:</b> 914.48 Sq. Mtr. (0.0914 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• पांडूरंग रामचंद्र दराडे, भगवान रामचंद्र दराडे, कलावती मारुती घोळवे (Khata: 562)<br/>• तात्या भाऊ दराडे (Khata: 563)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7291514,18.1960039,0 74.729146,18.1959852,0 74.7291337,18.195968,0 74.7290981,18.1959458,0 74.7290489,18.1959365,0 74.7286687,18.1959804,0 74.7286839,18.196151,0 74.7289043,18.1961285,0 74.7290151,18.196117,0 74.7291017,18.1960918,0 74.7291467,18.1960434,0 74.7291514,18.1960039,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>69</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 69<br/>
+        <b>Plot ID:</b> kUGONi8bQgOJbnF3HQwyhQ<br/>
+        <b>Calculated Area:</b> 46515.77 Sq. Mtr. (4.6516 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहित धोंडीबा दराडे (Khata: 12589)<br/>• सिताबाई पांडूरंग दराडे (Khata: 160)<br/>• विठाबाई ज्ञानदेव दराडे (Khata: 216)<br/>• धोंडीबा ज्ञानदेव दराडे (Khata: 217)<br/>• लक्ष्मीबाई धोंडीबा दराडे (Khata: 218)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7310829,18.1992471,0 74.7307849,18.1982218,0 74.7306562,18.1962659,0 74.7306096,18.1955282,0 74.7305786,18.1950396,0 74.7303045,18.194986,0 74.7303065,18.1946924,0 74.7300849,18.1946888,0 74.7300762,18.1947794,0 74.7298397,18.194766,0 74.7298409,18.1947052,0 74.7295574,18.1947359,0 74.7295538,18.1947633,0 74.729608,18.1948027,0 74.7296305,18.1948455,0 74.7296296,18.1948752,0 74.729612,18.1948864,0 74.7295833,18.1949009,0 74.729576,18.1951893,0 74.7298091,18.1951992,0 74.7298198,18.1954428,0 74.729837,18.1959145,0 74.7298606,18.1965633,0 74.7297399,18.1965808,0 74.7298481,18.1974655,0 74.7301119,18.1994286,0 74.7304165,18.1993676,0 74.7310829,18.1992471,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>70</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 70<br/>
+        <b>Plot ID:</b> 1iO2q-N0RQatRJutokXGrg<br/>
+        <b>Calculated Area:</b> 354.76 Sq. Mtr. (0.0355 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ए.कु.मॅ.महादेव लक्ष्मण दराडे (Khata: 103)<br/>• विठाबाई ज्ञानदेव दराडे, हिराबाई जनार्दन वणवे, धोंडीबा ज्ञानदेव दराडे (Khata: 564)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7300849,18.1946888,0 74.7300895,18.1946493,0 74.7298421,18.1946456,0 74.7298409,18.1947052,0 74.7298397,18.194766,0 74.7300762,18.1947794,0 74.7300849,18.1946888,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>71</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 71<br/>
+        <b>Plot ID:</b> 0fUwiJlPSjGIIT0LHSno3g<br/>
+        <b>Calculated Area:</b> 31932.69 Sq. Mtr. (3.1933 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिवाजी शंकर दराडे (Khata: 12573)<br/>• संदीप शंकर दराडे (Khata: 12574)<br/>• अक्षय यादव दराडे (Khata: 12575)<br/>• गणेश महादेव दराडे (Khata: 12655)<br/>• सदाशिव लक्ष्मण दराडे (Khata: 156)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7321615,18.1955271,0 74.7320407,18.1948314,0 74.7319311,18.1948251,0 74.7317862,18.1948117,0 74.7316784,18.1947786,0 74.7315863,18.1947422,0 74.731481,18.1946862,0 74.7314017,18.1946005,0 74.7312668,18.1944228,0 74.7311769,18.194326,0 74.731123,18.1942399,0 74.7311023,18.1941878,0 74.7310855,18.1941539,0 74.731051,18.1941311,0 74.7306824,18.1939378,0 74.7303354,18.1937427,0 74.7297818,18.1934258,0 74.7297293,18.193405,0 74.7296669,18.1938884,0 74.729627,18.1941965,0 74.7295945,18.1944471,0 74.7295654,18.1946736,0 74.7295574,18.1947359,0 74.7298409,18.1947052,0 74.7298421,18.1946456,0 74.7300895,18.1946493,0 74.7300849,18.1946888,0 74.7303065,18.1946924,0 74.7303045,18.194986,0 74.7305786,18.1950396,0 74.7306096,18.1955282,0 74.7321615,18.1955271,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>72</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 72<br/>
+        <b>Plot ID:</b> o10X16l6Q3Wclfu9k2UMoQ<br/>
+        <b>Calculated Area:</b> 72572.18 Sq. Mtr. (7.2572 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ललीता भारत गायकवाड (Khata: 12656)<br/>• विनय  भारत  गायकवाड (Khata: 12662)<br/>• शरद  कल्याण  गायकवाड (Khata: 12666)<br/>• विवेक  भारत  गायकवाड (Khata: 12672)<br/>• अर्चना शिवाजी दराडे (Khata: 12704)<br/>...and 7 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.732786,18.198939,0 74.7326058,18.197947,0 74.7324008,18.1968305,0 74.7321615,18.1955271,0 74.7306096,18.1955282,0 74.7306562,18.1962659,0 74.7307849,18.1982218,0 74.7310829,18.1992471,0 74.732786,18.198939,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>73</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 73<br/>
+        <b>Plot ID:</b> ILUIodrRSoi83Ys9Im7oFQ<br/>
+        <b>Calculated Area:</b> 85387.69 Sq. Mtr. (8.5388 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हिराबाई सुरेश सुबनावळ (Khata: 290)<br/>• आण्णा शंकर सुबनावळ (Khata: 292)<br/>• आशाबाई पोपट सुबनावळ (Khata: 293)<br/>• सुरेश शंकर सुबनावळ (Khata: 339)<br/>• अलका आण्णा सुबनावळ (Khata: 487)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7349332,18.1986054,0 74.7361967,18.1984395,0 74.7362847,18.1984239,0 74.7362713,18.1980757,0 74.7362255,18.1968876,0 74.7362314,18.1967509,0 74.7362402,18.1965397,0 74.735005,18.1966334,0 74.7342289,18.1966921,0 74.733266,18.196765,0 74.7324008,18.1968305,0 74.7326058,18.197947,0 74.732786,18.198939,0 74.7332993,18.1988461,0 74.7340794,18.1986908,0 74.7348978,18.1985736,0 74.7349332,18.1986054,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>74</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 74<br/>
+        <b>Plot ID:</b> 8YU-BIYESXitAcLfBi9oOQ<br/>
+        <b>Calculated Area:</b> 21951.72 Sq. Mtr. (2.1952 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत  अर्जुन सुबनावळ (Khata: 617)<br/>• दिपक भिमराव सुबनावळ (Khata: 673)<br/>• स्नेहल दिपक सुबनावळ (Khata: 674)<br/>• संदिप अर्जुन सुबनावळ (Khata: 724)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.733266,18.196765,0 74.7331744,18.1954663,0 74.7331524,18.1950624,0 74.7331375,18.1950573,0 74.7329485,18.1949818,0 74.7326622,18.194888,0 74.7324302,18.1948066,0 74.7323022,18.1947932,0 74.7322569,18.1947955,0 74.7321603,18.194809,0 74.7320407,18.1948314,0 74.7321615,18.1955271,0 74.7324008,18.1968305,0 74.733266,18.196765,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>75</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 75<br/>
+        <b>Plot ID:</b> 4oqSjH5AQL2DZbqs-s42Xw<br/>
+        <b>Calculated Area:</b> 17667.85 Sq. Mtr. (1.7668 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रशांत  अर्जुन सुबनावळ (Khata: 617)<br/>• ओमप्रकाश  कन्हैयालाल  सोनार (Khata: 624)<br/>• अनिल माधव दराडे (Khata: 684)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7342289,18.1966921,0 74.7342216,18.1958782,0 74.7342432,18.1951579,0 74.7342216,18.1951604,0 74.7339574,18.1951419,0 74.7338906,18.1951416,0 74.7338636,18.1951323,0 74.7338257,18.1951141,0 74.7334906,18.1951232,0 74.7335327,18.1954835,0 74.7331744,18.1954663,0 74.733266,18.196765,0 74.7342289,18.1966921,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>76</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 76<br/>
+        <b>Plot ID:</b> 9CFkbl8zQqeszEEXlEIlUQ<br/>
+        <b>Calculated Area:</b> 1507.22 Sq. Mtr. (0.1507 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अर्जुन रामभाऊ दराडे, बारीकराव रामभाऊ दराडे, तुकाराम रामभाऊ दराडे (Khata: 125)<br/>• भाऊसो शिवाजी घोळवे (Khata: 495)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7334906,18.1951232,0 74.7332988,18.1951049,0 74.7332102,18.1950826,0 74.7331524,18.1950624,0 74.7331744,18.1954663,0 74.7335327,18.1954835,0 74.7334906,18.1951232,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>77</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 77<br/>
+        <b>Plot ID:</b> WqbGvqa-TkSGGTo24maV0Q<br/>
+        <b>Calculated Area:</b> 12460.69 Sq. Mtr. (1.2461 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.06 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• प्रमिला  ओमप्रकाश सोनार (Khata: 623)<br/>• ओमप्रकाश  कन्हैयालाल  सोनार (Khata: 624)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.735005,18.1966334,0 74.7349726,18.1955254,0 74.734782,18.1953428,0 74.73462,18.1952239,0 74.7344756,18.1951427,0 74.7344199,18.195136,0 74.73435,18.1951398,0 74.7342906,18.1951529,0 74.7342432,18.1951579,0 74.7342216,18.1958782,0 74.7342289,18.1966921,0 74.735005,18.1966334,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>78</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 78<br/>
+        <b>Plot ID:</b> rOQQ-coGTKap_C2yRJKdLQ<br/>
+        <b>Calculated Area:</b> 9166.89 Sq. Mtr. (0.9167 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• कैलास सुरेश सुबनावळ (Khata: 12669)<br/>• गणेश आण्णासो सुबनावळ (Khata: 12684)<br/>• हिराबाई सुरेश सुबनावळ (Khata: 290)<br/>• आशाबाई पोपट सुबनावळ (Khata: 293)<br/>• अलका आण्णा सुबनावळ (Khata: 487)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7362402,18.1965397,0 74.7362406,18.1965281,0 74.736246,18.1963925,0 74.736245,18.1963834,0 74.7359967,18.1962625,0 74.7358448,18.1961675,0 74.7356251,18.195982,0 74.7354521,18.1958356,0 74.7353125,18.1956889,0 74.7352191,18.1956304,0 74.7351085,18.1955865,0 74.7350281,18.1955626,0 74.7349934,18.1955453,0 74.7349726,18.1955254,0 74.735005,18.1966334,0 74.7362402,18.1965397,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>79</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 79<br/>
+        <b>Plot ID:</b> ydRRdPKwSJ2-7cRliI7kIw<br/>
+        <b>Calculated Area:</b> 22280.09 Sq. Mtr. (2.2280 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुषार चंद्रकांत सुबनावळ (Khata: 372)<br/>• दादा लक्ष्मण सुबनावळ, मंगल लक्ष्मण सुबनावळ (Khata: 597)<br/>• संजय  शिवाजी  सुबनावळ (Khata: 651)<br/>• लाला  बाळू  सुबनावळ (Khata: 652)<br/>• हनुमंत  दगडु  सुबनावळ (Khata: 655)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7359787,18.1939248,0 74.7359547,18.1933293,0 74.7349412,18.1932766,0 74.7349526,18.1939464,0 74.7350509,18.1940417,0 74.7351286,18.19524,0 74.7361178,18.1952737,0 74.7360785,18.1951202,0 74.7359787,18.1939248,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>80</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 80<br/>
+        <b>Plot ID:</b> zYI7HcHdTmKENu74y5rQGA<br/>
+        <b>Calculated Area:</b> 7751.13 Sq. Mtr. (0.7751 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• शिल्पा प्रशांत सुबनावळ (Khata: 12680)<br/>• संदिप अर्जुन सुबनावळ (Khata: 724)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7349412,18.1932766,0 74.7346351,18.1932512,0 74.7346095,18.193953,0 74.7347122,18.1940668,0 74.7347808,18.1951825,0 74.7348008,18.195203,0 74.7348443,18.1952303,0 74.7351286,18.19524,0 74.7350509,18.1940417,0 74.7349526,18.1939464,0 74.7349412,18.1932766,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>81</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 81<br/>
+        <b>Plot ID:</b> gHRUGrgSRDaph4ekRaYnqA<br/>
+        <b>Calculated Area:</b> 23794.92 Sq. Mtr. (2.3795 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुषार चंद्रकांत सुबनावळ (Khata: 372)<br/>• सोमनाथ  दत्तू  सुबनावळ (Khata: 649)<br/>• दादा  लक्ष्मण  सुबनावळ (Khata: 653)<br/>• वंदना दत्तू कोळी, रुख्मीणी हनुमंत सुबनावळ (Khata: 656)<br/>• संभाजी  शिवाजी  सुबनावळ (Khata: 658)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7346351,18.1932512,0 74.7337759,18.19318,0 74.7333547,18.1931929,0 74.733454,18.1941661,0 74.7335766,18.1942268,0 74.733705,18.1948841,0 74.7339283,18.1948684,0 74.7342318,18.1948869,0 74.7344282,18.1949236,0 74.7344763,18.1949768,0 74.734553,18.1950025,0 74.7346278,18.1950446,0 74.7346843,18.1950852,0 74.7347808,18.1951825,0 74.7347122,18.1940668,0 74.7346095,18.193953,0 74.7346351,18.1932512,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>82</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 82<br/>
+        <b>Plot ID:</b> 9NMALyxTR9arDxHfDO6JPg<br/>
+        <b>Calculated Area:</b> 9061.99 Sq. Mtr. (0.9062 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सतिश भिमराव सुबनावळ (Khata: 12683)<br/>• दिपक भिमराव सुबनावळ (Khata: 673)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.733705,18.1948841,0 74.7335766,18.1942268,0 74.733454,18.1941661,0 74.7333547,18.1931929,0 74.7328701,18.1932074,0 74.732989,18.1942479,0 74.7331557,18.1943576,0 74.7332269,18.1944299,0 74.7332449,18.1945036,0 74.7332651,18.1945868,0 74.7333092,18.1948801,0 74.7334652,18.1948991,0 74.7336052,18.194891,0 74.733705,18.1948841,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>83</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 83<br/>
+        <b>Plot ID:</b> cnkiOkoLTtO3pc0fEifROA<br/>
+        <b>Calculated Area:</b> 16923.48 Sq. Mtr. (1.6923 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुनिल तुकाराम सुबनावळ (Khata: 553)<br/>• संजय  शिवाजी  सुबनावळ (Khata: 651)<br/>• राहीबाई  अनिल  सुबनावळ (Khata: 654)<br/>• दिपक भिमराव सुबनावळ, सतिश  भिमराव सुबनावळ (Khata: 671)<br/>• मंगल माधव करंजकर (Khata: 709)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7328701,18.1932074,0 74.7320645,18.1932318,0 74.7319931,18.1944619,0 74.7321154,18.1944832,0 74.7321761,18.194491,0 74.7322358,18.1945204,0 74.7324266,18.1946059,0 74.732772,18.1947482,0 74.7330356,18.1948444,0 74.7331996,18.1948668,0 74.7333092,18.1948801,0 74.7332651,18.1945868,0 74.7332449,18.1945036,0 74.7332269,18.1944299,0 74.7331557,18.1943576,0 74.732989,18.1942479,0 74.7328701,18.1932074,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>84</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 84<br/>
+        <b>Plot ID:</b> MgQruXm8R_y0myU9HZ1zYQ<br/>
+        <b>Calculated Area:</b> 46640.08 Sq. Mtr. (4.6640 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुमन नारायण मलगुंडे (Khata: 12659)<br/>• शोभा दशरथ जाधव (Khata: 473)<br/>• दशरथ धोंडीबा जाधव (Khata: 82)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7357964,18.1922332,0 74.7321312,18.1921356,0 74.7320645,18.1932318,0 74.7328701,18.1932074,0 74.7333547,18.1931929,0 74.7337759,18.19318,0 74.7346351,18.1932512,0 74.7349412,18.1932766,0 74.7359547,18.1933293,0 74.7359436,18.1930506,0 74.7357964,18.1922332,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>85</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 85<br/>
+        <b>Plot ID:</b> e5_Bc7WMTKWi1Ka9rLxODA<br/>
+        <b>Calculated Area:</b> 33616.94 Sq. Mtr. (3.3617 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मच्छिंद्र भानुदास दराडे (Khata: 108)<br/>• काशिनाथ भानुदास दराडे (Khata: 19)<br/>• गोरख भानुदास दराडे (Khata: 28)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7356837,18.1916072,0 74.7355958,18.1913836,0 74.7355158,18.1911799,0 74.7354421,18.1908745,0 74.7347786,18.1907014,0 74.734741,18.190777,0 74.7347244,18.1909321,0 74.734654,18.1915891,0 74.7321678,18.1915371,0 74.7321312,18.1921356,0 74.7357964,18.1922332,0 74.7356837,18.1916072,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>86</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 86<br/>
+        <b>Plot ID:</b> lM0wAu03Tqqan5xsS6GSsA<br/>
+        <b>Calculated Area:</b> 31599.25 Sq. Mtr. (3.1599 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• विश्वास मारूती सातव (Khata: 12677)<br/>• विक्रांत विश्वास सातव (Khata: 12678)<br/>• उल्का विश्वास सातव (Khata: 12679)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.734741,18.190777,0 74.73416,18.1906324,0 74.733672,18.1905231,0 74.7329523,18.1903694,0 74.7328219,18.1903415,0 74.7322491,18.1902117,0 74.7321678,18.1915371,0 74.734654,18.1915891,0 74.7347244,18.1909321,0 74.734741,18.190777,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>87</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 87<br/>
+        <b>Plot ID:</b> 8EarbhqdSlWGzlRUwfh9xw<br/>
+        <b>Calculated Area:</b> 41880.0 Sq. Mtr. (4.1880 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.01 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• नानासाहेब बाजीराव दराडे (Khata: 56)<br/>• सागर  भगवान  दराडे (Khata: 633)<br/>• सुरेश बाजीराव दराडे (Khata: 167)<br/>• भगवान बाजीराव दराडे (Khata: 94)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7319931,18.1944619,0 74.7320645,18.1932318,0 74.7321312,18.1921356,0 74.7321678,18.1915371,0 74.7322491,18.1902117,0 74.7322277,18.1902068,0 74.7317858,18.1900667,0 74.7313628,18.1899306,0 74.7313535,18.1899276,0 74.7313056,18.1913938,0 74.7312333,18.1939022,0 74.7312506,18.1939251,0 74.7313133,18.1940388,0 74.7313953,18.1941551,0 74.731629,18.1943956,0 74.7316936,18.1944452,0 74.7317389,18.1944618,0 74.7317802,18.1944634,0 74.7318329,18.1944629,0 74.7319931,18.1944619,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>88</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 88<br/>
+        <b>Plot ID:</b> ITDAuYobQLy8cNc8cbt6vA<br/>
+        <b>Calculated Area:</b> 37302.44 Sq. Mtr. (3.7302 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बापुराव रामदास आवाड (Khata: 206)<br/>• सतिश रामदास आवाड (Khata: 207)<br/>• वैभव बापुराव आवाड (Khata: 634)<br/>• ओम बापुराव आवाड (Khata: 635)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7313535,18.1899276,0 74.7305355,18.1896587,0 74.7304855,18.1917432,0 74.730436,18.1935331,0 74.7304541,18.1935419,0 74.7307364,18.1936661,0 74.731081,18.1938293,0 74.7312333,18.1939022,0 74.7313056,18.1913938,0 74.7313535,18.1899276,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>89</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 89<br/>
+        <b>Plot ID:</b> -hKx4Gn3RzGNgNXN0J_adA<br/>
+        <b>Calculated Area:</b> 45468.92 Sq. Mtr. (4.5469 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• समाधान  दत्तात्रय  करे (Khata: 669)<br/>• अक्षय भगवान करे (Khata: 676)<br/>• मकरंद भगवान करे (Khata: 722)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7305355,18.1896587,0 74.7305285,18.1895059,0 74.7303722,18.1894578,0 74.7303349,18.1894309,0 74.7295903,18.1888975,0 74.7295081,18.1931268,0 74.7295236,18.1931217,0 74.7299098,18.1932789,0 74.730436,18.1935331,0 74.7304855,18.1917432,0 74.7305355,18.1896587,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>90</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 90<br/>
+        <b>Plot ID:</b> -RzKLCXPTT658iyu0OKpYQ<br/>
+        <b>Calculated Area:</b> 23812.72 Sq. Mtr. (2.3813 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• चांगुणा सोपाना दराडे (Khata: 411)<br/>• बाळु तुकाराम दराडे (Khata: 413)<br/>• जनाबाई दिलिप दराडे (Khata: 420)<br/>• समाधान  दत्तात्रय  करे (Khata: 669)<br/>• अक्षय भगवान करे (Khata: 676)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7295081,18.1931268,0 74.7295903,18.1888975,0 74.7292164,18.188526,0 74.7290736,18.1915389,0 74.7289745,18.1932999,0 74.7295081,18.1931268,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>91</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 91<br/>
+        <b>Plot ID:</b> MphwEwXhTxyjiXhFDdK99w<br/>
+        <b>Calculated Area:</b> 36623.56 Sq. Mtr. (3.6624 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• राजेंद्र सोपाना शेंडगे (Khata: 119)<br/>• सोपाना महादू शेंडगे (Khata: 163)<br/>• सुरेखा आप्पा सूळ, सोपाना महादेव शेंडगे, निर्मला गुलाब गरदडे, प्रकाश सोपाना शेंडगे, राजेंद्र सोपाना शेंडगे (Khata: 35)<br/>• प्रकाश सोपाना शेंडगे (Khata: 66)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7289745,18.1932999,0 74.7290736,18.1915389,0 74.7292164,18.188526,0 74.7286529,18.1879664,0 74.7285696,18.1879174,0 74.7285944,18.1881251,0 74.7285863,18.1890731,0 74.7284392,18.1921205,0 74.728382,18.1934927,0 74.7289745,18.1932999,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>92</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 92<br/>
+        <b>Plot ID:</b> tVYKDyYKS5ucihB-wSCPGw<br/>
+        <b>Calculated Area:</b> 126235.75 Sq. Mtr. (12.6236 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तुकाराम राघु दराडे (Khata: 299)<br/>• दिलिप राघु दराडे (Khata: 300)<br/>• भरत राघु दराडे (Khata: 301)<br/>• शरद राघु दराडे (Khata: 302)<br/>• सोपाना राघु दराडे (Khata: 303)<br/>...and 10 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.728382,18.1934927,0 74.7284392,18.1921205,0 74.7285863,18.1890731,0 74.7285944,18.1881251,0 74.726273,18.1879078,0 74.7262762,18.1880543,0 74.7263246,18.1885724,0 74.7263844,18.1891577,0 74.7264593,18.1898416,0 74.7265281,18.1905192,0 74.7266282,18.1916439,0 74.7266376,18.1917227,0 74.7266327,18.1918345,0 74.7265744,18.1925112,0 74.7265575,18.1928348,0 74.7265382,18.1931493,0 74.7273975,18.1933734,0 74.7280851,18.1935734,0 74.7281445,18.1935765,0 74.7281723,18.1935703,0 74.728382,18.1934927,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>93</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 93<br/>
+        <b>Plot ID:</b> PhWV3jN1QVCtsAfz7vkJ3w<br/>
+        <b>Calculated Area:</b> 88372.44 Sq. Mtr. (8.8372 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.03 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• उज्वला संतोष दराडे (Khata: 12585)<br/>• सारिका आप्पाजी दराडे (Khata: 12586)<br/>• अशोक रामचंद्र धायगुडे (Khata: 467)<br/>• संतोष रामचंद्र धायगुडे (Khata: 485)<br/>• संदिप अशोक धायगुडे (Khata: 598)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7285696,18.1879174,0 74.7284586,18.1869858,0 74.7282629,18.1851623,0 74.7272732,18.1844429,0 74.7272066,18.1843948,0 74.7259524,18.1843592,0 74.7262034,18.1853926,0 74.7262204,18.1855569,0 74.7262209,18.1857086,0 74.7262092,18.1858093,0 74.7262074,18.1858938,0 74.7262214,18.1862148,0 74.7262259,18.1865334,0 74.726273,18.1879078,0 74.7285944,18.1881251,0 74.7285696,18.1879174,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>94</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 94<br/>
+        <b>Plot ID:</b> _eX2sviBS_-VpEbL_Mm-PQ<br/>
+        <b>Calculated Area:</b> 59250.63 Sq. Mtr. (5.9251 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हनुमंत शिवा धायगुडे (Khata: 102)<br/>• बलभिम आप्पा धायगुडे (Khata: 316)<br/>• अंकुश आप्पा धायगुडे (Khata: 320)<br/>• महादेव शिवा धायगुडे (Khata: 440)<br/>• सुभाष दादा धायगुडे, सिंधुबाई दादा धायगुडे (Khata: 560)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7303009,18.1868013,0 74.7302998,18.186706,0 74.7292067,18.1858485,0 74.7282629,18.1851623,0 74.7284586,18.1869858,0 74.7285696,18.1879174,0 74.7286529,18.1879664,0 74.7292164,18.188526,0 74.7295903,18.1888975,0 74.7303349,18.1894309,0 74.7303009,18.1868013,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>95</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 95<br/>
+        <b>Plot ID:</b> sxCczZ2cTT-w5-VgeYM7PQ<br/>
+        <b>Calculated Area:</b> 13822.78 Sq. Mtr. (1.3823 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• हरीभाऊ रामचंद्र सुबनावळ (Khata: 203)<br/>• शंकर सिताराम सुबनावळ (Khata: 205)<br/>• आशा  बाळासाहेब  थोरात, अमोल  बाळासाहेब  थोरात (Khata: 489)<br/>• दत्तात्रय हरिदास मदने (Khata: 493)<br/>• मनिषा भाऊसो सुरवसे, विकास दत्तु सुबनावळ, निर्मला दत्तु सुबनावळ, समीर दत्तु सुबनावळ (Khata: 599)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7306412,18.1868004,0 74.7303009,18.1868013,0 74.7303349,18.1894309,0 74.7303722,18.1894578,0 74.7305285,18.1895059,0 74.7308684,18.1896264,0 74.7306412,18.1868004,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>96</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 96<br/>
+        <b>Plot ID:</b> xubsH50CSIyGeyIRPpcGiA<br/>
+        <b>Calculated Area:</b> 17573.85 Sq. Mtr. (1.7574 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अमोल अरुण ढोले (Khata: 12576)<br/>• औदुंबर अरुण ढोले (Khata: 12577)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7311027,18.1867996,0 74.7306412,18.1868004,0 74.7308684,18.1896264,0 74.7308987,18.1896372,0 74.7314632,18.1898358,0 74.7313982,18.1893742,0 74.7311027,18.1867996,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>97</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 97<br/>
+        <b>Plot ID:</b> EAQ7GEgJTRybv80DXIpV3Q<br/>
+        <b>Calculated Area:</b> 16970.72 Sq. Mtr. (1.6971 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• बाळासो आनंदराव करंजकर (Khata: 122)<br/>• सिताराम न्हावबा सुबनावळ (Khata: 159)<br/>• संभाजी सखाराम धायगुडे (Khata: 306)<br/>• सुरेश शंकर सुबनावळ (Khata: 339)<br/>• आप्पा रामचंद्र सुबनावळ (Khata: 341)<br/>...and 4 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7321922,18.1900583,0 74.732009,18.189481,0 74.7319038,18.1891687,0 74.7318037,18.1888376,0 74.731742,18.1885832,0 74.7317252,18.1884811,0 74.7316666,18.1881267,0 74.7315389,18.1873952,0 74.7315371,18.1873841,0 74.7314426,18.1867992,0 74.7311027,18.1867996,0 74.7313982,18.1893742,0 74.7314632,18.1898358,0 74.7320607,18.1900432,0 74.7321314,18.190066,0 74.7321922,18.1900583,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>98</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 98<br/>
+        <b>Plot ID:</b> 7R5u-ZcdSbKiaNzuRsCrmA<br/>
+        <b>Calculated Area:</b> 120271.88 Sq. Mtr. (12.0272 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रा.पंचायत अकोले (Khata: 117)<br/>• मैनाबाई विठ्ठल धायगुडे (Khata: 310)<br/>• विजय 	 पोपट 	धायगुडे (Khata: 336)<br/>• राहूल विठ्ठल धायगुडे (Khata: 342)<br/>• गणपत संभाजी 	धायगुडे (Khata: 385)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7306412,18.1868004,0 74.7311027,18.1867996,0 74.7314426,18.1867992,0 74.7315479,18.1867838,0 74.7315197,18.1865352,0 74.7314611,18.1860177,0 74.731459,18.1859993,0 74.7313956,18.1853603,0 74.7313706,18.1851331,0 74.7313576,18.185016,0 74.7313545,18.1849874,0 74.7313421,18.1848757,0 74.7313306,18.1847521,0 74.7312642,18.1840378,0 74.7312291,18.1836597,0 74.7312164,18.183549,0 74.7311714,18.1831592,0 74.7311684,18.1831326,0 74.7311201,18.1827138,0 74.7310887,18.182441,0 74.7310894,18.1824408,0 74.7303847,18.1821977,0 74.7303809,18.1821761,0 74.7299582,18.182395,0 74.7292416,18.1827311,0 74.729383,18.1840313,0 74.7272732,18.1844429,0 74.7282629,18.1851623,0 74.7292067,18.1858485,0 74.7302998,18.186706,0 74.7303009,18.1868013,0 74.7306412,18.1868004,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>99</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 99<br/>
+        <b>Plot ID:</b> qQpwgrw-T_yzClT7rkmPow<br/>
+        <b>Calculated Area:</b> 31899.62 Sq. Mtr. (3.1900 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• किसन शिवाजी वाघमोडे (Khata: 199)<br/>• भागवत बबन धायगुडे, भारत बबन धायगुडे, शरद बबन धायगुडे, इंदुबाई बबन धायगुडे (Khata: 447)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7292416,18.1827311,0 74.7287856,18.1829448,0 74.7265341,18.1840005,0 74.7259462,18.1842757,0 74.7259524,18.1843592,0 74.7272066,18.1843948,0 74.7272732,18.1844429,0 74.729383,18.1840313,0 74.7292416,18.1827311,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>100</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 100<br/>
+        <b>Plot ID:</b> 5SkZhmweRq6W_msQT87lEQ<br/>
+        <b>Calculated Area:</b> 12836.73 Sq. Mtr. (1.2837 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सुप्रिया धनाजी वायसे (Khata: 525)<br/>• भालचंद्र दौलता वायसे (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7287856,18.1829448,0 74.7272735,18.1826793,0 74.7265341,18.1840005,0 74.7287856,18.1829448,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>101</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 101<br/>
+        <b>Plot ID:</b> SEGZA3eKRJ68Hj9s28DlAg<br/>
+        <b>Calculated Area:</b> 15380.49 Sq. Mtr. (1.5380 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• सविता सावता शिंदे (Khata: 337)<br/>• ललिता दिगांबर शिंदे (Khata: 408)<br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रा.पंचायत अकोले (Khata: 117)<br/>• ललिता दिगांबर शिंदे (Khata: 408)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7292416,18.1827311,0 74.7299582,18.182395,0 74.7303809,18.1821761,0 74.7285861,18.1822654,0 74.7274765,18.1823159,0 74.7272735,18.1826793,0 74.7287856,18.1829448,0 74.7292416,18.1827311,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>102</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 102<br/>
+        <b>Plot ID:</b> 3ZBaYK6uQbWoHwUiQwfvMA<br/>
+        <b>Calculated Area:</b> 58218.22 Sq. Mtr. (5.8218 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• एकनाथ विठ्ठल माने (Khata: 12663)<br/>• जावेद गैबी शेख, प्रकाश बंकट कोकरे (Khata: 12685)<br/>• सुवर्णा उमेश वाकसे (Khata: 12703)<br/>• सिता रामचंद्र जामदार (Khata: 12707)<br/>• उमेश अभिमान वाकसे (Khata: 15)<br/>...and 6 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7303809,18.1821761,0 74.730343,18.1819561,0 74.7301234,18.180678,0 74.7300204,18.1801265,0 74.729812,18.1791681,0 74.7293349,18.1793859,0 74.7293157,18.1793948,0 74.7274765,18.1823159,0 74.7285861,18.1822654,0 74.7303809,18.1821761,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>103</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 103<br/>
+        <b>Plot ID:</b> 1QX2XtcZSCme03NtyBb1xQ<br/>
+        <b>Calculated Area:</b> 45740.42 Sq. Mtr. (4.5740 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.17 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रोहित सुरेश लवटे (Khata: 12695)<br/>• पांडूरंग कृष्णा वायसे (Khata: 61)<br/>• संतोष ज्ञानदेव दराडे, चांगुणा सोपान दराडे (Khata: 675)<br/>• वंदना पांडुरंग वाघमोडे, एकनाथ विठ्ठल माने, कांतीलाल बबन सुळ, कांतीलाल बबन सूळ, कांतीलाल शिवाजी नरुटे, वंदना पांडूरंग वाघमोडे (Khata: 719)<br/>• वंदना पांडुरंग वाघमोडे (Khata: 727)<br/>...and 1 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7274765,18.1823159,0 74.7293157,18.1793948,0 74.7278148,18.1800781,0 74.7274645,18.1804416,0 74.7269461,18.1809812,0 74.7269553,18.1810243,0 74.725757,18.1817161,0 74.7258076,18.1823925,0 74.7274765,18.1823159,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>104</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 104<br/>
+        <b>Plot ID:</b> GA2hj2LTTT6ofipogMxfYw<br/>
+        <b>Calculated Area:</b> 22728.24 Sq. Mtr. (2.2728 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ग्रामपंचायत वायसेवाडी, ता. इंदापुर, जि.पुणे तर्फे ग्रामसेवक - श्री. सचिन सिताराम पवार (Khata: 12668)<br/>• सविता सावता शिंदे (Khata: 337)<br/>• कुंडलिक गणपत शिंदे (Khata: 406)<br/>• वंदना पांडुरंग वाघमोडे (Khata: 727)<br/>• भालचंद्र दौलता वायसे (Khata: 98)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7265341,18.1840005,0 74.7272735,18.1826793,0 74.7274765,18.1823159,0 74.7258076,18.1823925,0 74.7259462,18.1842757,0 74.7265341,18.1840005,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>105</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 105<br/>
+        <b>Plot ID:</b> h_MJvp0vQ2yTbwrEvdlsVA<br/>
+        <b>Calculated Area:</b> 42079.8 Sq. Mtr. (4.2080 Ha)<br/>
+        <b>Pot Kharaba:</b> 3.59 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महाराष्ट्र शासन - वन विभाग - राखीव वन (Khata: 12714)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7243506,18.1845691,0 74.7244289,18.1845584,0 74.7245969,18.1845357,0 74.7248335,18.1845036,0 74.7248436,18.1845024,0 74.7255035,18.1844147,0 74.7255156,18.1844134,0 74.7257533,18.1843838,0 74.7259524,18.1843592,0 74.7259462,18.1842757,0 74.7258076,18.1823925,0 74.725757,18.1817161,0 74.7251657,18.1820574,0 74.7244502,18.1821896,0 74.7244152,18.1829451,0 74.7243931,18.1834164,0 74.7243805,18.1836824,0 74.7243394,18.1845706,0 74.7243506,18.1845691,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>106</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 106<br/>
+        <b>Plot ID:</b> 0GJq22WVSaWwz9ktOm9-lg<br/>
+        <b>Calculated Area:</b> 29830.27 Sq. Mtr. (2.9830 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• ग्रामपंचायत वायसेवाडी अकोले (Khata: 242)<br/>• चारुशिला भालचंद्र वायसे (Khata: 468)<br/>• धनाजी भालचंद्र वायसे (Khata: 470)<br/>• सरीता  किरण  कांबळे (Khata: 629)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.726273,18.1879078,0 74.7262259,18.1865334,0 74.7262214,18.1862148,0 74.7262074,18.1858938,0 74.7262092,18.1858093,0 74.7262209,18.1857086,0 74.7262204,18.1855569,0 74.7262034,18.1853926,0 74.7259524,18.1843592,0 74.7257533,18.1843838,0 74.7258156,18.1853233,0 74.7258556,18.1862024,0 74.7258941,18.1868294,0 74.7259082,18.186906,0 74.725926,18.1869227,0 74.7259598,18.1869318,0 74.7260079,18.1869624,0 74.7260189,18.1869886,0 74.7261646,18.1879466,0 74.72616,18.1880584,0 74.7261658,18.1881023,0 74.7261605,18.1881361,0 74.7261362,18.1881662,0 74.7261012,18.1881901,0 74.7260792,18.1882112,0 74.726128,18.1889577,0 74.7261694,18.1899544,0 74.7262372,18.1910203,0 74.7262665,18.1917418,0 74.7262912,18.1920521,0 74.7262806,18.1920833,0 74.7262525,18.1920974,0 74.7262162,18.1920973,0 74.726167,18.1920998,0 74.7262127,18.1926455,0 74.7262664,18.192642,0 74.7262957,18.1926518,0 74.7263067,18.1926783,0 74.7263524,18.1931382,0 74.7265382,18.1931493,0 74.7265575,18.1928348,0 74.7265744,18.1925112,0 74.7266327,18.1918345,0 74.7266376,18.1917227,0 74.7266282,18.1916439,0 74.7265281,18.1905192,0 74.7264593,18.1898416,0 74.7263844,18.1891577,0 74.7263246,18.1885724,0 74.7262762,18.1880543,0 74.726273,18.1879078,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>107</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 107<br/>
+        <b>Plot ID:</b> h4WJgwYcRpOpLehX2EfoGw<br/>
+        <b>Calculated Area:</b> 29161.99 Sq. Mtr. (2.9162 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• रत्नदिप सदाशिव गलांडे (Khata: 12697)<br/>• रामदास लक्ष्मण वायसे (Khata: 127)<br/>• लाला लक्ष्मण वायसे (Khata: 428)<br/>• लक्ष्मी बापूराव टीकुळे, दत्तू आत्माराम वायसे, मारुती आत्माराम वायसे, कल्पना देवराव श्रीराम (Khata: 535)<br/>• सविता पांडुरंग लोखंडे (Khata: 700)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7257533,18.1843838,0 74.7255156,18.1844134,0 74.7255035,18.1844147,0 74.7255497,18.1855645,0 74.7255791,18.1868965,0 74.7255918,18.1869256,0 74.7256101,18.1869533,0 74.7257175,18.1870093,0 74.7259497,18.1881373,0 74.7258445,18.1882343,0 74.7257632,18.1883103,0 74.7257409,18.1883627,0 74.7258363,18.1894359,0 74.7259962,18.191138,0 74.7260169,18.1914659,0 74.7257428,18.191568,0 74.7258395,18.1921132,0 74.7258744,18.1921376,0 74.7259815,18.1921196,0 74.726024,18.192126,0 74.7260397,18.1922868,0 74.7261513,18.1931272,0 74.7263524,18.1931382,0 74.7263067,18.1926783,0 74.7262957,18.1926518,0 74.7262664,18.192642,0 74.7262127,18.1926455,0 74.726167,18.1920998,0 74.7262162,18.1920973,0 74.7262525,18.1920974,0 74.7262806,18.1920833,0 74.7262912,18.1920521,0 74.7262665,18.1917418,0 74.7262372,18.1910203,0 74.7261694,18.1899544,0 74.726128,18.1889577,0 74.7260792,18.1882112,0 74.7261012,18.1881901,0 74.7261362,18.1881662,0 74.7261605,18.1881361,0 74.7261658,18.1881023,0 74.72616,18.1880584,0 74.7261646,18.1879466,0 74.7260189,18.1869886,0 74.7260079,18.1869624,0 74.7259598,18.1869318,0 74.725926,18.1869227,0 74.7259082,18.186906,0 74.7258941,18.1868294,0 74.7258556,18.1862024,0 74.7258156,18.1853233,0 74.7257533,18.1843838,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>108</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 108<br/>
+        <b>Plot ID:</b> DLJ0YuYVQNWQWrrLZuu5Lg<br/>
+        <b>Calculated Area:</b> 55273.18 Sq. Mtr. (5.5273 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• तात्यासो दादा नरूटे (Khata: 12713)<br/>• अर्जुन नामदेव वायसे (Khata: 3)<br/>• भिमराव नामदेव वायसे (Khata: 355)<br/>• भिमराव नामदेव वायसे, अर्जुन नामदेव वायसे, बापु नामदेव वायसे (Khata: 449)<br/>• बाळुबाई शिवाजी झारगड (Khata: 715)<br/>...and 2 more co-holders
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7255035,18.1844147,0 74.7248436,18.1845024,0 74.7248335,18.1845036,0 74.7248847,18.1864968,0 74.7250201,18.186499,0 74.7250749,18.1865082,0 74.7250946,18.1865411,0 74.7251098,18.1865801,0 74.7252157,18.1870902,0 74.7255588,18.188799,0 74.7251348,18.188934,0 74.7252347,18.189784,0 74.725479,18.19169,0 74.7256315,18.1930732,0 74.7256453,18.1930748,0 74.7261386,18.1931264,0 74.7261513,18.1931272,0 74.7260397,18.1922868,0 74.726024,18.192126,0 74.7259815,18.1921196,0 74.7258744,18.1921376,0 74.7258395,18.1921132,0 74.7257428,18.191568,0 74.7260169,18.1914659,0 74.7259962,18.191138,0 74.7258363,18.1894359,0 74.7257409,18.1883627,0 74.7257632,18.1883103,0 74.7258445,18.1882343,0 74.7259497,18.1881373,0 74.7257175,18.1870093,0 74.7256101,18.1869533,0 74.7255918,18.1869256,0 74.7255791,18.1868965,0 74.7255497,18.1855645,0 74.7255035,18.1844147,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>109</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 109<br/>
+        <b>Plot ID:</b> PxbLAmgVR26HcV3bcdTViA<br/>
+        <b>Calculated Area:</b> 16910.44 Sq. Mtr. (1.6910 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मारुती सदाशिव वायसे (Khata: 12675)<br/>• राजेंद्र सदाशिव वायसे (Khata: 12676)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7248335,18.1845036,0 74.7245969,18.1845357,0 74.7247139,18.1865954,0 74.7248977,18.1866259,0 74.7249359,18.1866385,0 74.7249698,18.1866574,0 74.724984,18.1866914,0 74.7254199,18.1886352,0 74.7249509,18.1888275,0 74.7252027,18.190668,0 74.725338,18.1917459,0 74.725354,18.1917451,0 74.7253918,18.1921016,0 74.7253635,18.1920957,0 74.7254781,18.1930554,0 74.7254885,18.1930561,0 74.7256315,18.1930732,0 74.725479,18.19169,0 74.7252347,18.189784,0 74.7251348,18.188934,0 74.7255588,18.188799,0 74.7252157,18.1870902,0 74.7251098,18.1865801,0 74.7250946,18.1865411,0 74.7250749,18.1865082,0 74.7250201,18.186499,0 74.7248847,18.1864968,0 74.7248335,18.1845036,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>110</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 110<br/>
+        <b>Plot ID:</b> JhTtnXdZRa2EeiIEB2SoyA<br/>
+        <b>Calculated Area:</b> 15612.6 Sq. Mtr. (1.5613 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• महेश संजय वायसे, ताराबाई सोमनाथ वायसे, पांडूरंग कृष्णा वायसे, भानुदास शंकर वायसे, मनिषा विठ्ठल शेंडगे, मारुती सदाशिव वायसे, राजेंद्र सदाशिव वायसे, रुपाली संतोष नरुटे, रोहिदास सोमनाथ वायसे, विठ्ठल शंकर वायसे, सुभाष शंकर वायसे, तात्याराम शंकर वायसे (Khata: 12587)<br/>• पांडूरंग कृष्णा वायसे (Khata: 61)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.725338,18.1917459,0 74.7252027,18.190668,0 74.7249509,18.1888275,0 74.7254199,18.1886352,0 74.724984,18.1866914,0 74.7249698,18.1866574,0 74.7249359,18.1866385,0 74.7248977,18.1866259,0 74.7247139,18.1865954,0 74.7245969,18.1845357,0 74.7244289,18.1845584,0 74.724562,18.1867972,0 74.7249042,18.1868618,0 74.7251212,18.1879239,0 74.7252586,18.1885714,0 74.7247535,18.1887077,0 74.7251362,18.1917578,0 74.725338,18.1917459,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>111</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 111<br/>
+        <b>Plot ID:</b> yVSqph-pRgGgBU9EJk4EzA<br/>
+        <b>Calculated Area:</b> 13915.35 Sq. Mtr. (1.3915 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• संजय गौतम वायसे (Khata: 29)<br/>• लाला गौतम वायसे (Khata: 542)<br/>• तात्याराम शंकर वायसे (Khata: 93)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7251362,18.1917578,0 74.7247535,18.1887077,0 74.7252586,18.1885714,0 74.7251212,18.1879239,0 74.7249042,18.1868618,0 74.724562,18.1867972,0 74.7244289,18.1845584,0 74.7243506,18.1845691,0 74.7244062,18.1851684,0 74.7244572,18.1859737,0 74.7245062,18.1869706,0 74.7248107,18.1870301,0 74.7250845,18.1884381,0 74.7245248,18.1885864,0 74.7248782,18.1914011,0 74.7249292,18.1918308,0 74.7251501,18.1918157,0 74.7251362,18.1917578,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>112</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 112<br/>
+        <b>Plot ID:</b> J2oowXCJSv6yxpCYxBceng<br/>
+        <b>Calculated Area:</b> 1699.43 Sq. Mtr. (0.1699 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.02 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुसया शिवाजी नरुटे, अर्जुन नामदेव वायसे, ए.कु.मॅ.लक्ष्मण दिनकर वायसे, कांतीलाल दौलता वायसे, तात्याराम शंकर वायसे, ताराबाई सोमनाथ वायसे, दत्तू अर्जुन वायसे, नर्मदा ज्ञानदेव काळे, पांडूरंग कृष्णा वायसे, बकुळाबाई नामदेव वायसे, बापु नामदेव वायसे, बापुराव बळीराम वायसे, बाळासो अर्जुन वायसे, भानुदास शंकर वायसे, भालचंद्र दौलता वायसे, भिमराव नामदेव वायसे, मंगलबाई तुकाराम सोलनकर, मनिषा विठ्ठल शेंडगे, मारुती सदाशिव वायसे, मालन विनायक करे, राजेंद्र सदाशिव वायसे, रुपाली संतोष नरुटे, रोहिदास सोमनाथ वायसे, लाला गौतम वायसे, विठाबाई अर्जुन वायसे, विठ्ठल शंकर वायसे, संगीताबाई गणपत कोकरे, संजय गौतम वायसे, साहेबराव कोंडीबा वायसे, सुभाष शंकर वायसे, हनुमंत कृष्णा वायसे, बाळु  गेनु  वायसे (Khata: 592)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.725338,18.1917459,0 74.7251362,18.1917578,0 74.7251501,18.1918157,0 74.7249292,18.1918308,0 74.7246941,18.1918474,0 74.7247128,18.1919919,0 74.7249314,18.1919846,0 74.7250266,18.1919816,0 74.7251692,18.1920546,0 74.7251813,18.1920573,0 74.7253635,18.1920957,0 74.7253918,18.1921016,0 74.725354,18.1917451,0 74.725338,18.1917459,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>113</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 113<br/>
+        <b>Plot ID:</b> Nnba4UORQmKdHEffpSRYSQ<br/>
+        <b>Calculated Area:</b> 21097.36 Sq. Mtr. (2.1097 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• मा.राज्यपाल महाराष्ट्र राज्य तर्फे ग्रा.पंचायत अकोले (Khata: 117)<br/>• ज्ञानदेव बापु वायसे (Khata: 182)<br/>• संजय गौतम वायसे (Khata: 29)<br/>• लाला गौतम वायसे (Khata: 542)<br/>• महेश संजय वायसे (Khata: 685)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7249292,18.1918308,0 74.7248782,18.1914011,0 74.7245248,18.1885864,0 74.7250845,18.1884381,0 74.7248107,18.1870301,0 74.7245062,18.1869706,0 74.7244572,18.1859737,0 74.7244062,18.1851684,0 74.7243506,18.1845691,0 74.7243394,18.1845706,0 74.7242676,18.1845802,0 74.7241754,18.1869549,0 74.7241753,18.1870357,0 74.7246532,18.1871445,0 74.7248798,18.1882496,0 74.7242308,18.1883987,0 74.7244462,18.1899798,0 74.7244529,18.1900293,0 74.7245124,18.1904657,0 74.7245198,18.1905198,0 74.7245401,18.1906744,0 74.7245528,18.1907725,0 74.7245749,18.19094,0 74.7246408,18.1914414,0 74.7246941,18.1918474,0 74.7249292,18.1918308,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>114</name>
+      <styleUrl>#yellowBoundary</styleUrl>
+      <description><![CDATA[
+        <b>Village:</b> वायसेवाडी (वायसेवाडी)<br/>
+        <b>Taluka:</b> Indapur<br/>
+        <b>District:</b> Pune<br/>
+        <b>Gat / Survey Number:</b> 114<br/>
+        <b>Plot ID:</b> aqH47tf3THm1ULMyCc7LcA<br/>
+        <b>Calculated Area:</b> 8488.57 Sq. Mtr. (0.8489 Ha)<br/>
+        <b>Pot Kharaba:</b> 0.0 Ha<br/>
+        <br/><b>7/12 Landholders:</b><br/>• अनुसया शिवाजी नरुटे, अर्जुन नामदेव वायसे, आप्पा दिनकर वायसे, आबा  लक्ष्मण  वायसे, आशा अनिल  काळे, कल्पना देवराव श्रीराम, कांतीलाल दौलता वायसे, केसरबाई  उत्तम वायसे, गजराबाई बापु वायसे, चंद्रभागा बापु वायसे, ज्ञानदेव बापु वायसे, तात्याराम शंकर वायसे, ताराबाई सोमनाथ वायसे, दत्तू अर्जुन वायसे, दत्तू आत्माराम वायसे, नंदाबाई  भगवान  थोरात, नर्मदा ज्ञानदेव काळे, पांडूरंग कृष्णा वायसे, पार्वतीबाई बापु वायसे, बापु नामदेव वायसे, बापुराव बळीराम वायसे, बाळासो अर्जुन वायसे, बाळू  उत्तम  वायसे, भानुदास शंकर वायसे, भालचंद्र दौलता वायसे, भिमराव नामदेव वायसे, मंगलबाई तुकाराम सोलनकर, मंदा रामचंद्र मरगळे, मनिषा विठ्ठल शेंडगे, मारुती आत्माराम वायसे, मारुती सदाशिव वायसे, मालन विनायक करे, राजाबाई तात्याराम थोरात, राजेंद्र सदाशिव वायसे, रामदास  लक्ष्मण  वायसे, रुपाली संतोष नरुटे, रोहिदास सोमनाथ वायसे, लक्ष्मी बापूराव टीकुळे, लाला गौतम वायसे, लाला  लक्ष्मण  वायसे, विठाबाई अर्जुन वायसे, विठ्ठल शंकर वायसे, शांताबाई सोमा हाके, संगीताबाई गणपत कोकरे, संजय गौतम वायसे, साहेबराव कोंडीबा वायसे, सुभाष शंकर वायसे, हनुमंत कृष्णा वायसे, बाळु गेणु वायसे (Khata: 576)
+      ]]></description>
+      <Polygon>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>74.7241753,18.1870357,0 74.7241749,18.1872457,0 74.7241737,18.1879802,0 74.7241814,18.1880366,0 74.7242308,18.1883987,0 74.7248798,18.1882496,0 74.7246532,18.1871445,0 74.7241753,18.1870357,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_193_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_193",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5256804,
+              18.1212811
+            ],
+            [
+              74.5258032,
+              18.1212451
+            ],
+            [
+              74.5256763,
+              18.1207579
+            ],
+            [
+              74.5256578,
+              18.1207633
+            ],
+            [
+              74.5252311,
+              18.1208858
+            ],
+            [
+              74.5252673,
+              18.1211542
+            ],
+            [
+              74.5253067,
+              18.1213665
+            ],
+            [
+              74.5256804,
+              18.1212811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "193",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2848.85,
+        "area_hectares": 0.2849,
+        "centroid_latitude": 18.1210919,
+        "centroid_longitude": 74.5255379,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "संपत  अंकुश  वाबळे",
+          "कमल विश्वासराव तावरे"
+        ],
+        "khata_numbers": [
+          "7505",
+          "7116"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "193",
+            "holder_name": "संपत  अंकुश  वाबळे",
+            "khata_no": "7116",
+            "recorded_area": 0.125,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "193",
+            "holder_name": "कमल विश्वासराव तावरे",
+            "khata_no": "7505",
+            "recorded_area": 0.125,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

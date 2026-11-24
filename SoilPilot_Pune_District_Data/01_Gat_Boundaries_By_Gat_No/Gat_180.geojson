@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_180_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_180",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5155228,
+              18.1253131
+            ],
+            [
+              74.5155,
+              18.1251794
+            ],
+            [
+              74.5154942,
+              18.1251625
+            ],
+            [
+              74.515123,
+              18.125182
+            ],
+            [
+              74.514148,
+              18.1252332
+            ],
+            [
+              74.5141018,
+              18.1252354
+            ],
+            [
+              74.5131379,
+              18.1252796
+            ],
+            [
+              74.5131115,
+              18.1254184
+            ],
+            [
+              74.5131093,
+              18.1254316
+            ],
+            [
+              74.5140357,
+              18.1253906
+            ],
+            [
+              74.5150037,
+              18.1253477
+            ],
+            [
+              74.5152594,
+              18.1253364
+            ],
+            [
+              74.5155228,
+              18.1253131
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "180",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 4319.86,
+        "area_hectares": 0.432,
+        "centroid_latitude": 18.1252941,
+        "centroid_longitude": 74.5145439,
+        "is_valid_geometry": true,
+        "total_farmers": 3,
+        "farmer_names": [
+          "कोमल बाबासो माने",
+          "रमेश  दगडू  तावरे, संजय दगडू  तावरे, सुरेश  दगडू  तावरे",
+          "संकेत बाबासो माने"
+        ],
+        "khata_numbers": [
+          "3107",
+          "8429",
+          "351"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "180",
+            "holder_name": "कोमल बाबासो माने",
+            "khata_no": "3107",
+            "recorded_area": 0.135,
+            "pot_kharaba": 0.005,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "180",
+            "holder_name": "रमेश  दगडू  तावरे, संजय दगडू  तावरे, सुरेश  दगडू  तावरे",
+            "khata_no": "351",
+            "recorded_area": 0.27,
+            "pot_kharaba": 0.005,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "180",
+            "holder_name": "संकेत बाबासो माने",
+            "khata_no": "8429",
+            "recorded_area": 0.135,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          }
+        ]
+      }
+    }
+  ]
+}

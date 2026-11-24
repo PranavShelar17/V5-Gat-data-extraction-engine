@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_306_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_306",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5091773,
+              18.1095342
+            ],
+            [
+              74.5091125,
+              18.1093289
+            ],
+            [
+              74.5083333,
+              18.1095002
+            ],
+            [
+              74.5084121,
+              18.1097131
+            ],
+            [
+              74.5091773,
+              18.1095342
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "306",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 2037.54,
+        "area_hectares": 0.2038,
+        "centroid_latitude": 18.1095222,
+        "centroid_longitude": 74.5088425,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "ताराबाई रघुनाथ गरुड, दत्तात्रय रघुनाथ गरुड, नंदा सूरेश चव्हान, रोहीदास रघुनाथ गरुड, लता रामचंद्र जगताप, ज्ञानदेव रघुनाथ गरुड",
+          "अल्ताफ बादशाह सय्यद",
+          "संदेश  सिद्धेश्वर  भुंजे",
+          "प्राची  नितीन  हिंगमीरे, उदय  प्रभाकर  भुंजे, धनंजय  प्रभाकर  भुंजे",
+          "सचिन वसंतराव भुंजे",
+          "रस्ता  रुंदीकरण  ."
+        ],
+        "khata_numbers": [
+          "8137",
+          "8138",
+          "878",
+          "6960",
+          "8042",
+          "6750"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "306/1",
+            "holder_name": "ताराबाई रघुनाथ गरुड, दत्तात्रय रघुनाथ गरुड, नंदा सूरेश चव्हान, रोहीदास रघुनाथ गरुड, लता रामचंद्र जगताप, ज्ञानदेव रघुनाथ गरुड",
+            "khata_no": "6750",
+            "recorded_area": 0.02,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "306/1",
+            "holder_name": "अल्ताफ बादशाह सय्यद",
+            "khata_no": "8042",
+            "recorded_area": 0.05,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "306/2/1",
+            "holder_name": "संदेश  सिद्धेश्वर  भुंजे",
+            "khata_no": "6960",
+            "recorded_area": 0.214155,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "306/2/1",
+            "holder_name": "प्राची  नितीन  हिंगमीरे, उदय  प्रभाकर  भुंजे, धनंजय  प्रभाकर  भुंजे",
+            "khata_no": "8138",
+            "recorded_area": 0.0834,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "306/2/1",
+            "holder_name": "सचिन वसंतराव भुंजे",
+            "khata_no": "878",
+            "recorded_area": 0.0833,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "306/2/2",
+            "holder_name": "रस्ता  रुंदीकरण  .",
+            "khata_no": "8137",
+            "recorded_area": 0.019145,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}

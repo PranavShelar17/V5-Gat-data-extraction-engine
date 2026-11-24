@@ -1,0 +1,144 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_564_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_564",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.492127,
+              18.1397623
+            ],
+            [
+              74.4913733,
+              18.1392198
+            ],
+            [
+              74.4895049,
+              18.139325
+            ],
+            [
+              74.4896489,
+              18.1405657
+            ],
+            [
+              74.49076,
+              18.1406428
+            ],
+            [
+              74.4919627,
+              18.1406976
+            ],
+            [
+              74.4919652,
+              18.1406819
+            ],
+            [
+              74.492127,
+              18.1397623
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "564",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 38041.2,
+        "area_hectares": 3.8041,
+        "centroid_latitude": 18.1400822,
+        "centroid_longitude": 74.4911836,
+        "is_valid_geometry": true,
+        "total_farmers": 7,
+        "farmer_names": [
+          "अनंता महादेव लोणकर",
+          "बाळासो महादेव लोणकर",
+          "विजय  रामचंद्र  लोणकर",
+          "संजय  रामचंद्र  लोणकर",
+          "छबुताई बापुराव लोणकर",
+          "किरण बापुराव लोणकर",
+          "गोकुळ बापुराव लोणकर"
+        ],
+        "khata_numbers": [
+          "9070",
+          "9071",
+          "8111",
+          "9069",
+          "8110",
+          "2270",
+          "1336"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "564",
+            "holder_name": "अनंता महादेव लोणकर",
+            "khata_no": "1336",
+            "recorded_area": 0.9275,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "बाळासो महादेव लोणकर",
+            "khata_no": "2270",
+            "recorded_area": 0.9275,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "विजय  रामचंद्र  लोणकर",
+            "khata_no": "8110",
+            "recorded_area": 0.4675,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "संजय  रामचंद्र  लोणकर",
+            "khata_no": "8111",
+            "recorded_area": 0.46,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "छबुताई बापुराव लोणकर",
+            "khata_no": "9069",
+            "recorded_area": 0.2075,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "किरण बापुराव लोणकर",
+            "khata_no": "9070",
+            "recorded_area": 0.36,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          },
+          {
+            "sub_survey_no": "564",
+            "holder_name": "गोकुळ बापुराव लोणकर",
+            "khata_no": "9071",
+            "recorded_area": 0.36,
+            "pot_kharaba": 0.0,
+            "holder_order": 7
+          }
+        ]
+      }
+    }
+  ]
+}

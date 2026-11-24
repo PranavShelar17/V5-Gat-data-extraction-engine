@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "भिमदेव एकनाथ गिऱ्हे_Gat_408",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "भिमदेव एकनाथ गिऱ्हे_Gat_408",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.4996872,
+              18.1066373
+            ],
+            [
+              74.4993588,
+              18.1053626
+            ],
+            [
+              74.4988343,
+              18.1054847
+            ],
+            [
+              74.4988672,
+              18.1056503
+            ],
+            [
+              74.4988699,
+              18.1056632
+            ],
+            [
+              74.4991118,
+              18.1068227
+            ],
+            [
+              74.4991182,
+              18.1068618
+            ],
+            [
+              74.4996872,
+              18.1066373
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "भिमदेव  एकनाथ  गिऱ्हे",
+        "gat_number": "408",
+        "khata_number": "8150",
+        "recorded_area_ha": 0.405,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 9105.9,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.10614,
+        "centroid_longitude": 74.4991918,
+        "all_co_holders_on_gat": [
+          "नामदेव कोंडीबा गव्हाणे",
+          "फुलन उर्फ फुलाबाई एकनाथ  गिऱ्हे, भिमदेव  एकनाथ  गिऱ्हे"
+        ]
+      }
+    }
+  ]
+}

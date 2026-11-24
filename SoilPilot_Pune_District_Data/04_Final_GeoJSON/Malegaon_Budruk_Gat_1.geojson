@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pune_Baramati_Malegaon_Budruk_Gat_1",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "PUNE_BARAMATI_RVM2513272500130317880000_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5136465,
+              18.1335315
+            ],
+            [
+              74.5132953,
+              18.1335845
+            ],
+            [
+              74.5134339,
+              18.1339046
+            ],
+            [
+              74.5138169,
+              18.1339166
+            ],
+            [
+              74.5136465,
+              18.1335315
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "state_name": "Maharashtra",
+        "state_code": "27",
+        "district_name": "Pune",
+        "district_code": "25",
+        "taluka_name": "Baramati",
+        "taluka_code": "13",
+        "village_name": "Malegaon Budruk",
+        "village_name_mr": "माळेगांव बुद्रुक",
+        "village_code": "272500130317880000",
+        "gis_code": "RVM2513272500130317880000",
+        "category": "Rural",
+        "gat_number": "1",
+        "survey_number": "1",
+        "plot_id": "XQ--SqQzS4GJp78zpmvloQ",
+        "official_area_sqm": 1552.04,
+        "map_area_sqm": 1552.038915941832,
+        "calculated_area_utm_sqm": 1552.04,
+        "source_crs": "EPSG:32643 (UTM Zone 43N)",
+        "output_crs": "EPSG:4326 (WGS84)",
+        "centroid_latitude": 18.1336938,
+        "centroid_longitude": 74.5135678,
+        "bounding_box_wgs84": [
+          74.5132953,
+          18.1335315,
+          74.5138169,
+          18.1339166
+        ],
+        "geometry_is_valid": true,
+        "total_recorded_holders": 10,
+        "landholders": [
+          {
+            "survey_no": "1",
+            "recorded_area_ha": 0.03,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "श्री भवानी शंकर महादेव वहिवाटदार",
+            "khata_no": "7601"
+          },
+          {
+            "survey_no": "1",
+            "recorded_area_ha": 0.03,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "चेअरमन बाळासो पाटील तावरे, राजहंस सह. दुध व्यवसाय संस्था मर्या",
+            "khata_no": "809"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 1",
+            "recorded_area_ha": 0.000241,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शामाली  बशीर  बागवान, सईदा    बशीर  बागवान, शरीफ   बशीर  बागवान, तबस्सूम शब्बीर   बागवान, तहूर शब्बीर   बागवान, शकील  बशीर  बागवान, आयन शब्बीर   बागवान",
+            "khata_no": "7278"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 1",
+            "recorded_area_ha": 0.001839,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शिवराजसिंह लक्ष्मणसिंह राजे जाधवराव",
+            "khata_no": "7279"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 1",
+            "recorded_area_ha": 0.000151,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शरीफ बशीर  बागवान",
+            "khata_no": "7280"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 2",
+            "recorded_area_ha": 0.000298,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "महाराष्ट्र शासन",
+            "khata_no": "8057"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 3",
+            "recorded_area_ha": 4.8e-05,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शामाली  बशीर  बागवान, आयन शब्बीर   बागवान, सईदा    बशीर  बागवान, तबस्सूम शब्बीर   बागवान, शरीफ   बशीर  बागवान, शकील  बशीर  बागवान, तहूर शब्बीर   बागवान",
+            "khata_no": "7278"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 3",
+            "recorded_area_ha": 0.000368,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शिवराजसिंह लक्ष्मणसिंह राजे जाधवराव",
+            "khata_no": "7279"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 3",
+            "recorded_area_ha": 3e-05,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "शरीफ बशीर  बागवान",
+            "khata_no": "7280"
+          },
+          {
+            "survey_no": "1/2/3/प्लॉट 4/रस्ता",
+            "recorded_area_ha": 0.000725,
+            "pot_kharaba_ha": 0.0,
+            "holder_name": "महाराष्ट्र शासन . .",
+            "khata_no": "6588"
+          }
+        ],
+        "extraction_timestamp": "2026-11-18T16:22:00+05:30",
+        "source_portal": "https://mahabhunakasha.mahabhumi.gov.in"
+      }
+    }
+  ]
+}

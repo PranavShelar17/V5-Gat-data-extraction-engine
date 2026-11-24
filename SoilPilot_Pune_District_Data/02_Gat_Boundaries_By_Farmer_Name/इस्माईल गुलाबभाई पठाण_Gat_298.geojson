@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "name": "इस्माईल गुलाबभाई पठाण_Gat_298",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "इस्माईल गुलाबभाई पठाण_Gat_298",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5094054,
+              18.1102699
+            ],
+            [
+              74.5093644,
+              18.110128
+            ],
+            [
+              74.5086957,
+              18.1102901
+            ],
+            [
+              74.5087442,
+              18.1104279
+            ],
+            [
+              74.5094054,
+              18.1102699
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "इस्माईल गुलाबभाई पठाण",
+        "gat_number": "298",
+        "khata_number": "129",
+        "recorded_area_ha": 0.025,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 1172.35,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1102771,
+        "centroid_longitude": 74.509123,
+        "all_co_holders_on_gat": [
+          "इस्माईल गुलाबभाई पठाण",
+          "अशोक  लालासो  शितोळे",
+          "नितीन  हनुमंत  जराड, सूर्यभान  खंडू  शिंदे"
+        ]
+      }
+    }
+  ]
+}

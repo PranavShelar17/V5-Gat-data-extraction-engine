@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "name": "दि.माळेगांव बुः स.सा.कारखाना लि_Gat_492",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "दि.माळेगांव बुः स.सा.कारखाना लि_Gat_492",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5130282,
+              18.1168829
+            ],
+            [
+              74.5131818,
+              18.1162576
+            ],
+            [
+              74.5117034,
+              18.1162655
+            ],
+            [
+              74.5116925,
+              18.1162656
+            ],
+            [
+              74.5101621,
+              18.1162695
+            ],
+            [
+              74.5102458,
+              18.116844
+            ],
+            [
+              74.5102468,
+              18.1168557
+            ],
+            [
+              74.5120038,
+              18.1168785
+            ],
+            [
+              74.5130282,
+              18.1168829
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "farmer_name": "दि.माळेगांव बुः स.सा.कारखाना लि.",
+        "gat_number": "492",
+        "khata_number": "3023",
+        "recorded_area_ha": 2.01,
+        "pot_kharaba_ha": 0.0,
+        "total_gat_area_sqm": 20620.1,
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "centroid_latitude": 18.1166002,
+        "centroid_longitude": 74.5116992,
+        "all_co_holders_on_gat": [
+          "दि.माळेगांव बुः स.सा.कारखाना लि."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_454_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_454",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5029383,
+              18.1166848
+            ],
+            [
+              74.5030928,
+              18.1166669
+            ],
+            [
+              74.5025196,
+              18.1162411
+            ],
+            [
+              74.5019056,
+              18.1137045
+            ],
+            [
+              74.5015096,
+              18.1121295
+            ],
+            [
+              74.5008979,
+              18.1121841
+            ],
+            [
+              74.5008859,
+              18.1121849
+            ],
+            [
+              74.5013163,
+              18.1139606
+            ],
+            [
+              74.5013196,
+              18.1139748
+            ],
+            [
+              74.501752,
+              18.1158263
+            ],
+            [
+              74.5019953,
+              18.116782
+            ],
+            [
+              74.5019981,
+              18.1167939
+            ],
+            [
+              74.5029383,
+              18.1166848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "454",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 36542.77,
+        "area_hectares": 3.6543,
+        "centroid_latitude": 18.1149091,
+        "centroid_longitude": 74.5019284,
+        "is_valid_geometry": true,
+        "total_farmers": 2,
+        "farmer_names": [
+          "सतिश आनंदराव तावरे",
+          "सुनिता सतिश तावरे"
+        ],
+        "khata_numbers": [
+          "1080",
+          "1079"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "454",
+            "holder_name": "सतिश आनंदराव तावरे",
+            "khata_no": "1079",
+            "recorded_area": 1.92,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "454",
+            "holder_name": "सुनिता सतिश तावरे",
+            "khata_no": "1080",
+            "recorded_area": 1.6,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          }
+        ]
+      }
+    }
+  ]
+}

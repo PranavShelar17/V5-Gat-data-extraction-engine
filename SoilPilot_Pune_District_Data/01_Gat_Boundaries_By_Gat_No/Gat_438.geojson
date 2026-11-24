@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "name": "Gat_438_Boundary",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Gat_438",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5081115,
+              18.1094516
+            ],
+            [
+              74.5081022,
+              18.1094288
+            ],
+            [
+              74.5080515,
+              18.1092636
+            ],
+            [
+              74.5055981,
+              18.1094984
+            ],
+            [
+              74.5056737,
+              18.1097653
+            ],
+            [
+              74.5081115,
+              18.1094516
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "gat_number": "438",
+        "village_name": "माळेगांव बुद्रुक",
+        "taluka_name": "बारामती",
+        "district_name": "Pune (पुणे)",
+        "gis_code": "RVM2513272500130317880000",
+        "area_sqm": 6727.22,
+        "area_hectares": 0.6727,
+        "centroid_latitude": 18.1094766,
+        "centroid_longitude": 74.5072747,
+        "is_valid_geometry": true,
+        "total_farmers": 6,
+        "farmer_names": [
+          "अर्चना कृष्णा भोइटे, तेजश्री  किरण  शितोळे, प्रथमेश  कृष्णा  भोईटे, माऊली  संजय  भोईटे, रुपाली  संजय  भोईटे",
+          "दत्तात्रय खंडेराव भोइटे",
+          "रेखा  शिवाजी  भोईटे",
+          "राजेंद्र खंडेराव भोईटे",
+          "रमेश खंडेराव भोईटे",
+          "अलका पोपट गावडे"
+        ],
+        "khata_numbers": [
+          "7513",
+          "148",
+          "9160",
+          "759",
+          "407",
+          "758"
+        ],
+        "all_landholders_records": [
+          {
+            "sub_survey_no": "438",
+            "holder_name": "अर्चना कृष्णा भोइटे, तेजश्री  किरण  शितोळे, प्रथमेश  कृष्णा  भोईटे, माऊली  संजय  भोईटे, रुपाली  संजय  भोईटे",
+            "khata_no": "148",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_order": 1
+          },
+          {
+            "sub_survey_no": "438",
+            "holder_name": "दत्तात्रय खंडेराव भोइटे",
+            "khata_no": "407",
+            "recorded_area": 0.075,
+            "pot_kharaba": 0.0,
+            "holder_order": 2
+          },
+          {
+            "sub_survey_no": "438",
+            "holder_name": "रेखा  शिवाजी  भोईटे",
+            "khata_no": "7513",
+            "recorded_area": 0.29,
+            "pot_kharaba": 0.0,
+            "holder_order": 3
+          },
+          {
+            "sub_survey_no": "438",
+            "holder_name": "राजेंद्र खंडेराव भोईटे",
+            "khata_no": "758",
+            "recorded_area": 0.29,
+            "pot_kharaba": 0.0,
+            "holder_order": 4
+          },
+          {
+            "sub_survey_no": "438",
+            "holder_name": "रमेश खंडेराव भोईटे",
+            "khata_no": "759",
+            "recorded_area": 0.09,
+            "pot_kharaba": 0.0,
+            "holder_order": 5
+          },
+          {
+            "sub_survey_no": "438",
+            "holder_name": "अलका पोपट गावडे",
+            "khata_no": "9160",
+            "recorded_area": 0.015,
+            "pot_kharaba": 0.0,
+            "holder_order": 6
+          }
+        ]
+      }
+    }
+  ]
+}
