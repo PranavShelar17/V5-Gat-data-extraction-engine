@@ -1,0 +1,37 @@
+{
+  "village": "Pinglewasti",
+  "vcode": "272500130317970000",
+  "zoom": 19,
+  "planar_vertices": 1554,
+  "planar_junctions": 322,
+  "faces": 88,
+  "wms_coverage": "95.09%->99.53%",
+  "macro_road_lines": 0,
+  "macro_coarse_shift": [
+    0.0,
+    0.0
+  ],
+  "multidate_stats": {
+    "mean_google_edge": 0.4289,
+    "mean_esri_edge": 0.239,
+    "mean_persistent_edge": 0.2793,
+    "shadow_masked_pct": 3.4
+  },
+  "solve_res": {
+    "warp_mode": "multidate_corridor_grid+local_corridor_tps(203)+huber_snap",
+    "coarse_shift_m": [
+      35.0,
+      45.0
+    ],
+    "local_warp_nodes": 203,
+    "mean_snap_m": 0.0,
+    "max_snap_m": 0.0,
+    "reverted_overlap_faces": 11
+  },
+  "all_valid": true,
+  "overlaps": 0,
+  "interior_gaps": 87,
+  "area_change_pct": 0.183,
+  "runtime_sec": 92.7,
+  "comparison_kml": "C:\\Users\\Admin\\Desktop\\gat data exction as per taluk\\SoilPilot_Pune_District_Data\\05_AI_Ground_Alignment\\outputs\\v6_single_village_review\\Pinglewasti\\Pinglewasti_Original_vs_V6_Comparison.kml"
+}
