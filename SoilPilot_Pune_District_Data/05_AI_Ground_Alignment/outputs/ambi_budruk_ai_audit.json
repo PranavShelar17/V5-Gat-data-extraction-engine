@@ -1,0 +1,16 @@
+{
+  "village": "आंबी बुद्रुक",
+  "village_code": "272500130317150000",
+  "edge_match_score_raw": 0.3963,
+  "edge_match_score_after_4a_tps": 0.4308,
+  "edge_match_score_after_4b_snap": 0.4785,
+  "edge_match_gain_pct": 20.7,
+  "accepted_tps_control_nodes": 40,
+  "runtime_sec": 152.5,
+  "total_exported_gats": 424,
+  "repaired_invalid_polygons": 0,
+  "all_valid_after_export": true,
+  "overlap_pct": 0.0307,
+  "mean_abs_area_change_pct": 6.59,
+  "avg_vertices_per_gat": 17.9
+}

@@ -1,0 +1,3 @@
+﻿all_valid,anchor_nodes,cov_after_pct,cov_before_pct,edge_gain_pct,edge_match_final,edge_match_raw,global_shift_m,method,official_sqlite_gats,overlap_pct,recovered_public_unnumbered,recovered_split_gats,repaired_invalid,runtime_sec,seam_trimmed_ha,total_exported_polygons,total_union_ha,tps_nodes,village_code,village_en,village_mr,wms_ok,zoom
+True,,,,,,,,USER_MANUAL_KMZ_BENCHMARK,225,0.0,17,0,0,0.2,,242,1118.07,,272500130317870000,Malegaon_Khurd,माळेगांव खुर्द,,
+True,183,99.53,95.09,9.6,0.6132,0.5596,"[17.0, 37.0]",AI_V4_STRAIGHT_SEAM_TPS,77,0.0204,7,2,1,66.2,4.274,86,202.95,177,272500130317970000,Pinglewasti,पिंगळेवस्ती,True,19

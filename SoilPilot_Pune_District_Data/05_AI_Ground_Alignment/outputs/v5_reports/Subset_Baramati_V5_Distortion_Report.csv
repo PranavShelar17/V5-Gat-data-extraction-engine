@@ -1,0 +1,7 @@
+﻿village_name,transformation_method,mean_displacement_m,area_change_pct,min_local_scale,max_local_scale,foldover_count,distortion_safe
+Malegaon_Khurd,USER_MANUAL_KMZ_BENCHMARK,81.475,-0.579,0.007,2.339,3,False
+Baramati_Rural,AI_V4_STRAIGHT_SEAM_TPS,80.451,0.036,0.602,1.128,0,False
+Pinglewasti,AI_V4_STRAIGHT_SEAM_TPS,60.909,-1.191,0.632,1.123,0,False
+Morgaon,AI_V4_STRAIGHT_SEAM_TPS,51.639,-0.27,0.533,1.205,0,False
+Ambi_Budruk,AI_V4_STRAIGHT_SEAM_TPS,97.768,-0.41,0.45,1.292,0,False
+Vadhane,AI_V4_STRAIGHT_SEAM_TPS,56.732,0.91,0.663,1.164,0,False

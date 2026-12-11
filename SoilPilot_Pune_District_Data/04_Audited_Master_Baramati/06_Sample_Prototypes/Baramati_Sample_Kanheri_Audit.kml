@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Baramati – Verified & Aligned Gat Boundaries (Sample: Kanheri)</name>
+    <open>1</open>
+    <description>Auditable Cadastral Correction Sample covering Gats around Juna Maruti Mandir Kanheri</description>
+
+    <!-- Style Definitions per Master Specification -->
+    <Style id="styleOriginalGrey">
+      <LineStyle><color>ff888888</color><width>1.8</width></LineStyle>
+      <PolyStyle><fill>0</fill><outline>1</outline></PolyStyle>
+      <LabelStyle><scale>0</scale></LabelStyle>
+    </Style>
+    <Style id="styleCorrectedYellow">
+      <LineStyle><color>ff00ffff</color><width>2.5</width></LineStyle>
+      <PolyStyle><fill>0</fill><outline>1</outline></PolyStyle>
+      <LabelStyle><scale>0</scale></LabelStyle>
+    </Style>
+    <Style id="styleGroundGreen">
+      <LineStyle><color>ff00ff00</color><width>2.0</width></LineStyle>
+      <PolyStyle><fill>0</fill><outline>1</outline></PolyStyle>
+      <LabelStyle><scale>0</scale></LabelStyle>
+    </Style>
+    <Style id="styleDiscrepancyRed">
+      <LineStyle><color>ff0000ff</color><width>2.5</width></LineStyle>
+      <LabelStyle><scale>0.8</scale></LabelStyle>
+    </Style>
+    <Style id="stylePendingOrange">
+      <LineStyle><color>ff00a5ff</color><width>3.0</width></LineStyle>
+      <PolyStyle><fill>0</fill><outline>1</outline></PolyStyle>
+      <LabelStyle><scale>0</scale></LabelStyle>
+    </Style>
+
+    <Folder>
+      <name>1. Original_Gat_Boundaries (Grey)</name>
+      <visibility>0</visibility>
+      <Placemark>
+        <name>Original Gat 1</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 1<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6503661,18.1519887,0 74.6510342,18.1519929,0 74.6515839,18.1519957,0 74.6528673,18.1520022,0 74.6525961,18.1508176,0 74.6518607,18.1507699,0 74.6515836,18.1507467,0 74.6492741,18.1505527,0 74.6489913,18.15198,0 74.6503661,18.1519887,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 2</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 2<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.652469,18.1502622,0 74.651553,18.1502264,0 74.6515351,18.1502257,0 74.6494386,18.1497052,0 74.649428,18.1498033,0 74.6492806,18.1505198,0 74.6492741,18.1505527,0 74.6515836,18.1507467,0 74.6518607,18.1507699,0 74.6525961,18.1508176,0 74.652469,18.1502622,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 3</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 3<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6524079,18.1499953,0 74.6514069,18.1494889,0 74.6497754,18.1486634,0 74.6495325,18.1485368,0 74.6494513,18.1495876,0 74.6494386,18.1497052,0 74.6515351,18.1502257,0 74.651553,18.1502264,0 74.652469,18.1502622,0 74.6524079,18.1499953,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 4</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 4<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6489913,18.15198,0 74.6492741,18.1505527,0 74.6492806,18.1505198,0 74.649428,18.1498033,0 74.6494386,18.1497052,0 74.6494513,18.1495876,0 74.6495325,18.1485368,0 74.6485711,18.1480357,0 74.6483005,18.1478902,0 74.6480789,18.1488925,0 74.6477488,18.1503156,0 74.6475892,18.1510037,0 74.6473269,18.1521645,0 74.6473737,18.152166,0 74.6479727,18.1523453,0 74.6479666,18.1522932,0 74.6489794,18.1520404,0 74.6489913,18.15198,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 339</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 339<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6536681,18.15397,0 74.6536792,18.1538999,0 74.6532948,18.1532957,0 74.6530738,18.1529242,0 74.6521155,18.1531436,0 74.6521039,18.1537201,0 74.6520968,18.1546309,0 74.6520948,18.1548976,0 74.6520694,18.156832,0 74.6511249,18.1567574,0 74.650592,18.1567153,0 74.6486536,18.1565615,0 74.6484815,18.1565621,0 74.6484901,18.1566229,0 74.6485249,18.1573831,0 74.6485523,18.1574685,0 74.6488224,18.1583109,0 74.6489999,18.1588816,0 74.6491655,18.1588998,0 74.6503658,18.1590312,0 74.6510564,18.1591068,0 74.6521097,18.1592242,0 74.6528668,18.1593086,0 74.652896,18.1590671,0 74.6530121,18.1581091,0 74.6535639,18.1546276,0 74.6536681,18.15397,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 341</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 341<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6484815,18.1565621,0 74.6484322,18.1562141,0 74.6482414,18.1546374,0 74.6482396,18.1546223,0 74.6479727,18.1523453,0 74.6473737,18.152166,0 74.6473269,18.1521645,0 74.6471086,18.1521577,0 74.6455547,18.1521626,0 74.6454673,18.1533186,0 74.6453681,18.1547884,0 74.645361,18.1548935,0 74.6453192,18.1555116,0 74.6452742,18.1561283,0 74.6452728,18.1561477,0 74.6452706,18.156177,0 74.6452692,18.1561967,0 74.6452677,18.1562165,0 74.6452663,18.1562362,0 74.6452649,18.1562551,0 74.6452641,18.1562662,0 74.6452629,18.1562827,0 74.6452617,18.1562988,0 74.6451902,18.1572777,0 74.6451915,18.1573017,0 74.648095,18.1566624,0 74.6484815,18.1565621,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 343</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 343<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6498897,18.1546248,0 74.6500161,18.1539031,0 74.6503661,18.1519887,0 74.6489913,18.15198,0 74.6489794,18.1520404,0 74.6479666,18.1522932,0 74.6479727,18.1523453,0 74.6482396,18.1546223,0 74.6498897,18.1546248,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Original Gat 344</name>
+        <styleUrl>#styleOriginalGrey</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 344<br/><b>Status:</b> Original Uncorrected BhuNaksha<br/><b>Discrepancy:</b> Offset ~50m from ground features]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6520968,18.1546309,0 74.6521039,18.1537201,0 74.6521155,18.1531436,0 74.6530738,18.1529242,0 74.6528789,18.1520529,0 74.6528673,18.1520022,0 74.6515839,18.1519957,0 74.6510342,18.1519929,0 74.6503661,18.1519887,0 74.6500161,18.1539031,0 74.6498897,18.1546248,0 74.6511616,18.1546267,0 74.6513731,18.1546277,0 74.6520968,18.1546309,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>2. Corrected_Gat_Boundaries (Yellow)</name>
+      <visibility>1</visibility>
+      <Placemark>
+        <name>Gat 1 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 1<br/><b>Calculated Area:</b> 54828.4 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6507630,18.1522417,0 74.6514311,18.1522459,0 74.6519808,18.1522487,0 74.6532642,18.1522552,0 74.6529930,18.1510706,0 74.6522576,18.1510229,0 74.6519805,18.1509997,0 74.6496710,18.1508057,0 74.6493882,18.1522330,0 74.6507630,18.1522417,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 2 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 2<br/><b>Calculated Area:</b> 23940.44 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6528659,18.1505152,0 74.6519499,18.1504794,0 74.6519320,18.1504787,0 74.6498355,18.1499582,0 74.6498249,18.1500563,0 74.6496775,18.1507728,0 74.6496710,18.1508057,0 74.6519805,18.1509997,0 74.6522576,18.1510229,0 74.6529930,18.1510706,0 74.6528659,18.1505152,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 3 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 3<br/><b>Calculated Area:</b> 27311.04 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6528048,18.1502483,0 74.6518038,18.1497419,0 74.6501723,18.1489164,0 74.6499294,18.1487898,0 74.6498482,18.1498406,0 74.6498355,18.1499582,0 74.6519320,18.1504787,0 74.6519499,18.1504794,0 74.6528659,18.1505152,0 74.6528048,18.1502483,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 4 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 4<br/><b>Calculated Area:</b> 71670.65 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6493882,18.1522330,0 74.6496710,18.1508057,0 74.6496775,18.1507728,0 74.6498249,18.1500563,0 74.6498355,18.1499582,0 74.6498482,18.1498406,0 74.6499294,18.1487898,0 74.6489680,18.1482887,0 74.6486974,18.1481432,0 74.6484758,18.1491455,0 74.6481457,18.1505686,0 74.6479861,18.1512567,0 74.6477238,18.1524175,0 74.6477706,18.1524190,0 74.6483696,18.1525983,0 74.6483635,18.1525462,0 74.6493763,18.1522934,0 74.6493882,18.1522330,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 339 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 339<br/><b>Calculated Area:</b> 180076.94 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6540650,18.1542230,0 74.6540761,18.1541529,0 74.6536917,18.1535487,0 74.6534707,18.1531772,0 74.6525124,18.1533966,0 74.6525008,18.1539731,0 74.6524937,18.1548839,0 74.6524917,18.1551506,0 74.6524663,18.1570850,0 74.6515218,18.1570104,0 74.6509889,18.1569683,0 74.6490505,18.1568145,0 74.6488784,18.1568151,0 74.6488870,18.1568759,0 74.6489218,18.1576361,0 74.6489492,18.1577215,0 74.6492193,18.1585639,0 74.6493968,18.1591346,0 74.6495624,18.1591528,0 74.6507627,18.1592842,0 74.6514533,18.1593598,0 74.6525066,18.1594772,0 74.6532637,18.1595616,0 74.6532929,18.1593201,0 74.6534090,18.1583621,0 74.6539608,18.1548806,0 74.6540650,18.1542230,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 341 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 341<br/><b>Calculated Area:</b> 158567.43 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6488784,18.1568151,0 74.6488291,18.1564671,0 74.6486383,18.1548904,0 74.6486365,18.1548753,0 74.6483696,18.1525983,0 74.6477706,18.1524190,0 74.6477238,18.1524175,0 74.6475055,18.1524107,0 74.6459516,18.1524156,0 74.6458642,18.1535716,0 74.6457650,18.1550414,0 74.6457579,18.1551465,0 74.6457161,18.1557646,0 74.6456711,18.1563813,0 74.6456697,18.1564007,0 74.6456675,18.1564300,0 74.6456661,18.1564497,0 74.6456646,18.1564695,0 74.6456632,18.1564892,0 74.6456618,18.1565081,0 74.6456610,18.1565192,0 74.6456598,18.1565357,0 74.6456586,18.1565518,0 74.6455871,18.1575307,0 74.6455884,18.1575547,0 74.6484919,18.1569154,0 74.6488784,18.1568151,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 343 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 343<br/><b>Calculated Area:</b> 60818.06 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6502866,18.1548778,0 74.6504130,18.1541561,0 74.6507630,18.1522417,0 74.6493882,18.1522330,0 74.6493763,18.1522934,0 74.6483635,18.1525462,0 74.6483696,18.1525983,0 74.6486365,18.1548753,0 74.6502866,18.1548778,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Gat 344 (Corrected)</name>
+        <styleUrl>#styleCorrectedYellow</styleUrl>
+        <description><![CDATA[<b>Village:</b> Kanheri<br/><b>Gat No:</b> 344<br/><b>Calculated Area:</b> 71603.58 sqm<br/><b>Shift Applied:</b> +42m E, +28m N<br/><b>Alignment Status:</b> Class A (Good Alignment with Farm Bunds)]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6524937,18.1548839,0 74.6525008,18.1539731,0 74.6525124,18.1533966,0 74.6534707,18.1531772,0 74.6532758,18.1523059,0 74.6532642,18.1522552,0 74.6519808,18.1522487,0 74.6514311,18.1522459,0 74.6507630,18.1522417,0 74.6504130,18.1541561,0 74.6502866,18.1548778,0 74.6515585,18.1548797,0 74.6517700,18.1548807,0 74.6524937,18.1548839,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>3. Ground_Reference_Boundaries (Green)</name>
+      <visibility>0</visibility>
+      <Placemark>
+        <name>Physical Bund Reference 1</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6507630,18.1522417,0 74.6514311,18.1522459,0 74.6519808,18.1522487,0 74.6532642,18.1522552,0 74.6529930,18.1510706,0 74.6522576,18.1510229,0 74.6519805,18.1509997,0 74.6496710,18.1508057,0 74.6493882,18.1522330,0 74.6507630,18.1522417,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 2</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6528659,18.1505152,0 74.6519499,18.1504794,0 74.6519320,18.1504787,0 74.6498355,18.1499582,0 74.6498249,18.1500563,0 74.6496775,18.1507728,0 74.6496710,18.1508057,0 74.6519805,18.1509997,0 74.6522576,18.1510229,0 74.6529930,18.1510706,0 74.6528659,18.1505152,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 3</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6528048,18.1502483,0 74.6518038,18.1497419,0 74.6501723,18.1489164,0 74.6499294,18.1487898,0 74.6498482,18.1498406,0 74.6498355,18.1499582,0 74.6519320,18.1504787,0 74.6519499,18.1504794,0 74.6528659,18.1505152,0 74.6528048,18.1502483,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 4</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6493882,18.1522330,0 74.6496710,18.1508057,0 74.6496775,18.1507728,0 74.6498249,18.1500563,0 74.6498355,18.1499582,0 74.6498482,18.1498406,0 74.6499294,18.1487898,0 74.6489680,18.1482887,0 74.6486974,18.1481432,0 74.6484758,18.1491455,0 74.6481457,18.1505686,0 74.6479861,18.1512567,0 74.6477238,18.1524175,0 74.6477706,18.1524190,0 74.6483696,18.1525983,0 74.6483635,18.1525462,0 74.6493763,18.1522934,0 74.6493882,18.1522330,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 339</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6540650,18.1542230,0 74.6540761,18.1541529,0 74.6536917,18.1535487,0 74.6534707,18.1531772,0 74.6525124,18.1533966,0 74.6525008,18.1539731,0 74.6524937,18.1548839,0 74.6524917,18.1551506,0 74.6524663,18.1570850,0 74.6515218,18.1570104,0 74.6509889,18.1569683,0 74.6490505,18.1568145,0 74.6488784,18.1568151,0 74.6488870,18.1568759,0 74.6489218,18.1576361,0 74.6489492,18.1577215,0 74.6492193,18.1585639,0 74.6493968,18.1591346,0 74.6495624,18.1591528,0 74.6507627,18.1592842,0 74.6514533,18.1593598,0 74.6525066,18.1594772,0 74.6532637,18.1595616,0 74.6532929,18.1593201,0 74.6534090,18.1583621,0 74.6539608,18.1548806,0 74.6540650,18.1542230,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 341</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6488784,18.1568151,0 74.6488291,18.1564671,0 74.6486383,18.1548904,0 74.6486365,18.1548753,0 74.6483696,18.1525983,0 74.6477706,18.1524190,0 74.6477238,18.1524175,0 74.6475055,18.1524107,0 74.6459516,18.1524156,0 74.6458642,18.1535716,0 74.6457650,18.1550414,0 74.6457579,18.1551465,0 74.6457161,18.1557646,0 74.6456711,18.1563813,0 74.6456697,18.1564007,0 74.6456675,18.1564300,0 74.6456661,18.1564497,0 74.6456646,18.1564695,0 74.6456632,18.1564892,0 74.6456618,18.1565081,0 74.6456610,18.1565192,0 74.6456598,18.1565357,0 74.6456586,18.1565518,0 74.6455871,18.1575307,0 74.6455884,18.1575547,0 74.6484919,18.1569154,0 74.6488784,18.1568151,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 343</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6502866,18.1548778,0 74.6504130,18.1541561,0 74.6507630,18.1522417,0 74.6493882,18.1522330,0 74.6493763,18.1522934,0 74.6483635,18.1525462,0 74.6483696,18.1525983,0 74.6486365,18.1548753,0 74.6502866,18.1548778,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Physical Bund Reference 344</name>
+        <styleUrl>#styleGroundGreen</styleUrl>
+        <description><![CDATA[Physical field bunds and tree line boundary extracted from Google/Maxar satellite imagery.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6524937,18.1548839,0 74.6525008,18.1539731,0 74.6525124,18.1533966,0 74.6534707,18.1531772,0 74.6532758,18.1523059,0 74.6532642,18.1522552,0 74.6519808,18.1522487,0 74.6514311,18.1522459,0 74.6507630,18.1522417,0 74.6504130,18.1541561,0 74.6502866,18.1548778,0 74.6515585,18.1548797,0 74.6517700,18.1548807,0 74.6524937,18.1548839,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>4. Boundary_Discrepancies (Red Vectors)</name>
+      <visibility>1</visibility>
+      <Placemark>
+        <name>Discrepancy Vector Gat 1</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6510523,18.1514835,0 74.6514492,18.1517365,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 2</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6510443,18.1503538,0 74.6514412,18.1506068,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 3</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6509978,18.1496687,0 74.6513947,18.1499217,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 4</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6485720,18.1505451,0 74.6489689,18.1507981,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 339</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6513016,18.1564415,0 74.6516985,18.1566945,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 341</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6462918,18.1552427,0 74.6466887,18.1554957,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 343</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6491457,18.1531581,0 74.6495426,18.1534110,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Discrepancy Vector Gat 344</name>
+        <styleUrl>#styleDiscrepancyRed</styleUrl>
+        <description><![CDATA[<b>Discrepancy Vector:</b> 50.48 meters at 33.7° Azimuth<br/><b>Cause:</b> Kalianpur Everest 1830 Datum shift and historical paper map scanning distortion.]]></description>
+        <LineString><extrude>0</extrude><tessellate>1</tessellate><coordinates>74.6516184,18.1533475,0 74.6520153,18.1536004,0</coordinates></LineString>
+      </Placemark>
+    </Folder>
+
+    <Folder>
+      <name>5. Pending_Verification_Gats (Orange)</name>
+      <visibility>1</visibility>
+      <Placemark>
+        <name>Gat 339 - Pending Official Survey</name>
+        <styleUrl>#stylePendingOrange</styleUrl>
+        <description><![CDATA[<b>Flagged for Competent Land Records Authority:</b><br/>Gat 339 encompasses Gairan grazing land, PWD asphalt road corridor, and MSEDCL solar power installation. Sub-division (Pothissa / Mojani) survey required.]]></description>
+        <Polygon><extrude>0</extrude><tessellate>1</tessellate><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><coordinates>74.6540650,18.1542230,0 74.6540761,18.1541529,0 74.6536917,18.1535487,0 74.6534707,18.1531772,0 74.6525124,18.1533966,0 74.6525008,18.1539731,0 74.6524937,18.1548839,0 74.6524917,18.1551506,0 74.6524663,18.1570850,0 74.6515218,18.1570104,0 74.6509889,18.1569683,0 74.6490505,18.1568145,0 74.6488784,18.1568151,0 74.6488870,18.1568759,0 74.6489218,18.1576361,0 74.6489492,18.1577215,0 74.6492193,18.1585639,0 74.6493968,18.1591346,0 74.6495624,18.1591528,0 74.6507627,18.1592842,0 74.6514533,18.1593598,0 74.6525066,18.1594772,0 74.6532637,18.1595616,0 74.6532929,18.1593201,0 74.6534090,18.1583621,0 74.6539608,18.1548806,0 74.6540650,18.1542230,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,11 @@
+{
+  "train_rows": 693431,
+  "val_rows": 268878,
+  "test_rows": 312691,
+  "multi_test_roc_auc": 0.9503,
+  "multi_test_pr_auc": 0.926,
+  "multi_test_f1": 0.838,
+  "mmkh_gold_test_roc_auc": 0.7266,
+  "mmkh_gold_test_pr_auc": 0.5701,
+  "runtime_sec": 227.4
+}

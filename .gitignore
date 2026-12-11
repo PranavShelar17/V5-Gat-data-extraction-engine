@@ -23,3 +23,26 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 .DS_Store
+
+# AI alignment virtual env and large satellite tile cache
+.venv/
+**/.venv/
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/data_cache/
+
+# Large generated GIS deliverables, archives, and per-village outputs
+*.zip
+*.gpkg
+*.kmz
+Baramati_Aligned_Gat_Data/
+Baramati_Updated_KML_2026-11-30/
+Baramati_V5_Aligned_2026-12-10/
+kml of baramati/
+SoilPilot_Pune_District_Data/04_Audited_Master_Baramati/07_Final_Deliverables/
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/baramati_117_villages/
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/v5_visuals/
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/v5_single_village_review/
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/v5_reports/*Individual_Gat_Accuracy.csv
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/v5_reports/*Unresolved_Boundaries.csv
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/outputs/*.kml
+SoilPilot_Pune_District_Data/05_AI_Ground_Alignment/visuals/*.png
+*.pptx

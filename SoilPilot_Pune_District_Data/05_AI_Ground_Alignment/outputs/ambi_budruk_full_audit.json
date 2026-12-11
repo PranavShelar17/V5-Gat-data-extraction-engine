@@ -1,0 +1,17 @@
+{
+  "total_exported_polygons": 507,
+  "official_sqlite_gats": 424,
+  "recovered_split_gats": 33,
+  "recovered_public_unnumbered": 50,
+  "repaired_invalid": 0,
+  "all_valid": true,
+  "total_union_ha": 908.13,
+  "overlap_pct": 0.1555,
+  "village": "आंबी बुद्रुक",
+  "edge_match_raw": 0.3809,
+  "edge_match_4a": 0.4239,
+  "edge_match_4b": 0.4708,
+  "edge_gain_pct": 23.6,
+  "tps_control_nodes": 50,
+  "runtime_sec": 50.7
+}

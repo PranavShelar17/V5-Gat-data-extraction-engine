@@ -1,0 +1,20 @@
+{
+  "version": "5.0",
+  "villages_processed": 117,
+  "total_gats_evaluated": 58398,
+  "village_statuses": {
+    "VERIFIED": 0,
+    "VISUALLY_ALIGNED": 116,
+    "NEEDS_REVIEW": 0,
+    "UNRESOLVED": 1
+  },
+  "gat_statuses": {
+    "VERIFIED": 51,
+    "VISUALLY_ALIGNED": 45917,
+    "NEEDS_REVIEW": 12427,
+    "UNRESOLVED": 3
+  },
+  "seams_checked": 477,
+  "seams_ok": 464,
+  "runtime_sec": 125.9
+}

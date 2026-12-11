@@ -1,0 +1,17 @@
+[
+  {
+    "village_en": "Malegaon_Budruk",
+    "village_code": "272500130317880000",
+    "error": "name 'extract_classified_samples_v3' is not defined"
+  },
+  {
+    "village_en": "Vadgaon_Nimbalkar",
+    "village_code": "272500130317670000",
+    "error": "name 'extract_classified_samples_v3' is not defined"
+  },
+  {
+    "village_en": "Sadobachiwadi",
+    "village_code": "272500130317840000",
+    "error": "name 'extract_classified_samples_v3' is not defined"
+  }
+]
