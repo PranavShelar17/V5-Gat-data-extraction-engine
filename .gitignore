@@ -6,6 +6,19 @@
 *.sqlite-wal
 *.sqlite-shm
 
+# Environment secrets & ACIS V6 local runtime data/backups
+.env
+**/.env
+!.env.example
+!**/.env.example
+.pytest_cache/
+**/.pytest_cache/
+acis_v6/database/backups/
+acis_v6/data/staging/
+acis_v6/data/rejected/
+acis_v6/data/reports/
+
+
 # Extraction & runtime logs
 *.log
 SoilPilot_Pune_District_Data/09_Extraction_Logs/

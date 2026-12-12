@@ -1,0 +1,27 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: acis_v6_postgis
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    environment:
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      # Bind strictly to localhost (127.0.0.1:5436) so PostgreSQL never collides with 5432-5434 or public LAN
+      - "127.0.0.1:${POSTGRES_PORT:-5436}:5432"
+    volumes:
+      - acis_v6_pgdata:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d:ro
+      - ./backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-acis_admin} -d $${POSTGRES_DB:-acis_v6}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+    shm_size: 512mb
+
+volumes:
+  acis_v6_pgdata:
+    name: acis_v6_pgdata

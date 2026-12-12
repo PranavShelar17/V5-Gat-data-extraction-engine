@@ -1,0 +1,25 @@
+# ACIS V6 Backend Foundation & Geospatial Ingestion Dependencies (Python 3.11)
+# Core ORM, PostgreSQL driver, Spatial Types, and Migrations
+SQLAlchemy>=2.0.35,<2.1
+GeoAlchemy2>=0.15.2,<0.18
+alembic>=1.13.3,<2.0
+psycopg[binary]>=3.2.3,<3.3
+
+# Settings & Environment Safety
+pydantic>=2.9.0,<3.0
+pydantic-settings>=2.6.0,<3.0
+python-dotenv>=1.0.1,<2.0
+
+# Lightweight FastAPI health/metadata router (Phase 3 core checks)
+fastapi>=0.115.0,<1.0
+uvicorn>=0.32.0,<1.0
+
+# Geospatial CRS, Geometry Validation & Multi-Format Ingestion (KML/KMZ/GeoJSON/SHP/GPKG/TIFF)
+shapely>=2.0.6,<2.3
+pyproj>=3.7.0,<3.8
+pyogrio>=0.10.0,<1.0
+defusedxml>=0.7.1,<0.8
+tifffile>=2024.9.20
+
+# Automated Testing
+pytest>=8.3.0,<9.0

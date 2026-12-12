@@ -1,0 +1,8 @@
+# 08 — Known Issues & Risks (Phase 3 Baseline)
+
+1. **Docker Port Offset (`5436` vs `5432`) — Mitigated:** Existing container `soilpilot_db` already occupies host port `5432` (`agridrone_*` on `5433–5434`). ACIS V6 binds cleanly to `127.0.0.1:5436:5432`. Any future developer tools connecting to `acis_v6` must read `POSTGRES_PORT` from `acis_v6/.env` rather than hardcoding `5432`.
+2. **Legacy SQLite `source_crs` Mislabeling — Mitigated:** `soilpilot_cadastral.sqlite` marks all `85,386` rows `EPSG:32643` while storing `EPSG:4326` WKT coordinates. Handled safely via `allow_declared_legacy_wkt_crs="EPSG:4326"` in `sqlite_reader.py` + logged CRS warning.
+3. **Zero-Byte Duplicate SQLite Hazard — Mitigated:** `SoilPilot_Pune_District_Data/soilpilot_cadastral.sqlite` (`0 bytes`) remains untouched on disk; `ensure_non_empty_file()` blocks it automatically.
+4. **Full Village / 117-Village Scale Performance (`Open`):** Only Stage A (`15` parcels) has been imported so far. Before Stage C (`51,931` Baramati SQLite fields + `~364,113` District / Baramati owners), bulk SQLAlchemy `insert()` / `COPY` batching optimization and disk/RAM sizing should be verified during Stage B (`222` fields in `Malegaon_Khurd` or `77` in `Pinglewasti`).
+5. **Dual UTM Zones Beyond Western Maharashtra (`Phase 13`):** Current `geom_utm` column uses typmod `SRID=32643` (valid for Pune/Baramati `72–78°E`). Eastern Maharashtra districts (`>78°E`) require `EPSG:32644` support before statewide expansion.
+6. **External Path Reference for `final_gat_mmkh.kmz` (`Open`):** Still outside repo root in `.gemini`; copy/archive into `acis_v6/data/staging/` or `data_archive/` before running Stage B/Phase 4 benchmark ingestion.
