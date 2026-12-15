@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACIS V6 — Cadastral Human Review Workbench</title>
+  <style>
+    :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --gold:#f59e0b; --red:#ef4444; --green:#10b981; --cyan:#06b6d4; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); display: flex; flex-direction: column; height: 100vh; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 10px 18px; background: #020617; border-bottom: 1px solid var(--border); }
+    .badge { padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #1e293b; border: 1px solid var(--border); }
+    .warn-banner { background: #451a03; color: #fde68a; padding: 6px 18px; font-size: 12px; border-bottom: 1px solid #92400e; }
+    .kpis { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; padding: 10px 16px; background: #0b1220; border-bottom: 1px solid var(--border); }
+    .kpi { background: var(--panel); padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); }
+    .kpi .lbl { font-size: 11px; color: var(--muted); }
+    .kpi .val { font-size: 18px; font-weight: 700; margin-top: 2px; }
+    main { flex: 1; display: grid; grid-template-columns: 360px 1fr 370px; min-height: 0; }
+    .col { border-right: 1px solid var(--border); display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+    .col:last-child { border-right: none; }
+    .toolbar { padding: 8px 10px; border-bottom: 1px solid var(--border); display: flex; gap: 6px; flex-wrap: wrap; background: #162032; }
+    input, select, button, textarea { background: #0f172a; color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 5px 8px; font-size: 12px; }
+    button { cursor: pointer; font-weight: 600; }
+    button.primary { background: #0284c7; border-color: #0369a1; }
+    button.approve { background: #059669; border-color: #047857; }
+    button.reject { background: #dc2626; border-color: #b91c1c; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .scroll { flex: 1; overflow-y: auto; padding: 8px; }
+    .q-item { padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; margin-bottom: 6px; cursor: pointer; background: var(--panel); }
+    .q-item.active { border-color: var(--cyan); background: #162a3d; }
+    .tier-P0_CRITICAL { color: #fca5a5; }
+    .tier-P1_HIGH { color: #fdba74; }
+    .tier-P2_MEDIUM { color: #fde047; }
+    #mapWrap { position: relative; flex: 1; background: #090d16; overflow: hidden; }
+    canvas { width: 100%; height: 100%; display: block; }
+    .legend { position: absolute; bottom: 10px; left: 10px; background: rgba(15,23,42,0.9); border: 1px solid var(--border); padding: 8px 10px; border-radius: 8px; font-size: 11px; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 10px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 5px 4px; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+  </style>
+</head>
+<body>
+<header>
+  <div><strong>ACIS V6</strong> &mdash; Human Review &amp; Lifecycle Workbench <span class="badge">PII-Free</span></div>
+  <div style="display:flex; gap:8px; align-items:center;">
+    <span id="authStatus" class="badge">Not Authenticated</span>
+    <input id="loginUser" placeholder="username" style="width:120px" />
+    <input id="loginPass" type="password" placeholder="password" style="width:110px" />
+    <button class="primary" onclick="doLogin()">Sign In</button>
+  </div>
+</header>
+<div class="warn-banner" id="epistemicBanner">
+  Visual/evidence alignments and manual pins are NOT survey verification. Official certification requires independent RTK_GNSS / SURVEY_RECORD checkpoints.
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="lbl">Pending Reviews</div><div class="val" id="kPending">-</div></div>
+  <div class="kpi"><div class="lbl">P0 Critical</div><div class="val tier-P0_CRITICAL" id="kP0">-</div></div>
+  <div class="kpi"><div class="lbl">P1 High</div><div class="val tier-P1_HIGH" id="kP1">-</div></div>
+  <div class="kpi"><div class="lbl">P2 Medium</div><div class="val tier-P2_MEDIUM" id="kP2">-</div></div>
+  <div class="kpi"><div class="lbl">v2 Proposals</div><div class="val" id="kV2">-</div></div>
+  <div class="kpi"><div class="lbl">Approved / Rejected</div><div class="val" id="kDecided">-</div></div>
+  <div class="kpi"><div class="lbl">HUMAN_APPROVED</div><div class="val" id="kPromoted">-</div></div>
+</div>
+<main>
+  <section class="col">
+    <div class="toolbar">
+      <select id="fTier"><option value="">All Tiers</option><option value="P0_CRITICAL">P0_CRITICAL</option><option value="P1_HIGH">P1_HIGH</option><option value="P2_MEDIUM">P2_MEDIUM</option></select>
+      <select id="fDec"><option value="PENDING">PENDING</option><option value="APPROVED">APPROVED</option><option value="REJECTED">REJECTED</option><option value="GCP_PINNED">GCP_PINNED</option></select>
+      <label style="font-size:11px;display:flex;align-items:center;gap:4px;"><input type="checkbox" id="fV2" /> v2 only</label>
+      <input id="fGat" placeholder="Gat No..." style="width:85px" />
+      <button class="primary" onclick="loadQueue()">Filter</button>
+    </div>
+    <div class="scroll" id="queueList">Sign in to inspect the priority review queue.</div>
+  </section>
+  <section class="col">
+    <div class="toolbar">
+      <label><input type="checkbox" id="lRaw" checked onchange="drawMap()" /> RAW_BHUNAKSHA</label>
+      <label><input type="checkbox" id="lV1" checked onchange="drawMap()" /> Candidate v1</label>
+      <label><input type="checkbox" id="lV2" checked onchange="drawMap()" /> Candidate v2</label>
+      <label><input type="checkbox" id="lNbr" checked onchange="drawMap()" /> Neighbors</label>
+      <label><input type="checkbox" id="lSat" onchange="drawMap()" /> ESRI Satellite Grid</label>
+    </div>
+    <div id="mapWrap">
+      <canvas id="mapCanvas"></canvas>
+      <div class="legend">
+        <div><span class="dot" style="background:var(--gold)"></span>RAW_BHUNAKSHA</div>
+        <div><span class="dot" style="background:var(--red)"></span>CANDIDATE_ALIGNED v1</div>
+        <div><span class="dot" style="background:var(--green)"></span>CANDIDATE_ALIGNED v2</div>
+        <div><span class="dot" style="background:#64748b"></span>Neighbor Context</div>
+      </div>
+    </div>
+  </section>
+  <section class="col">
+    <div class="scroll" id="detailPane">
+      <div style="color:var(--muted);font-size:13px;">Select a parcel from the queue to compare RAW vs v1 vs v2 geometry and record an audit-logged decision.</div>
+    </div>
+  </section>
+</main>
+<script>
+let TOKEN = null, ROLE = null, CURRENT_DETAIL = null;
+function authHdr() { return TOKEN ? { 'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json' } : {}; }
+async function doLogin() {
+  const r = await fetch('/api/v1/auth/login', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ username: loginUser.value, password: loginPass.value }) });
+  if (!r.ok) { alert('Login failed'); return; }
+  const d = await r.json(); TOKEN = d.access_token; ROLE = d.role;
+  authStatus.textContent = d.username + ' (' + d.role + ')';
+  await Promise.all([loadDashboard(), loadQueue()]);
+}
+async function loadDashboard() {
+  const r = await fetch('/api/v1/review/dashboard', { headers: authHdr() });
+  if (!r.ok) return;
+  const d = await r.json();
+  kPending.textContent = d.pending_total; kP0.textContent = d.p0_critical_count;
+  kP1.textContent = d.p1_high_count; kP2.textContent = d.p2_medium_count;
+  kV2.textContent = d.total_v2_proposals; kDecided.textContent = d.approved_count + ' / ' + d.rejected_count;
+  kPromoted.textContent = d.human_approved_geom_count;
+  epistemicBanner.textContent = d.epistemic_notice;
+}
+async function loadQueue() {
+  const qs = new URLSearchParams({ decision: fDec.value, limit: 40 });
+  if (fTier.value) qs.set('priority_tier', fTier.value);
+  if (fV2.checked) qs.set('has_v2_only', 'true');
+  if (fGat.value.trim()) qs.set('gat_search', fGat.value.trim());
+  const r = await fetch('/api/v1/review/queue?' + qs.toString(), { headers: authHdr() });
+  if (!r.ok) return;
+  const d = await r.json();
+  queueList.innerHTML = d.items.map(it =>
+    `<div class="q-item" onclick="loadParcel(${it.parcel_id}, this)">
+      <div style="display:flex;justify-content:space-between;">
+        <strong>${it.village_name_en} &middot; Gat ${it.gat_no}</strong>
+        <span class="tier-${it.priority_tier}">${it.priority_tier} (${it.priority_score})</span>
+      </div>
+      <div style="font-size:11px;color:var(--muted);margin-top:3px;">${it.validation_status} ${it.has_v2_proposal ? '&middot; <b style="color:#34d399">v2</b>' : ''} &middot; ${(it.reason_codes||[]).join(', ')}</div>
+    </div>`
+  ).join('');
+}
+async function loadParcel(pid, el) {
+  document.querySelectorAll('.q-item').forEach(x => x.classList.remove('active'));
+  if (el) el.classList.add('active');
+  const r = await fetch('/api/v1/review/parcels/' + pid, { headers: authHdr() });
+  if (!r.ok) return;
+  CURRENT_DETAIL = await r.json();
+  renderDetail(); drawMap();
+}
+function renderDetail() {
+  const d = CURRENT_DETAIL; if (!d) return;
+  const canApprove = ['gis_engineer', 'qa_approver', 'admin'].includes(ROLE);
+  const canReject = ['operator', 'gis_engineer', 'qa_approver', 'admin'].includes(ROLE);
+  const vRow = (lbl, v) => v ? `<tr><td>${lbl}</td><td>${v.area_sqm} m&sup2;</td><td>${v.utm_clearance_m} m</td><td>${v.is_valid_geom}</td></tr>` : '';
+  detailPane.innerHTML = `
+    <h3 style="margin:0 0 6px">${d.village_name_en} &middot; Gat ${d.gat_no}</h3>
+    <div style="font-size:12px;color:var(--muted);margin-bottom:8px;">Status: <b>${d.validation_status}</b> &middot; Claim: <b>${d.positional_accuracy_claim}</b> &middot; Decision: <b>${d.review_decision}</b></div>
+    <table><tr><th>Version</th><th>Area</th><th>Clearance</th><th>Valid</th></tr>
+      ${vRow('RAW_BHUNAKSHA', d.raw_version)}${vRow('Candidate v1', d.candidate_v1)}${vRow('Candidate v2', d.candidate_v2)}${vRow('HUMAN_APPROVED', d.human_approved)}
+    </table>
+    <div style="font-size:12px;margin-bottom:8px;"><b>Explanation:</b> ${d.explanation || 'N/A'}</div>
+    <textarea id="actReason" rows="2" style="width:100%;margin-bottom:6px" placeholder="Mandatory review reason (min 5 chars)..."></textarea>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+      ${d.candidate_v2 ? `<button class="approve" ${canApprove?'':'disabled'} onclick="submitAction('APPROVE',2)">Approve v2</button>` : ''}
+      <button class="approve" ${canApprove?'':'disabled'} onclick="submitAction('APPROVE',1)">Approve v1</button>
+      <button class="reject" ${canReject?'':'disabled'} onclick="submitAction('REJECT',null)">Reject</button>
+      <button ${canReject?'':'disabled'} onclick="submitAction('REQUEST_INVESTIGATION',null)">Investigate</button>
+    </div>
+    <div style="font-size:11px;color:var(--muted)"><b>Audit History (${d.audit_history.length}):</b></div>
+    ${d.audit_history.map(a => `<div style="font-size:11px;border-top:1px solid var(--border);padding:4px 0;">${a.action}: ${a.before_hash} &rarr; ${a.after_hash}</div>`).join('')}
+  `;
+}
+async function submitAction(action, ver) {
+  if (!CURRENT_DETAIL || !CURRENT_DETAIL.review_id) return;
+  const reason = actReason.value.trim();
+  if (reason.length < 5) { alert('Please enter a reason (min 5 chars)'); return; }
+  const r = await fetch(`/api/v1/review/items/${CURRENT_DETAIL.review_id}/action`, {
+    method:'POST', headers: authHdr(),
+    body: JSON.stringify({ action, selected_version_no: ver, reason })
+  });
+  if (!r.ok) { const e = await r.json(); alert(e.detail || 'Action failed'); return; }
+  await Promise.all([loadDashboard(), loadQueue(), loadParcel(CURRENT_DETAIL.parcel_id)]);
+}
+function drawMap() {
+  const c = mapCanvas, ctx = c.getContext('2d');
+  c.width = mapWrap.clientWidth; c.height = mapWrap.clientHeight;
+  ctx.clearRect(0, 0, c.width, c.height);
+  if (!CURRENT_DETAIL) return;
+  const allPts = [];
+  const collect = (gj) => { if (!gj) return; const walk = (arr) => { if (typeof arr[0] === 'number') allPts.push(arr); else arr.forEach(walk); }; walk(gj.coordinates); };
+  collect(CURRENT_DETAIL.raw_version.geojson);
+  if (CURRENT_DETAIL.candidate_v1) collect(CURRENT_DETAIL.candidate_v1.geojson);
+  if (CURRENT_DETAIL.candidate_v2) collect(CURRENT_DETAIL.candidate_v2.geojson);
+  if (!allPts.length) return;
+  let minX=Infinity, maxX=-Infinity, minY=Infinity, maxY=-Infinity;
+  allPts.forEach(([x,y]) => { minX=Math.min(minX,x); maxX=Math.max(maxX,x); minY=Math.min(minY,y); maxY=Math.max(maxY,y); });
+  const pad = 40, sx = (c.width - 2*pad) / Math.max(1e-7, maxX - minX), sy = (c.height - 2*pad) / Math.max(1e-7, maxY - minY), s = Math.min(sx, sy);
+  const proj = ([x,y]) => [pad + (x - minX)*s, c.height - pad - (y - minY)*s];
+  const drawGJ = (gj, color, dashed=false) => {
+    if (!gj) return;
+    ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = 2; if (dashed) ctx.setLineDash([6,4]);
+    const polys = gj.type === 'MultiPolygon' ? gj.coordinates : [gj.coordinates];
+    polys.forEach(poly => poly.forEach(ring => { ctx.beginPath(); ring.forEach((pt,i)=>{ const [px,py]=proj(pt); if(i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py); }); ctx.closePath(); ctx.stroke(); }));
+    ctx.restore();
+  };
+  if (lNbr.checked) CURRENT_DETAIL.neighbors_geojson.forEach(f => drawGJ(f.geometry, '#64748b'));
+  if (lRaw.checked) drawGJ(CURRENT_DETAIL.raw_version.geojson, '#f59e0b', true);
+  if (lV1.checked && CURRENT_DETAIL.candidate_v1) drawGJ(CURRENT_DETAIL.candidate_v1.geojson, '#ef4444');
+  if (lV2.checked && CURRENT_DETAIL.candidate_v2) drawGJ(CURRENT_DETAIL.candidate_v2.geojson, '#10b981');
+}
+</script>
+</body>
+</html>

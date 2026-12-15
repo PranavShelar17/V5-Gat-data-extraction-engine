@@ -104,13 +104,27 @@ class ParcelGeometryVersion(Base):
 
 class PlanarVertex(Base):
     __tablename__ = "planar_vertices"
-    __table_args__ = (Index("ix_planar_vertices_village_tag", "village_id", "version_tag"),)
+    __table_args__ = (
+        Index("ix_planar_vertices_village_tag", "village_id", "version_tag"),
+        Index("ix_planar_vertices_graph_run_id", "graph_run_id"),
+        Index(
+            "uq_planar_vertices_run_coord",
+            "graph_run_id",
+            "coord_key",
+            unique=True,
+            postgresql_where=text("graph_run_id IS NOT NULL AND coord_key IS NOT NULL"),
+        ),
+    )
 
     vertex_id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
     village_id: Mapped[int] = mapped_column(ForeignKey("villages.village_id", ondelete="CASCADE"), nullable=False)
     seam_id: Mapped[int | None] = mapped_column(
         ForeignKey("village_seams.seam_id", ondelete="SET NULL"), nullable=True
     )
+    graph_run_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("planar_graph_runs.run_id", ondelete="CASCADE"), nullable=True
+    )
+    coord_key: Mapped[str | None] = mapped_column(String(64), nullable=True)
     version_tag: Mapped[str] = mapped_column(String(50), nullable=False)
     orig_pt_utm: Mapped[object] = mapped_column(
         Geometry(geometry_type="POINT", srid=32643, spatial_index=True), nullable=False
@@ -121,6 +135,8 @@ class PlanarVertex(Base):
     degree: Mapped[int] = mapped_column(Integer, nullable=False, default=2)
     is_junction: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     is_seam_vertex: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    incident_parcel_count: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    is_high_degree_suspect: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
 
 
 class PlanarEdge(Base):
@@ -131,10 +147,23 @@ class PlanarEdge(Base):
             name="planar_edge_type_valid",
         ),
         Index("ix_planar_edges_village_id", "village_id"),
+        Index("ix_planar_edges_graph_run_id", "graph_run_id"),
+        Index(
+            "uq_planar_edges_run_hash",
+            "graph_run_id",
+            "start_vertex_id",
+            "end_vertex_id",
+            "edge_hash",
+            unique=True,
+            postgresql_where=text("graph_run_id IS NOT NULL AND edge_hash IS NOT NULL"),
+        ),
     )
 
     edge_id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
     village_id: Mapped[int] = mapped_column(ForeignKey("villages.village_id", ondelete="CASCADE"), nullable=False)
+    graph_run_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("planar_graph_runs.run_id", ondelete="CASCADE"), nullable=True
+    )
     start_vertex_id: Mapped[int] = mapped_column(
         ForeignKey("planar_vertices.vertex_id", ondelete="CASCADE"), nullable=False
     )
@@ -144,6 +173,14 @@ class PlanarEdge(Base):
     left_parcel_id: Mapped[int | None] = mapped_column(ForeignKey("parcels.parcel_id", ondelete="SET NULL"), nullable=True)
     right_parcel_id: Mapped[int | None] = mapped_column(ForeignKey("parcels.parcel_id", ondelete="SET NULL"), nullable=True)
     edge_type: Mapped[str] = mapped_column(String(30), nullable=False, default="PARCEL_BOUNDARY")
+    edge_length_m: Mapped[Decimal | None] = mapped_column(Numeric(14, 4), nullable=True)
+    edge_hash: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    is_shared: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    is_dangling: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    is_short_suspect: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    boundary_type: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    component_id: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    source_provenance_json: Mapped[dict | None] = mapped_column(JSONB, nullable=True)
     geom_utm: Mapped[object] = mapped_column(
         Geometry(geometry_type="LINESTRING", srid=32643, spatial_index=True), nullable=False
     )

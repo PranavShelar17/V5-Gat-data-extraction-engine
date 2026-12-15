@@ -19,12 +19,18 @@ EXPECTED_TABLES = {
     "parcels",
     "parcel_owners",
     "parcel_geometry_versions",
+    "planar_graph_runs",
     "planar_vertices",
     "planar_edges",
+    "parcel_face_relationships",
+    "parcel_adjacencies",
+    "geometry_quality_issues",
+    "topology_issues",
     "ground_control_points",
     "imagery_sources",
     "boundary_evidence",
     "village_seams",
+    "village_seam_segments",
     "algorithm_configs",
     "processing_jobs",
     "validation_results",
@@ -66,7 +72,11 @@ def test_all_tables_and_spatial_indexes_exist(test_engine):
     assert "ix_geom_versions_current_wgs84" in gist_indexes
     assert "ix_geom_versions_current_utm" in gist_indexes
     assert "idx_villages_bbox_geom" in gist_indexes
-    assert alembic_rev == "89a5bd3ca9f4"
+    assert "idx_parcel_face_relationships_geom_utm" in gist_indexes
+    assert "idx_geometry_quality_issues_issue_geom_utm" in gist_indexes
+    assert "idx_topology_issues_issue_geom_utm" in gist_indexes
+    assert "idx_village_seam_segments_geom_utm" in gist_indexes
+    assert alembic_rev == "0002_phase4_planar_topology"
 
 
 def test_constraints_pk_fk_unique_check(db_session):

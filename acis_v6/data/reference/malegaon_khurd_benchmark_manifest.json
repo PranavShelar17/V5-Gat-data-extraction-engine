@@ -1,0 +1,46 @@
+{
+  "algorithm_version": "v6_mmkh_benchmark_loader_1.0",
+  "original_source_path": "C:\\Users\\Admin\\.gemini\\antigravity\\brain\\7ed02b22-a975-4d58-9b44-0787bc7fe9c8\\.user_uploaded\\media_1795669823894_9ab0de4c.kmz",
+  "archived_kmz_path": "C:\\Users\\Admin\\Desktop\\gat data exction as per taluk\\acis_v6\\data\\reference\\malegaon_khurd_benchmark.kmz",
+  "file_size_bytes": 66055,
+  "sha256": "9DCA782EF1D29046C0851F597F45E0997F231A31BD31926FE610DE3B294E0B60",
+  "zip_entries": [
+    "B8ABB9A43EE3450B8701E266F526A92B.xsl",
+    "doc.kml"
+  ],
+  "source_crs": "EPSG:4326",
+  "interpreted_crs": "EPSG:4326",
+  "target_metric_epsg": 32643,
+  "reference_type": "MANUAL_VISUAL_KMZ",
+  "verification_status": "UNVERIFIED_VISUAL_REFERENCE_NOT_RTK",
+  "placemark_count": 237,
+  "named_placemark_count": 220,
+  "unnamed_placemark_count": 17,
+  "raw_polygon_count": 243,
+  "unique_gat_name_count": 215,
+  "multi_part_gats": {
+    "Gat 100": 2,
+    "Gat 102": 2,
+    "Gat 126": 2,
+    "Gat 132": 4,
+    "Gat 138": 2,
+    "Gat 142": 2,
+    "Gat 152": 2,
+    "Gat 212": 2,
+    "Gat 23": 2
+  },
+  "invalid_raw_rings": [
+    [
+      "Gat 17",
+      "Ring Self-intersection[74.5021178461597 18.1459971917662]"
+    ]
+  ],
+  "bounds_wgs84": [
+    74.4937881,
+    18.1338238,
+    74.5359491,
+    18.1683737
+  ],
+  "archived_at_utc": "2026-12-14T12:39:32.269999+00:00",
+  "immutable_policy": "Original KMZ is archived unmodified; cleaning occurs strictly in memory."
+}

@@ -1,0 +1,13 @@
+# 06 — Phase 5 Staged Implementation Roadmap (`5.1` – `5.7`)
+
+Every Phase 5 sub-stage follows the strict ACIS V6 gate cadence: **Inspection -> Readiness Gate -> Explicit User Approval -> Implementation -> Verification -> Stage Report**.
+
+| Sub-Stage | Module / Scope | Key Deliverables | Hard Preconditions | Approval Gate |
+|---|---|---|---|---|
+| **5.1** | Environment, Benchmark Archive, GCP & Corridor Ingestion | Isolate `scipy`/`cv2`/`PIL`/`requests` in `acis_v6/.venv`; archive `malegaon_khurd_benchmark.kmz`; implement `app/alignment/benchmark_loader.py` & `gcp_ingestion.py` (`FIT/VALIDATE/AUDIT`, QGIS/RTK CSV/GeoJSON, offline `.osm.pbf`/Shapefile/GeoJSON roads, cached `tiles_roads` vectorization) | Phase 4.9 Complete (`117/117`) | **Current Gate Request (`PHASE_5_1`)** |
+| **5.2** | Satellite Imagery Registry & Registration Audit | Implement `app/alignment/imagery_registry.py`; index `143,101` Google + `2,665` ESRI cached tiles into `imagery_sources`; audit tile-grid CRS alignment & cross-provider `dx/dy` offset (`no cadastral mutation`) | Stage 5.1 Pass | Required after 5.1 |
+| **5.3** | Multi-Date Structural Persistence, Shadow Masking & Clean WMS | Implement `app/alignment/boundary_evidence.py` (`ExG`/HSV canopy masking + multi-date persistence -> `boundary_evidence`) & non-dilated WMS corridor thinning (`WMS_RECOVERED` in PostGIS) | Stage 5.1, 5.2 | Required after 5.2 |
+| **5.4** | Diffeomorphic Constrained Vertex Alignment Solver (`CANDIDATE_ALIGNED`) | Implement `app/alignment/vertex_solver.py` (Adaptive `Trans`/`Sim`/`Affine`/`Delaunay`, corridor RBF, per-step edge-barrier Huber snap fixing `0.0 m` collapse, `1.25 m` straightening) persisting `CANDIDATE_ALIGNED` versions | Stages 5.1–5.3 | Required after 5.3 |
+| **5.5** | 8-Axis Holdout Validator & Priority Calibration (`Malegaon_Khurd`, `Pinglewasti`, `Karhati`) | Implement `app/alignment/validator.py` (`validation_results`); run strict holdout & visual comparison exports; verify zero new overlaps & zero foldovers | Stage 5.4 | Required after 5.4 |
+| **5.6** | Regional Shared-Seam Optimization & Pre-Solver Dispute Isolation | Sparse `lsqr` seam solver uniting non-disputed `CONSISTENT_SHARED_EDGE` seam nodes (`200` pairs) while quarantining `13` raw overlap conflicts & `227` internal duplicates | Stage 5.5 | Required after 5.5 |
+| **5.7** | Controlled Taluka Pilot QA & Phase 5 Acceptance Sign-Off | Execute Phase 5 regression + exporter comparisons (`RAW` vs `CANDIDATE_ALIGNED` + displacement vectors); rank top `5–10%` `NEEDS_REVIEW` triage queue; publish Phase 6/UI readiness | Stage 5.6 | Required before Taluka Alignment Run |

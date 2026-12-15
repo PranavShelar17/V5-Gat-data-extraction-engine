@@ -17,6 +17,7 @@ acis_v6/database/backups/
 acis_v6/data/staging/
 acis_v6/data/rejected/
 acis_v6/data/reports/
+acis_v6/data/outputs/
 
 
 # Extraction & runtime logs

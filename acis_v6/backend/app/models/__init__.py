@@ -14,6 +14,14 @@ from app.models.governance import (
     VillageSeam,
 )
 from app.models.ingestion import IngestionBatch, IngestionRejection
+from app.models.planar_topology_v4 import (
+    GeometryQualityIssueRow,
+    ParcelAdjacencyRow,
+    ParcelFaceRelationshipRow,
+    PlanarGraphRun,
+    TopologyIssueRow,
+    VillageSeamSegmentRow,
+)
 
 __all__ = [
     "Base",
@@ -38,4 +46,10 @@ __all__ = [
     "AuditLog",
     "IngestionBatch",
     "IngestionRejection",
+    "PlanarGraphRun",
+    "ParcelFaceRelationshipRow",
+    "ParcelAdjacencyRow",
+    "GeometryQualityIssueRow",
+    "TopologyIssueRow",
+    "VillageSeamSegmentRow",
 ]

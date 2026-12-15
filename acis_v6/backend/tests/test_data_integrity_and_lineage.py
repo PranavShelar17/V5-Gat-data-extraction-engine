@@ -113,11 +113,58 @@ def test_version_lineage_immutability_rejections_and_pii_safety(db_session, capl
 
     assert res.status == "PARTIAL"
     assert res.accepted_count == 1
+    assert res.newly_imported_count == 1
+    assert res.already_existing_count == 0
     assert res.rejected_count == 1
     assert res.owners_imported_count == 1
+    assert res_rerun.newly_imported_count == 0
+    assert res_rerun.already_existing_count == 1
     assert res_rerun.owners_imported_count == 0
     assert db_session.query(ParcelGeometryVersion).filter_by(stage="RAW_BHUNAKSHA").count() == 1
     assert db_session.query(ParcelOwner).count() == 1
+
+    raw_meta = db_session.query(ParcelGeometryVersion).filter_by(stage="RAW_BHUNAKSHA").one().metadata_json
+    assert raw_meta["declared_crs_raw"] == "EPSG:4326"
+    assert raw_meta["interpreted_crs"] == "EPSG:4326"
+
+    # Altered raw geometry on same parcel must flag LINEAGE_HASH_CONFLICT without overwriting RAW_BHUNAKSHA
+    shifted_poly = Polygon([(74.51, 18.13), (74.512, 18.13), (74.512, 18.131), (74.51, 18.131), (74.51, 18.13)])
+    conflict_rec = [
+        RawFeatureRecord(
+            source_feature_ref="test:1_conflict",
+            village_giscode="TEST_BAR_001",
+            village_code="001",
+            village_name_en="TestVillage",
+            village_name_mr=None,
+            taluka_code="13",
+            taluka_name="Baramati",
+            district_code="27",
+            district_name="Pune",
+            state_code="27",
+            state_name="Maharashtra",
+            gat_no="55",
+            survey_no="55",
+            plot_id=None,
+            parcel_kind="SQLITE_GAT",
+            recorded_area_ha=1.2,
+            pot_kharaba_ha=0.0,
+            legacy_sqlite_field_id=999999,
+            source_crs="EPSG:4326",
+            legacy_wkt_crs_hint=None,
+            raw_geometry=shifted_poly,
+            source_authority="AUTHORITATIVE_VECTOR",
+            stage="RAW_BHUNAKSHA",
+            owners=[],
+        )
+    ]
+    res_conflict = ingest_feature_batch(db_session, meta, conflict_rec)
+    assert res_conflict.hash_conflict_count == 1
+    assert res_conflict.rejected_count == 1
+    assert db_session.query(ParcelGeometryVersion).filter_by(stage="RAW_BHUNAKSHA").count() == 1
+
+    Path(res_conflict.report_path).unlink(missing_ok=True)
+    if res_conflict.rejected_path:
+        Path(res_conflict.rejected_path).unlink(missing_ok=True)
 
     Path(res_rerun.report_path).unlink(missing_ok=True)
     if res_rerun.rejected_path:
