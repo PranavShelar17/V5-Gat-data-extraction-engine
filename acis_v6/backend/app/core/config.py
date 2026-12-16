@@ -46,6 +46,8 @@ class Settings(BaseSettings):
     )
     log_level: str = Field(default="INFO")
     environment: str = Field(default="local_dev")
+    auth_secret: SecretStr | None = Field(default=None, alias="ACIS_AUTH_SECRET")
+    auth_token_ttl_seconds: int = Field(default=3600, ge=60, le=86400)
 
     def build_database_url(self, db_name: str | None = None) -> str:
         """Return a SQLAlchemy/Psycopg3 URL without logging credentials."""
