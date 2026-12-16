@@ -3,11 +3,16 @@
 import React, { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
+import Link from "next/link";
 import { Layers, Loader2, MapPin, Search, X } from "lucide-react";
 import {
   API_BASE_URL,
   ExecutiveDashboardSummary,
+  fetchParcelDetail,
   fetchVillageBounds,
+  ParcelDetailResponse,
+  ParcelSearchItem,
+  searchParcels,
 } from "@/lib/api";
 
 type LayerKey = "villages" | "raw" | "v1" | "v2" | "approved" | "seams";
@@ -46,9 +51,13 @@ const LAYER_META: {
 export function MapWorkspace({
   token,
   summary,
+  initialVillageId,
+  initialParcelId,
 }: {
   token: string;
   summary: ExecutiveDashboardSummary | null;
+  initialVillageId?: number;
+  initialParcelId?: number;
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
@@ -63,7 +72,13 @@ export function MapWorkspace({
   });
   const [basemapSat, setBasemapSat] = useState(true);
   const [opacity, setOpacity] = useState(0.85);
-  const [selectedVillageId, setSelectedVillageId] = useState<string>("");
+  const [selectedVillageId, setSelectedVillageId] = useState<string>(
+    initialVillageId ? String(initialVillageId) : ""
+  );
+  const [gatSearch, setGatSearch] = useState("");
+  const [searchResults, setSearchResults] = useState<ParcelSearchItem[]>([]);
+  const [searchingGat, setSearchingGat] = useState(false);
+  const [parcelDetail, setParcelDetail] = useState<ParcelDetailResponse | null>(null);
   const [loadingTiles, setLoadingTiles] = useState(false);
   const [mapError, setMapError] = useState<string | null>(null);
   const [cursor, setCursor] = useState<{ lon: number; lat: number; zoom: number }>({
@@ -193,6 +208,7 @@ export function MapWorkspace({
           type: "fill",
           source: `src-${cfg.key}`,
           "source-layer": cfg.key,
+          minzoom: 12,
           layout: { visibility: cfg.initVis },
           paint: {
             "fill-color": cfg.color,
@@ -204,6 +220,7 @@ export function MapWorkspace({
           type: "line",
           source: `src-${cfg.key}`,
           "source-layer": cfg.key,
+          minzoom: 12,
           layout: { visibility: cfg.initVis },
           paint: {
             "line-color": cfg.color,
@@ -298,6 +315,12 @@ export function MapWorkspace({
           map.getCanvas().style.cursor = "";
         });
       });
+
+      if (initialParcelId) {
+        selectParcelById(initialParcelId, map);
+      } else if (initialVillageId) {
+        handleVillageJump(String(initialVillageId), map);
+      }
     });
 
     mapRef.current = map;
@@ -331,12 +354,67 @@ export function MapWorkspace({
     }
   }, [visible, opacity, basemapSat]);
 
-  async function handleVillageJump(vidStr: string) {
+  async function selectParcelById(pid: number, mapOverride?: maplibregl.Map) {
+    const map = mapOverride ?? mapRef.current;
+    try {
+      const d = await fetchParcelDetail(token, pid);
+      setParcelDetail(d);
+      setSelected({
+        layer: "explorer",
+        parcel_id: d.parcel_id,
+        gat_no: d.gat_no,
+        village_name_en: d.village_name_en,
+        village_code: d.village_code,
+        stage: d.current_stage ?? undefined,
+        parcel_kind: d.parcel_kind,
+        area_sqm: d.versions[0]?.area_sqm,
+        review_status: d.pending_review_decision ?? undefined,
+        source_authority: d.versions[0]?.source_authority,
+      });
+      if (map) {
+        if (map.getLayer("lyr-selected-highlight")) {
+          map.setFilter("lyr-selected-highlight", ["==", ["get", "parcel_id"], pid]);
+        }
+        if (d.bbox) {
+          map.fitBounds(
+            [
+              [d.bbox[0], d.bbox[1]],
+              [d.bbox[2], d.bbox[3]],
+            ],
+            { padding: 80, maxZoom: 17, duration: 700 }
+          );
+        }
+      }
+    } catch {
+      setMapError("Unable to load parcel detail");
+    }
+  }
+
+  async function handleGatSearch(e: React.FormEvent) {
+    e.preventDefault();
+    if (!gatSearch.trim()) return;
+    setSearchingGat(true);
+    try {
+      const res = await searchParcels(token, {
+        gat_no: gatSearch.trim(),
+        village_id: selectedVillageId ? Number(selectedVillageId) : undefined,
+        limit: 10,
+      });
+      setSearchResults(res.items);
+    } catch {
+      setMapError("Gat search failed");
+    } finally {
+      setSearchingGat(false);
+    }
+  }
+
+  async function handleVillageJump(vidStr: string, mapOverride?: maplibregl.Map) {
     setSelectedVillageId(vidStr);
-    if (!vidStr || !mapRef.current) return;
+    const map = mapOverride ?? mapRef.current;
+    if (!vidStr || !map) return;
     try {
       const res = await fetchVillageBounds(token, Number(vidStr));
-      mapRef.current.fitBounds(
+      map.fitBounds(
         [
           [res.bbox[0], res.bbox[1]],
           [res.bbox[2], res.bbox[3]],
@@ -371,18 +449,43 @@ export function MapWorkspace({
           </select>
         </div>
 
-        {/* Search Placeholder (Subphase 6.4) */}
+        {/* Live Gat Search */}
         <div className="rounded border border-slate-800 bg-slate-900/60 p-2">
-          <div className="flex items-center gap-1.5 text-[11px] text-slate-400">
+          <div className="flex items-center gap-1.5 text-[11px] text-slate-300 font-medium mb-1">
             <Search size={12} />
-            <span>Gat Search (Subphase 6.4)</span>
+            <span>Gat Number Search</span>
           </div>
-          <input
-            type="text"
-            disabled
-            placeholder="Available in Subphase 6.4"
-            className="mt-1 w-full rounded border border-slate-800 bg-slate-950 px-2 py-1 text-[11px] text-slate-500 cursor-not-allowed"
-          />
+          <form onSubmit={handleGatSearch} className="flex gap-1">
+            <input
+              type="text"
+              value={gatSearch}
+              onChange={(e) => setGatSearch(e.target.value)}
+              placeholder="Enter Gat no..."
+              className="flex-1 min-w-0 rounded border border-slate-700 bg-slate-950 px-2 py-1 text-[11px] text-slate-100"
+            />
+            <button
+              type="submit"
+              disabled={searchingGat}
+              className="rounded bg-sky-600 hover:bg-sky-500 px-2 py-1 text-[11px] font-semibold text-white"
+            >
+              Go
+            </button>
+          </form>
+          {searchResults.length > 0 && (
+            <div className="mt-2 max-h-32 overflow-y-auto space-y-1">
+              {searchResults.map((p) => (
+                <button
+                  key={p.parcel_id}
+                  type="button"
+                  onClick={() => selectParcelById(p.parcel_id)}
+                  className="w-full text-left rounded border border-slate-800 bg-slate-950/80 hover:bg-slate-800 px-2 py-1 text-[11px]"
+                >
+                  <span className="font-mono font-semibold text-sky-300">Gat {p.gat_no}</span>{" "}
+                  <span className="text-slate-400">· {p.village_name_en}</span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         {/* Layer Visibility & Legend */}
@@ -546,11 +649,28 @@ export function MapWorkspace({
               </dl>
             )}
 
-            <div className="mt-2 pt-2 border-t border-slate-800 text-[10px] text-amber-300/90">
-              {selected.stage === "HUMAN_APPROVED"
-                ? "Human-approved geometry (not survey-verified without RTK/GNSS)."
-                : "Read-only MVT geometry — not survey-verified. PII excluded."}
+            <div className="mt-2 pt-2 border-t border-slate-800 text-[10px] text-amber-300/90 flex items-center justify-between gap-2">
+              <span>
+                {selected.stage === "HUMAN_APPROVED"
+                  ? "Human-approved (not RTK-verified)."
+                  : "Read-only MVT — not survey-verified."}
+              </span>
+              {selected.parcel_id && (
+                <Link
+                  href={`/parcels/${selected.parcel_id}`}
+                  className="text-sky-300 hover:underline shrink-0 font-semibold"
+                >
+                  Full Lineage →
+                </Link>
+              )}
             </div>
+            {parcelDetail && parcelDetail.parcel_id === selected.parcel_id && (
+              <div className="mt-2 pt-2 border-t border-slate-800 text-[10px] text-slate-400">
+                Versions: {parcelDetail.versions.length} · Adjacencies:{" "}
+                {parcelDetail.adjacencies.length} · Quality Issues:{" "}
+                {parcelDetail.quality_issues.length}
+              </div>
+            )}
           </div>
         )}
       </div>

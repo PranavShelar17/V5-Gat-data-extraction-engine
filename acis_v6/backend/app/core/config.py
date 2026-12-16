@@ -48,6 +48,10 @@ class Settings(BaseSettings):
     environment: str = Field(default="local_dev")
     auth_secret: SecretStr | None = Field(default=None, alias="ACIS_AUTH_SECRET")
     auth_token_ttl_seconds: int = Field(default=3600, ge=60, le=86400)
+    review_decisions_enabled: bool = Field(default=False, alias="ACIS_REVIEW_DECISIONS_ENABLED")
+    celery_broker_url: str = Field(default="redis://127.0.0.1:6379/0", alias="CELERY_BROKER_URL")
+    celery_result_backend: str = Field(default="redis://127.0.0.1:6379/1", alias="CELERY_RESULT_BACKEND")
+    celery_task_always_eager: bool = Field(default=False, alias="CELERY_TASK_ALWAYS_EAGER")
 
     def build_database_url(self, db_name: str | None = None) -> str:
         """Return a SQLAlchemy/Psycopg3 URL without logging credentials."""

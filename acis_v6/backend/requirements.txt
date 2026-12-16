@@ -29,3 +29,7 @@ scipy==1.17.1
 opencv-python-headless==5.1.0.95
 pillow==13.0.0
 requests==2.34.2
+
+# Subphase 6.6 Async Task Queue (local Redis + Celery)
+celery[redis]>=5.4.0,<6.0
+redis>=5.0.0,<6.0

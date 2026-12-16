@@ -22,6 +22,18 @@ services:
       start_period: 15s
     shm_size: 512mb
 
+  redis:
+    image: redis:7-alpine
+    container_name: acis_v6_redis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
 volumes:
   acis_v6_pgdata:
     name: acis_v6_pgdata
